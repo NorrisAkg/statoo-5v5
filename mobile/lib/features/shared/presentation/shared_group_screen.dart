@@ -26,6 +26,7 @@ import '../data/registration_operation.dart';
 import '../domain/registration_members.dart';
 import 'add_manager_bottom_sheet.dart';
 import 'decision_details.dart';
+import 'readonly_invite_section.dart';
 import 'recovery_confirmation_sheet.dart';
 import 'recovery_request_sheet.dart';
 
@@ -431,6 +432,54 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
               access: CollectiveAccess(service, group),
               groupName: service.snapshot?['name'] as String? ?? group,
               inDialog: true,
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: const Text('Fermer'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      _decisionOpen = false;
+    }
+  }
+
+  Widget _readonlyInviteAction() {
+    final service = ref.read(sharedServiceProvider);
+    final group = service.groupId;
+    if (group == null || !service.permits('admin')) {
+      return const SizedBox.shrink();
+    }
+    return TextButton.icon(
+      icon: const Icon(Remix.link_m),
+      label: const Text("Code d'invitation lecture seule"),
+      onPressed: _busy || _decisionOpen
+          ? null
+          : () => unawaited(_openReadonlyInvite()),
+    );
+  }
+
+  Future<void> _openReadonlyInvite() async {
+    final service = ref.read(sharedServiceProvider);
+    final group = service.groupId;
+    if (group == null || !service.permits('admin')) {
+      return;
+    }
+    _decisionOpen = true;
+    try {
+      await showAppFormDialog<void>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          scrollable: true,
+          contentPadding: const EdgeInsets.all(8),
+          content: SizedBox(
+            width: 420,
+            child: ReadonlyInviteSection(
+              service: service,
+              groupName: service.snapshot?['name'] as String? ?? group,
             ),
           ),
           actions: [
@@ -1496,6 +1545,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
       ),
       const SizedBox(height: 8),
       _collectiveAccess(),
+      _readonlyInviteAction(),
       const SizedBox(height: 24),
       PrimaryButton(
         label: 'Terminer et ouvrir le groupe',
@@ -1649,9 +1699,10 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
                         )
                       : null,
                 ),
-                if (account['shared'] == true)
-                  _collectiveAccess()
-                else
+                if (account['shared'] == true) ...[
+                  _collectiveAccess(),
+                  _readonlyInviteAction(),
+                ] else
                   _managerAccess(account),
                 Divider(color: context.colors.background700, height: 1),
               ],
