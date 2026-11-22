@@ -27,6 +27,8 @@ const WASM_BUILD = [
 
 const CORE = [
   "index.html",
+  "app.html",
+  "landing.html",
   "flutter_bootstrap.js",
   "flutter.js",
   "main.dart.js",
@@ -41,6 +43,7 @@ const CORE = [
   "icons/favicon.png",
   "icons/apple-touch-icon.png",
   "icons/icon-1024.png",
+  "icons/logo-transparent.png",
   "assets/AssetManifest.bin",
   "assets/AssetManifest.bin.json",
   "assets/FontManifest.json",

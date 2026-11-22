@@ -110,11 +110,27 @@ class SharedService {
     );
   }
 
-  Future<void> joinReadonly(String url, String group) => _authenticateWith(
+  Future<void> joinReadonly(String url, String group, String inviteCode) =>
+      _authenticateWith(
         url,
         '/groups/join-readonly',
-        {'group_id': normalizeGroupId(group)},
+        {
+          'group_id': normalizeGroupId(group),
+          'invite_code': inviteCode.trim(),
+        },
       );
+
+  Future<Map<String, dynamic>> rotateReadonlyInvite() async {
+    final result = await request('POST', '/groups/$groupId/readonly-invite');
+    await synchronize();
+    return result;
+  }
+
+  Future<Map<String, dynamic>> revokeReadonlyInvite() async {
+    final result = await request('DELETE', '/groups/$groupId/readonly-invite');
+    await synchronize();
+    return result;
+  }
 
   Future<void> connect(
     String url,
@@ -578,6 +594,7 @@ class SharedService {
         orderBy: 'rowid',
       );
       final refusedDocuments = <String>{};
+      var processedOutbox = false;
       for (final row in pending) {
         if (!isCurrent()) return;
         final event =
@@ -588,6 +605,7 @@ class SharedService {
             event['actor'] != accountId) {
           continue;
         }
+        processedOutbox = true;
         if (event['attempted'] != true) {
           final rows = await db.query(
             'meta',
@@ -669,12 +687,15 @@ class SharedService {
           }, conflictAlgorithm: ConflictAlgorithm.replace);
         }
       }
+      final previousWarning = syncWarning;
       await _refreshSyncWarning(db);
       if (!isCurrent()) return;
-      final finalSnapshot = await request('GET', '/groups/$groupId');
-      if (!isCurrent()) return;
-      snapshot = finalSnapshot;
-      identity!['account'] = snapshot!['account'];
+      if (processedOutbox) {
+        final finalSnapshot = await request('GET', '/groups/$groupId');
+        if (!isCurrent()) return;
+        snapshot = finalSnapshot;
+        identity!['account'] = snapshot!['account'];
+      }
       final saved = jsonEncode({
         'identity': identity,
         'url': baseUrl,
@@ -685,7 +706,11 @@ class SharedService {
         await storage.write(key: 'statoo_connection', value: saved);
       });
       if (!isCurrent()) return;
-      await importSnapshot(snapshot!);
+      if (processedOutbox) {
+        await importSnapshot(snapshot!);
+      } else if (syncWarning != previousWarning) {
+        onChanged?.call();
+      }
     } on Object catch (error) {
       if (isCurrent()) {
         syncWarning = '$error';
@@ -867,6 +892,21 @@ class SharedService {
           'value': jsonEncode(entry.value),
         }, conflictAlgorithm: ConflictAlgorithm.ignore);
       }
+      final allOutboxRows = await txn.query(
+        'meta',
+        where: 'substr(key,1,7) = ?',
+        whereArgs: ['outbox_'],
+        orderBy: 'rowid',
+      );
+      final unpublishedDocs = _unpublishedDocuments(allOutboxRows, groupId);
+      final outboxByDoc = <String, List<(String, Map<String, dynamic>)>>{};
+      for (final row in allOutboxRows) {
+        final event =
+            jsonDecode(row['value']! as String) as Map<String, dynamic>;
+        if (event['group_id'] != groupId) continue;
+        final key = '${event['domain']}:${event['occurrence_id']}';
+        (outboxByDoc[key] ??= []).add((row['key']! as String, event));
+      }
       for (final raw in documents.values) {
         final document = raw as Map<String, dynamic>;
         final domain = document['domain'] as String;
@@ -900,22 +940,11 @@ class SharedService {
             'value': id,
           }, conflictAlgorithm: ConflictAlgorithm.ignore);
         }
-        final events = await txn.query(
-          'meta',
-          where: 'substr(key,1,7) = ?',
-          whereArgs: ['outbox_'],
-          orderBy: 'rowid',
-        );
-        final unpublished = _unpublishedDocuments(events, groupId)
-            .contains('$domain:$occurrence');
-        for (final row in events) {
-          final event =
-              jsonDecode(row['value']! as String) as Map<String, dynamic>;
-          if (event['group_id'] != groupId ||
-              event['domain'] != domain ||
-              event['occurrence_id'] != occurrence) {
-            continue;
-          }
+        final docKey = '$domain:$occurrence';
+        final unpublished = unpublishedDocs.contains(docKey);
+        for (final entry in outboxByDoc[docKey] ?? const <(String, Map<String, dynamic>)>[]) {
+          final rowKey = entry.$1;
+          final event = entry.$2;
           if (event['status'] == 'conflict') {
             final unresolved = (document['candidates'] as List<dynamic>? ?? [])
                 .cast<Map<String, dynamic>>()
@@ -929,7 +958,7 @@ class SharedService {
                 'meta',
                 {'value': jsonEncode(event)},
                 where: 'key = ?',
-                whereArgs: [row['key']],
+                whereArgs: [rowKey],
               );
             }
             if (domain == 'sport' && event['local_session_id'] != id) {

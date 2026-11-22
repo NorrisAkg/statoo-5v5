@@ -60,6 +60,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
     defaultValue: 'https://statoo-api.onrender.com',
   );
   final _group = TextEditingController();
+  final _inviteCode = TextEditingController();
   final _user = TextEditingController();
   final _password = TextEditingController();
   final _sharedUser = TextEditingController(text: 'membres');
@@ -72,6 +73,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
   final Set<TextEditingController> _shownPasswords = {};
   String? _message;
   String? _groupError;
+  String? _inviteCodeError;
   String? _userError;
   String? _passwordError;
   String? _sharedUserError;
@@ -80,6 +82,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
   bool _validateInputs() {
     setState(() {
       _groupError = null;
+      _inviteCodeError = null;
       _userError = null;
       _passwordError = null;
       _sharedUserError = null;
@@ -93,13 +96,20 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
         _groupError = "Veuillez renseigner l'identifiant du groupe";
         hasError = true;
       }
-      if (_user.text.trim().isEmpty) {
-        _userError = 'Veuillez renseigner votre identifiant';
-        hasError = true;
-      }
-      if (_password.text.isEmpty) {
-        _passwordError = 'Veuillez renseigner votre mot de passe';
-        hasError = true;
+      if (_readonly) {
+        if (_inviteCode.text.trim().isEmpty) {
+          _inviteCodeError = "Veuillez renseigner le code d'invitation";
+          hasError = true;
+        }
+      } else {
+        if (_user.text.trim().isEmpty) {
+          _userError = 'Veuillez renseigner votre identifiant';
+          hasError = true;
+        }
+        if (_password.text.isEmpty) {
+          _passwordError = 'Veuillez renseigner votre mot de passe';
+          hasError = true;
+        }
       }
     } else {
       if (_user.text.trim().isEmpty) {
@@ -147,7 +157,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
 
   @override
   void dispose() {
-    for (final c in [_group, _user, _password, _sharedUser, _sharedPassword]) {
+    for (final c in [_group, _inviteCode, _user, _password, _sharedUser, _sharedPassword]) {
       c.dispose();
     }
     super.dispose();
@@ -236,7 +246,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
       };
     }
     if (!_create && _readonly) {
-      await service.joinReadonly(url, _group.text);
+      await service.joinReadonly(url, _group.text, _inviteCode.text);
     } else {
       await service.connect(
       url,
@@ -1349,8 +1359,16 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
               value: _readonly,
               onChanged: _busy ? null : (v) => setState(() => _readonly = v ?? false),
               title: const Text('Accès membre (lecture seule)'),
-              subtitle: const Text('Consulter les données avec le numéro du groupe uniquement'),
+              subtitle: const Text("Consulter les données avec le numéro du groupe et le code d'invitation"),
               controlAffinity: ListTileControlAffinity.leading,
+            ),
+          if (!_create && _readonly)
+            _field(
+              _inviteCode,
+              "Code d'invitation",
+              icon: Remix.key_2_line,
+              hint: 'Ex. : A1B2C3D4-E5F60718',
+              errorText: _inviteCodeError,
             ),
           if (_create || !_readonly) ...[
           _field(
@@ -1367,7 +1385,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
             errorText: _passwordError,
           ),
           ],
-          if (!_create) ...[
+          if (!_create && !_readonly) ...[
             const SizedBox(height: 8),
             Align(
               alignment: Alignment.centerRight,

@@ -776,12 +776,11 @@ class SqliteSessionsRepository implements SessionsRepository {
 
       final isTournament = rawSession.sessionType == SessionType.tournament3;
       final effectiveResult = isTournament
-          ? (computeTournamentResult(
-                rawSession.winsA,
-                rawSession.winsB,
-                rawSession.winsC,
-              ) ??
-              rawSession.result)
+          ? computeTournamentResult(
+              rawSession.winsA,
+              rawSession.winsB,
+              rawSession.winsC,
+            )
           : rawSession.result;
       final session = rawSession.copyWith(result: effectiveResult);
 

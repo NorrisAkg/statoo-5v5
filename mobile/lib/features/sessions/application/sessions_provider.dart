@@ -568,12 +568,11 @@ class SessionsController {
   ) {
     final isTournament = session.sessionType == SessionType.tournament3;
     final effectiveResult = isTournament
-        ? (computeTournamentResult(
-              session.winsA,
-              session.winsB,
-              session.winsC,
-            ) ??
-            session.result)
+        ? computeTournamentResult(
+            session.winsA,
+            session.winsB,
+            session.winsC,
+          )
         : session.result;
     final effectiveSession = session.copyWith(result: effectiveResult);
 

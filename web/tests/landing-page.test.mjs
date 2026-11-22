@@ -119,13 +119,16 @@ test("LND-06 package-universal packages landing.html into universal-dist index.h
 
     for (const file of [
       "index.html",
-      "flutter_bootstrap.js",
       "main.dart.js",
       "sqlite3.wasm",
       "sqflite_sw.js",
     ]) {
       writeFileSync(join(build, file), "dummy");
     }
+    writeFileSync(
+      join(build, "flutter_bootstrap.js"),
+      '_flutter.buildConfig = {"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};\n',
+    );
     writeFileSync(join(legacy, "index.html"), "legacy");
 
     packageUniversal({ build, legacy, output });
@@ -164,13 +167,16 @@ test("LND-07 sw.js routes /app navigations to index.html and / to landing.html",
 
     for (const file of [
       "index.html",
-      "flutter_bootstrap.js",
       "main.dart.js",
       "sqlite3.wasm",
       "sqflite_sw.js",
     ]) {
       writeFileSync(join(build, file), "dummy");
     }
+    writeFileSync(
+      join(build, "flutter_bootstrap.js"),
+      '_flutter.buildConfig = {"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};\n',
+    );
     writeFileSync(join(legacy, "index.html"), "legacy");
 
     packageUniversal({ build, legacy, output });

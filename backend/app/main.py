@@ -1,5 +1,6 @@
 import asyncio
 import copy
+import functools
 import hashlib
 import json
 import os
@@ -18,7 +19,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pathlib import Path
-from pydantic import BaseModel, Field, StrictInt, ValidationError, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StrictInt, ValidationError, field_validator
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import IntegrityError
@@ -35,7 +36,30 @@ SINGULAR = set(ROLES) - {"MEMBER", "ADMIN"}
 AUTHORS = {"sport": {"ADMIN", "PDT", "VP", "SG", "SGA"}, "finance": {"TR", "TGA"}}
 VALIDATION_MESSAGE = "Les données saisies sont invalides. Vérifiez les champs requis et leur format."
 RECOVERY_CODE_RE = re.compile(r"^[A-Z0-9]{16,64}$")
-DUMMY_RECOVERY_HASH = password_hash("DUMMY-RECOVERY-CODE-1234")
+@functools.lru_cache(maxsize=1)
+def _dummy_recovery_hash() -> str:
+    return password_hash("DUMMY-RECOVERY-CODE-1234")
+
+
+class JoinReadOnlyInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    group_id: str = Field(min_length=1, max_length=100)
+    invite_code: str = Field(min_length=1, max_length=100)
+
+    @field_validator("group_id")
+    @classmethod
+    def _check_group_id(cls, value: str) -> str:
+        if not value.strip().lstrip("#").strip():
+            raise ValueError("Numéro de groupe invalide.")
+        return value
+
+    @field_validator("invite_code")
+    @classmethod
+    def _check_invite_code(cls, value: str) -> str:
+        cleaned = value.strip()
+        if not cleaned:
+            raise ValueError("Code d'invitation requis.")
+        return cleaned
 
 
 def normalize_recovery_code(code: str) -> str:
@@ -351,7 +375,7 @@ def create_app(url: str | None = None):
         origins.extend(["http://127.0.0.1:18085", "http://localhost:18085",
                         "http://127.0.0.1:19095", "http://localhost:19095"])
     app.add_middleware(CORSMiddleware, allow_origins=origins,
-                       allow_methods=["GET", "POST", "PUT"], allow_headers=["Authorization", "Content-Type"])
+                       allow_methods=["GET", "POST", "PUT", "DELETE"], allow_headers=["Authorization", "Content-Type"])
     # PERF-001 : aucun verrou ne doit rester pris pendant que la requête attend un thread du
     # pool AnyIO, sinon ~40 requêtes concurrentes gèlent l'API. PostgreSQL : seuls les verrous
     # de ligne (FOR UPDATE) sérialisent un même groupe. SQLite (dev, tests) : la connexion est
@@ -427,6 +451,21 @@ def create_app(url: str | None = None):
             fail(401, "Connexion expirée")
         group = session.scalar(select(Group).where(Group.id == token.group_id).with_for_update())
         state = copy.deepcopy(group.state)
+        account = next((a for a in state["accounts"] if a["id"] == token.account_id), None)
+        if account is None:
+            fail(401, "Compte supprimé")
+        return session, group, state, account
+
+    def authenticate_readonly(authorization: str = Header(default=""), session: Session = Depends(db)):
+        if not authorization.startswith("Bearer "):
+            fail(401, "Connexion requise")
+        token = session.get(Token, token_digest(authorization[7:]))
+        if token is None or token.expires_at < datetime.now(timezone.utc).replace(tzinfo=None):
+            fail(401, "Connexion expirée")
+        group = session.get(Group, token.group_id)
+        if group is None:
+            fail(401, "Compte supprimé")
+        state = group.state
         account = next((a for a in state["accounts"] if a["id"] == token.account_id), None)
         if account is None:
             fail(401, "Compte supprimé")
@@ -589,16 +628,18 @@ def create_app(url: str | None = None):
     readonly_join_attempts: dict[str, list[float]] = {}
 
     @app.post("/groups/join-readonly")
-    def join_readonly(body: dict, request: Request, session: Session = Depends(db)):
-        raw_id = body.get("group_id") if isinstance(body, dict) else None
-        if not isinstance(raw_id, str) or not raw_id.strip().lstrip("#").strip():
-            fail(422, "Numéro de groupe invalide.")
+    def join_readonly(body: JoinReadOnlyInput, request: Request, session: Session = Depends(db)):
         reserve(readonly_join_attempts, client_ip(request), 10, 60.0, "Trop de tentatives, réessayez dans une minute")
-        candidates = group_id_candidates(raw_id)
+        candidates = group_id_candidates(body.group_id)
         group = next((g for g in (session.get(Group, c) for c in candidates) if g is not None), None)
         shared_account = None if group is None else next((a for a in group.state["accounts"] if a.get("shared") is True), None)
-        if shared_account is None:
-            fail(404, "Groupe introuvable.")
+        invite = {} if group is None else (group.state.get("readonly_invite") or {})
+        invite_hash = invite.get("hash") if invite.get("enabled") is True else None
+        if shared_account is None or not isinstance(invite_hash, str):
+            password_matches(body.invite_code, _dummy_recovery_hash())
+            fail(401, "Code d'invitation invalide ou désactivé.")
+        if not password_matches(body.invite_code, invite_hash):
+            fail(401, "Code d'invitation invalide ou désactivé.")
         return issue(session, group, shared_account)
 
     @app.post("/auth/logout")
@@ -655,7 +696,7 @@ def create_app(url: str | None = None):
         group = next((g for g in (session.scalar(select(Group).where(Group.id == c).with_for_update())
                                   for c in candidates) if g is not None), None)
         if group is None:
-            password_matches(norm_code, DUMMY_RECOVERY_HASH)
+            password_matches(norm_code, _dummy_recovery_hash())
             record_failure_and_fail()
 
         state = copy.deepcopy(group.state)
@@ -667,7 +708,7 @@ def create_app(url: str | None = None):
             or "recovery" not in account
             or not account["recovery"].get("hash")
         ):
-            password_matches(norm_code, DUMMY_RECOVERY_HASH)
+            password_matches(norm_code, _dummy_recovery_hash())
             record_failure_and_fail()
 
         if not password_matches(norm_code, account["recovery"]["hash"]):
@@ -691,7 +732,7 @@ def create_app(url: str | None = None):
         return result
 
     @app.get("/groups/{group_id}")
-    def snapshot(group_id: str, auth=Depends(authenticate)):
+    def snapshot(group_id: str, auth=Depends(authenticate_readonly)):
         _, group, state, account = scoped(group_id, auth)
         result = {k: state[k] for k in ("name", "roles", "members", "documents", "opening", "audit")}
         result['obligations'] = state.get('obligations', {})
@@ -701,7 +742,11 @@ def create_app(url: str | None = None):
         result['financial_settings'] = state.get('financial_settings', {'contribution': 100, 'late_penalty': 0})
         result['sport_settings'] = state.get('sport_settings', {'min_players_per_session': 6})
         result["account"] = public_account(account)
-        result["leaders"] = [public_account(a) for a in state["accounts"] if not a["shared"]]
+        if account["shared"]:
+            result["audit"] = []
+            result["leaders"] = []
+        else:
+            result["leaders"] = [public_account(a) for a in state["accounts"] if not a["shared"]]
         if not set(account["roles"]) & {"PDT", "VP"}:
             result["documents"] = {key: {k: v for k, v in doc.items() if k not in {"history", "candidates"}}
                                    for key, doc in state["documents"].items()}
@@ -714,6 +759,11 @@ def create_app(url: str | None = None):
                 result["recovery"] = {
                     "configured": bool(recovery_info and "hash" in recovery_info),
                     "created_at": recovery_info.get("created_at") if recovery_info else None,
+                }
+                invite_info = state.get("readonly_invite") or {}
+                result["readonly_invite"] = {
+                    "enabled": bool(invite_info.get("enabled") and invite_info.get("hash")),
+                    "created_at": invite_info.get("created_at"),
                 }
         if set(account["roles"]) & {"PDT", "VP", "TR", "TGA"}:
             result["opening_proposal"] = state["opening_proposal"]
@@ -892,6 +942,36 @@ def create_app(url: str | None = None):
         audit(state, actor, "shared_access_rotated")
         group.state = state
         return {"ok": True}
+
+    @app.post("/groups/{group_id}/readonly-invite")
+    def rotate_readonly_invite(group_id: str, auth=Depends(authenticate)):
+        session, group, state, actor = scoped(group_id, auth)
+        require(actor, {"ADMIN"})
+        shared = next(a for a in state["accounts"] if a["shared"])
+        invite_code = f"{secrets.token_hex(4).upper()}-{secrets.token_hex(4).upper()}"
+        created_at = datetime.now(timezone.utc).isoformat()
+        state["readonly_invite"] = {
+            "enabled": True,
+            "hash": password_hash(invite_code),
+            "created_at": created_at,
+        }
+        for token in session.scalars(select(Token).where(Token.group_id == group.id, Token.account_id == shared["id"])):
+            session.delete(token)
+        audit(state, actor, "readonly_invite_rotated")
+        group.state = state
+        return {"enabled": True, "invite_code": invite_code, "created_at": created_at}
+
+    @app.delete("/groups/{group_id}/readonly-invite")
+    def revoke_readonly_invite(group_id: str, auth=Depends(authenticate)):
+        session, group, state, actor = scoped(group_id, auth)
+        require(actor, {"ADMIN"})
+        shared = next(a for a in state["accounts"] if a["shared"])
+        state["readonly_invite"] = {"enabled": False, "hash": None, "created_at": None}
+        for token in session.scalars(select(Token).where(Token.group_id == group.id, Token.account_id == shared["id"])):
+            session.delete(token)
+        audit(state, actor, "readonly_invite_revoked")
+        group.state = state
+        return {"enabled": False}
 
     @app.put('/groups/{group_id}/financial-settings')
     def financial_settings(group_id: str, body: FinancialSettings, auth=Depends(authenticate)):

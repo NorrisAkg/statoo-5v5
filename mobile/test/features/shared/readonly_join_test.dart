@@ -25,7 +25,7 @@ void main() {
     databaseFactory = databaseFactoryFfi;
   });
 
-  test('SharedService.joinReadonly normalise # et appelle /groups/join-readonly', () async {
+  test('SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly', () async {
     final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
     String? calledMethod;
     String? calledPath;
@@ -57,16 +57,62 @@ void main() {
       await server.close(force: true);
     });
 
-    await service.joinReadonly('http://127.0.0.1:${server.port}', '#13120987');
+    await service.joinReadonly('http://127.0.0.1:${server.port}', '13120987', '  ABCD-1234  ');
 
     expect(calledMethod, 'POST');
     expect(calledPath, '/groups/join-readonly');
-    expect(calledBody, {'group_id': '#13120987'});
+    expect(calledBody, {'group_id': '#13120987', 'invite_code': 'ABCD-1234'});
     expect(service.token, 'ro-token');
     expect(service.groupId, '#13120987');
   });
 
-  testWidgets('SharedGroupScreen: mode Accès membre (lecture seule) masque identifiant et mot de passe', (tester) async {
+  test('SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin', () async {
+    final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+    final requests = <String>[];
+    server.listen((request) async {
+      requests.add('${request.method} ${request.uri.path}');
+      if (request.uri.path.endsWith('/readonly-invite')) {
+        request.response
+          ..statusCode = 200
+          ..headers.contentType = ContentType.json
+          ..write(jsonEncode(
+            request.method == 'POST'
+                ? {'enabled': true, 'invite_code': 'NEW1-CODE', 'created_at': '2026-11-22T00:00:00Z'}
+                : {'enabled': false},
+          ));
+      } else {
+        request.response
+          ..statusCode = 200
+          ..headers.contentType = ContentType.json
+          ..write(jsonEncode({
+            'token': 'admin-token',
+            'expires_at': '2026-12-01T00:00:00Z',
+            'group_id': '#13120987',
+            'name': 'Groupe Test',
+            'members': <dynamic>[],
+            'documents': <String, dynamic>{},
+            'account': {'id': 'admin', 'username': 'admin', 'shared': false, 'roles': ['ADMIN', 'MEMBER']},
+          }));
+      }
+      await request.response.close();
+    });
+
+    final service = SharedService(AppDatabase.instance);
+    addTearDown(() async {
+      service.dispose();
+      await server.close(force: true);
+    });
+
+    await service.connect('http://127.0.0.1:${server.port}', '#13120987', 'admin', 'Admin-Password-2026');
+    final rotated = await service.rotateReadonlyInvite();
+    expect(rotated['invite_code'], 'NEW1-CODE');
+    await service.revokeReadonlyInvite();
+
+    expect(requests, contains('POST /groups/%2313120987/readonly-invite'));
+    expect(requests, contains('DELETE /groups/%2313120987/readonly-invite'));
+  });
+
+  testWidgets('SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe', (tester) async {
     final service = SharedService(AppDatabase.instance);
     addTearDown(service.dispose);
 
@@ -88,6 +134,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Identifiant du groupe'), findsOneWidget);
+    expect(find.text("Code d'invitation"), findsOneWidget);
     expect(find.text('Identifiant'), findsNothing);
     expect(find.text('Mot de passe'), findsNothing);
   });

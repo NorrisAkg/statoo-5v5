@@ -12,7 +12,7 @@ class AppDatabase {
   static final AppDatabase instance = AppDatabase._internal();
 
   @visibleForTesting
-  static const int schemaVersion = 8;
+  static const int schemaVersion = 9;
 
   static const _requiredViews = [
     'v_standings_per_match',
@@ -59,7 +59,7 @@ class AppDatabase {
 
     return await openDatabase(
       path,
-      version: 8,
+      version: schemaVersion,
       onConfigure: (db) async {
         // sqflite wraps onUpgrade in a transaction: this pragma must be set
         // beforehand to avoid cascading away children when rebuilding sessions.
@@ -602,7 +602,8 @@ class AppDatabase {
           COUNT(CASE WHEN status = 'CLOSED' THEN 1 END) AS total_sessions,
           COUNT(CASE WHEN status = 'CLOSED' AND is_ranked = 1 THEN 1 END) AS ranked_sessions,
           COUNT(CASE WHEN status = 'CLOSED' AND is_ranked = 0 THEN 1 END) AS friendly_sessions,
-          COALESCE(SUM(CASE WHEN status = 'CLOSED' THEN score_a + score_b + COALESCE(score_c, 0) ELSE 0 END), 0) AS total_score_goals,
+          COALESCE(SUM(CASE WHEN status = 'CLOSED' AND score_a IS NOT NULL AND score_b IS NOT NULL THEN score_a + score_b + COALESCE(score_c, 0) ELSE 0 END), 0) AS total_classic_goals,
+          COALESCE(SUM(CASE WHEN status = 'CLOSED' AND (score_a IS NULL OR score_b IS NULL) THEN COALESCE(unassigned_goals_a, 0) + COALESCE(unassigned_goals_b, 0) + COALESCE(unassigned_goals_c, 0) ELSE 0 END), 0) AS tournament_unassigned_goals,
           COALESCE(SUM(CASE WHEN status = 'CLOSED' THEN unassigned_goals_a + unassigned_goals_b + COALESCE(unassigned_goals_c, 0) ELSE 0 END), 0) AS explicit_unassigned_goals
         FROM sessions
         GROUP BY team_id
@@ -619,6 +620,7 @@ class AppDatabase {
         SELECT 
           s.team_id,
           COALESCE(SUM(pt.goals), 0) AS total_player_goals,
+          COALESCE(SUM(CASE WHEN s.score_a IS NULL OR s.score_b IS NULL THEN pt.goals ELSE 0 END), 0) AS tournament_player_goals,
           COALESCE(SUM(pt.assists), 0) AS total_assists,
           COALESCE(SUM(pt.yellow_cards), 0) AS total_yellow_cards,
           COALESCE(SUM(pt.red_cards), 0) AS total_red_cards
@@ -634,13 +636,13 @@ class AppDatabase {
         COALESCE(sc.friendly_sessions, 0) AS friendly_sessions,
         COALESCE(pc.total_players, 0) AS total_players,
         COALESCE(pc.active_players, 0) AS active_players,
-        COALESCE(sc.total_score_goals, 0) AS total_goals,
-        ROUND(CASE WHEN COALESCE(sc.total_sessions, 0) > 0 THEN CAST(COALESCE(sc.total_score_goals, 0) AS REAL) / sc.total_sessions ELSE 0.0 END, 2) AS avg_goals_per_session,
+        (COALESCE(sc.total_classic_goals, 0) + COALESCE(pt.tournament_player_goals, 0) + COALESCE(sc.tournament_unassigned_goals, 0)) AS total_goals,
+        ROUND(CASE WHEN COALESCE(sc.total_sessions, 0) > 0 THEN CAST((COALESCE(sc.total_classic_goals, 0) + COALESCE(pt.tournament_player_goals, 0) + COALESCE(sc.tournament_unassigned_goals, 0)) AS REAL) / sc.total_sessions ELSE 0.0 END, 2) AS avg_goals_per_session,
         COALESCE(pt.total_assists, 0) AS total_assists,
         COALESCE(pt.total_yellow_cards, 0) AS total_yellow_cards,
         COALESCE(pt.total_red_cards, 0) AS total_red_cards,
         COALESCE(pt.total_player_goals, 0) AS total_player_goals,
-        MAX(0, COALESCE(sc.total_score_goals, 0) - COALESCE(pt.total_player_goals, 0)) AS unassigned_goals_difference
+        MAX(0, (COALESCE(sc.total_classic_goals, 0) + COALESCE(pt.tournament_player_goals, 0) + COALESCE(sc.tournament_unassigned_goals, 0)) - COALESCE(pt.total_player_goals, 0)) AS unassigned_goals_difference
       FROM teams t
       LEFT JOIN session_counts sc ON sc.team_id = t.id
       LEFT JOIN player_counts pc ON pc.team_id = t.id

@@ -222,7 +222,9 @@ class LiveStatsRepository {
         for (var i = 0; i < 3; i++)
           if (wins[i] == max) ['A', 'B', 'C'][i],
       ];
-      s['result'] = leaders.length == 1
+      s['result'] = max == 0
+          ? null
+          : leaders.length == 1
           ? leaders.single
           : leaders.length == 3
           ? 'DRAW_ALL'
