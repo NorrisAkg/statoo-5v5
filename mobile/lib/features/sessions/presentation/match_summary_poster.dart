@@ -9,6 +9,7 @@ import 'package:remixicon/remixicon.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../ranking/application/file_export_platform.dart';
+import '../../ranking/domain/mvp_weights.dart';
 import '../domain/match_mvp.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
@@ -23,6 +24,7 @@ class MatchSummaryPoster extends StatelessWidget {
     required this.participants,
     required this.groupName,
     required this.formattedDate,
+    this.mvpWeights = MvpWeights.defaults,
     super.key,
   });
 
@@ -30,6 +32,7 @@ class MatchSummaryPoster extends StatelessWidget {
   final List<SessionParticipantDetail> participants;
   final String groupName;
   final String formattedDate;
+  final MvpWeights mvpWeights;
 
   @override
   Widget build(BuildContext context) {
@@ -41,7 +44,7 @@ class MatchSummaryPoster extends StatelessWidget {
     final nameA = effectiveTeamName(Team.a, session.teamNames);
     final nameB = effectiveTeamName(Team.b, session.teamNames);
     final nameC = effectiveTeamName(Team.c, session.teamNames);
-    final mvps = computeMatchMvps(session, participants);
+    final mvps = computeMatchMvps(session, participants, weights: mvpWeights);
 
     final scorersA = participants
         .where((p) => p.participation.team == Team.a && p.participation.goals > 0)
@@ -429,6 +432,7 @@ class MatchSummaryShareDialog extends ConsumerStatefulWidget {
     required this.participants,
     required this.groupName,
     required this.formattedDate,
+    this.mvpWeights = MvpWeights.defaults,
     super.key,
   });
 
@@ -436,6 +440,7 @@ class MatchSummaryShareDialog extends ConsumerStatefulWidget {
   final List<SessionParticipantDetail> participants;
   final String groupName;
   final String formattedDate;
+  final MvpWeights mvpWeights;
 
   @override
   ConsumerState<MatchSummaryShareDialog> createState() =>
@@ -512,6 +517,7 @@ class _MatchSummaryShareDialogState
                 participants: widget.participants,
                 groupName: widget.groupName,
                 formattedDate: widget.formattedDate,
+                mvpWeights: widget.mvpWeights,
               ),
             ),
             if (_statusMessage != null) ...[

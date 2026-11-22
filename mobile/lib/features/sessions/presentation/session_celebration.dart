@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:remixicon/remixicon.dart';
 
+import '../../ranking/domain/mvp_weights.dart';
 import '../domain/match_mvp.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
@@ -31,12 +32,14 @@ class SessionCelebration extends StatefulWidget {
   const SessionCelebration({
     required this.session,
     this.participants = const [],
+    this.mvpWeights = MvpWeights.defaults,
     this.onShareSummary,
     super.key,
   });
 
   final Session session;
   final List<SessionParticipantDetail> participants;
+  final MvpWeights mvpWeights;
   final VoidCallback? onShareSummary;
 
   @override
@@ -67,7 +70,11 @@ class _SessionCelebrationState extends State<SessionCelebration>
 
   @override
   Widget build(BuildContext context) {
-    final mvps = computeMatchMvps(widget.session, widget.participants);
+    final mvps = computeMatchMvps(
+      widget.session,
+      widget.participants,
+      weights: widget.mvpWeights,
+    );
     final reduceMotion = MediaQuery.disableAnimationsOf(context);
 
     return AlertDialog(

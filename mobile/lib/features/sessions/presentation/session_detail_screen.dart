@@ -9,6 +9,8 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
+import '../../ranking/application/ranking_providers.dart';
+import '../../ranking/domain/mvp_weights.dart';
 import '../../settings/application/settings_provider.dart';
 import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
@@ -239,7 +241,11 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
         if (!isDraft && participants.isNotEmpty) ...[
           const SizedBox(height: 14),
           MatchMvpCard(
-            mvps: computeMatchMvps(session, participants),
+            mvps: computeMatchMvps(
+              session,
+              participants,
+              weights: ref.watch(mvpWeightsProvider).value ?? MvpWeights.defaults,
+            ),
             session: session,
           ),
         ],
@@ -1341,12 +1347,14 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     }
     if (!context.mounted) return;
     if (closed) {
+      final weights = ref.read(mvpWeightsProvider).value ?? MvpWeights.defaults;
       var wantShare = false;
       await showDialog<void>(
         context: context,
         builder: (dialogCtx) => SessionCelebration(
           session: session,
           participants: participants,
+          mvpWeights: weights,
           onShareSummary: () {
             wantShare = true;
             Navigator.of(dialogCtx).pop();
@@ -1368,6 +1376,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     List<SessionParticipantDetail> participants,
   ) async {
     final team = ref.read(activeTeamProvider).value;
+    final weights = ref.read(mvpWeightsProvider).value ?? MvpWeights.defaults;
     final groupName = team?.name ?? 'Statoo 5v5';
     final formattedDate =
         DateFormat("EEE d MMM yyyy · HH'h'mm", 'fr_FR').format(session.playedAt);
@@ -1378,6 +1387,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
         participants: participants,
         groupName: groupName,
         formattedDate: formattedDate,
+        mvpWeights: weights,
       ),
     );
   }

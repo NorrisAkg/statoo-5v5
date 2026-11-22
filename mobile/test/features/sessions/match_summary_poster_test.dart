@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:statoo/core/theme/app_theme.dart';
+import 'package:statoo/features/ranking/domain/mvp_weights.dart';
 import 'package:statoo/features/sessions/domain/match_mvp.dart';
 import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
@@ -126,5 +127,77 @@ void main() {
     expect(find.text('2'), findsOneWidget);
     expect(find.textContaining('Lucas'), findsWidgets);
     expect(find.text('Homme du match'), findsOneWidget);
+  });
+
+  testWidgets('SessionCelebration et MatchSummaryPoster utilisent le barème MvpWeights personnalisé', (tester) async {
+    const customWeights = MvpWeights(
+      win: 5,
+      draw: 2,
+      loss: 0,
+      goal: 1,
+      assist: 6,
+      yellowCard: 0.5,
+      redCard: 1,
+    );
+    final customParticipants = [
+      const SessionParticipantDetail(
+        participation: Participation(
+          id: 'pt1',
+          sessionId: 's1',
+          playerId: 'p1',
+          team: Team.a,
+          goals: 3, // 5 + 3 = 8
+        ),
+        playerName: 'Lucas',
+      ),
+      const SessionParticipantDetail(
+        participation: Participation(
+          id: 'pt2',
+          sessionId: 's1',
+          playerId: 'p2',
+          team: Team.a,
+          assists: 2, // 5 + 12 = 17
+        ),
+        playerName: 'Sofiane',
+      ),
+    ];
+
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.darkTheme,
+        home: Scaffold(
+          body: SessionCelebration(
+            session: classicSession,
+            participants: customParticipants,
+            mvpWeights: customWeights,
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Sofiane'), findsOneWidget);
+    expect(find.text('17 pts'), findsOneWidget);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.darkTheme,
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: MatchSummaryPoster(
+              session: classicSession,
+              participants: customParticipants,
+              groupName: 'FC Urban 5v5',
+              formattedDate: 'dim. 22 nov. 2026',
+              mvpWeights: customWeights,
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Sofiane'), findsOneWidget);
+    expect(find.text('17 pts'), findsOneWidget);
   });
 }
