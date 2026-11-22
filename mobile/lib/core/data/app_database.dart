@@ -48,11 +48,11 @@ class AppDatabase {
     final pending = _opening ??= _initDatabase().then((db) {
       _database = db;
       return db;
-    }).catchError((Object error) {
+    }).catchError((Object error, StackTrace stackTrace) {
       _opening = null;
-      throw error;
+      Error.throwWithStackTrace(error, stackTrace);
     });
-    return pending;
+    return await pending;
   }
 
   @visibleForTesting
@@ -195,9 +195,6 @@ class AppDatabase {
         }
         if (oldVersion < 10) {
           await _createIndexes(db);
-          await db.execute(
-            "INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_version', '$schemaVersion');",
-          );
         }
         await _createViews(db);
         if (oldVersion < 7 &&
@@ -241,7 +238,7 @@ class AppDatabase {
   @visibleForTesting
   Future<void> migrateTeamAppearance(DatabaseExecutor db) async {
     final cols = (await db.rawQuery('PRAGMA table_info(sessions)'))
-        .map((r) => r['name'] as String)
+        .map((r) => r['name']! as String)
         .toSet();
     if (!cols.contains('team_names')) {
       await db.execute('ALTER TABLE sessions ADD COLUMN team_names TEXT;');

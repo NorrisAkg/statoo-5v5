@@ -68,13 +68,15 @@ class MyApp extends ConsumerStatefulWidget {
 
 class _MyAppState extends ConsumerState<MyApp> {
   late final AppLifecycleObserver _lifecycleObserver;
+  late final SharedService _sharedService;
 
   @override
   void initState() {
     super.initState();
     _lifecycleObserver = AppLifecycleObserver();
     WidgetsBinding.instance.addObserver(_lifecycleObserver);
-    ref.read(sharedServiceProvider).onChanged = _handleSharedChanged;
+    _sharedService = ref.read(sharedServiceProvider);
+    _sharedService.onChanged = _handleSharedChanged;
   }
 
   void _handleSharedChanged() {
@@ -105,9 +107,8 @@ class _MyAppState extends ConsumerState<MyApp> {
 
   @override
   void dispose() {
-    final shared = ref.read(sharedServiceProvider);
-    if (shared.onChanged == _handleSharedChanged) {
-      shared.onChanged = null;
+    if (_sharedService.onChanged == _handleSharedChanged) {
+      _sharedService.onChanged = null;
     }
     WidgetsBinding.instance.removeObserver(_lifecycleObserver);
     super.dispose();

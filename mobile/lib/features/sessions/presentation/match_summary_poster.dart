@@ -74,8 +74,6 @@ class MatchSummaryPoster extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 18),
             decoration: BoxDecoration(
               gradient: LinearGradient(
-                begin: Alignment.centerLeft,
-                end: Alignment.centerRight,
                 colors: [
                   colorA.withValues(alpha: 0.18),
                   colors.background900,

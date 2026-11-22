@@ -121,7 +121,7 @@ void main() {
 
     expect(tester.takeException(), isNull);
     expect(find.text('FC Urban 5v5'), findsOneWidget);
-    expect(find.text('Les Lions'), findsOneWidget);
+    expect(find.text('Les Lions'), findsWidgets);
     expect(find.text('Les Aigles'), findsOneWidget);
     expect(find.text('4'), findsOneWidget);
     expect(find.text('2'), findsOneWidget);

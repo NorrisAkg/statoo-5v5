@@ -10,7 +10,7 @@ import 'package:statoo/features/stats/presentation/group_records_section.dart';
 void main() {
   testWidgets('FormPillsRow et GroupRecordsSection s’affichent sans débordement à 320 dp / 200 %', (tester) async {
     tester.view.physicalSize = const Size(320, 700);
-    tester.view.devicePixelRatio = 1.0;
+    tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     const form = PlayerFormInfo(
@@ -43,16 +43,16 @@ void main() {
       MediaQuery(
         data: const MediaQueryData(
           size: Size(320, 700),
-          textScaler: TextScaler.linear(2.0),
+          textScaler: TextScaler.linear(2),
         ),
         child: MaterialApp(
           theme: AppTheme.lightTheme,
-          home: Scaffold(
+          home: const Scaffold(
             body: SingleChildScrollView(
-              padding: const EdgeInsets.all(16),
+              padding: EdgeInsets.all(16),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: const [
+                children: [
                   FormPillsRow(form: form),
                   SizedBox(height: 16),
                   GroupRecordsSection(records: records),

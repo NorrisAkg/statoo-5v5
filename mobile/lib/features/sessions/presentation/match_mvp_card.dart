@@ -99,7 +99,6 @@ class _MvpPlayerRow extends StatelessWidget {
         mvp.displayName.isNotEmpty ? mvp.displayName.substring(0, 1) : '?';
 
     return Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         InitialAvatar(
           initial: initial,

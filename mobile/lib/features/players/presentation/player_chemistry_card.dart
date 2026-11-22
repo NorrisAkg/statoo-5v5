@@ -87,7 +87,6 @@ class _PartnerTile extends StatelessWidget {
         : '?';
 
     return Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         PlayerAvatar(
           source: partner.avatarUrl,

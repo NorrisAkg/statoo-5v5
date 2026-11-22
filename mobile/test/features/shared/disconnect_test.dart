@@ -261,6 +261,24 @@ void main() {
     test(
       'OUT07 late snapshot GET $pausedGet cannot revive credentials',
       () async {
+        if (pausedGet == 2) {
+          await db.insert('meta', {
+            'key': 'outbox_1',
+            'value': jsonEncode({
+              'operation_id': 'op-out07',
+              'group_id': service.groupId,
+              'actor': service.accountId,
+              'domain': 'sport',
+              'occurrence_id': 'occ-1',
+              'local_session_id': 's1',
+              'status': 'pending',
+              'base_revision': 0,
+              'generation': 0,
+              'reason': '',
+              'payload': <String, dynamic>{},
+            }),
+          });
+        }
         final entered = Completer<void>();
         final remote = Completer<Map<String, dynamic>>();
         var gets = 0;
@@ -281,7 +299,10 @@ void main() {
         remote.complete(snapshot());
         await syncing;
         await assertCleared();
-        expect(service.calls.where((c) => c.path.endsWith('/sync')), isEmpty);
+        expect(
+          service.calls.where((c) => c.path.endsWith('/sync')),
+          pausedGet == 2 ? hasLength(1) : isEmpty,
+        );
       },
     );
   }

@@ -109,7 +109,7 @@ Map<String, Object?> _withoutNewNullableColumns(Map<String, Object?> state) => {
 };
 
 void _expectMigrated(Map<String, Object?> result, Map<String, Object?> before) {
-  expect(result['version'], 8);
+  expect(result['version'], AppDatabase.schemaVersion);
   expect(result['foreignKeys'], 1);
   expect(result['foreignKeyCheck'], isEmpty);
   final after = result['state']! as Map<String, Object?>;
@@ -350,7 +350,7 @@ void main() {
     'MIG09 fresh installation still opens with foreign keys and views',
     () async {
       final result = await _openApplication(directory.path);
-      expect(result['version'], 8);
+      expect(result['version'], AppDatabase.schemaVersion);
       expect(result['foreignKeys'], 1);
       expect(result['foreignKeyCheck'], isEmpty);
       expect(result['views'], hasLength(7));

@@ -42,7 +42,11 @@ class _FakeSessionsRepository implements SessionsRepository {
   }
 
   @override
-  Future<bool> closeSession(String sessionId, {required String teamId}) async {
+  Future<bool> closeSession(
+    String sessionId, {
+    required String teamId,
+    int minimumPlayers = 0,
+  }) async {
     session = session.copyWith(status: SessionStatus.closed);
     return true;
   }

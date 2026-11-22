@@ -67,9 +67,8 @@ List<MatchMvp> computeMatchMvps(
       yellowCards: p.yellowCards,
       redCards: p.redCards,
     );
-  }).toList();
-
-  scored.sort((a, b) {
+  }).toList()
+    ..sort((a, b) {
     final scoreCmp = b.score.compareTo(a.score);
     if (scoreCmp != 0) return scoreCmp;
     final goalsCmp = b.goals.compareTo(a.goals);

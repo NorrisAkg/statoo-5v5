@@ -390,7 +390,7 @@ class _AnimatedScoreTextState extends State<_AnimatedScoreText>
         newTotal > oldTotal &&
         !MediaQuery.disableAnimationsOf(context)) {
       unawaited(HapticFeedback.lightImpact());
-      unawaited(_controller.forward(from: 0));
+      _controller.forward(from: 0);
     }
   }
 
