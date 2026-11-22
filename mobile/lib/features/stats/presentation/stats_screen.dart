@@ -6,7 +6,9 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/responsive_grid.dart';
 import '../application/stats_providers.dart';
+import '../domain/group_records.dart';
 import '../domain/group_totals.dart';
+import 'group_records_section.dart';
 
 class StatsScreen extends ConsumerWidget {
   const StatsScreen({super.key});
@@ -14,17 +16,20 @@ class StatsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final totalsAsync = ref.watch(groupTotalsProvider);
+    final records = ref.watch(groupRecordsProvider).value ?? const <FunRecord>[];
 
     return Scaffold(
       appBar: AppBar(title: const Text('Statistiques'), centerTitle: false),
       body: RefreshIndicator(
         onRefresh: () async {
-          ref.invalidate(groupTotalsProvider);
+          ref
+            ..invalidate(groupTotalsProvider)
+            ..invalidate(groupRecordsProvider);
         },
         color: context.colors.primary500,
         backgroundColor: context.colors.background900,
         child: totalsAsync.when(
-          data: (totals) => _buildDashboard(context, totals),
+          data: (totals) => _buildDashboard(context, totals, records),
           loading: () => Center(
             child: CircularProgressIndicator(color: context.colors.primary500),
           ),
@@ -36,7 +41,11 @@ class StatsScreen extends ConsumerWidget {
     );
   }
 
-  Widget _buildDashboard(BuildContext context, GroupTotals totals) {
+  Widget _buildDashboard(
+    BuildContext context,
+    GroupTotals totals,
+    List<FunRecord> records,
+  ) {
     return ListView(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
       children: [
@@ -49,6 +58,16 @@ class StatsScreen extends ConsumerWidget {
         ),
         const SizedBox(height: 12),
         _buildOffenseGrid(context, totals),
+        if (records.isNotEmpty) ...[
+          const SizedBox(height: 24),
+          _buildSectionTitle(
+            context,
+            'LE SAVIEZ-VOUS ?',
+            Remix.sparkling_line,
+          ),
+          const SizedBox(height: 12),
+          GroupRecordsSection(records: records),
+        ],
         const SizedBox(height: 24),
         _buildSectionTitle(
           context,

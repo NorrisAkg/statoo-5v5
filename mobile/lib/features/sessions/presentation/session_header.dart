@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
@@ -101,13 +104,12 @@ class SessionHeader extends StatelessWidget {
                         children: [
                           FittedBox(
                             fit: BoxFit.scaleDown,
-                            child: Text(
-                              '${session.scoreA ?? '–'} - ${session.scoreB ?? '–'}',
-                              style: TextStyle(
-                                color: colors.foreground50,
-                                fontSize: 34,
-                                fontWeight: FontWeight.w900,
-                              ),
+                            child: _AnimatedScoreText(
+                              scoreA: session.scoreA,
+                              scoreB: session.scoreB,
+                              animateOnChange: isCurrentActive,
+                              textColor: colors.foreground50,
+                              pulseColor: colors.primary500,
                             ),
                           ),
                           const SizedBox(height: 4),
@@ -349,6 +351,76 @@ class SessionHeader extends StatelessWidget {
               : [goalIcons, const SizedBox(width: 6), playerName],
         ),
       ),
+    );
+  }
+}
+
+class _AnimatedScoreText extends StatefulWidget {
+  const _AnimatedScoreText({
+    required this.scoreA,
+    required this.scoreB,
+    required this.animateOnChange,
+    required this.textColor,
+    required this.pulseColor,
+  });
+
+  final int? scoreA;
+  final int? scoreB;
+  final bool animateOnChange;
+  final Color textColor;
+  final Color pulseColor;
+
+  @override
+  State<_AnimatedScoreText> createState() => _AnimatedScoreTextState();
+}
+
+class _AnimatedScoreTextState extends State<_AnimatedScoreText>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 320),
+  );
+
+  @override
+  void didUpdateWidget(covariant _AnimatedScoreText oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final oldTotal = (oldWidget.scoreA ?? 0) + (oldWidget.scoreB ?? 0);
+    final newTotal = (widget.scoreA ?? 0) + (widget.scoreB ?? 0);
+    if (widget.animateOnChange &&
+        newTotal > oldTotal &&
+        !MediaQuery.disableAnimationsOf(context)) {
+      unawaited(HapticFeedback.lightImpact());
+      unawaited(_controller.forward(from: 0));
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final label = '${widget.scoreA ?? '–'} - ${widget.scoreB ?? '–'}';
+    return AnimatedBuilder(
+      animation: _controller,
+      builder: (context, _) {
+        final v = _controller.value;
+        final pulse = v < 0.5 ? v * 2 : (1 - v) * 2;
+        final color = Color.lerp(widget.textColor, widget.pulseColor, pulse * 0.65)!;
+        return Transform.scale(
+          scale: 1.0 + 0.14 * pulse,
+          child: Text(
+            label,
+            style: TextStyle(
+              color: color,
+              fontSize: 34,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
+        );
+      },
     );
   }
 }

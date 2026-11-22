@@ -91,12 +91,14 @@ class _MyAppState extends ConsumerState<MyApp> {
       ..invalidate(canDeletePlayerProvider)
       ..invalidate(deletablePlayerIdsProvider)
       ..invalidate(standingsProvider)
+      ..invalidate(playerFormsProvider)
       ..invalidate(standingsPerMatchProvider)
       ..invalidate(topScorersProvider)
       ..invalidate(topAssistsProvider)
       ..invalidate(topCardsProvider)
       ..invalidate(monthlyMvpRankingProvider)
       ..invalidate(groupTotalsProvider)
+      ..invalidate(groupRecordsProvider)
       ..invalidate(financialPointsProvider)
       ..invalidate(financialTotalsProvider);
   }

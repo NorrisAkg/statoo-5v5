@@ -1,11 +1,13 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/data/app_database.dart';
 import '../../team/application/team_provider.dart';
+import '../data/player_form_repository.dart';
 import '../data/ranking_repository.dart';
 import '../domain/assist_entry.dart';
 import '../domain/card_entry.dart';
 import '../domain/mvp_entry.dart';
 import '../domain/mvp_weights.dart';
+import '../domain/player_form.dart';
 import '../domain/scorer_entry.dart';
 import '../domain/standing_entry.dart';
 import '../domain/standing_per_match_entry.dart';
@@ -156,3 +158,20 @@ class StandingsViewModeNotifier extends Notifier<StandingsViewMode> {
 final standingsViewModeProvider = NotifierProvider<StandingsViewModeNotifier, StandingsViewMode>(
   StandingsViewModeNotifier.new,
 );
+
+final Provider<PlayerFormRepository> playerFormRepositoryProvider =
+    Provider<PlayerFormRepository>((ref) {
+  return PlayerFormRepository(AppDatabase.instance);
+});
+
+final FutureProvider<Map<String, PlayerFormInfo>> playerFormsProvider =
+    FutureProvider<Map<String, PlayerFormInfo>>((ref) async {
+  final activeTeamId = ref.watch(activeTeamIdProvider);
+  if (activeTeamId == null) return const {};
+  if (ref.watch(rankingRepositoryProvider) is! SqliteRankingRepository) {
+    return const {};
+  }
+  return await ref
+      .watch(playerFormRepositoryProvider)
+      .getPlayerForms(teamId: activeTeamId);
+});

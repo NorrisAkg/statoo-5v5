@@ -191,6 +191,7 @@ class SessionsController {
       ..invalidate(activeSessionIdProvider)
       ..invalidate(activeDraftSessionProvider)
       ..invalidate(standingsProvider)
+      ..invalidate(playerFormsProvider)
       ..invalidate(standingsPerMatchProvider)
       ..invalidate(topScorersProvider)
       ..invalidate(topAssistsProvider)
@@ -199,6 +200,7 @@ class SessionsController {
       ..invalidate(monthlyMvpRankingProvider)
       ..invalidate(playerOfTheMonthProvider)
       ..invalidate(groupTotalsProvider)
+      ..invalidate(groupRecordsProvider)
       ..invalidate(playersListProvider)
       ..invalidate(deletablePlayerIdsProvider)
       ..invalidate(nextSessionReferenceProvider);

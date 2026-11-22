@@ -9,9 +9,11 @@ import '../application/ranking_providers.dart';
 import '../domain/assist_entry.dart';
 import '../domain/card_entry.dart';
 import '../domain/mvp_entry.dart';
+import '../domain/player_form.dart';
 import '../domain/scorer_entry.dart';
 import '../domain/standing_entry.dart';
 import '../domain/standing_per_match_entry.dart';
+import 'form_pills_row.dart';
 import 'mvp_rules_bottom_sheet.dart';
 
 class StandingsScreen extends ConsumerWidget {
@@ -197,12 +199,17 @@ class _PointsTab extends ConsumerWidget {
           if (standings.isEmpty) {
             return _buildEmptyState(context, 'Aucun match classé enregistré');
           }
+          final forms = ref.watch(playerFormsProvider).value ?? const {};
           return ListView.builder(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             itemCount: standings.length,
             itemBuilder: (context, index) {
               final entry = standings[index];
-              return _buildStandingCard(context, entry);
+              return _buildStandingCard(
+                context,
+                entry,
+                form: forms[entry.playerId],
+              );
             },
           );
         },
@@ -216,7 +223,11 @@ class _PointsTab extends ConsumerWidget {
     );
   }
 
-  Widget _buildStandingCard(BuildContext context, StandingEntry entry) {
+  Widget _buildStandingCard(
+    BuildContext context,
+    StandingEntry entry, {
+    PlayerFormInfo? form,
+  }) {
     final avatarColor = _getPlayerColor(context, entry.playerId);
 
     return Padding(
@@ -304,6 +315,10 @@ class _PointsTab extends ConsumerWidget {
                         ),
                       ],
                     ),
+                    if (form != null && form.recent.isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      FormPillsRow(form: form),
+                    ],
                   ],
                 ),
               ),
