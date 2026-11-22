@@ -66,3 +66,132 @@ def test_get_group_snapshot_does_not_lock_for_update_or_deepcopy_state(api):
     assert res.status_code == 200, res.text
     assert for_update_called is False, "GET /groups/{id} ne doit pas poser SELECT ... FOR UPDATE"
     assert deepcopy_called is False, "GET /groups/{id} ne doit pas appeler copy.deepcopy(group.state)"
+
+
+def test_security_headers_and_no_store_on_private_routes(api):
+    health = api.get('/health')
+    assert health.status_code == 200
+    assert health.headers.get('x-content-type-options') == 'nosniff'
+    assert health.headers.get('x-frame-options') == 'DENY'
+    assert health.headers.get('referrer-policy') == 'strict-origin-when-cross-origin'
+
+    reg = api.post('/groups', json={
+        'group_id': '#00000043',
+        'name': 'Headers Test',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': [{'id': 'a', 'name': 'Alice'}],
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+    token = reg.json()['token']
+    snap = api.get(f'/groups/{quote(gid)}', headers={'Authorization': f'Bearer {token}'})
+    assert snap.status_code == 200
+    assert snap.headers.get('cache-control') == 'no-store'
+    assert snap.headers.get('x-content-type-options') == 'nosniff'
+    assert snap.headers.get('x-frame-options') == 'DENY'
+
+
+def test_login_success_does_not_reset_global_ip_rate_limit(api):
+    reg = api.post('/groups', json={
+        'group_id': '#00000044',
+        'name': 'RateLimit Test',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': [{'id': 'a', 'name': 'Alice'}],
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+
+    # 18 échecs sur des identifiants distincts (quota IP = 20/min)
+    for i in range(18):
+        r = api.post('/auth/login', json={'group_id': gid, 'username': f'wrong{i}', 'password': 'Wrong-Password-123'})
+        assert r.status_code == 401
+
+    # 1 connexion réussie ne doit PAS remettre à zéro le compteur IP global
+    ok = api.post('/auth/login', json={'group_id': gid, 'username': 'admin', 'password': PASSWORD})
+    assert ok.status_code == 200
+
+    # 3 nouveaux échecs doivent déclencher 429
+    statuses = [
+        api.post('/auth/login', json={'group_id': gid, 'username': f'spray{i}', 'password': 'Wrong-Password-123'}).status_code
+        for i in range(3)
+    ]
+    assert 429 in statuses
+
+
+def test_resolve_sport_conflict_updates_obligations_cancelled_flag(api):
+    members = [{'id': f'm{i}', 'name': f'Joueur {i}'} for i in range(6)]
+    reg = api.post('/groups', json={
+        'group_id': '#00000045',
+        'name': 'Resolve Obligations',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': members,
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+    admin_h = {'Authorization': f"Bearer {reg.json()['token']}"}
+
+    # Créer PDT + TR (ready() requis pour sync) et SG (2e auteur sport pour créer un conflit)
+    for username, member_id, roles in [
+        ('pdt', 'm0', ['PDT', 'TR']),
+        ('sg', 'm1', ['SG']),
+    ]:
+        r = api.post(f'/groups/{quote(gid)}/accounts', headers=admin_h, json={
+            'username': username, 'password': PASSWORD, 'member_id': member_id, 'roles': roles,
+        })
+        assert r.status_code == 201, r.text
+
+    pdt_tok = api.post('/auth/login', json={'group_id': gid, 'username': 'pdt', 'password': PASSWORD}).json()['token']
+    sg_tok = api.post('/auth/login', json={'group_id': gid, 'username': 'sg', 'password': PASSWORD}).json()['token']
+    pdt_h = {'Authorization': f'Bearer {pdt_tok}'}
+    sg_h = {'Authorization': f'Bearer {sg_tok}'}
+
+    def sport_payload(status):
+        return {
+            'session': {
+                'id': 's1', 'team_id': gid, 'played_at': '2026-11-22T18:00:00Z',
+                'status': status, 'session_type': 'CLASSIC_2', 'is_ranked': 1,
+                'allow_uneven_teams': 0, 'score_a': 2, 'score_b': 1, 'result': 'A',
+                'unassigned_goals_a': 0, 'unassigned_goals_b': 0, 'unassigned_goals_c': 0,
+            },
+            'participations': [
+                {'id': f'p{i}', 'session_id': 's1', 'player_id': f'm{i}', 'team': 'A' if i < 3 else 'B',
+                 'goals': 2 if i == 0 else (1 if i == 3 else 0), 'assists': 0, 'yellow_cards': 0, 'red_cards': 0}
+                for i in range(6)
+            ],
+            'is_active': False,
+        }
+
+    # 1. PDT publie la séance CLOSED -> obligation créée avec cancelled=False
+    r1 = api.post(f'/groups/{quote(gid)}/sync', headers=pdt_h, json={
+        'operation_id': 'op-1', 'domain': 'sport', 'occurrence_id': 'occ-1',
+        'base_revision': 0, 'generation': 0, 'reason': '', 'payload': sport_payload('CLOSED'),
+    })
+    assert r1.status_code == 200 and r1.json()['status'] == 'accepted', r1.text
+
+    # 2. SG envoie une version CANCELLED concurrente -> conflit
+    r2 = api.post(f'/groups/{quote(gid)}/sync', headers=sg_h, json={
+        'operation_id': 'op-2', 'domain': 'sport', 'occurrence_id': 'occ-1',
+        'base_revision': 1, 'generation': 0, 'reason': 'Séance annulée', 'payload': sport_payload('CANCELLED'),
+    })
+    assert r2.status_code == 200 and r2.json()['status'] == 'conflict', r2.text
+
+    # 3. PDT arbitre en faveur de op-2 (CANCELLED)
+    res = api.post(f'/groups/{quote(gid)}/documents/sport/occ-1/resolve', headers=pdt_h, json={
+        'revision': 1, 'candidate_id': 'op-2', 'reason': 'Confirmation annulation',
+    })
+    assert res.status_code == 200, res.text
+
+    snap = api.get(f'/groups/{quote(gid)}', headers=pdt_h).json()
+    assert snap['obligations']['occ-1']['cancelled'] is True

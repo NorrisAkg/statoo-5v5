@@ -376,6 +376,16 @@ def create_app(url: str | None = None):
                         "http://127.0.0.1:19095", "http://localhost:19095"])
     app.add_middleware(CORSMiddleware, allow_origins=origins,
                        allow_methods=["GET", "POST", "PUT", "DELETE"], allow_headers=["Authorization", "Content-Type"])
+
+    @app.middleware("http")
+    async def security_headers(request: Request, call_next):
+        response = await call_next(request)
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("X-Frame-Options", "DENY")
+        response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+        if request.url.path.startswith(("/groups", "/auth")):
+            response.headers["Cache-Control"] = "no-store"
+        return response
     # PERF-001 : aucun verrou ne doit rester pris pendant que la requête attend un thread du
     # pool AnyIO, sinon ~40 requêtes concurrentes gèlent l'API. PostgreSQL : seuls les verrous
     # de ligne (FOR UPDATE) sérialisent un même groupe. SQLite (dev, tests) : la connexion est
@@ -620,7 +630,6 @@ def create_app(url: str | None = None):
         if account is None or not password_matches(body.password, account["password"]):
             fail(401, "Identifiant du groupe, identifiant ou mot de passe incorrect.")
         with counters:
-            attempts.pop(key, None)
             login_pair_attempts.pop(pair_key, None)
             login_account_attempts.pop(account_key, None)
         return issue(session, group, account)
@@ -1081,22 +1090,25 @@ def create_app(url: str | None = None):
                 "candidates": [], "updated_at": candidate["at"],
             }
             if body.domain == 'sport':
-                native = body.payload['session']
-                existing_point = state['documents'].get('finance:' + body.occurrence_id)
-                if native['status'] == 'CANCELLED' and existing_point:
-                    p = existing_point['payload']
-                    if any(l['contribution'] or l['penalty_paid'] or l['penalty_due'] for l in p['lines']) or p['expenses'] or p['donations']:
-                        fail(409, 'Le trésorier doit corriger le point financier avant annulation')
-                state.setdefault('obligations', {}).setdefault(body.occurrence_id, {
-                    'played_at': native['played_at'], 'rate': state.get('financial_settings', {}).get('contribution', 100), 'cancelled': native['status'] == 'CANCELLED',
-                    'lines': [{'member_id': m['id'], 'contribution': 0, 'penalty_paid': 0, 'penalty_due': 0, 'reason': ''}
-                              for m in state['members'] if m.get('is_active', 1)], 'expenses': [], 'donations': []})
-                state['obligations'][body.occurrence_id]['cancelled'] = native['status'] == 'CANCELLED'
+                sync_sport_obligation(state, body.occurrence_id, body.payload)
             result = {"status": "accepted", "revision": state["documents"][key]["revision"]}
         state["operations"][body.operation_id] = {"actor": actor["id"], "fingerprint": fingerprint, "result": result}
         audit(state, actor, body.domain + "_sync", body.reason)
         group.state = state
         return result
+
+    def sync_sport_obligation(state, occurrence_id, payload):
+        native = payload['session']
+        state.setdefault('obligations', {}).setdefault(occurrence_id, {
+            'played_at': native['played_at'],
+            'rate': state.get('financial_settings', {}).get('contribution', 100),
+            'cancelled': native['status'] == 'CANCELLED',
+            'lines': [{'member_id': m['id'], 'contribution': 0, 'penalty_paid': 0, 'penalty_due': 0, 'reason': ''}
+                      for m in state['members'] if m.get('is_active', 1)],
+            'expenses': [],
+            'donations': [],
+        })
+        state['obligations'][occurrence_id]['cancelled'] = native['status'] == 'CANCELLED'
 
     @app.post("/groups/{group_id}/documents/{domain}/{occurrence_id}/resolve")
     def resolve(group_id: str, domain: str, occurrence_id: str, body: Decision, auth=Depends(authenticate)):
@@ -1117,6 +1129,7 @@ def create_app(url: str | None = None):
                                state.get('sport_settings', {}).get('min_players_per_session', 6))
             validate_sport_acceptance(state, occurrence_id, selected['payload'])
             apply_sport_lifecycle(state, selected['payload'])
+            sync_sport_obligation(state, occurrence_id, selected['payload'])
         if domain == "finance":
             validate_financial_roster(state, occurrence_id, selected['payload'])
             points = [d["payload"] for k, d in state["documents"].items() if d["domain"] == "finance" and k != domain + ":" + occurrence_id]

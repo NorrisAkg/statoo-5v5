@@ -12,7 +12,7 @@ class AppDatabase {
   static final AppDatabase instance = AppDatabase._internal();
 
   @visibleForTesting
-  static const int schemaVersion = 9;
+  static const int schemaVersion = 10;
 
   static const _requiredViews = [
     'v_standings_per_match',
@@ -25,8 +25,10 @@ class AppDatabase {
   ];
 
   Database? _database;
+  Future<Database>? _opening;
 
   Future<void> close() async {
+    _opening = null;
     final db = _database;
     if (db != null && db.isOpen) {
       await db.close();
@@ -43,8 +45,14 @@ class AppDatabase {
 
   Future<Database> get database async {
     if (_database != null && _database!.isOpen) return _database!;
-    _database = await _initDatabase();
-    return _database!;
+    final pending = _opening ??= _initDatabase().then((db) {
+      _database = db;
+      return db;
+    }).catchError((Object error) {
+      _opening = null;
+      throw error;
+    });
+    return pending;
   }
 
   @visibleForTesting
@@ -185,6 +193,12 @@ class AppDatabase {
         if (oldVersion < 8) {
           await migrateTeamAppearance(db);
         }
+        if (oldVersion < 10) {
+          await _createIndexes(db);
+          await db.execute(
+            "INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_version', '$schemaVersion');",
+          );
+        }
         await _createViews(db);
         if (oldVersion < 7 &&
             (await db.rawQuery('PRAGMA foreign_key_check')).isNotEmpty) {
@@ -226,8 +240,27 @@ class AppDatabase {
 
   @visibleForTesting
   Future<void> migrateTeamAppearance(DatabaseExecutor db) async {
-    await db.execute('ALTER TABLE sessions ADD COLUMN team_names TEXT;');
-    await db.execute('ALTER TABLE sessions ADD COLUMN team_colors TEXT;');
+    final cols = (await db.rawQuery('PRAGMA table_info(sessions)'))
+        .map((r) => r['name'] as String)
+        .toSet();
+    if (!cols.contains('team_names')) {
+      await db.execute('ALTER TABLE sessions ADD COLUMN team_names TEXT;');
+    }
+    if (!cols.contains('team_colors')) {
+      await db.execute('ALTER TABLE sessions ADD COLUMN team_colors TEXT;');
+    }
+  }
+
+  Future<void> _createIndexes(DatabaseExecutor db) async {
+    await db.execute(
+      'CREATE INDEX IF NOT EXISTS idx_players_team ON players(team_id);',
+    );
+    await db.execute(
+      'CREATE INDEX IF NOT EXISTS idx_sessions_team_date ON sessions(team_id, played_at DESC);',
+    );
+    await db.execute(
+      'CREATE INDEX IF NOT EXISTS idx_participations_player ON participations(player_id);',
+    );
   }
 
   Future<void> _dropViews(Database db) async {
@@ -315,7 +348,7 @@ class AppDatabase {
     await db.execute('''
       CREATE TABLE IF NOT EXISTS sessions (
         id TEXT PRIMARY KEY,
-        team_id TEXT REFERENCES teams(id) ON DELETE CASCADE,
+        team_id TEXT NOT NULL REFERENCES teams(id) ON DELETE CASCADE,
         played_at TEXT NOT NULL,
         status TEXT NOT NULL CHECK(status IN ('DRAFT', 'CLOSED')),
         split_mode TEXT CHECK(split_mode IN ('RANDOM', 'RANDOM_ADJUSTED', 'MANUAL')),
@@ -360,9 +393,11 @@ class AppDatabase {
       );
     ''');
 
-    await db.execute('''
-      INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_version', '1');
-    ''');
+    await _createIndexes(db);
+
+    await db.execute(
+      "INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_version', '$schemaVersion');",
+    );
   }
 
   Future<void> _createViews(Database db) async {
@@ -706,8 +741,8 @@ class AppDatabase {
 
     for (final s in sessionsMeta) {
       batch.rawInsert(
-        'INSERT INTO sessions (id, played_at, status, is_ranked, score_a, score_b, result) VALUES (?, ?, ?, ?, ?, ?, ?)',
-        [s[0], s[1], 'CLOSED', 1, s[2], s[3], s[4]],
+        'INSERT INTO sessions (id, team_id, played_at, status, is_ranked, score_a, score_b, result) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        [s[0], teamId, s[1], 'CLOSED', 1, s[2], s[3], s[4]],
       );
     }
 
