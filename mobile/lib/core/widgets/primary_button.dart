@@ -7,20 +7,23 @@ class PrimaryButton extends StatelessWidget {
     required this.label,
     this.icon,
     this.onPressed,
+    this.isLoading = false,
     super.key,
   });
 
   final String label;
   final IconData? icon;
   final VoidCallback? onPressed;
+  final bool isLoading;
 
   @override
   Widget build(BuildContext context) {
+    final onPrimary = Theme.of(context).colorScheme.onPrimary;
     return ElevatedButton(
-      onPressed: onPressed,
+      onPressed: isLoading ? null : onPressed,
       style: ElevatedButton.styleFrom(
         backgroundColor: context.colors.primary500,
-        foregroundColor: Theme.of(context).colorScheme.onPrimary,
+        foregroundColor: onPrimary,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(9999),
         ),
@@ -31,7 +34,20 @@ class PrimaryButton extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          if (icon != null) ...[Icon(icon, size: 20), const SizedBox(width: 8)],
+          if (isLoading) ...[
+            SizedBox(
+              width: 18,
+              height: 18,
+              child: CircularProgressIndicator(
+                strokeWidth: 2.2,
+                valueColor: AlwaysStoppedAnimation<Color>(onPrimary),
+              ),
+            ),
+            const SizedBox(width: 8),
+          ] else if (icon != null) ...[
+            Icon(icon, size: 20),
+            const SizedBox(width: 8),
+          ],
           Flexible(child: Text(label, textAlign: TextAlign.center)),
         ],
       ),

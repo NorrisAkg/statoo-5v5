@@ -60,4 +60,9 @@ class SessionParticipantDetail {
   final String playerName;
   final String? playerNickname;
   final String? playerAvatarUrl;
+
+  String get displayName =>
+      (playerNickname != null && playerNickname!.trim().isNotEmpty)
+          ? playerNickname!.trim()
+          : playerName;
 }

@@ -14,6 +14,12 @@ abstract class FileExportPlatform {
     required String content,
     required String mimeType,
   });
+
+  Future<void> exportBytes({
+    required String fileName,
+    required Uint8List bytes,
+    required String mimeType,
+  });
 }
 
 /// Implémentation concrète gérant Flutter Web (via FilePicker.saveFile)
@@ -26,12 +32,22 @@ class DefaultFileExportPlatform implements FileExportPlatform {
     required String fileName,
     required String content,
     required String mimeType,
+  }) => exportBytes(
+    fileName: fileName,
+    bytes: Uint8List.fromList(utf8.encode(content)),
+    mimeType: mimeType,
+  );
+
+  @override
+  Future<void> exportBytes({
+    required String fileName,
+    required Uint8List bytes,
+    required String mimeType,
   }) async {
     if (kIsWeb) {
-      final bytes = utf8.encode(content);
       await FilePicker.saveFile(
         fileName: fileName,
-        bytes: Uint8List.fromList(bytes),
+        bytes: bytes,
         mimeType: mimeType,
       );
       return;
@@ -39,7 +55,7 @@ class DefaultFileExportPlatform implements FileExportPlatform {
 
     final tempDir = await getTemporaryDirectory();
     final file = io.File('${tempDir.path}/$fileName');
-    await file.writeAsString(content);
+    await file.writeAsBytes(bytes);
 
     await SharePlus.instance.share(
       ShareParams(

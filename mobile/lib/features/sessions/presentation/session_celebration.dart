@@ -1,10 +1,14 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:remixicon/remixicon.dart';
 
+import '../domain/match_mvp.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
+import '../domain/session_summary.dart';
 import '../domain/team_appearance.dart';
+import 'match_mvp_card.dart';
 
 String sessionCelebrationMessage(Session session) {
   final teams = session.sessionType == SessionType.tournament3
@@ -24,8 +28,17 @@ String sessionCelebrationMessage(Session session) {
 }
 
 class SessionCelebration extends StatefulWidget {
-  const SessionCelebration({required this.session, super.key});
+  const SessionCelebration({
+    required this.session,
+    this.participants = const [],
+    this.onShareSummary,
+    super.key,
+  });
+
   final Session session;
+  final List<SessionParticipantDetail> participants;
+  final VoidCallback? onShareSummary;
+
   @override
   State<SessionCelebration> createState() => _SessionCelebrationState();
 }
@@ -53,39 +66,79 @@ class _SessionCelebrationState extends State<SessionCelebration>
   }
 
   @override
-  Widget build(BuildContext context) => AlertDialog(
-    scrollable: true,
-    title: Text(sessionCelebrationMessage(widget.session)),
-    content: Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        if (!MediaQuery.disableAnimationsOf(context))
-          ExcludeSemantics(
-            child: SizedBox(
-              height: 80,
-              width: 260,
-              child: AnimatedBuilder(
-                animation: _animation,
-                builder: (context, _) => CustomPaint(
-                  key: const ValueKey('celebration-confetti'),
-                  painter: _Confetti(
-                    _animation.value,
-                    Theme.of(context).colorScheme.primary,
+  Widget build(BuildContext context) {
+    final mvps = computeMatchMvps(widget.session, widget.participants);
+    final reduceMotion = MediaQuery.disableAnimationsOf(context);
+
+    return AlertDialog(
+      scrollable: true,
+      title: Text(sessionCelebrationMessage(widget.session)),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (!reduceMotion)
+            ExcludeSemantics(
+              child: SizedBox(
+                height: 80,
+                width: 260,
+                child: AnimatedBuilder(
+                  animation: _animation,
+                  builder: (context, _) => CustomPaint(
+                    key: const ValueKey('celebration-confetti'),
+                    painter: _Confetti(
+                      _animation.value,
+                      Theme.of(context).colorScheme.primary,
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
-        const Text('La séance est clôturée. Merci à tous les participants !'),
-      ],
-    ),
-    actions: [
-      FilledButton(
-        onPressed: () => Navigator.of(context).pop(),
-        child: const Text('Continuer'),
+          const Text('La séance est clôturée. Merci à tous les participants !'),
+          if (mvps.isNotEmpty) ...[
+            const SizedBox(height: 14),
+            if (reduceMotion)
+              MatchMvpCard(mvps: mvps, session: widget.session, compact: true)
+            else
+              AnimatedBuilder(
+                animation: _animation,
+                builder: (context, child) {
+                  final t = Curves.easeOutBack.transform(
+                    (_animation.value * 2.2).clamp(0.0, 1.0),
+                  );
+                  return Opacity(
+                    opacity: t.clamp(0.0, 1.0),
+                    child: Transform.scale(
+                      scale: 0.92 + 0.08 * t,
+                      child: child,
+                    ),
+                  );
+                },
+                child: MatchMvpCard(
+                  mvps: mvps,
+                  session: widget.session,
+                  compact: true,
+                ),
+              ),
+          ],
+        ],
       ),
-    ],
-  );
+      actions: [
+        if (widget.onShareSummary != null)
+          OutlinedButton.icon(
+            style: OutlinedButton.styleFrom(minimumSize: const Size(0, 48)),
+            onPressed: widget.onShareSummary,
+            icon: const Icon(Remix.share_forward_line, size: 18),
+            label: const Text('Partager le résumé'),
+          ),
+        FilledButton(
+          style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),
+          onPressed: () => Navigator.of(context).pop(),
+          child: const Text('Continuer'),
+        ),
+      ],
+    );
+  }
 }
 
 class _Confetti extends CustomPainter {

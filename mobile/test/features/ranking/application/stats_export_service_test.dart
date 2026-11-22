@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:statoo/features/ranking/application/file_export_platform.dart';
 import 'package:statoo/features/ranking/application/stats_export_service.dart';
@@ -53,6 +55,7 @@ class FakeRankingRepository implements RankingRepository {
 class FakeFileExportPlatform implements FileExportPlatform {
   String? lastFileName;
   String? lastContent;
+  Uint8List? lastBytes;
   String? lastMimeType;
   int exportCallCount = 0;
 
@@ -65,6 +68,18 @@ class FakeFileExportPlatform implements FileExportPlatform {
     exportCallCount++;
     lastFileName = fileName;
     lastContent = content;
+    lastMimeType = mimeType;
+  }
+
+  @override
+  Future<void> exportBytes({
+    required String fileName,
+    required Uint8List bytes,
+    required String mimeType,
+  }) async {
+    exportCallCount++;
+    lastFileName = fileName;
+    lastBytes = bytes;
     lastMimeType = mimeType;
   }
 }

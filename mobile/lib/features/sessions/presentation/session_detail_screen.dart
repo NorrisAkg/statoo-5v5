@@ -14,6 +14,7 @@ import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../application/sessions_provider.dart';
 import '../domain/goal_score_sync.dart';
+import '../domain/match_mvp.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
 import '../domain/session_close_rules.dart';
@@ -22,6 +23,8 @@ import '../domain/team_appearance.dart';
 import 'add_late_players_bottom_sheet.dart';
 import 'live_stats_panel.dart';
 import 'match_events_timeline.dart';
+import 'match_mvp_card.dart';
+import 'match_summary_poster.dart';
 import 'session_celebration.dart';
 import 'session_header.dart';
 import 'session_team_colors.dart';
@@ -86,7 +89,18 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
               final isDraft = session.status == SessionStatus.draft;
               final isCurrentActive = isDraft && (session.id == activeSessionId);
 
-              return PopupMenuButton<String>(
+              return Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (!isDraft)
+                    IconButton(
+                      icon: const Icon(Remix.share_forward_line),
+                      tooltip: 'Partager le résumé',
+                      onPressed: () => unawaited(
+                        _openSummaryPoster(context, ref, session, participants),
+                      ),
+                    ),
+                  PopupMenuButton<String>(
                 icon: const Icon(Remix.more_2_fill),
                 tooltip: 'Options de la séance',
                 onSelected: (action) {
@@ -133,17 +147,19 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
                       ],
                     ),
                   ),
-                  if (_writable)
-                    PopupMenuItem<String>(
-                      value: 'delete',
-                      child: Row(
-                        children: [
-                          Icon(Remix.delete_bin_line, size: 18, color: context.colors.danger),
-                          const SizedBox(width: 8),
-                          Text('Suppression', style: TextStyle(color: context.colors.danger)),
-                        ],
+                    if (_writable)
+                      PopupMenuItem<String>(
+                        value: 'delete',
+                        child: Row(
+                          children: [
+                            Icon(Remix.delete_bin_line, size: 18, color: context.colors.danger),
+                            const SizedBox(width: 8),
+                            Text('Suppression', style: TextStyle(color: context.colors.danger)),
+                          ],
+                        ),
                       ),
-                    ),
+                  ],
+                  ),
                 ],
               );
             },
@@ -220,6 +236,13 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
               ? '${teamAPlayers.length}v${teamBPlayers.length}'
               : '5v5',
         ),
+        if (!isDraft && participants.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          MatchMvpCard(
+            mvps: computeMatchMvps(session, participants),
+            session: session,
+          ),
+        ],
         if (isWaitingDraft) ...[
           const SizedBox(height: 16),
           Container(
@@ -1318,10 +1341,45 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     }
     if (!context.mounted) return;
     if (closed) {
-      await showDialog<void>(context: context, builder: (_) => SessionCelebration(session: session));
+      var wantShare = false;
+      await showDialog<void>(
+        context: context,
+        builder: (dialogCtx) => SessionCelebration(
+          session: session,
+          participants: participants,
+          onShareSummary: () {
+            wantShare = true;
+            Navigator.of(dialogCtx).pop();
+          },
+        ),
+      );
+      if (wantShare && context.mounted) {
+        await _openSummaryPoster(context, ref, session, participants);
+      }
       return;
     }
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  Future<void> _openSummaryPoster(
+    BuildContext context,
+    WidgetRef ref,
+    Session session,
+    List<SessionParticipantDetail> participants,
+  ) async {
+    final team = ref.read(activeTeamProvider).value;
+    final groupName = team?.name ?? 'Statoo 5v5';
+    final formattedDate =
+        DateFormat("EEE d MMM yyyy · HH'h'mm", 'fr_FR').format(session.playedAt);
+    await showDialog<void>(
+      context: context,
+      builder: (_) => MatchSummaryShareDialog(
+        session: session,
+        participants: participants,
+        groupName: groupName,
+        formattedDate: formattedDate,
+      ),
+    );
   }
 
   String _closeBlockerMessage(CloseBlocker blocker, Session session, int minimumPlayers) => switch (blocker) {
