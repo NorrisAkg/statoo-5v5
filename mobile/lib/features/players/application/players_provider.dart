@@ -4,12 +4,19 @@ import '../../ranking/application/ranking_providers.dart';
 import '../../stats/application/stats_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../../shared/application/shared_providers.dart';
+import '../data/player_chemistry_repository.dart';
 import '../data/players_repository.dart';
 import '../domain/player.dart';
+import '../domain/player_chemistry.dart';
 import '../domain/player_detail_data.dart';
 
 final Provider<PlayersRepository> playersRepositoryProvider = Provider<PlayersRepository>((ref) {
   return SqlitePlayersRepository(AppDatabase.instance);
+});
+
+final Provider<PlayerChemistryRepository> playerChemistryRepositoryProvider =
+    Provider<PlayerChemistryRepository>((ref) {
+  return PlayerChemistryRepository(AppDatabase.instance);
 });
 
 class PlayersNotifier extends AsyncNotifier<List<Player>> {
@@ -124,6 +131,7 @@ class PlayersNotifier extends AsyncNotifier<List<Player>> {
       ..invalidate(playerDetailProvider(id))
       ..invalidate(playerStatsProvider(id))
       ..invalidate(playerMatchHistoryProvider(id))
+      ..invalidate(playerChemistryProvider(id))
       ..invalidate(canDeletePlayerProvider(id))
       ..invalidate(deletablePlayerIdsProvider)
       ..invalidate(standingsProvider)
@@ -193,4 +201,20 @@ final FutureProvider<Set<String>> deletablePlayerIdsProvider =
   final teamId = ref.watch(activeTeamIdProvider);
   if (teamId == null) return const <String>{};
   return ref.watch(playersRepositoryProvider).getDeletablePlayerIds(teamId: teamId);
+});
+
+// Inferred Riverpod provider family type.
+// ignore: specify_nonobvious_property_types
+final playerChemistryProvider =
+    FutureProvider.autoDispose.family<PlayerChemistry, String>((ref, playerId) async {
+  final teamId = ref.watch(activeTeamIdProvider);
+  if (teamId == null) return PlayerChemistry.empty;
+  final history = await ref.watch(playerMatchHistoryProvider(playerId).future);
+  final closedRanked = history.where((m) => m.isClosed && m.isRanked).length;
+  if (closedRanked < PlayerChemistry.minSharedMatches) {
+    return PlayerChemistry.empty;
+  }
+  return await ref
+      .watch(playerChemistryRepositoryProvider)
+      .getPlayerChemistry(playerId, teamId: teamId);
 });

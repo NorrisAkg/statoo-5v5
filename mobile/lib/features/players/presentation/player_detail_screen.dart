@@ -9,8 +9,12 @@ import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../application/players_provider.dart';
 import '../domain/player.dart';
+import '../domain/player_badges.dart';
+import '../domain/player_chemistry.dart';
 import '../domain/player_detail_data.dart';
 import 'edit_player_bottom_sheet.dart';
+import 'player_badges_section.dart';
+import 'player_chemistry_card.dart';
 
 class PlayerDetailScreen extends ConsumerWidget {
   const PlayerDetailScreen({required this.playerId, super.key});
@@ -33,6 +37,7 @@ class PlayerDetailScreen extends ConsumerWidget {
     final playerAsync = ref.watch(playerDetailProvider(playerId));
     final statsAsync = ref.watch(playerStatsProvider(playerId));
     final historyAsync = ref.watch(playerMatchHistoryProvider(playerId));
+    final chemistryAsync = ref.watch(playerChemistryProvider(playerId));
     final canDeleteAsync = ref.watch(canDeletePlayerProvider(playerId));
 
     return playerAsync.when(
@@ -76,6 +81,9 @@ class PlayerDetailScreen extends ConsumerWidget {
 
         final stats = statsAsync.value ?? const PlayerDetailStats.empty();
         final history = historyAsync.value ?? const [];
+        final badges = computePlayerBadges(history);
+        final hasUnlockedBadges = badges.any((b) => b.unlocked);
+        final chemistry = chemistryAsync.value ?? PlayerChemistry.empty;
         final canDelete = canDeleteAsync.value ?? (history.isEmpty && stats.appearances == 0);
 
         return Scaffold(
@@ -114,6 +122,14 @@ class PlayerDetailScreen extends ConsumerWidget {
               _buildSynthesis(context, stats),
               const SizedBox(height: 24),
               _buildRawStats(context, stats),
+              if (hasUnlockedBadges) ...[
+                const SizedBox(height: 24),
+                PlayerBadgesSection(badges: badges),
+              ],
+              if (!chemistry.isEmpty) ...[
+                const SizedBox(height: 24),
+                PlayerChemistryCard(chemistry: chemistry),
+              ],
               const SizedBox(height: 32),
               Text(
                 'HISTORIQUE (${history.length})',
