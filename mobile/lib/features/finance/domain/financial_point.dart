@@ -148,7 +148,11 @@ class FinancialTotals {
     var cash = openingCash;
     final members = Map<String, MemberBalance>.from(openingMembers);
     for (final point in points) {
-      if (openingDate != null && point.playedAt.isBefore(openingDate)) continue;
+      if (openingDate != null &&
+          DateTime(point.playedAt.year, point.playedAt.month, point.playedAt.day)
+              .isBefore(DateTime(openingDate.year, openingDate.month, openingDate.day))) {
+        continue;
+      }
       cash += point.cashChange;
       for (final line in point.lines) {
         final previous = members[line.memberId] ?? const MemberBalance();

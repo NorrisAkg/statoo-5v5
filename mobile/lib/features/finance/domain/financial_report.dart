@@ -75,7 +75,9 @@ class FinancialReport {
     };
     for (final point in points) {
       if (!point.playedAt.isBefore(end) ||
-          (openingDate != null && point.playedAt.isBefore(openingDate))) {
+          (openingDate != null &&
+              DateTime(point.playedAt.year, point.playedAt.month, point.playedAt.day)
+                  .isBefore(DateTime(openingDate.year, openingDate.month, openingDate.day)))) {
         continue;
       }
       cash += point.cashChange;

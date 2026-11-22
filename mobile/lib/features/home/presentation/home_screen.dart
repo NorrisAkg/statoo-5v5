@@ -635,8 +635,8 @@ class HomeScreen extends ConsumerWidget {
     final rankColor = rank == 1
         ? context.colors.gold
         : rank == 2
-        ? const Color(0xFFC0C0C0)
-        : const Color(0xFFCD7F32);
+        ? context.colors.silver
+        : context.colors.bronze;
 
     return InkWell(
       onTap: () => context.go('/classement'),

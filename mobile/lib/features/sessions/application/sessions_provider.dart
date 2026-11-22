@@ -160,7 +160,7 @@ class SessionsController {
     final shared = _ref.read(sharedServiceProvider);
     await shared.requireWrite(group, 'sport', sessionId: id);
     final result = await write(_ref.read(liveStatsRepositoryProvider), group);
-    _invalidateAll(id);
+    _invalidateSessionOnly(id);
     _ref.invalidate(liveJournalProvider(id));
     try {
       await shared.queueSport(group, id);
@@ -170,6 +170,15 @@ class SessionsController {
       );
     }
     return result;
+  }
+
+  void _invalidateSessionOnly(String sessionId) {
+    _ref
+      ..invalidate(allSessionsProvider)
+      ..invalidate(sessionsListProvider)
+      ..invalidate(activeDraftSessionProvider)
+      ..invalidate(sessionDetailProvider(sessionId))
+      ..invalidate(sessionParticipantsProvider(sessionId));
   }
 
   void _invalidateAll([String? sessionId]) {
@@ -667,7 +676,11 @@ class SessionsController {
       }
     }
 
-    final closed = await _repo.closeSession(sessionId, teamId: teamId);
+    final closed = await _repo.closeSession(
+      sessionId,
+      teamId: teamId,
+      minimumPlayers: minimumPlayers,
+    );
     if (!closed) {
       final freshSession = await _repo.getSession(sessionId, teamId: teamId);
       if (freshSession != null && freshSession.status == SessionStatus.draft) {

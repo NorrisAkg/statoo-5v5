@@ -74,38 +74,45 @@ class _MyAppState extends ConsumerState<MyApp> {
     super.initState();
     _lifecycleObserver = AppLifecycleObserver();
     WidgetsBinding.instance.addObserver(_lifecycleObserver);
+    ref.read(sharedServiceProvider).onChanged = _handleSharedChanged;
+  }
+
+  void _handleSharedChanged() {
+    if (!mounted) return;
+    ref
+      ..read(sharedStatusProvider.notifier).refresh()
+      ..invalidate(allSessionsProvider)
+      ..invalidate(activeSessionIdProvider)
+      ..invalidate(playersListProvider)
+      ..invalidate(sessionDetailProvider)
+      ..invalidate(sessionParticipantsProvider)
+      ..invalidate(playerStatsProvider)
+      ..invalidate(playerMatchHistoryProvider)
+      ..invalidate(canDeletePlayerProvider)
+      ..invalidate(deletablePlayerIdsProvider)
+      ..invalidate(standingsProvider)
+      ..invalidate(standingsPerMatchProvider)
+      ..invalidate(topScorersProvider)
+      ..invalidate(topAssistsProvider)
+      ..invalidate(topCardsProvider)
+      ..invalidate(monthlyMvpRankingProvider)
+      ..invalidate(groupTotalsProvider)
+      ..invalidate(financialPointsProvider)
+      ..invalidate(financialTotalsProvider);
   }
 
   @override
   void dispose() {
+    final shared = ref.read(sharedServiceProvider);
+    if (shared.onChanged == _handleSharedChanged) {
+      shared.onChanged = null;
+    }
     WidgetsBinding.instance.removeObserver(_lifecycleObserver);
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
-    ref.read(sharedServiceProvider).onChanged = () {
-      ref
-        ..read(sharedStatusProvider.notifier).refresh()
-        ..invalidate(allSessionsProvider)
-        ..invalidate(activeSessionIdProvider)
-        ..invalidate(playersListProvider)
-        ..invalidate(sessionDetailProvider)
-        ..invalidate(sessionParticipantsProvider)
-        ..invalidate(playerStatsProvider)
-        ..invalidate(playerMatchHistoryProvider)
-        ..invalidate(canDeletePlayerProvider)
-        ..invalidate(deletablePlayerIdsProvider)
-        ..invalidate(standingsProvider)
-        ..invalidate(standingsPerMatchProvider)
-        ..invalidate(topScorersProvider)
-        ..invalidate(topAssistsProvider)
-        ..invalidate(topCardsProvider)
-        ..invalidate(monthlyMvpRankingProvider)
-        ..invalidate(groupTotalsProvider)
-        ..invalidate(financialPointsProvider)
-        ..invalidate(financialTotalsProvider);
-    };
     final router = ref.watch(appRouterProvider);
     final themeMode = ref.watch(themeModeProvider);
 

@@ -80,7 +80,11 @@ abstract class SessionsRepository {
     required String teamId,
   });
   /// Returns false when nothing was closed (unknown session, other team, or no score).
-  Future<bool> closeSession(String sessionId, {required String teamId});
+  Future<bool> closeSession(
+    String sessionId, {
+    required String teamId,
+    int minimumPlayers = 0,
+  });
   Future<void> reopenSession(String sessionId, {required String teamId});
   Future<void> deleteSession(String sessionId, {required String teamId});
 }
@@ -739,7 +743,11 @@ class SqliteSessionsRepository implements SessionsRepository {
   }
 
   @override
-  Future<bool> closeSession(String sessionId, {required String teamId}) async {
+  Future<bool> closeSession(
+    String sessionId, {
+    required String teamId,
+    int minimumPlayers = 0,
+  }) async {
     final db = await _appDatabase.database;
     final key = _activeSessionKey(teamId);
     return await db.transaction((txn) async {
@@ -799,6 +807,7 @@ class SqliteSessionsRepository implements SessionsRepository {
         playerAssistsB: teamBParts.fold<int>(0, (s, p) => s + p.assists),
         playerAssistsC: teamCParts.fold<int>(0, (s, p) => s + p.assists),
         participations: parts,
+        minimumPlayers: minimumPlayers,
       );
       if (blockers.isNotEmpty) return false;
 

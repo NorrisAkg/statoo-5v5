@@ -195,3 +195,128 @@ def test_resolve_sport_conflict_updates_obligations_cancelled_flag(api):
 
     snap = api.get(f'/groups/{quote(gid)}', headers=pdt_h).json()
     assert snap['obligations']['occ-1']['cancelled'] is True
+
+
+def test_get_group_snapshot_supports_etag_and_304_not_modified(api):
+    reg = api.post('/groups', json={
+        'group_id': '#00000046',
+        'name': 'ETag Test',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': [{'id': 'a', 'name': 'Alice'}],
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+    headers = {'Authorization': f"Bearer {reg.json()['token']}"}
+
+    r1 = api.get(f'/groups/{quote(gid)}', headers=headers)
+    assert r1.status_code == 200
+    etag1 = r1.headers.get('etag')
+    assert etag1 and etag1.startswith('"')
+
+    r2 = api.get(f'/groups/{quote(gid)}', headers={**headers, 'If-None-Match': etag1})
+    assert r2.status_code == 304
+    assert r2.content == b''
+    assert r2.headers.get('etag') == etag1
+
+    # Mutation -> nouvel ETag, 200 OK
+    m = api.put(f'/groups/{quote(gid)}/members', headers=headers, json=[
+        {'id': 'a', 'name': 'Alice'},
+        {'id': 'b', 'name': 'Bob'},
+    ])
+    assert m.status_code == 200, m.text
+
+    r3 = api.get(f'/groups/{quote(gid)}', headers={**headers, 'If-None-Match': etag1})
+    assert r3.status_code == 200
+    assert r3.headers.get('etag') != etag1
+
+
+def test_put_members_validates_schema_and_rejects_oversized_fields(api):
+    reg = api.post('/groups', json={
+        'group_id': '#00000047',
+        'name': 'Members Schema',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': [{'id': 'a', 'name': 'Alice'}],
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+    headers = {'Authorization': f"Bearer {reg.json()['token']}"}
+
+    # Nom trop long -> 422
+    r_long = api.put(f'/groups/{quote(gid)}/members', headers=headers, json=[
+        {'id': 'a', 'name': 'A' * 200},
+    ])
+    assert r_long.status_code == 422
+
+    # Champ arbitraire non autorisé -> 422
+    r_extra = api.put(f'/groups/{quote(gid)}/members', headers=headers, json=[
+        {'id': 'a', 'name': 'Alice', 'evil_blob': 'X' * 5000},
+    ])
+    assert r_extra.status_code == 422
+
+    # Champs légitimes acceptés (incluant avatar_url null et data URI base64) -> 200
+    r_ok = api.put(f'/groups/{quote(gid)}/members', headers=headers, json=[
+        {
+            'id': 'a',
+            'name': 'Alice',
+            'nickname': 'Ali',
+            'avatar_url': 'data:image/jpeg;base64,' + 'A' * 1024,
+            'is_active': 1,
+            'created_at': '2026-11-22T18:00:00Z',
+            'updated_at': '2026-11-22T18:00:00Z',
+        },
+        {'id': 'b', 'name': 'Bob', 'avatar_url': None, 'is_active': 1},
+    ])
+    assert r_ok.status_code == 200, r_ok.text
+
+
+def test_token_table_has_indexes_and_purges_expired_tokens():
+    from datetime import datetime, timedelta, timezone
+    from sqlalchemy.orm import Session
+    from app.models import Token
+
+    index_cols = {
+        tuple(col.name for col in idx.columns)
+        for idx in Token.__table__.indexes
+    }
+    assert ('group_id', 'account_id') in index_cols
+    assert ('expires_at',) in index_cols
+
+    engine = database('sqlite:///:memory:')
+    with patch('app.main.database', return_value=engine), patch('app.main.REGISTRATIONS_PER_HOUR', 10_000):
+        app = create_app('sqlite:///:memory:')
+        with TestClient(app) as client:
+            reg = client.post('/groups', json={
+                'group_id': '#00000048',
+                'name': 'Purge Test',
+                'username': 'admin',
+                'password': PASSWORD,
+                'shared_username': 'membres',
+                'shared_password': PASSWORD,
+                'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+                'members': [{'id': 'a', 'name': 'Alice'}],
+            })
+            assert reg.status_code == 201
+            gid = reg.json()['group_id']
+
+            with Session(engine) as s, s.begin():
+                s.add(Token(
+                    digest='0' * 64,
+                    group_id=gid,
+                    account_id='expired-acc',
+                    expires_at=datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(days=1),
+                ))
+
+            # Un nouveau login doit purger le token expiré
+            login = client.post('/auth/login', json={'group_id': gid, 'username': 'admin', 'password': PASSWORD})
+            assert login.status_code == 200
+
+            with Session(engine) as s:
+                assert s.get(Token, '0' * 64) is None

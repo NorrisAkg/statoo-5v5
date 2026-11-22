@@ -312,12 +312,14 @@ class _OnboardingPageData {
 // ─── Shared Painters ──────────────────────────────────────────────────────────
 
 class _GridPainter extends CustomPainter {
-  const _GridPainter();
+  const _GridPainter(this.color);
+
+  final Color color;
 
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = const Color(0x0DFFFFFF)
+      ..color = color
       ..strokeWidth = 0.5;
     const step = 36.0;
     for (double x = 0; x < size.width; x += step) {
@@ -329,16 +331,18 @@ class _GridPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_GridPainter o) => false;
+  bool shouldRepaint(_GridPainter o) => o.color != color;
 }
 
 class _HexagonPainter extends CustomPainter {
-  const _HexagonPainter();
+  const _HexagonPainter(this.color);
+
+  final Color color;
 
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = const Color(0x09FFFFFF)
+      ..color = color
       ..style = PaintingStyle.stroke
       ..strokeWidth = 0.8;
 
@@ -370,16 +374,18 @@ class _HexagonPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_HexagonPainter o) => false;
+  bool shouldRepaint(_HexagonPainter o) => o.color != color;
 }
 
 class _DiagonalPainter extends CustomPainter {
-  const _DiagonalPainter();
+  const _DiagonalPainter(this.color);
+
+  final Color color;
 
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()
-      ..color = const Color(0x09FFFFFF)
+      ..color = color
       ..strokeWidth = 1.0;
     const step = 28.0;
     for (double i = -size.height; i < size.width + size.height; i += step) {
@@ -392,7 +398,7 @@ class _DiagonalPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_DiagonalPainter o) => false;
+  bool shouldRepaint(_DiagonalPainter o) => o.color != color;
 }
 
 class _SparkleParticle {
@@ -501,7 +507,11 @@ class _ScoreboardIllustrationState extends State<_ScoreboardIllustration>
               fit: StackFit.expand,
               children: [
                 // Grid background
-                const CustomPaint(painter: _GridPainter()),
+                CustomPaint(
+                  painter: _GridPainter(
+                    context.colors.foreground50.withValues(alpha: 0.05),
+                  ),
+                ),
 
                 // Sparks (orange)
                 CustomPaint(
@@ -741,7 +751,11 @@ class _ShuffleIllustrationState extends State<_ShuffleIllustration>
         child: Stack(
           fit: StackFit.expand,
           children: [
-            const CustomPaint(painter: _HexagonPainter()),
+            CustomPaint(
+              painter: _HexagonPainter(
+                context.colors.foreground50.withValues(alpha: 0.04),
+              ),
+            ),
             AnimatedBuilder(
               animation: _ctrl,
               builder: (context, _) => Padding(
@@ -899,7 +913,11 @@ class _LeaderboardIllustrationState extends State<_LeaderboardIllustration>
         child: Stack(
           fit: StackFit.expand,
           children: [
-            const CustomPaint(painter: _DiagonalPainter()),
+            CustomPaint(
+              painter: _DiagonalPainter(
+                context.colors.foreground50.withValues(alpha: 0.04),
+              ),
+            ),
             AnimatedBuilder(
               animation: _ctrl,
               builder: (context, _) => Padding(

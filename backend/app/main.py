@@ -14,13 +14,13 @@ from contextlib import asynccontextmanager
 from datetime import date, datetime, timedelta, timezone
 from typing import Literal
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Request
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pathlib import Path
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, ValidationError, field_validator
-from sqlalchemy import select
+from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import IntegrityError
 
@@ -39,6 +39,26 @@ RECOVERY_CODE_RE = re.compile(r"^[A-Z0-9]{16,64}$")
 @functools.lru_cache(maxsize=1)
 def _dummy_recovery_hash() -> str:
     return password_hash("DUMMY-RECOVERY-CODE-1234")
+
+
+class MemberInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    id: str = Field(min_length=1, max_length=100)
+    name: str = Field(min_length=1, max_length=120)
+    nickname: str | None = Field(default=None, max_length=120)
+    avatar_url: str | None = Field(default=None, max_length=500_000)
+    avatar_path: str | None = Field(default=None, max_length=500)
+    is_active: int | bool = 1
+    team_id: str | None = Field(default=None, max_length=100)
+    created_at: str | None = Field(default=None, max_length=64)
+    updated_at: str | None = Field(default=None, max_length=64)
+
+    @field_validator("id", "name")
+    @classmethod
+    def _non_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("Champ requis")
+        return value
 
 
 class JoinReadOnlyInput(BaseModel):
@@ -375,7 +395,9 @@ def create_app(url: str | None = None):
         origins.extend(["http://127.0.0.1:18085", "http://localhost:18085",
                         "http://127.0.0.1:19095", "http://localhost:19095"])
     app.add_middleware(CORSMiddleware, allow_origins=origins,
-                       allow_methods=["GET", "POST", "PUT", "DELETE"], allow_headers=["Authorization", "Content-Type"])
+                       allow_methods=["GET", "POST", "PUT", "DELETE"],
+                       allow_headers=["Authorization", "Content-Type", "If-None-Match"],
+                       expose_headers=["ETag"])
 
     @app.middleware("http")
     async def security_headers(request: Request, call_next):
@@ -496,8 +518,10 @@ def create_app(url: str | None = None):
                                "at": datetime.now(timezone.utc).isoformat()})
 
     def issue(session, group, account):
+        now = datetime.now(timezone.utc).replace(tzinfo=None)
+        session.execute(delete(Token).where(Token.expires_at < now))
         token = secrets.token_urlsafe(32)
-        expires = datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(days=30)
+        expires = now + timedelta(days=30)
         session.add(Token(digest=token_digest(token), group_id=group.id, account_id=account["id"], expires_at=expires))
         return {"token": token, "expires_at": expires.isoformat() + "Z", "group_id": group.id, "account": public_account(account)}
 
@@ -741,7 +765,7 @@ def create_app(url: str | None = None):
         return result
 
     @app.get("/groups/{group_id}")
-    def snapshot(group_id: str, auth=Depends(authenticate_readonly)):
+    def snapshot(group_id: str, if_none_match: str | None = Header(default=None), auth=Depends(authenticate_readonly)):
         _, group, state, account = scoped(group_id, auth)
         result = {k: state[k] for k in ("name", "roles", "members", "documents", "opening", "audit")}
         result['obligations'] = state.get('obligations', {})
@@ -778,7 +802,10 @@ def create_app(url: str | None = None):
             result["opening_proposal"] = state["opening_proposal"]
         points = financial_points(state)
         result["finances"] = totals(points, state["opening"])
-        return result
+        etag = f'"{hashlib.sha256(json.dumps(result, sort_keys=True, separators=(",", ":")).encode()).hexdigest()[:24]}"'
+        if if_none_match and if_none_match.strip() == etag:
+            return Response(status_code=304, headers={"ETag": etag})
+        return JSONResponse(content=result, headers={"ETag": etag})
 
     @app.post("/groups/{group_id}/accounts", status_code=201)
     def add_account(group_id: str, body: AccountInput, auth=Depends(authenticate)):
@@ -907,18 +934,19 @@ def create_app(url: str | None = None):
         return public_account(target)
 
     @app.put("/groups/{group_id}/members")
-    def members(group_id: str, body: list[dict], auth=Depends(authenticate)):
+    def members(group_id: str, body: list[MemberInput], auth=Depends(authenticate)):
         _, group, state, actor = scoped(group_id, auth)
         require(actor, {"ADMIN"})
-        ids = [m.get("id") for m in body]
-        if any(not isinstance(x, str) or not x.strip() or len(x) > 100 for x in ids):
-            fail(422, "Identifiants de membres invalides")
-        if len(body) > 1000 or None in ids or len(set(ids)) != len(ids) or any(not m.get("name") for m in body):
+        if len(body) > 1000:
+            fail(422, "Membres invalides")
+        serialized = [m.model_dump(exclude_none=True) for m in body]
+        ids = [m["id"] for m in serialized]
+        if len(set(ids)) != len(ids):
             fail(422, "Membres invalides")
         # Never remove members referenced by accounts or history.
         if not {m["id"] for m in state["members"]}.issubset(ids):
             fail(409, "Archivez les membres au lieu de les supprimer")
-        state["members"] = body
+        state["members"] = serialized
         audit(state, actor, "members_updated")
         group.state = state
         return {"ok": True}

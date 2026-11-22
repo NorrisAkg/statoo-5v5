@@ -22,7 +22,8 @@ void main() {
     final (db, appDb) = await openTestDb();
     addTearDown(db.close);
 
-    await db.insert('teams', {'id': 'team-1', 'name': 'Team 1'});
+    const now = '2026-11-22T18:00:00Z';
+    await db.insert('teams', {'id': 'team-1', 'name': 'Team 1', 'created_at': now});
     for (final entry in [
       ('p1', 'A'),
       ('p2', 'A'),
@@ -31,12 +32,18 @@ void main() {
       ('p5', 'C'),
       ('p6', 'C'),
     ]) {
-      await db.insert('players', {'id': entry.$1, 'team_id': 'team-1', 'name': entry.$1});
+      await db.insert('players', {
+        'id': entry.$1,
+        'team_id': 'team-1',
+        'name': entry.$1,
+        'created_at': now,
+        'updated_at': now,
+      });
     }
     await db.insert('sessions', {
       'id': 'sess-t3',
       'team_id': 'team-1',
-      'played_at': '2026-11-22T18:00:00Z',
+      'played_at': now,
       'status': 'DRAFT',
       'session_type': 'TOURNAMENT_3',
       'is_ranked': 1,
@@ -85,11 +92,12 @@ void main() {
     final (db, _) = await openTestDb();
     addTearDown(db.close);
 
-    await db.insert('teams', {'id': 'team-1', 'name': 'Team 1'});
-    await db.insert('teams', {'id': 'team-2', 'name': 'Team 2'});
-    await db.insert('players', {'id': 'p1', 'team_id': 'team-1', 'name': 'Alice'});
-    await db.insert('players', {'id': 'p2', 'team_id': 'team-1', 'name': 'Bob'});
-    await db.insert('players', {'id': 'p3', 'team_id': 'team-2', 'name': 'Other'});
+    const now = '2026-11-22T18:00:00Z';
+    await db.insert('teams', {'id': 'team-1', 'name': 'Team 1', 'created_at': now});
+    await db.insert('teams', {'id': 'team-2', 'name': 'Team 2', 'created_at': now});
+    await db.insert('players', {'id': 'p1', 'team_id': 'team-1', 'name': 'Alice', 'created_at': now, 'updated_at': now});
+    await db.insert('players', {'id': 'p2', 'team_id': 'team-1', 'name': 'Bob', 'created_at': now, 'updated_at': now});
+    await db.insert('players', {'id': 'p3', 'team_id': 'team-2', 'name': 'Other', 'created_at': now, 'updated_at': now});
 
     // Séance classique (score 3-2 => 5 buts)
     await db.insert('sessions', {
@@ -97,7 +105,7 @@ void main() {
       'team_id': 'team-1',
       'played_at': '2026-11-15T18:00:00Z',
       'status': 'CLOSED',
-      'session_type': 'CLASSIC',
+      'session_type': 'CLASSIC_2',
       'score_a': 3,
       'score_b': 2,
       'result': 'A',
@@ -121,7 +129,7 @@ void main() {
     await db.insert('sessions', {
       'id': 's-t3',
       'team_id': 'team-1',
-      'played_at': '2026-11-22T18:00:00Z',
+      'played_at': now,
       'status': 'CLOSED',
       'session_type': 'TOURNAMENT_3',
       'wins_a': 2,
@@ -142,7 +150,7 @@ void main() {
     await db.insert('sessions', {
       'id': 's-other',
       'team_id': 'team-2',
-      'played_at': '2026-11-22T18:00:00Z',
+      'played_at': now,
       'status': 'CLOSED',
       'session_type': 'TOURNAMENT_3',
       'wins_a': 1,

@@ -1,5 +1,5 @@
 from datetime import datetime
-from sqlalchemy import JSON, DateTime, ForeignKey, String, create_engine
+from sqlalchemy import JSON, DateTime, ForeignKey, Index, String, create_engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 from sqlalchemy.pool import StaticPool
 
@@ -16,6 +16,10 @@ class Group(Base):
 
 class Token(Base):
     __tablename__ = "tokens"
+    __table_args__ = (
+        Index("ix_tokens_group_account", "group_id", "account_id"),
+        Index("ix_tokens_expires_at", "expires_at"),
+    )
     digest: Mapped[str] = mapped_column(String(64), primary_key=True)
     group_id: Mapped[str] = mapped_column(ForeignKey("groups.id"))
     account_id: Mapped[str] = mapped_column(String(100))
