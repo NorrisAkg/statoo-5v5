@@ -248,7 +248,7 @@ void main() {
       expect(payload.players, isEmpty);
       expect(payload.sessions, isEmpty);
       expect(payload.participations, isEmpty);
-      expect(payload.meta['schema_version'], '1');
+      expect(payload.meta['schema_version'], '${AppDatabase.schemaVersion}');
       expect(payload.minPlayersPerSession, isNull);
       expect(payload.version, BackupPayload.currentVersion);
     } finally {

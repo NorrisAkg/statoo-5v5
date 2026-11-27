@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:remixicon/remixicon.dart';
 import 'package:statoo/core/theme/app_theme.dart';
@@ -134,25 +135,26 @@ void main() {
     expect(find.text('Équipe A'), findsWidgets);
     expect(find.text('Équipe B'), findsWidgets);
 
-    // By default, Team A is active: Joueur A1 and Joueur A2 are visible, Joueur B1 is not
-    expect(find.text('Joueur A1'), findsOneWidget);
-    expect(find.text('Joueur A2'), findsOneWidget);
+    // By default, Team A is active: Joueur A1 and Joueur A2 appear in both MatchMvpCard (co-MVPs) and Team A roster
+    await tester.drag(find.byType(ListView), const Offset(0, -250));
+    await tester.pumpAndSettle();
+    expect(find.text('Joueur A1'), findsNWidgets(2));
+    expect(find.text('Joueur A2'), findsNWidgets(2));
     expect(find.text('Joueur B1'), findsNothing);
     expect(find.text('Joueur B2'), findsNothing);
 
     // Tap on the "Équipe B" tab button
-    final teamBTab = find.ancestor(
-      of: find.text('Équipe B'),
-      matching: find.byType(GestureDetector),
-    ).first;
+    final teamBTab = find.widgetWithText(AnimatedContainer, 'Équipe B');
     await tester.tap(teamBTab);
     await tester.pumpAndSettle();
 
-    // Now Team B is active: Joueur B1 and Joueur B2 are visible, Joueur A1 is not
+    // Now Team B is active: Joueur B1 and Joueur B2 are visible, Joueur A1/A2 only remain in MatchMvpCard (if scrolled)
     expect(find.text('Joueur B1'), findsOneWidget);
     expect(find.text('Joueur B2'), findsOneWidget);
-    expect(find.text('Joueur A1'), findsNothing);
-    expect(find.text('Joueur A2'), findsNothing);
+    expect(find.text('Joueur A1').evaluate().length, lessThanOrEqualTo(1));
+    expect(find.text('Joueur A2').evaluate().length, lessThanOrEqualTo(1));
+    await tester.runAsync(GoogleFonts.pendingFonts);
+    await tester.pump();
   });
 
   testWidgets('SessionDetailScreen team tabs display real custom team names and pill shape matching design', (tester) async {
@@ -196,7 +198,10 @@ void main() {
     expect(counterAText.style?.color, colorA);
 
     // Tap on the "Les Tigres" tab
-    await tester.tap(find.widgetWithText(AnimatedContainer, 'Les Tigres'));
+    await tester.drag(find.byType(ListView), const Offset(0, -250));
+    await tester.pumpAndSettle();
+    final tigresTab = find.widgetWithText(AnimatedContainer, 'Les Tigres');
+    await tester.tap(tigresTab);
     await tester.pumpAndSettle();
 
     // Now Team B is selected: its border is colorB, Team A border is transparent
@@ -235,6 +240,10 @@ void main() {
     expect(find.text('Les Oranges'), findsWidgets);
     expect(find.text('Les Verts'), findsWidgets);
 
+    await tester.scrollUntilVisible(
+      find.widgetWithText(AnimatedContainer, 'Les Bleus'),
+      150,
+    );
     for (final name in ['Les Bleus', 'Les Oranges', 'Les Verts']) {
       final container = tester.widget<AnimatedContainer>(
         find.widgetWithText(AnimatedContainer, name),

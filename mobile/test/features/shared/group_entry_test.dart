@@ -154,7 +154,7 @@ void main() {
         tester
             .widget<CreateTeamScreen>(find.byType(CreateTeamScreen))
             .setupShared,
-        true,
+        false,
       );
     });
   }

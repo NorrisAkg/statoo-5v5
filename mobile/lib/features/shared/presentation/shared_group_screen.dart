@@ -183,12 +183,13 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
       if (mounted) setState(() => _message = 'Données mises à jour.');
     } on Object catch (e) {
       if (mounted) {
+        // UX-003 : le message de l'API, sans le code HTTP (« 401: … »).
+        final displayMessage = e is SharedApiException ? e.message : '$e';
         setState(() {
           _failed = true;
-          // UX-003 : le message de l'API, sans le code HTTP (« 401: … »).
-          _message = e is SharedApiException ? e.message : '$e';
+          _message = displayMessage;
         });
-        showTopToast(context, message: '$e', type: ToastType.error);
+        showTopToast(context, message: displayMessage, type: ToastType.error);
       }
     } finally {
       if (mounted) setState(() => _busy = false);

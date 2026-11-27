@@ -339,8 +339,12 @@ void main() {
 
           // Then
           expect(fakeSharedService.recoverCallCount, equals(0));
+          expect(find.text('Identifiant du groupe requis'), findsOneWidget);
+          expect(find.text("Nom d'utilisateur requis"), findsOneWidget);
+          expect(find.text('Code de secours requis'), findsOneWidget);
+          expect(find.text('Nouveau mot de passe requis'), findsOneWidget);
           expect(
-            find.textContaining('Veuillez renseigner tous les champs'),
+            find.text('Confirmation du mot de passe requise'),
             findsOneWidget,
           );
         },

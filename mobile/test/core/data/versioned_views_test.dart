@@ -70,7 +70,7 @@ void main() {
       final views = info['views']! as List<String>;
       final triggers = info['triggers']! as List<String>;
 
-      expect(version, 8);
+      expect(version, AppDatabase.schemaVersion);
       expect(views, _expectedViews);
       expect(triggers, _expectedTriggers);
     });
