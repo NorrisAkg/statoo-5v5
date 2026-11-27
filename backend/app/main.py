@@ -1227,7 +1227,7 @@ def validate_sport(payload, known, group_id, minimum=6):
         fail(422, "Séance invalide")
     played_at = session.get('played_at')
     if not isinstance(played_at, str) or not re.fullmatch(
-        r'\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-]\d{2}:\d{2})?)?', played_at
+        r'\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d{1,6})?)?(?:Z|[+-]\d{2}:\d{2})?)?', played_at
     ):
         fail(422, 'Date de séance invalide')
     try:

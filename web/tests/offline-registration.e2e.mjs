@@ -112,10 +112,10 @@ test("OFF-01/02/03/04/05 offline preparation, reload, lost response and safe pub
       await p.getByLabel("Identifiant Admin", { exact: true }).fill("admin");
       await p
         .getByLabel("Mot de passe Admin", { exact: true })
-        .fill("Test-Offline-Password");
+        .fill("Test-Offline-Password1");
       await p
         .getByLabel("Mot de passe collectif", { exact: true })
-        .fill("Members-Offline-Password");
+        .fill("Members-Offline-Password1");
     };
     await credentials();
     await p
@@ -135,8 +135,8 @@ test("OFF-01/02/03/04/05 offline preparation, reload, lost response and safe pub
     const persisted = await p.evaluate(() =>
       JSON.stringify({ ...localStorage }),
     );
-    assert.equal(persisted.includes("Test-Offline-Password"), false);
-    assert.equal(persisted.includes("Members-Offline-Password"), false);
+    assert.equal(persisted.includes("Test-Offline-Password1"), false);
+    assert.equal(persisted.includes("Members-Offline-Password1"), false);
     await p.reload();
     await p
       .getByRole("button", { name: "Reprendre la préparation", exact: true })

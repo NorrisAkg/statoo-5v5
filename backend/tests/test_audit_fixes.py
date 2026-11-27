@@ -320,3 +320,72 @@ def test_token_table_has_indexes_and_purges_expired_tokens():
 
             with Session(engine) as s:
                 assert s.get(Token, '0' * 64) is None
+
+
+def test_validate_sport_accepts_datetime_local_without_seconds_and_rejects_invalid(api):
+    reg = api.post('/groups', json={
+        'group_id': '#00000049',
+        'name': 'Date Format Test',
+        'username': 'admin',
+        'password': PASSWORD,
+        'shared_username': 'membres',
+        'shared_password': PASSWORD,
+        'recovery_code': 'ABCD-EFGH-JKLM-NPQR',
+        'members': [{'id': 'a', 'name': 'Alice'}, {'id': 'b', 'name': 'Bob'}],
+    })
+    assert reg.status_code == 201
+    gid = reg.json()['group_id']
+    headers = {'Authorization': f"Bearer {reg.json()['token']}"}
+    assert api.post(f'/groups/{quote(gid)}/accounts', headers=headers, json={
+        'username': 'pdt', 'password': PASSWORD, 'member_id': 'a', 'roles': ['PDT'],
+    }).status_code == 201
+    assert api.post(f'/groups/{quote(gid)}/accounts', headers=headers, json={
+        'username': 'tr', 'password': PASSWORD, 'member_id': 'b', 'roles': ['TR'],
+    }).status_code == 201
+
+    def sync_session(op_id: str, occ_id: str, played_at: str):
+        return api.post(f'/groups/{quote(gid)}/sync', headers=headers, json={
+            'operation_id': op_id,
+            'occurrence_id': occ_id,
+            'domain': 'sport',
+            'base_revision': 0,
+            'generation': 0,
+            'payload': {
+                'session': {
+                    'id': occ_id,
+                    'team_id': gid,
+                    'played_at': played_at,
+                    'status': 'DRAFT',
+                    'session_type': 'CLASSIC_2',
+                },
+                'participations': [
+                    {'id': f'{occ_id}-p1', 'session_id': occ_id, 'player_id': 'a', 'team': 'A'},
+                    {'id': f'{occ_id}-p2', 'session_id': occ_id, 'player_id': 'b', 'team': 'B'},
+                ],
+            },
+        })
+
+    # Formats ISO 8601 valides (incluant datetime-local HTML sans secondes)
+    for idx, valid_dt in enumerate([
+        '2026-11-27T21:41',
+        '2026-11-27 21:41',
+        '2026-11-27T21:41Z',
+        '2026-11-27T21:41+01:00',
+        '2026-11-27T21:41:05',
+        '2026-11-27',
+    ]):
+        res = sync_session(f'op-valid-{idx}', f's-valid-{idx}', valid_dt)
+        assert res.status_code == 200, f'Expected 200 for {valid_dt!r}, got {res.status_code}: {res.text}'
+
+    # Formats invalides toujours rejetés en 422
+    for idx, invalid_dt in enumerate([
+        '2026-02-30T10:00',
+        '2026-11-27T25:99',
+        '2026-11-27T21',
+        'not-a-date',
+        '',
+    ]):
+        res = sync_session(f'op-invalid-{idx}', f's-invalid-{idx}', invalid_dt)
+        assert res.status_code == 422, f'Expected 422 for {invalid_dt!r}, got {res.status_code}: {res.text}'
+        assert res.json()['detail'] == 'Date de séance invalide'
+
