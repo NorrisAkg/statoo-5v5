@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/features/onboarding/presentation/group_entry_screen.dart';
@@ -25,6 +26,10 @@ class _FakePlayersNotifier extends PlayersNotifier {
 }
 
 void main() {
+  setUp(() {
+    GoogleFonts.config.allowRuntimeFetching = false;
+  });
+
   testWidgets('GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1', (tester) async {
     String? navigatedTo;
     final router = GoRouter(
@@ -49,6 +54,7 @@ void main() {
         child: MaterialApp.router(theme: AppTheme.darkTheme, routerConfig: router),
       ),
     );
+    await tester.runAsync(GoogleFonts.pendingFonts);
     await tester.pumpAndSettle();
 
     await tester.tap(find.text('Créer un groupe'));

@@ -92,6 +92,7 @@ void main() {
       c.read(appRouterProvider).go('/splash');
       await tester.pumpAndSettle();
       await tester.pump(const Duration(milliseconds: 1200));
+      await tester.runAsync(GoogleFonts.pendingFonts);
       await tester.pumpAndSettle();
       expect(find.text('Créer un groupe'), findsOneWidget);
       expect(find.text('Suivez vos matchs 5v5'), findsNothing);
