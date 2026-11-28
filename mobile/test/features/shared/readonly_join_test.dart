@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'package:statoo/core/data/app_database.dart';
@@ -127,6 +128,7 @@ void main() {
         ),
       ),
     );
+    await tester.runAsync(GoogleFonts.pendingFonts);
     await tester.pumpAndSettle();
 
     expect(find.text('Accès membre (lecture seule)'), findsOneWidget);

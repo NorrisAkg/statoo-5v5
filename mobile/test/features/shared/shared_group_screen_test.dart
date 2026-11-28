@@ -52,6 +52,7 @@ void main() {
       overrides: [sharedServiceProvider.overrideWithValue(service)],
       child: MaterialApp(theme: AppTheme.darkTheme, home: const SharedGroupScreen()),
     ));
+    await tester.runAsync(GoogleFonts.pendingFonts);
     await tester.pumpAndSettle();
     // Formulaire « Rejoindre » : identifiant du groupe, identifiant, mot de passe.
     final fields = find.byType(TextField);

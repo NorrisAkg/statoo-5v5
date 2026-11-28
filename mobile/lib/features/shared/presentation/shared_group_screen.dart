@@ -1384,17 +1384,64 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          if (!_create) ...[
+            LayoutBuilder(
+              builder: (context, constraints) {
+                final textScale = MediaQuery.textScalerOf(context).scale(14) / 14;
+                final stacked = constraints.maxWidth < 300 || textScale > 1.3;
+                final managerTile = _joinProfileTile(
+                  selected: !_readonly,
+                  icon: Remix.shield_user_line,
+                  title: 'Gestionnaire / Admin',
+                  subtitle: 'Identifiant & mot de passe',
+                  compact: !stacked,
+                  onTap: _busy ? null : () => _selectJoinMode(false),
+                );
+                final memberTile = _joinProfileTile(
+                  selected: _readonly,
+                  icon: Remix.ticket_2_line,
+                  title: 'Accès membre (lecture seule)',
+                  subtitle: 'Code d’invitation',
+                  compact: !stacked,
+                  onTap: _busy ? null : () => _selectJoinMode(true),
+                );
+                if (stacked) {
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      managerTile,
+                      const SizedBox(height: 8),
+                      memberTile,
+                    ],
+                  );
+                }
+                return IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(child: managerTile),
+                      const SizedBox(width: 10),
+                      Expanded(child: memberTile),
+                    ],
+                  ),
+                );
+              },
+            ),
+            const SizedBox(height: 12),
+          ],
           Text(
             _create
                 ? 'Créez votre compte Admin. Ensuite, désignez les responsables et attribuez leurs rôles.'
-                : 'Utilisez les identifiants reçus du gestionnaire.',
+                : _readonly
+                ? 'Saisissez le numéro du groupe et le code d’invitation partagé par votre Admin. Aucun mot de passe requis.'
+                : 'Connectez-vous avec votre identifiant personnel (ou un accès collectif existant).',
             style: TextStyle(
               color: context.colors.foreground400,
               fontSize: 12,
               height: 1.5,
             ),
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 16),
           if (!_create)
             _field(
               _group,
@@ -1402,15 +1449,6 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
               icon: Remix.team_line,
               hint: 'Ex. : #13120987, le # est facultatif',
               errorText: _groupError,
-            ),
-          if (!_create)
-            CheckboxListTile(
-              contentPadding: EdgeInsets.zero,
-              value: _readonly,
-              onChanged: _busy ? null : (v) => setState(() => _readonly = v ?? false),
-              title: const Text('Accès membre (lecture seule)'),
-              subtitle: const Text("Consulter les données avec le numéro du groupe et le code d'invitation"),
-              controlAffinity: ListTileControlAffinity.leading,
             ),
           if (!_create && _readonly)
             _field(
@@ -1483,6 +1521,8 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
           ? 'Connexion en cours…'
           : _create
           ? 'Créer le groupe partagé'
+          : _readonly
+          ? 'Rejoindre en lecture seule'
           : 'Se connecter',
       icon: Remix.arrow_right_s_line,
       onPressed: _busy
@@ -1879,6 +1919,99 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
               ),
             ],
           ],
+        ),
+      ),
+    );
+  }
+
+  void _selectJoinMode(bool readonly) {
+    if (_readonly == readonly) return;
+    setState(() {
+      _readonly = readonly;
+      _userError = null;
+      _passwordError = null;
+      _inviteCodeError = null;
+    });
+  }
+
+  Widget _joinProfileTile({
+    required bool selected,
+    required IconData icon,
+    required String title,
+    required String subtitle,
+    required VoidCallback? onTap,
+    bool compact = false,
+  }) {
+    final colors = context.colors;
+    return Semantics(
+      button: true,
+      selected: selected,
+      child: Material(
+        color: selected
+            ? colors.primary500.withValues(alpha: 0.12)
+            : colors.background800,
+        borderRadius: BorderRadius.circular(14),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(14),
+          onTap: onTap,
+          child: Container(
+            constraints: const BoxConstraints(minHeight: 48),
+            padding: EdgeInsets.symmetric(
+              horizontal: compact ? 10 : 14,
+              vertical: compact ? 10 : 12,
+            ),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(
+                color: selected ? colors.primary500 : colors.background700,
+                width: selected ? 1.5 : 1,
+              ),
+            ),
+            child: Row(
+              children: [
+                Icon(
+                  icon,
+                  size: 18,
+                  color: selected ? colors.primary500 : colors.foreground300,
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: TextStyle(
+                          color: colors.foreground50,
+                          fontSize: compact ? 12 : 14,
+                          fontWeight: FontWeight.w600,
+                          height: 1.2,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        subtitle,
+                        style: TextStyle(
+                          color: colors.foreground400,
+                          fontSize: 11,
+                          height: 1.25,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 4),
+                Icon(
+                  selected
+                      ? Remix.checkbox_circle_fill
+                      : Remix.checkbox_blank_circle_line,
+                  size: 18,
+                  color: selected ? colors.primary500 : colors.foreground500,
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );
