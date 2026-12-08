@@ -169,65 +169,67 @@ extension AppColorsContext on BuildContext {
 class AppColors {
   AppColors._();
 
-  static const Color onPrimaryDark = Color(0xFF0B0F14);
+  static const Color onPrimaryDark = Color(0xFF070A0E);
 
+  /// Floodlight Editorial — Dark Mode V2.
   static const AppColorsExtension dark = AppColorsExtension(
-    background950: Color(0xFF0B0F14),
-    background900: Color(0xFF141A22),
-    background800: Color(0xFF1A222C),
-    background700: Color(0xFF1F2733),
+    background950: Color(0xFF070A0E),
+    background900: Color(0xFF10161F),
+    background800: Color(0xFF17202E),
+    background700: Color(0xFF1E293B),
     foreground50: Color(0xFFF8FAFC),
     foreground100: Color(0xFFEEF2F7),
     foreground200: Color(0xFFE2E8F0),
     foreground300: Color(0xFFCBD5E1),
     foreground400: Color(0xFF94A3B8),
-    foreground500: Color(0xFF8391A7), // Enhanced contrast (5.47:1 vs 3.68:1)
-    foreground600: Color(0xFF475569),
-    primary500: Color(0xFF22C55E),
-    primary400: Color(0xFF4ADE80),
-    primary300: Color(0xFF86EFAC),
-    secondary500: Color(0xFFF97316),
-    secondary400: Color(0xFFFB923C),
-    accent500: Color(0xFF3B82F6),
+    foreground500: Color(0xFF8391A7), // WCAG AA on dark surfaces
+    foreground600: Color(0xFF64748B),
+    primary500: Color(0xFFB6FF2B), // Electric Pitch Lime (>13:1 with #070A0E)
+    primary400: Color(0xFFB6FF2B),
+    primary300: Color(0xFFD5FF8F),
+    secondary500: Color(0xFFFF6B2C), // Team B Blaze Tangerine
+    secondary400: Color(0xFFFF8A57),
+    accent500: Color(0xFF3B82F6), // Team A Cobalt Blue
     accent400: Color(0xFF60A5FA),
     accent300: Color(0xFF93C5FD),
-    card: Color(0xFFFACC15),
-    danger: Color(0xFFEF4444),
+    card: Color(0xFFFACC15), // Yellow card
+    danger: Color(0xFFF43F5E), // Red card / Loss / Danger
     warning: Color(0xFFF59E0B),
-    gold: Color(0xFFFFD700),
-    silver: Color(0xFFC0C0C0),
-    bronze: Color(0xFFCD7F32),
-    header: Color(0xFF0B0F14), // same as the page: cards provide the contrast
+    gold: Color(0xFFF59E0B), // MVP / 1st place
+    silver: Color(0xFFCBD5E1), // 2nd place
+    bronze: Color(0xFFFB923C), // 3rd place
+    header: Color(0xFF070A0E),
     onHeader: Color(0xFFF8FAFC),
   );
 
+  /// Daylight Turf — Light Mode V2 (strict WCAG AA+).
   static const AppColorsExtension light = AppColorsExtension(
-    background950: Color(0xFFE9EEF3), // light grey so white cards and the header stand out
-    background900: Color(0xFFFFFFFF), // pure white for cards
+    background950: Color(0xFFF3F5F8),
+    background900: Color(0xFFFFFFFF),
     background800: Color(0xFFF1F5F9),
     background700: Color(0xFFE2E8F0),
-    foreground50: Color(0xFF0F172A),  // very dark text
+    foreground50: Color(0xFF0F172A),
     foreground100: Color(0xFF1E293B),
     foreground200: Color(0xFF334155),
     foreground300: Color(0xFF475569),
-    foreground400: Color(0xFF475569), // WCAG AAA compliant
+    foreground400: Color(0xFF475569),
     foreground500: Color(0xFF64748B),
     foreground600: Color(0xFF475569),
-    primary500: Color(0xFF15803D), // High-contrast green (≥ 4.9:1)
-    primary400: Color(0xFF166534), // Petits textes sur cartes et fond de page clair.
-    primary300: Color(0xFF22C55E),
-    secondary500: Color(0xFFC2410C), // High-contrast orange
+    primary500: Color(0xFF0D6E3E), // Deep Turf Green (>6:1 with white)
+    primary400: Color(0xFF0D6E3E),
+    primary300: Color(0xFF047857),
+    secondary500: Color(0xFFC2410C), // Team B high-contrast orange
     secondary400: Color(0xFFEA580C),
-    accent500: Color(0xFF1D4ED8), // High-contrast blue
+    accent500: Color(0xFF1D4ED8), // Team A high-contrast blue
     accent400: Color(0xFF2563EB),
     accent300: Color(0xFF3B82F6),
     card: Color(0xFFA16207),
-    danger: Color(0xFFB91C1C),
+    danger: Color(0xFFBE123C), // High-contrast crimson
     warning: Color(0xFFB45309),
-    gold: Color(0xFFD97706), // Warm darker golden orange for white background
-    silver: Color(0xFF475569), // High-contrast slate silver on white card
-    bronze: Color(0xFF9A3412), // High-contrast deep bronze on white card
-    header: Color(0xFF15803D), // brand green, extends under the status bar
-    onHeader: Color(0xFFFFFFFF),
+    gold: Color(0xFFB45309), // WCAG AA gold on white & #F3F5F8
+    silver: Color(0xFF475569),
+    bronze: Color(0xFF9A3412),
+    header: Color(0xFFF3F5F8),
+    onHeader: Color(0xFF0F172A),
   );
 }

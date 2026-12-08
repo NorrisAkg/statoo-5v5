@@ -28,7 +28,7 @@ class PrimaryButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(9999),
         ),
         padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 16),
-        minimumSize: const Size(48, 48),
+        minimumSize: const Size(48, 52),
         textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
       ),
       child: Row(
