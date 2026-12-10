@@ -4,6 +4,7 @@ import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/responsive_grid.dart';
 import '../application/stats_providers.dart';
 import '../domain/group_records.dart';
@@ -33,9 +34,14 @@ class StatsScreen extends ConsumerWidget {
           loading: () => Center(
             child: CircularProgressIndicator(color: context.colors.primary500),
           ),
-          error: (err, stack) => _buildErrorState(context, err.toString(), () {
-            ref.invalidate(groupTotalsProvider);
-          }),
+          error: (_, _) => AppErrorState(
+            message: 'Impossible de charger les statistiques.',
+            onRetry: () {
+              ref
+                ..invalidate(groupTotalsProvider)
+                ..invalidate(groupRecordsProvider);
+            },
+          ),
         ),
       ),
     );
@@ -309,56 +315,6 @@ class StatsScreen extends ConsumerWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-
-  Widget _buildErrorState(
-    BuildContext context,
-    String error,
-    VoidCallback onRetry,
-  ) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(24),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(
-              Remix.error_warning_line,
-              size: 48,
-              color: context.colors.danger,
-            ),
-            const SizedBox(height: 12),
-            Text(
-              'Erreur lors du chargement',
-              style: TextStyle(
-                fontWeight: FontWeight.bold,
-                fontSize: 16,
-                color: context.colors.foreground100,
-              ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              error,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 12,
-                color: context.colors.foreground500,
-              ),
-            ),
-            const SizedBox(height: 16),
-            ElevatedButton.icon(
-              onPressed: onRetry,
-              icon: const Icon(Remix.refresh_line, size: 16),
-              label: const Text('Réessayer'),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: context.colors.primary500,
-                foregroundColor: context.colors.background950,
-              ),
-            ),
-          ],
-        ),
       ),
     );
   }
