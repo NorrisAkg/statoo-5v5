@@ -9,6 +9,7 @@ import 'package:remixicon/remixicon.dart';
 import '../../../core/data/occurrence_registry.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/app_form_dialog.dart';
 import '../../../core/widgets/labeled_field.dart';
 import '../../../core/widgets/primary_button.dart';
@@ -406,7 +407,10 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
                     child: periods.when(
                       loading: () =>
                           const Center(child: CircularProgressIndicator()),
-                      error: (error, _) => Center(child: Text('$error')),
+                      error: (_, _) => AppErrorState(
+                        message: 'Impossible de charger les échéances.',
+                        onRetry: () => ref.invalidate(financialPeriodsProvider),
+                      ),
                       data: (data) {
                         final entries = data.entries.toList()
                           ..sort(

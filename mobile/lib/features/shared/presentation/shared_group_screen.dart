@@ -1851,7 +1851,37 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
           foregroundColor: context.colors.danger,
           textStyle: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
         ),
-        onPressed: _busy ? null : () => unawaited(_perform(service.disconnect)),
+        onPressed: _busy
+            ? null
+            : () async {
+                final confirmed = await showDialog<bool>(
+                  context: context,
+                  builder: (ctx) => AlertDialog(
+                    title: const Text('Se déconnecter ?'),
+                    content: const Text(
+                      'Vous devrez ressaisir vos identifiants pour synchroniser ce groupe partagé.',
+                    ),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Navigator.of(ctx).pop(false),
+                        child: const Text('Annuler'),
+                      ),
+                      FilledButton(
+                        style: FilledButton.styleFrom(
+                          backgroundColor: ctx.colors.danger,
+                          foregroundColor: Colors.white,
+                        ),
+                        onPressed: () => Navigator.of(ctx).pop(true),
+                        child: const Text('Se déconnecter'),
+                      ),
+                    ],
+                  ),
+                );
+                if (confirmed == true && mounted) {
+                  _password.clear();
+                  await _perform(service.disconnect);
+                }
+              },
       ),
     ];
   }
