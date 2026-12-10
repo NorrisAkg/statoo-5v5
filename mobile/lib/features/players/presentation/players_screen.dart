@@ -8,6 +8,7 @@ import 'package:remixicon/remixicon.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/player_sort.dart';
 import '../../../core/widgets/app_bar_subtitle.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/labeled_field.dart';
 import '../../../core/widgets/player_avatar.dart';
@@ -104,7 +105,7 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
               archivedPlayers.isEmpty;
 
           return ListView(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 96),
             children: [
               _buildSearchBar(context),
               const SizedBox(height: 24),
@@ -176,11 +177,9 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
         loading: () => Center(
           child: CircularProgressIndicator(color: context.colors.primary500),
         ),
-        error: (err, _) => Center(
-          child: Text(
-            'Erreur: $err',
-            style: TextStyle(color: context.colors.danger),
-          ),
+        error: (_, _) => AppErrorState(
+          message: 'Impossible de charger les joueurs.',
+          onRetry: () => ref.invalidate(playersListProvider),
         ),
       ),
       floatingActionButton: writable
@@ -195,7 +194,7 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
                 );
               },
               backgroundColor: context.colors.primary500,
-              foregroundColor: context.colors.background950,
+              foregroundColor: Theme.of(context).colorScheme.onPrimary,
               child: const Icon(Remix.add_line),
             )
           : null,
