@@ -11,6 +11,7 @@ import '../domain/participation.dart';
 import '../domain/session.dart';
 import '../domain/session_summary.dart';
 import '../domain/team_appearance.dart';
+import 'goal_attribution_sheet.dart';
 import 'player_discipline_sheet.dart';
 import 'session_team_colors.dart';
 import 'team_tab_pill.dart';
@@ -84,17 +85,28 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     final players = widget.players
         .where((p) => p.participation.team == team)
         .toList();
-    final action = await showDialog<Map<String, dynamic>>(
-      context: context,
-      builder: (context) => _LivePicker(
+    final Map<String, dynamic>? action;
+    if (player == null && edit == null) {
+      action = await showGoalAttributionSheet(
+        context: context,
         team: team,
         teamName: widget.session.teamName(team),
         teamColor: widget.session.teamColor(context, team),
         players: players,
-        initial: player,
-        editing: edit != null,
-      ),
-    );
+      );
+    } else {
+      action = await showDialog<Map<String, dynamic>>(
+        context: context,
+        builder: (context) => _LivePicker(
+          team: team,
+          teamName: widget.session.teamName(team),
+          teamColor: widget.session.teamColor(context, team),
+          players: players,
+          initial: player,
+          editing: edit != null,
+        ),
+      );
+    }
     if (action != null && mounted) await mutate(action, edit: edit);
   }
 
@@ -257,6 +269,24 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                   ),
                 ),
               ),
+            ],
+          ),
+        ],
+        if (!isTournament && writable) ...[
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              for (final team in const [Team.a, Team.b]) ...[
+                if (team == Team.b) const SizedBox(width: 10),
+                Expanded(
+                  child: _TeamGoalTriggerButton(
+                    key: Key('live_goal_trigger_${team.name}'),
+                    teamName: widget.session.teamName(team),
+                    teamColor: widget.session.teamColor(context, team),
+                    onPressed: () => pickGoal(eventTeam: team),
+                  ),
+                ),
+              ],
             ],
           ),
         ],
@@ -454,6 +484,61 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
           ),
         ),
       ],
+    );
+  }
+}
+
+class _TeamGoalTriggerButton extends StatelessWidget {
+  const _TeamGoalTriggerButton({
+    required this.teamName,
+    required this.teamColor,
+    required this.onPressed,
+    super.key,
+  });
+
+  final String teamName;
+  final Color teamColor;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    return Material(
+      color: teamColor.withValues(alpha: isDark ? 0.20 : 0.12),
+      borderRadius: BorderRadius.circular(16),
+      child: InkWell(
+        onTap: onPressed,
+        borderRadius: BorderRadius.circular(16),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 56),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(
+              color: teamColor.withValues(alpha: isDark ? 0.65 : 0.55),
+              width: 1.5,
+            ),
+          ),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(Remix.football_line, size: 18, color: teamColor),
+              const SizedBox(width: 8),
+              Flexible(
+                child: Text(
+                  '+ But $teamName',
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: context.colors.foreground50,
+                    fontWeight: FontWeight.w700,
+                    fontSize: 14,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
