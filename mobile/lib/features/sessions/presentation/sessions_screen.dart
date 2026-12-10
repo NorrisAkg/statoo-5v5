@@ -6,6 +6,7 @@ import 'package:remixicon/remixicon.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_bar_subtitle.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../../core/widgets/status_badge.dart';
 import '../../shared/application/shared_providers.dart';
@@ -72,25 +73,20 @@ class SessionsScreen extends ConsumerWidget {
                 return _buildSessionsList(context, sessions);
               },
               loading: () => const Center(child: CircularProgressIndicator()),
-              error: (err, _) => Center(
-                child: Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Text(
-                    'Erreur: $err',
-                    style: TextStyle(color: context.colors.danger),
-                  ),
-                ),
+              error: (_, _) => AppErrorState(
+                message: 'Impossible de charger les séances.',
+                onRetry: () => ref.invalidate(sessionsListProvider),
               ),
             ),
           ),
         ],
       ),
-      floatingActionButton: ref.watch(canWriteProvider('sport'))
+              floatingActionButton: ref.watch(canWriteProvider('sport'))
           ? FloatingActionButton(
               tooltip: 'Nouvelle séance',
               onPressed: () => context.push('/seances/nouvelle'),
               backgroundColor: context.colors.primary500,
-              foregroundColor: context.colors.background950,
+              foregroundColor: Theme.of(context).colorScheme.onPrimary,
               child: const Icon(Remix.add_line),
             )
           : null,
@@ -149,32 +145,42 @@ class SessionsScreen extends ConsumerWidget {
     required String filterKey,
     required bool isSelected,
   }) {
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: () {
-        ref.read(sessionsFilterProvider.notifier).selectFilter(filterKey);
-      },
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 150),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-        decoration: BoxDecoration(
-          color: isSelected
-              ? context.colors.primary500.withValues(alpha: 0.15)
-              : context.colors.background800,
+    final colors = context.colors;
+    return Semantics(
+      button: true,
+      selected: isSelected,
+      label: label,
+      child: Material(
+        key: Key('sessions_filter_$filterKey'),
+        color: isSelected
+            ? colors.primary500.withValues(alpha: 0.15)
+            : colors.background800,
+        borderRadius: BorderRadius.circular(9999),
+        child: InkWell(
           borderRadius: BorderRadius.circular(9999),
-          border: Border.all(
-            color: isSelected ? context.colors.primary500 : Colors.transparent,
-            width: 1.5,
-          ),
-        ),
-        child: Text(
-          label,
-          style: TextStyle(
-            color: isSelected
-                ? context.colors.primary500
-                : context.colors.foreground300,
-            fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-            fontSize: 13,
+          onTap: () {
+            ref.read(sessionsFilterProvider.notifier).selectFilter(filterKey);
+          },
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 150),
+            constraints: const BoxConstraints(minHeight: 48),
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(9999),
+              border: Border.all(
+                color: isSelected ? colors.primary500 : colors.background700,
+                width: 1.5,
+              ),
+            ),
+            child: Text(
+              label,
+              style: TextStyle(
+                color: isSelected ? colors.primary400 : colors.foreground300,
+                fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
+                fontSize: 13,
+              ),
+            ),
           ),
         ),
       ),
