@@ -763,31 +763,102 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
     );
   }
 
-  Widget _memberCard(Player player, bool writable) => AppCard(
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            InitialAvatar(
-              initial: player.name.isEmpty ? '?' : player.name.substring(0, 1),
-              baseColor: InitialAvatar.colorForName(player.name),
-              size: 40,
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Text(
-                player.name,
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
+  Widget _memberCard(Player player, bool writable) {
+    final controller = _contributions[player.id]!;
+    final currentAmount = _amount(controller);
+    final isPaid = _point.rate > 0 && currentAmount >= _point.rate;
+    final colors = context.colors;
+
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              InitialAvatar(
+                initial: player.name.isEmpty ? '?' : player.name.substring(0, 1),
+                baseColor: InitialAvatar.colorForName(player.name),
+                size: 40,
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  player.name,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 16),
+              if (writable && !_cancelled && _point.rate > 0) ...[
+                const SizedBox(width: 8),
+                Semantics(
+                  button: true,
+                  toggled: isPaid,
+                  label: isPaid
+                      ? 'Marquer ${player.name} impayé'
+                      : 'Marquer ${player.name} payé ${_money(_point.rate)} F',
+                  child: Material(
+                    key: Key('fp_toggle_${player.id}'),
+                    color: isPaid
+                        ? colors.primary500.withValues(alpha: 0.16)
+                        : colors.danger.withValues(alpha: 0.12),
+                    borderRadius: BorderRadius.circular(9999),
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(9999),
+                      onTap: () {
+                        setState(() {
+                          _untouchedPrefills.remove(player.id);
+                          controller.text = isPaid ? '0' : '${_point.rate}';
+                        });
+                      },
+                      child: Container(
+                        constraints: const BoxConstraints(minHeight: 40),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 12,
+                          vertical: 8,
+                        ),
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(9999),
+                          border: Border.all(
+                            color: isPaid ? colors.primary500 : colors.danger,
+                          ),
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(
+                              isPaid
+                                  ? Remix.checkbox_circle_line
+                                  : Remix.close_circle_line,
+                              size: 16,
+                              color:
+                                  isPaid ? colors.primary400 : colors.danger,
+                            ),
+                            const SizedBox(width: 6),
+                            Text(
+                              isPaid
+                                  ? 'Payé · ${_money(currentAmount)} F'
+                                  : 'Impayé · ${_money(currentAmount)} F',
+                              style: TextStyle(
+                                color: isPaid
+                                    ? colors.primary400
+                                    : colors.danger,
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ],
+          ),
+          const SizedBox(height: 16),
         LayoutBuilder(
           builder: (context, constraints) {
             final fields = [
@@ -843,6 +914,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
       ],
     ),
   );
+  }
 
   Widget _moneyField(
     TextEditingController controller,
