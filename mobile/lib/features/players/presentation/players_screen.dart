@@ -209,8 +209,14 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
         style: TextStyle(color: context.colors.foreground50, fontSize: 15),
         decoration: InputDecoration(
           hintText: 'Nom ou surnom',
-          hintStyle: TextStyle(color: context.colors.foreground500, fontSize: 14),
-          prefixIconConstraints: const BoxConstraints(minWidth: 32, minHeight: 48),
+          hintStyle: TextStyle(
+            color: context.colors.foreground500,
+            fontSize: 14,
+          ),
+          prefixIconConstraints: const BoxConstraints(
+            minWidth: 32,
+            minHeight: 48,
+          ),
           prefixIcon: Icon(
             Remix.search_line,
             color: context.colors.foreground500,
@@ -276,43 +282,61 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
             borderRadius: BorderRadius.circular(16),
             border: Border.all(color: context.colors.background700),
           ),
-          child: Row(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              PlayerAvatar(source: player.avatarUrl, initial: initial, baseColor: color, size: 48),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      player.name,
-                      style: const TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
-                      ),
-                    ),
-                    if (player.nickname != null && player.nickname!.isNotEmpty)
-                      Text(
-                        player.nickname!,
-                        style: TextStyle(
-                          color: context.colors.foreground500,
-                          fontSize: 14,
-                        ),
-                      ),
-                  ],
-                ),
-              ),
-              if (canDelete) ...[
-                IconButton(
-                  icon: Icon(
-                    Remix.delete_bin_line,
-                    size: 20,
-                    color: context.colors.danger,
+              Row(
+                children: [
+                  PlayerAvatar(
+                    scaleInitialWithText: true,
+                    source: player.avatarUrl,
+                    initial: initial,
+                    baseColor: color,
+                    size: 48,
                   ),
-                  tooltip: 'Supprimer ce joueur',
-                  onPressed: () => unawaited(_confirmDeletePlayer(player)),
-                ),
-              ] else ...[
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          player.name,
+                          style: const TextStyle(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
+                          ),
+                        ),
+                        if (player.nickname != null &&
+                            player.nickname!.isNotEmpty)
+                          Text(
+                            player.nickname!,
+                            style: TextStyle(
+                              color: context.colors.foreground500,
+                              fontSize: 14,
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                  if (canDelete)
+                    IconButton(
+                      icon: Icon(
+                        Remix.delete_bin_line,
+                        size: 20,
+                        color: context.colors.danger,
+                      ),
+                      tooltip: 'Supprimer ce joueur',
+                      onPressed: () => unawaited(_confirmDeletePlayer(player)),
+                    )
+                  else
+                    Icon(
+                      Remix.arrow_right_s_line,
+                      color: context.colors.foreground500,
+                    ),
+                ],
+              ),
+              if (!canDelete) ...[
+                const SizedBox(height: 8),
                 Text(
                   standing != null && standing.matchesPlayed > 0
                       ? 'J ${standing.matchesPlayed} · ${standing.points} pts'
@@ -321,11 +345,6 @@ class _PlayersScreenState extends ConsumerState<PlayersScreen> {
                     color: context.colors.foreground400,
                     fontSize: 14,
                   ),
-                ),
-                const SizedBox(width: 8),
-                Icon(
-                  Remix.arrow_right_s_line,
-                  color: context.colors.foreground500,
                 ),
               ],
             ],

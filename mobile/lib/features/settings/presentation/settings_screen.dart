@@ -8,6 +8,7 @@ import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/theme_provider.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../finance/application/finance_providers.dart';
 import '../../players/application/players_provider.dart';
@@ -37,7 +38,8 @@ class SettingsScreen extends ConsumerWidget {
     ref.watch(sharedStatusProvider);
     final group = ref.watch(activeTeamIdProvider);
     final shared = ref.watch(sharedServiceProvider);
-    final sharedSportSettings = group != null &&
+    final sharedSportSettings =
+        group != null &&
         (group == shared.groupId || shared.protectedGroups.contains(group));
     final tournamentDrawPoints = ref.watch(tournamentDrawPointsProvider);
 
@@ -64,20 +66,33 @@ class SettingsScreen extends ConsumerWidget {
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
               child: ListTile(
                 contentPadding: EdgeInsets.zero,
-                leading: Icon(Remix.group_line, color: context.colors.foreground50),
+                leading: Icon(
+                  Remix.group_line,
+                  color: context.colors.foreground50,
+                ),
                 title: Text(
-                  shared.groupId == group ? 'Gérer le groupe partagé' : 'Activer le groupe partagé',
+                  shared.groupId == group
+                      ? 'Gérer le groupe partagé'
+                      : 'Activer le groupe partagé',
                   style: TextStyle(color: context.colors.foreground50),
                 ),
                 subtitle: Text(
                   shared.groupId == group
                       ? 'Accès membres, responsables et synchronisation'
                       : 'Publier ce groupe pour le partager en ligne',
-                  style: TextStyle(color: context.colors.foreground400, fontSize: 12),
+                  style: TextStyle(
+                    color: context.colors.foreground400,
+                    fontSize: 12,
+                  ),
                 ),
-                trailing: Icon(Remix.arrow_right_s_line, color: context.colors.foreground400),
+                trailing: Icon(
+                  Remix.arrow_right_s_line,
+                  color: context.colors.foreground400,
+                ),
                 onTap: () => context.push(
-                  shared.groupId == group ? '/groupe-partage' : '/groupe-partage?creation=1',
+                  shared.groupId == group
+                      ? '/groupe-partage'
+                      : '/groupe-partage?creation=1',
                 ),
               ),
             ),
@@ -88,7 +103,8 @@ class SettingsScreen extends ConsumerWidget {
             CollectiveAccessSection(
               key: ValueKey('collective-access-$group-${shared.accountId}'),
               access: CollectiveAccess(shared, group),
-              groupName: ref.watch(activeTeamProvider).asData?.value?.name ?? group,
+              groupName:
+                  ref.watch(activeTeamProvider).asData?.value?.name ?? group,
             ),
           ],
           const SizedBox(height: 24),
@@ -98,54 +114,78 @@ class SettingsScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
+                AdaptiveRow(
                   children: [
-                    Icon(Remix.team_line, color: context.colors.primary500, size: 22),
-                    const SizedBox(width: 12),
                     Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                      child: Row(
                         children: [
-                          Text(
-                            'Joueurs minimum requis',
-                            style: TextStyle(
-                              color: context.colors.foreground50,
-                              fontWeight: FontWeight.w600,
-                              fontSize: 15,
-                            ),
+                          Icon(
+                            Remix.team_line,
+                            color: context.colors.primary500,
+                            size: 22,
                           ),
-                          const SizedBox(height: 2),
-                          Text(
-                            sharedSportSettings
-                                ? 'Règle commune du groupe : modification par l’Admin dans la PWA.'
-                                : 'Format estimé : $formatEstimate (défaut : 6 pour 3v3)',
-                            style: TextStyle(
-                              color: context.colors.foreground400,
-                              fontSize: 12,
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  'Joueurs minimum requis',
+                                  style: TextStyle(
+                                    color: context.colors.foreground50,
+                                    fontWeight: FontWeight.w600,
+                                    fontSize: 15,
+                                  ),
+                                ),
+                                const SizedBox(height: 2),
+                                Text(
+                                  sharedSportSettings
+                                      ? 'Règle commune du groupe : modification par l’Admin dans la PWA.'
+                                      : 'Format estimé : $formatEstimate (défaut : 6 pour 3v3)',
+                                  style: TextStyle(
+                                    color: context.colors.foreground400,
+                                    fontSize: 12,
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ],
                       ),
                     ),
+                    const SizedBox(width: 12),
                     Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         IconButton(
                           tooltip: 'Diminuer le nombre minimal de joueurs',
                           icon: const Icon(Remix.subtract_line, size: 18),
-                          color: minPlayers > 2 ? context.colors.foreground200 : context.colors.foreground600,
+                          color: minPlayers > 2
+                              ? context.colors.foreground200
+                              : context.colors.foreground600,
                           onPressed: !sharedSportSettings && minPlayers > 2
                               ? () {
-                                  unawaited(ref.read(minPlayersPerSessionProvider.notifier).setMinPlayers(minPlayers - 1));
+                                  unawaited(
+                                    ref
+                                        .read(
+                                          minPlayersPerSessionProvider.notifier,
+                                        )
+                                        .setMinPlayers(minPlayers - 1),
+                                  );
                                 }
                               : null,
                         ),
                         Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 6,
+                          ),
                           decoration: BoxDecoration(
                             color: context.colors.background800,
                             borderRadius: BorderRadius.circular(8),
-                            border: Border.all(color: context.colors.background700),
+                            border: Border.all(
+                              color: context.colors.background700,
+                            ),
                           ),
                           child: Text(
                             '$minPlayers',
@@ -159,10 +199,18 @@ class SettingsScreen extends ConsumerWidget {
                         IconButton(
                           tooltip: 'Augmenter le nombre minimal de joueurs',
                           icon: const Icon(Remix.add_line, size: 18),
-                          color: minPlayers < 30 ? context.colors.primary500 : context.colors.foreground600,
+                          color: minPlayers < 30
+                              ? context.colors.primary500
+                              : context.colors.foreground600,
                           onPressed: !sharedSportSettings && minPlayers < 30
                               ? () {
-                                  unawaited(ref.read(minPlayersPerSessionProvider.notifier).setMinPlayers(minPlayers + 1));
+                                  unawaited(
+                                    ref
+                                        .read(
+                                          minPlayersPerSessionProvider.notifier,
+                                        )
+                                        .setMinPlayers(minPlayers + 1),
+                                  );
                                 }
                               : null,
                         ),
@@ -171,9 +219,13 @@ class SettingsScreen extends ConsumerWidget {
                   ],
                 ),
                 const Divider(height: 24),
-                Row(
+                AdaptiveRow(
                   children: [
-                    Icon(Remix.trophy_line, color: context.colors.primary500, size: 22),
+                    Icon(
+                      Remix.trophy_line,
+                      color: context.colors.primary500,
+                      size: 22,
+                    ),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(
@@ -205,7 +257,11 @@ class SettingsScreen extends ConsumerWidget {
                       ],
                       selected: {tournamentDrawPoints},
                       onSelectionChanged: (newSelection) {
-                        unawaited(ref.read(tournamentDrawPointsProvider.notifier).setDrawPoints(newSelection.first));
+                        unawaited(
+                          ref
+                              .read(tournamentDrawPointsProvider.notifier)
+                              .setDrawPoints(newSelection.first),
+                        );
                       },
                       style: const ButtonStyle(
                         visualDensity: VisualDensity.compact,
@@ -277,21 +333,47 @@ class SettingsScreen extends ConsumerWidget {
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
             child: ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: Icon(Remix.palette_line, color: context.colors.foreground50),
-              title: Text('Thème', style: TextStyle(color: context.colors.foreground50)),
+              leading: Icon(
+                Remix.palette_line,
+                color: context.colors.foreground50,
+              ),
+              title: Text(
+                'Thème',
+                style: TextStyle(color: context.colors.foreground50),
+              ),
               trailing: DropdownButton<ThemeMode>(
                 value: themeMode,
                 underline: const SizedBox(),
                 dropdownColor: context.colors.background900,
                 iconEnabledColor: context.colors.foreground50,
                 items: [
-                  DropdownMenuItem(value: ThemeMode.system, child: Text('Système', style: TextStyle(color: context.colors.foreground50))),
-                  DropdownMenuItem(value: ThemeMode.light, child: Text('Clair', style: TextStyle(color: context.colors.foreground50))),
-                  DropdownMenuItem(value: ThemeMode.dark, child: Text('Sombre', style: TextStyle(color: context.colors.foreground50))),
+                  DropdownMenuItem(
+                    value: ThemeMode.system,
+                    child: Text(
+                      'Système',
+                      style: TextStyle(color: context.colors.foreground50),
+                    ),
+                  ),
+                  DropdownMenuItem(
+                    value: ThemeMode.light,
+                    child: Text(
+                      'Clair',
+                      style: TextStyle(color: context.colors.foreground50),
+                    ),
+                  ),
+                  DropdownMenuItem(
+                    value: ThemeMode.dark,
+                    child: Text(
+                      'Sombre',
+                      style: TextStyle(color: context.colors.foreground50),
+                    ),
+                  ),
                 ],
                 onChanged: (mode) {
                   if (mode != null) {
-                    unawaited(ref.read(themeModeProvider.notifier).setThemeMode(mode));
+                    unawaited(
+                      ref.read(themeModeProvider.notifier).setThemeMode(mode),
+                    );
                   }
                 },
               ),
@@ -305,22 +387,40 @@ class SettingsScreen extends ConsumerWidget {
               children: [
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Remix.upload_cloud_2_line, color: context.colors.foreground50),
-                  title: Text('Sauvegarder les données', style: TextStyle(color: context.colors.foreground50)),
+                  leading: Icon(
+                    Remix.upload_cloud_2_line,
+                    color: context.colors.foreground50,
+                  ),
+                  title: Text(
+                    'Sauvegarder les données',
+                    style: TextStyle(color: context.colors.foreground50),
+                  ),
                   subtitle: Text(
                     'Exporter un fichier JSON partageable',
-                    style: TextStyle(color: context.colors.foreground400, fontSize: 12),
+                    style: TextStyle(
+                      color: context.colors.foreground400,
+                      fontSize: 12,
+                    ),
                   ),
                   onTap: () => unawaited(_handleBackup(context, ref)),
                 ),
                 Divider(color: context.colors.background700, height: 1),
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Remix.download_cloud_2_line, color: context.colors.foreground50),
-                  title: Text('Restaurer une sauvegarde', style: TextStyle(color: context.colors.foreground50)),
+                  leading: Icon(
+                    Remix.download_cloud_2_line,
+                    color: context.colors.foreground50,
+                  ),
+                  title: Text(
+                    'Restaurer une sauvegarde',
+                    style: TextStyle(color: context.colors.foreground50),
+                  ),
                   subtitle: Text(
                     'Importer et fusionner ou remplacer',
-                    style: TextStyle(color: context.colors.foreground400, fontSize: 12),
+                    style: TextStyle(
+                      color: context.colors.foreground400,
+                      fontSize: 12,
+                    ),
                   ),
                   onTap: () => unawaited(_handleRestore(context, ref)),
                 ),
@@ -335,15 +435,30 @@ class SettingsScreen extends ConsumerWidget {
               children: [
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Remix.information_line, color: context.colors.foreground50),
-                  title: Text('Version', style: TextStyle(color: context.colors.foreground50)),
-                  trailing: Text('1.0.0', style: TextStyle(color: context.colors.foreground400)),
+                  leading: Icon(
+                    Remix.information_line,
+                    color: context.colors.foreground50,
+                  ),
+                  title: Text(
+                    'Version',
+                    style: TextStyle(color: context.colors.foreground50),
+                  ),
+                  trailing: Text(
+                    '1.0.0',
+                    style: TextStyle(color: context.colors.foreground400),
+                  ),
                 ),
                 Divider(color: context.colors.background700, height: 1),
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Remix.file_text_line, color: context.colors.foreground50),
-                  title: Text('Mentions légales', style: TextStyle(color: context.colors.foreground50)),
+                  leading: Icon(
+                    Remix.file_text_line,
+                    color: context.colors.foreground50,
+                  ),
+                  title: Text(
+                    'Mentions légales',
+                    style: TextStyle(color: context.colors.foreground50),
+                  ),
                   onTap: () {},
                 ),
               ],
@@ -385,7 +500,9 @@ class SettingsScreen extends ConsumerWidget {
     );
 
     try {
-      final payload = await ref.read(backupServiceProvider).exportAndShareBackup();
+      final payload = await ref
+          .read(backupServiceProvider)
+          .exportAndShareBackup();
       if (!context.mounted) return;
       Navigator.of(context, rootNavigator: true).pop();
 
@@ -399,7 +516,11 @@ class SettingsScreen extends ConsumerWidget {
           ),
           content: Row(
             children: [
-              Icon(Remix.checkbox_circle_fill, color: colors.primary500, size: 20),
+              Icon(
+                Remix.checkbox_circle_fill,
+                color: colors.primary500,
+                size: 20,
+              ),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
@@ -483,7 +604,10 @@ class SettingsScreen extends ConsumerWidget {
     var isMerge = true;
 
     final teamName = payload.team?['name'] as String? ?? 'Équipe inconnue';
-    final dateFormatted = DateFormat("dd/MM/yyyy à HH'h'mm", 'fr_FR').format(payload.exportedAt);
+    final dateFormatted = DateFormat(
+      "dd/MM/yyyy à HH'h'mm",
+      'fr_FR',
+    ).format(payload.exportedAt);
 
     await showDialog<void>(
       context: context,
@@ -495,7 +619,10 @@ class SettingsScreen extends ConsumerWidget {
               borderRadius: BorderRadius.circular(20),
               side: BorderSide(color: colors.background700),
             ),
-            insetPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
+            insetPadding: const EdgeInsets.symmetric(
+              horizontal: 20,
+              vertical: 24,
+            ),
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(20),
               child: Column(
@@ -510,7 +637,11 @@ class SettingsScreen extends ConsumerWidget {
                           color: colors.primary500.withValues(alpha: 0.15),
                           shape: BoxShape.circle,
                         ),
-                        child: Icon(Remix.download_cloud_2_line, color: colors.primary500, size: 24),
+                        child: Icon(
+                          Remix.download_cloud_2_line,
+                          color: colors.primary500,
+                          size: 24,
+                        ),
                       ),
                       const SizedBox(width: 12),
                       Expanded(
@@ -528,7 +659,10 @@ class SettingsScreen extends ConsumerWidget {
                             const SizedBox(height: 2),
                             Text(
                               'Fichier valide détecté',
-                              style: TextStyle(color: colors.primary500, fontSize: 12),
+                              style: TextStyle(
+                                color: colors.primary500,
+                                fontSize: 12,
+                              ),
                             ),
                           ],
                         ),
@@ -558,23 +692,40 @@ class SettingsScreen extends ConsumerWidget {
                         const SizedBox(height: 4),
                         Text(
                           'Exporté le $dateFormatted',
-                          style: TextStyle(color: colors.foreground400, fontSize: 12),
+                          style: TextStyle(
+                            color: colors.foreground400,
+                            fontSize: 12,
+                          ),
                         ),
                         const Divider(height: 18),
                         Row(
                           children: [
-                            Icon(Remix.user_3_line, size: 16, color: colors.foreground400),
+                            Icon(
+                              Remix.user_3_line,
+                              size: 16,
+                              color: colors.foreground400,
+                            ),
                             const SizedBox(width: 6),
                             Text(
                               '${payload.players.length} joueurs',
-                              style: TextStyle(color: colors.foreground200, fontSize: 13),
+                              style: TextStyle(
+                                color: colors.foreground200,
+                                fontSize: 13,
+                              ),
                             ),
                             const SizedBox(width: 20),
-                            Icon(Remix.football_line, size: 16, color: colors.foreground400),
+                            Icon(
+                              Remix.football_line,
+                              size: 16,
+                              color: colors.foreground400,
+                            ),
                             const SizedBox(width: 6),
                             Text(
                               '${payload.sessions.length} séances',
-                              style: TextStyle(color: colors.foreground200, fontSize: 13),
+                              style: TextStyle(
+                                color: colors.foreground200,
+                                fontSize: 13,
+                              ),
                             ),
                           ],
                         ),
@@ -603,7 +754,9 @@ class SettingsScreen extends ConsumerWidget {
                             : colors.background800,
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(
-                          color: isMerge ? colors.primary500 : colors.background700,
+                          color: isMerge
+                              ? colors.primary500
+                              : colors.background700,
                           width: isMerge ? 1.5 : 1,
                         ),
                       ),
@@ -611,8 +764,12 @@ class SettingsScreen extends ConsumerWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Icon(
-                            isMerge ? Remix.checkbox_circle_fill : Remix.checkbox_blank_circle_line,
-                            color: isMerge ? colors.primary500 : colors.foreground400,
+                            isMerge
+                                ? Remix.checkbox_circle_fill
+                                : Remix.checkbox_blank_circle_line,
+                            color: isMerge
+                                ? colors.primary500
+                                : colors.foreground400,
                             size: 20,
                           ),
                           const SizedBox(width: 12),
@@ -632,10 +789,17 @@ class SettingsScreen extends ConsumerWidget {
                                     ),
                                     const SizedBox(width: 8),
                                     Container(
-                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 8,
+                                        vertical: 2,
+                                      ),
                                       decoration: BoxDecoration(
-                                        color: colors.primary500.withValues(alpha: 0.2),
-                                        borderRadius: BorderRadius.circular(999),
+                                        color: colors.primary500.withValues(
+                                          alpha: 0.2,
+                                        ),
+                                        borderRadius: BorderRadius.circular(
+                                          999,
+                                        ),
                                       ),
                                       child: Text(
                                         'Recommandé',
@@ -675,7 +839,9 @@ class SettingsScreen extends ConsumerWidget {
                             : colors.background800,
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(
-                          color: !isMerge ? colors.danger : colors.background700,
+                          color: !isMerge
+                              ? colors.danger
+                              : colors.background700,
                           width: !isMerge ? 1.5 : 1,
                         ),
                       ),
@@ -683,8 +849,12 @@ class SettingsScreen extends ConsumerWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Icon(
-                            !isMerge ? Remix.checkbox_circle_fill : Remix.checkbox_blank_circle_line,
-                            color: !isMerge ? colors.danger : colors.foreground400,
+                            !isMerge
+                                ? Remix.checkbox_circle_fill
+                                : Remix.checkbox_blank_circle_line,
+                            color: !isMerge
+                                ? colors.danger
+                                : colors.foreground400,
                             size: 20,
                           ),
                           const SizedBox(width: 12),
@@ -729,20 +899,32 @@ class SettingsScreen extends ConsumerWidget {
                       const SizedBox(width: 10),
                       ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: isMerge ? colors.primary500 : colors.danger,
+                          backgroundColor: isMerge
+                              ? colors.primary500
+                              : colors.danger,
                           foregroundColor: Colors.white,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(10),
                           ),
-                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 18,
+                            vertical: 12,
+                          ),
                         ),
                         onPressed: () {
                           Navigator.of(dialogCtx).pop();
-                          unawaited(_executeRestore(context, ref, payload, isMerge));
+                          unawaited(
+                            _executeRestore(context, ref, payload, isMerge),
+                          );
                         },
                         child: Text(
-                          isMerge ? 'Fusionner les données' : 'Remplacer les données',
-                          style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+                          isMerge
+                              ? 'Fusionner les données'
+                              : 'Remplacer les données',
+                          style: const TextStyle(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 13,
+                          ),
                         ),
                       ),
                     ],
@@ -765,7 +947,10 @@ class SettingsScreen extends ConsumerWidget {
     Map<String, String>? expectedGroups;
     if (!isMerge) {
       final teams = await ref.read(allTeamsProvider.future);
-      if (!context.mounted || !await confirmReplacement(context, payload, teams) || !context.mounted) return;
+      if (!context.mounted ||
+          !await confirmReplacement(context, payload, teams) ||
+          !context.mounted)
+        return;
       expectedGroups = {for (final team in teams) team.id: team.name};
     }
     final colors = context.colors;
@@ -799,7 +984,9 @@ class SettingsScreen extends ConsumerWidget {
     );
 
     try {
-      final result = await ref.read(backupServiceProvider).restoreBackup(
+      final result = await ref
+          .read(backupServiceProvider)
+          .restoreBackup(
             payload,
             merge: isMerge,
             expectedGroups: expectedGroups,
@@ -838,10 +1025,14 @@ class SettingsScreen extends ConsumerWidget {
       if (!context.mounted) return;
       Navigator.of(context, rootNavigator: true).pop(); // dismiss loading
 
-      final message = (isMerge
-          ? 'Fusion réussie : +${result.importedPlayersCount} joueurs, +${result.importedSessionsCount} séances (${result.reusedPlayersCount} joueurs réconciliés)'
-          : 'Restauration réussie : ${result.importedPlayersCount} joueurs et ${result.importedSessionsCount} séances restaurés') +
-          (result.normalizedSessionsCount == 0 ? '' : '\n${result.normalizedSessionsCount} séance(s) récupérée(s) en brouillon : résultat incomplet ou incohérent. Vérifiez-les avant clôture.') + result.photoWarning;
+      final message =
+          (isMerge
+              ? 'Fusion réussie : +${result.importedPlayersCount} joueurs, +${result.importedSessionsCount} séances (${result.reusedPlayersCount} joueurs réconciliés)'
+              : 'Restauration réussie : ${result.importedPlayersCount} joueurs et ${result.importedSessionsCount} séances restaurés') +
+          (result.normalizedSessionsCount == 0
+              ? ''
+              : '\n${result.normalizedSessionsCount} séance(s) récupérée(s) en brouillon : résultat incomplet ou incohérent. Vérifiez-les avant clôture.') +
+          result.photoWarning;
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -853,7 +1044,11 @@ class SettingsScreen extends ConsumerWidget {
           ),
           content: Row(
             children: [
-              Icon(Remix.checkbox_circle_fill, color: colors.primary500, size: 20),
+              Icon(
+                Remix.checkbox_circle_fill,
+                color: colors.primary500,
+                size: 20,
+              ),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
@@ -897,7 +1092,9 @@ class SettingsScreen extends ConsumerWidget {
   Widget _buildTeamSection(BuildContext context, WidgetRef ref) {
     final activeTeam = ref.watch(activeTeamProvider).value;
     final allTeams = ref.watch(allTeamsProvider).value ?? const [];
-    final countsAsync = activeTeam != null ? ref.watch(teamCountsProvider(activeTeam.id)) : null;
+    final countsAsync = activeTeam != null
+        ? ref.watch(teamCountsProvider(activeTeam.id))
+        : null;
 
     return AppCard(
       padding: const EdgeInsets.all(16),
@@ -912,11 +1109,15 @@ class SettingsScreen extends ConsumerWidget {
                 decoration: BoxDecoration(
                   color: context.colors.primary500.withValues(alpha: 0.15),
                   shape: BoxShape.circle,
-                  border: Border.all(color: context.colors.primary500.withValues(alpha: 0.3)),
+                  border: Border.all(
+                    color: context.colors.primary500.withValues(alpha: 0.3),
+                  ),
                 ),
                 child: Center(
                   child: Text(
-                    activeTeam?.name.isNotEmpty == true ? activeTeam!.name.substring(0, 1).toUpperCase() : 'E',
+                    activeTeam?.name.isNotEmpty == true
+                        ? activeTeam!.name.substring(0, 1).toUpperCase()
+                        : 'E',
                     style: TextStyle(
                       color: context.colors.primary500,
                       fontWeight: FontWeight.bold,
@@ -930,11 +1131,12 @@ class SettingsScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Row(
+                    AdaptiveRow(
                       children: [
                         Flexible(
                           child: Text(
-                            activeTeam?.displayName ?? 'Aucun groupe sélectionné',
+                            activeTeam?.displayName ??
+                                'Aucun groupe sélectionné',
                             style: TextStyle(
                               color: context.colors.foreground50,
                               fontWeight: FontWeight.bold,
@@ -945,9 +1147,14 @@ class SettingsScreen extends ConsumerWidget {
                         ),
                         const SizedBox(width: 8),
                         Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 6,
+                            vertical: 2,
+                          ),
                           decoration: BoxDecoration(
-                            color: context.colors.primary500.withValues(alpha: 0.2),
+                            color: context.colors.primary500.withValues(
+                              alpha: 0.2,
+                            ),
                             borderRadius: BorderRadius.circular(6),
                           ),
                           child: Text(
@@ -964,7 +1171,10 @@ class SettingsScreen extends ConsumerWidget {
                     const SizedBox(height: 4),
                     Text(
                       '${activeTeam?.format ?? "5v5"}${activeTeam?.location != null ? " · ${activeTeam!.location}" : ""}',
-                      style: TextStyle(color: context.colors.foreground400, fontSize: 13),
+                      style: TextStyle(
+                        color: context.colors.foreground400,
+                        fontSize: 13,
+                      ),
                     ),
                     if (countsAsync != null)
                       countsAsync.maybeWhen(
@@ -972,7 +1182,10 @@ class SettingsScreen extends ConsumerWidget {
                           padding: const EdgeInsets.only(top: 2),
                           child: Text(
                             '${counts['players'] ?? 0} joueurs · ${counts['sessions'] ?? 0} séances enregistrées',
-                            style: TextStyle(color: context.colors.foreground500, fontSize: 12),
+                            style: TextStyle(
+                              color: context.colors.foreground500,
+                              fontSize: 12,
+                            ),
                           ),
                         ),
                         orElse: () => const SizedBox.shrink(),
@@ -985,17 +1198,25 @@ class SettingsScreen extends ConsumerWidget {
           const SizedBox(height: 16),
           Divider(color: context.colors.background700, height: 1),
           const SizedBox(height: 12),
-          Row(
+          AdaptiveRow(
             children: [
               Expanded(
                 child: OutlinedButton.icon(
                   icon: const Icon(Remix.arrow_left_right_line, size: 16),
-                  label: Text(allTeams.length > 1 ? 'Changer (${allTeams.length})' : 'Changer'),
+                  label: Text(
+                    allTeams.length > 1
+                        ? 'Changer (${allTeams.length})'
+                        : 'Changer',
+                  ),
                   style: OutlinedButton.styleFrom(
                     foregroundColor: context.colors.primary400,
-                    side: BorderSide(color: context.colors.primary500.withValues(alpha: 0.4)),
+                    side: BorderSide(
+                      color: context.colors.primary500.withValues(alpha: 0.4),
+                    ),
                     padding: const EdgeInsets.symmetric(vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                   onPressed: () => unawaited(showTeamSwitcher(context)),
                 ),
@@ -1009,7 +1230,9 @@ class SettingsScreen extends ConsumerWidget {
                     foregroundColor: context.colors.background950,
                     backgroundColor: context.colors.primary500,
                     padding: const EdgeInsets.symmetric(vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                   onPressed: () => unawaited(context.push('/creer-equipe')),
                 ),
@@ -1026,7 +1249,11 @@ class SettingsScreen extends ConsumerWidget {
       padding: const EdgeInsets.only(bottom: 12, left: 4),
       child: Text(
         title.toUpperCase(),
-        style: TextStyle(color: context.colors.foreground400, fontSize: 12, fontWeight: FontWeight.bold),
+        style: TextStyle(
+          color: context.colors.foreground400,
+          fontSize: 12,
+          fontWeight: FontWeight.bold,
+        ),
       ),
     );
   }

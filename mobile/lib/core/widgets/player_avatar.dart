@@ -13,6 +13,7 @@ class PlayerAvatar extends StatefulWidget {
     required this.baseColor,
     this.size = 32,
     this.backgroundColor,
+    this.scaleInitialWithText = false,
     super.key,
   });
   final String? source;
@@ -20,6 +21,7 @@ class PlayerAvatar extends StatefulWidget {
   final Color baseColor;
   final double size;
   final Color? backgroundColor;
+  final bool scaleInitialWithText;
 
   @override
   State<PlayerAvatar> createState() => _PlayerAvatarState();
@@ -50,20 +52,29 @@ class _PlayerAvatarState extends State<PlayerAvatar> {
 
   @override
   Widget build(BuildContext context) {
+    final scale = widget.scaleInitialWithText && widget.size > 0
+        ? MediaQuery.textScalerOf(context).scale(widget.size * 0.45) /
+              (widget.size * 0.45)
+        : 1.0;
+    final fallbackSize = widget.size * (scale < 1 ? 1 : scale);
     final fallback = widget.backgroundColor == null
         ? InitialAvatar(
             initial: widget.initial,
             baseColor: widget.baseColor,
             size: widget.size,
+            scaleWithText: widget.scaleInitialWithText,
           )
-        : CircleAvatar(
-            backgroundColor: widget.backgroundColor,
-            child: Text(
-              widget.initial.toUpperCase(),
-              style: TextStyle(
-                color: widget.baseColor,
-                fontWeight: FontWeight.bold,
-                fontSize: 13,
+        : SizedBox.square(
+            dimension: fallbackSize,
+            child: CircleAvatar(
+              backgroundColor: widget.backgroundColor,
+              child: Text(
+                widget.initial.toUpperCase(),
+                style: TextStyle(
+                  color: widget.baseColor,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 13,
+                ),
               ),
             ),
           );
@@ -72,6 +83,8 @@ class _PlayerAvatarState extends State<PlayerAvatar> {
     if (source != null && PlayerPhoto.isRemote(source)) {
       child = Image.network(
         source,
+        width: widget.size,
+        height: widget.size,
         fit: BoxFit.cover,
         errorBuilder: (_, _, _) => fallback,
       );
@@ -82,17 +95,14 @@ class _PlayerAvatarState extends State<PlayerAvatar> {
             snapshot.connectionState == ConnectionState.done && snapshot.hasData
             ? Image.memory(
                 snapshot.data!,
+                width: widget.size,
+                height: widget.size,
                 fit: BoxFit.cover,
                 errorBuilder: (_, _, _) => fallback,
               )
             : fallback,
       );
     }
-    return ExcludeSemantics(
-      child: SizedBox.square(
-        dimension: widget.size,
-        child: ClipOval(child: child),
-      ),
-    );
+    return ExcludeSemantics(child: ClipOval(child: child));
   }
 }

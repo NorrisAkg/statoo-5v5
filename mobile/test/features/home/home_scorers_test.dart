@@ -346,8 +346,10 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Olympique de la Plaine'), findsOneWidget);
-      expect(find.text('Olympique Saint-Roch'), findsOneWidget);
+      expect(find.text('Olympique de la Plaine'), findsNWidgets(2));
+      expect(inside(Team.a, 'Olympique de la Plaine'), findsOneWidget);
+      expect(find.text('Olympique Saint-Roch'), findsNWidgets(2));
+      expect(inside(Team.b, 'Olympique Saint-Roch'), findsOneWidget);
       expect(find.text('12'), findsOneWidget);
       expect(find.text('10'), findsOneWidget);
       expect(find.text('x4'), findsOneWidget);

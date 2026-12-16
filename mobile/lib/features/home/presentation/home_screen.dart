@@ -19,6 +19,7 @@ import '../../sessions/domain/session.dart';
 import '../../sessions/domain/session_summary.dart';
 import '../../settings/application/home_preferences.dart';
 import '../../shared/application/shared_providers.dart';
+import '../../shared/domain/sync_status.dart';
 import '../../stats/application/stats_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../../team/presentation/team_switcher_bottom_sheet.dart';
@@ -32,58 +33,143 @@ class HomeScreen extends ConsumerWidget {
     final activeDraftAsync = ref.watch(activeDraftSessionProvider);
     final sessionsAsync = ref.watch(allSessionsProvider);
     final activeTeam = ref.watch(activeTeamProvider).value;
+    final syncStatus = ref.watch(sharedSyncStatusProvider(activeTeam?.id));
+    final syncLabel = switch (syncStatus) {
+      SyncStatus.local => 'Local',
+      SyncStatus.reconnect => 'À reconnecter',
+      SyncStatus.unverified => 'À actualiser',
+      SyncStatus.syncing => 'Synchronisation…',
+      SyncStatus.pending => 'En attente',
+      SyncStatus.review => 'À vérifier',
+      SyncStatus.retry => 'À réessayer',
+      SyncStatus.upToDate => 'À jour',
+    };
+    final syncColor = switch (syncStatus) {
+      SyncStatus.upToDate => context.colors.accent400,
+      SyncStatus.retry ||
+      SyncStatus.review ||
+      SyncStatus.reconnect => context.colors.warning,
+      _ => context.colors.foreground400,
+    };
 
     return Scaffold(
       appBar: AppBar(
-        title: InkWell(
-          onTap: () => showTeamSwitcher(context),
-          borderRadius: BorderRadius.circular(12),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Container(
-                  padding: const EdgeInsets.all(6),
-                  decoration: BoxDecoration(
-                    color: context.colors.onHeader.withValues(alpha: 0.18),
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: Icon(
-                    Remix.shield_user_line,
-                    size: 16,
-                    color: context.colors.onHeader,
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Flexible(
-                  child: Tooltip(
-                    message: activeTeam?.name ?? 'Mon groupe',
-                    child: Text(
-                      activeTeam?.displayName ?? 'Mon groupe',
-                      style: const TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
+        toolbarHeight: 34 + MediaQuery.textScalerOf(context).scale(34),
+        titleSpacing: 16,
+        title: Material(
+          color: context.colors.background900,
+          borderRadius: BorderRadius.circular(9999),
+          child: InkWell(
+            onTap: () => showTeamSwitcher(context),
+            borderRadius: BorderRadius.circular(9999),
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 48),
+              padding: const EdgeInsets.fromLTRB(8, 6, 14, 6),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(9999),
+                border: Border.all(color: context.colors.background700),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: 32,
+                    height: 32,
+                    decoration: BoxDecoration(
+                      color: context.colors.primary500.withValues(alpha: 0.16),
+                      shape: BoxShape.circle,
+                      border: Border.all(
+                        color: context.colors.primary500.withValues(
+                          alpha: 0.45,
+                        ),
                       ),
-                      overflow: TextOverflow.ellipsis,
+                    ),
+                    child: Icon(
+                      Remix.shield_user_line,
+                      size: 16,
+                      color: context.colors.primary400,
                     ),
                   ),
-                ),
-                const SizedBox(width: 4),
-                Icon(
-                  Remix.arrow_down_s_line,
-                  size: 18,
-                  color: context.colors.onHeader.withValues(alpha: 0.8),
-                ),
-              ],
+                  const SizedBox(width: 10),
+                  Flexible(
+                    child: Tooltip(
+                      message: activeTeam?.name ?? 'Mon groupe',
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Flexible(
+                                child: Text(
+                                  activeTeam?.displayName ?? 'Mon groupe',
+                                  style: TextStyle(
+                                    color: context.colors.foreground50,
+                                    fontWeight: FontWeight.w700,
+                                    fontSize: 14,
+                                  ),
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                              ),
+                              const SizedBox(width: 4),
+                              Icon(
+                                Remix.arrow_down_s_line,
+                                size: 16,
+                                color: context.colors.foreground400,
+                              ),
+                            ],
+                          ),
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Container(
+                                width: 7,
+                                height: 7,
+                                decoration: BoxDecoration(
+                                  color: syncColor,
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                              const SizedBox(width: 5),
+                              Flexible(
+                                child: Text(
+                                  syncLabel,
+                                  style: TextStyle(
+                                    color: syncColor,
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
         actions: [
-          IconButton(
-            icon: const Icon(Remix.settings_4_line),
-            tooltip: 'Réglages',
-            onPressed: () => context.push('/reglages'),
+          Padding(
+            padding: const EdgeInsets.only(right: 16),
+            child: Material(
+              color: context.colors.background800,
+              shape: CircleBorder(
+                side: BorderSide(color: context.colors.background700),
+              ),
+              child: IconButton(
+                icon: Icon(
+                  Remix.settings_4_line,
+                  color: context.colors.foreground50,
+                ),
+                tooltip: 'Réglages',
+                onPressed: () => context.push('/reglages'),
+              ),
+            ),
           ),
         ],
       ),
@@ -98,8 +184,8 @@ class HomeScreen extends ConsumerWidget {
           const SizedBox(height: 16),
           if (ref.watch(canWriteProvider('sport')))
             PrimaryButton(
-              label: 'Nouvelle séance',
-              icon: Remix.add_line,
+              label: 'Lancer une nouvelle séance',
+              icon: Remix.football_line,
               onPressed: () => context.push('/seances/nouvelle'),
             ),
           if (ref.watch(showPlayerOfMonthProvider).value ?? true)
@@ -197,41 +283,92 @@ class HomeScreen extends ConsumerWidget {
     final recentClosed = closedSessions?.firstOrNull;
     if (recentClosed != null) {
       final s = recentClosed.session;
-      return AppCard(
-        child: InkWell(
-          onTap: () => context.push('/seances/${s.id}'),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
+      return Container(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: [
+              context.colors.accent500.withValues(alpha: 0.14),
+              context.colors.background900,
+              context.colors.secondary500.withValues(alpha: 0.14),
+            ],
+          ),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: context.colors.background700),
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            borderRadius: BorderRadius.circular(20),
+            onTap: () => context.push('/seances/${s.id}'),
+            child: Padding(
+              padding: const EdgeInsets.all(18),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Icon(
-                    Remix.check_double_line,
-                    size: 16,
-                    color: context.colors.primary500,
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      Text(
+                        recentClosed.formattedDateTime,
+                        style: TextStyle(
+                          color: context.colors.foreground400,
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 4,
+                        ),
+                        decoration: BoxDecoration(
+                          color: context.colors.background800,
+                          borderRadius: BorderRadius.circular(9999),
+                          border: Border.all(
+                            color: context.colors.primary500.withValues(
+                              alpha: 0.45,
+                            ),
+                          ),
+                        ),
+                        child: Text(
+                          'Clôturée',
+                          style: TextStyle(
+                            color: context.colors.primary400,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 4,
+                        ),
+                        decoration: BoxDecoration(
+                          color: context.colors.background800,
+                          borderRadius: BorderRadius.circular(9999),
+                          border: Border.all(
+                            color: context.colors.background700,
+                          ),
+                        ),
+                        child: Text(
+                          '${recentClosed.playerCount} j.',
+                          style: TextStyle(
+                            color: context.colors.foreground50,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                  const SizedBox(width: 6),
-                  Text(
-                    'Dernière séance',
-                    style: TextStyle(
-                      color: context.colors.primary400,
-                      fontWeight: FontWeight.bold,
-                      fontSize: 13,
-                    ),
-                  ),
-                  const Spacer(),
-                  Text(
-                    recentClosed.formattedDateTime,
-                    style: TextStyle(
-                      color: context.colors.foreground400,
-                      fontSize: 12,
-                    ),
-                  ),
+                  const SizedBox(height: 16),
+                  HomeSessionResult(session: s),
                 ],
               ),
-              const SizedBox(height: 16),
-              HomeSessionResult(session: s),
-            ],
+            ),
           ),
         ),
       );
@@ -806,9 +943,8 @@ class HomeScreen extends ConsumerWidget {
               const SizedBox(height: 4),
               Text(
                 'Caisse & cotisations',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: colors.foreground400,
-                ),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: colors.foreground400),
               ),
             ],
           ),
@@ -842,9 +978,8 @@ class HomeScreen extends ConsumerWidget {
               const SizedBox(height: 4),
               Text(
                 'Synchro & rôles',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: colors.foreground400,
-                ),
+                style: Theme.of(context).textTheme.bodySmall
+                    ?.copyWith(color: colors.foreground400),
               ),
             ],
           ),

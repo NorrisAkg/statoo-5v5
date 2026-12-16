@@ -81,7 +81,7 @@ class SessionsScreen extends ConsumerWidget {
           ),
         ],
       ),
-              floatingActionButton: ref.watch(canWriteProvider('sport'))
+      floatingActionButton: ref.watch(canWriteProvider('sport'))
           ? FloatingActionButton(
               tooltip: 'Nouvelle séance',
               onPressed: () => context.push('/seances/nouvelle'),
@@ -370,7 +370,10 @@ class SessionsScreen extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
                   Text(
                     item.formattedDateTime,
@@ -379,7 +382,6 @@ class SessionsScreen extends ConsumerWidget {
                       fontSize: 13,
                     ),
                   ),
-                  const SizedBox(width: 8),
                   if (item.isInProgress)
                     Container(
                       padding: const EdgeInsets.symmetric(
@@ -424,7 +426,6 @@ class SessionsScreen extends ConsumerWidget {
                   else
                     const StatusBadge(status: BadgeStatus.closed),
                   if (!item.isRanked) ...[
-                    const SizedBox(width: 6),
                     Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 8,
@@ -444,9 +445,11 @@ class SessionsScreen extends ConsumerWidget {
                       ),
                     ),
                   ],
-                  const Spacer(),
                   if (item.hasGoalWarning)
-                    Row(
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
                         Icon(
                           Remix.error_warning_line,
@@ -468,7 +471,10 @@ class SessionsScreen extends ConsumerWidget {
               ),
               const SizedBox(height: 16),
               if (session.sessionType == SessionType.tournament3)
-                Row(
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     _buildTournamentPill(
                       context,
@@ -476,21 +482,18 @@ class SessionsScreen extends ConsumerWidget {
                       session.winsA,
                       context.colors.accent500,
                     ),
-                    const SizedBox(width: 8),
                     _buildTournamentPill(
                       context,
                       'B',
                       session.winsB,
                       context.colors.secondary500,
                     ),
-                    const SizedBox(width: 8),
                     _buildTournamentPill(
                       context,
                       'C',
                       session.winsC,
                       context.colors.primary500,
                     ),
-                    const Spacer(),
                     Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 8,
@@ -508,7 +511,6 @@ class SessionsScreen extends ConsumerWidget {
                         ),
                       ),
                     ),
-                    const SizedBox(width: 8),
                     Text(
                       '${item.playerCount} joueur${item.playerCount > 1 ? 's' : ''}',
                       style: TextStyle(
@@ -519,38 +521,51 @@ class SessionsScreen extends ConsumerWidget {
                   ],
                 )
               else
-                Row(
+                Wrap(
+                  spacing: 12,
+                  runSpacing: 8,
+                  crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
-                    _buildTeamDot(context, context.colors.accent500, 'A'),
-                    const SizedBox(width: 12),
-                    Text(
-                      '${session.scoreA ?? 0}',
-                      style: const TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
-                      child: Text(
-                        '-',
-                        style: TextStyle(
-                          fontSize: 24,
-                          fontWeight: FontWeight.bold,
-                          color: context.colors.foreground600,
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        _buildTeamDot(context, context.colors.accent500, 'A'),
+                        const SizedBox(width: 8),
+                        Text(
+                          '${session.scoreA ?? 0}',
+                          style: const TextStyle(
+                            fontSize: 24,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
-                      ),
+                      ],
                     ),
                     Text(
-                      '${session.scoreB ?? 0}',
-                      style: const TextStyle(
+                      '–',
+                      style: TextStyle(
                         fontSize: 24,
                         fontWeight: FontWeight.bold,
+                        color: context.colors.foreground600,
                       ),
                     ),
-                    const SizedBox(width: 12),
-                    _buildTeamDot(context, context.colors.secondary500, 'B'),
-                    const Spacer(),
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(
+                          '${session.scoreB ?? 0}',
+                          style: const TextStyle(
+                            fontSize: 24,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                        _buildTeamDot(
+                          context,
+                          context.colors.secondary500,
+                          'B',
+                        ),
+                      ],
+                    ),
                     Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 8,
@@ -572,7 +587,6 @@ class SessionsScreen extends ConsumerWidget {
                         ),
                       ),
                     ),
-                    const SizedBox(width: 8),
                     Text(
                       '${item.playerCount} joueur${item.playerCount > 1 ? 's' : ''}',
                       style: TextStyle(

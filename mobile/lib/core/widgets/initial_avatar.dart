@@ -5,12 +5,14 @@ class InitialAvatar extends StatelessWidget {
     required this.initial,
     required this.baseColor,
     this.size = 32,
+    this.scaleWithText = false,
     super.key,
   });
 
   final String initial;
   final Color baseColor;
   final double size;
+  final bool scaleWithText;
 
   static Color colorForName(String name) {
     const palette = [
@@ -33,9 +35,13 @@ class InitialAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final scale = scaleWithText && size > 0
+        ? MediaQuery.textScalerOf(context).scale(size * 0.45) / (size * 0.45)
+        : 1.0;
+    final dimension = size * (scale < 1 ? 1 : scale);
     return Container(
-      width: size,
-      height: size,
+      width: dimension,
+      height: dimension,
       alignment: Alignment.center,
       decoration: BoxDecoration(
         color: baseColor.withValues(alpha: 0.15),

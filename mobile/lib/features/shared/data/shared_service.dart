@@ -9,6 +9,7 @@ import '../../../core/data/app_database.dart';
 import '../../../core/data/occurrence_registry.dart';
 import '../../../core/data/shared_http.dart';
 import '../domain/group_id.dart';
+import '../domain/sync_status.dart';
 import 'collective_access_key.dart';
 
 class SharedService {
@@ -32,28 +33,67 @@ class SharedService {
     final expiry = DateTime.tryParse('${identity?['expires_at'] ?? ''}');
     return expiry != null && DateTime.now().toUtc().isBefore(expiry.toUtc());
   }
+
   bool canWrite(String? group, String domain) =>
-      group != null && (
-        (!protectedGroups.contains(group) && group != groupId) ||
-        (connected && group == groupId && identityValid && permits(domain))
+      group != null &&
+      ((!protectedGroups.contains(group) && group != groupId) ||
+          (connected && group == groupId && identityValid && permits(domain)));
+  bool permits(String domain) =>
+      (identity?['account'] as Map?)?['shared'] != true &&
+      roles.any(
+        (r) =>
+            (domain == 'sport'
+                    ? ['ADMIN', 'PDT', 'VP', 'SG', 'SGA']
+                    : domain == 'finance_settings'
+                    ? ['ADMIN', 'TR', 'TGA']
+                    : domain == 'finance'
+                    ? ['TR', 'TGA']
+                    : ['ADMIN'])
+                .contains(r),
       );
-  bool permits(String domain) => (identity?['account'] as Map?)?['shared'] != true && roles.any(
-    (r) =>
-        (domain == 'sport'
-                ? ['ADMIN', 'PDT', 'VP', 'SG', 'SGA']
-                : domain == 'finance_settings'
-                ? ['ADMIN', 'TR', 'TGA']
-                : domain == 'finance'
-                ? ['TR', 'TGA']
-                : ['ADMIN'])
-            .contains(r),
-  );
   Timer? _timer;
   bool _syncing = false;
   int _connectionGeneration = 0;
   Future<void> _connectionStorage = Future<void>.value();
   void Function()? onChanged;
-  void dispose() => _timer?.cancel();
+  final _syncChanges = StreamController<int>.broadcast();
+  Stream<int> get syncChanges => _syncChanges.stream;
+  int _syncRevision = 0;
+  String get _syncScope =>
+      jsonEncode([_connectionGeneration, groupId, accountId]);
+  String? _successfulScope;
+  String? _runningScope;
+  final Map<String, SyncStatus> _outboxStatus = {};
+
+  SyncStatus syncStatusFor(String? group) {
+    if (group == null) return SyncStatus.local;
+    if (group != groupId || !connected) {
+      return protectedGroups.contains(group)
+          ? SyncStatus.reconnect
+          : SyncStatus.local;
+    }
+    if (!identityValid) return SyncStatus.reconnect;
+    if (_runningScope == _syncScope) return SyncStatus.syncing;
+    if (_outboxStatus[_syncScope] == SyncStatus.review) {
+      return SyncStatus.review;
+    }
+    if (syncWarning != null) return SyncStatus.retry;
+    if (_outboxStatus[_syncScope] == SyncStatus.pending) {
+      return SyncStatus.pending;
+    }
+    return _successfulScope == _syncScope
+        ? SyncStatus.upToDate
+        : SyncStatus.unverified;
+  }
+
+  void _notifySync() {
+    if (!_syncChanges.isClosed) _syncChanges.add(++_syncRevision);
+  }
+
+  void dispose() {
+    _timer?.cancel();
+    unawaited(_syncChanges.close());
+  }
 
   // Serialize credential writes/deletion so an in-flight save cannot undo logout.
   Future<void> _updateConnectionStorage(Future<void> Function() action) {
@@ -95,6 +135,7 @@ class SharedService {
       if (generation != _connectionGeneration) return;
       startAutomaticSync();
     }
+    _notifySync();
   }
 
   Future<Map<String, dynamic>> request(
@@ -111,14 +152,10 @@ class SharedService {
   }
 
   Future<void> joinReadonly(String url, String group, String inviteCode) =>
-      _authenticateWith(
-        url,
-        '/groups/join-readonly',
-        {
-          'group_id': normalizeGroupId(group),
-          'invite_code': inviteCode.trim(),
-        },
-      );
+      _authenticateWith(url, '/groups/join-readonly', {
+        'group_id': normalizeGroupId(group),
+        'invite_code': inviteCode.trim(),
+      });
 
   Future<Map<String, dynamic>> rotateReadonlyInvite() async {
     final result = await request('POST', '/groups/$groupId/readonly-invite');
@@ -138,17 +175,16 @@ class SharedService {
     String username,
     String password, {
     Map<String, dynamic>? registration,
-  }) =>
-      _authenticateWith(
-        url,
-        registration == null ? '/auth/login' : '/groups',
-        registration ??
-            {
-              'group_id': normalizeGroupId(group),
-              'username': username,
-              'password': password,
-            },
-      );
+  }) => _authenticateWith(
+    url,
+    registration == null ? '/auth/login' : '/groups',
+    registration ??
+        {
+          'group_id': normalizeGroupId(group),
+          'username': username,
+          'password': password,
+        },
+  );
 
   Future<void> _authenticateWith(
     String url,
@@ -169,13 +205,18 @@ class SharedService {
         throw StateError('Connexion annulée.');
       }
     }
+
     baseUrl = url.trim().replaceAll(RegExp(r'/$'), '');
     token = null;
     final result = await request('POST', path, body);
     requireCurrentConnection();
     identity = result;
     token = result['token'] as String;
-    final saved = jsonEncode({'identity': result, 'url': baseUrl, 'token': token});
+    final saved = jsonEncode({
+      'identity': result,
+      'url': baseUrl,
+      'token': token,
+    });
     await _updateConnectionStorage(() async {
       if (generation != _connectionGeneration) return;
       await storage.write(key: 'statoo_connection', value: saved);
@@ -226,10 +267,7 @@ class SharedService {
     );
   }
 
-  Future<void> establishSession(
-    String url,
-    Map<String, dynamic> result,
-  ) async {
+  Future<void> establishSession(String url, Map<String, dynamic> result) async {
     final generation = ++_connectionGeneration;
     void requireCurrentConnection() {
       if (generation != _connectionGeneration) {
@@ -257,14 +295,10 @@ class SharedService {
       protectedGroups.add(currentGroupId);
       final db = await database.database;
       requireCurrentConnection();
-      await db.insert(
-        'meta',
-        <String, Object?>{
-          'key': 'shared_group_$currentGroupId',
-          'value': '1',
-        },
-        conflictAlgorithm: ConflictAlgorithm.replace,
-      );
+      await db.insert('meta', <String, Object?>{
+        'key': 'shared_group_$currentGroupId',
+        'value': '1',
+      }, conflictAlgorithm: ConflictAlgorithm.replace);
     }
 
     await synchronize();
@@ -300,6 +334,8 @@ class SharedService {
     baseUrl = null;
     snapshot = null;
     syncWarning = null;
+    _successfulScope = null;
+    _notifySync();
     await _updateConnectionStorage(() async {
       try {
         // Initial loading may not have populated the in-memory identity yet.
@@ -321,7 +357,12 @@ class SharedService {
     });
     if (accessKey != null) {
       final values = await storage.readAll();
-      for (final key in values.keys.where((k) => k == accessKey || k.startsWith('${accessKey}_manager_')).toList()) {
+      for (final key
+          in values.keys
+              .where(
+                (k) => k == accessKey || k.startsWith('${accessKey}_manager_'),
+              )
+              .toList()) {
         await storage.delete(key: key);
       }
     }
@@ -343,8 +384,15 @@ class SharedService {
     if (marker.isNotEmpty) protectedGroups.add(group);
     if (!protectedGroups.contains(group) && group != groupId) {
       if (connected) {
-        final local = await localDb.query('teams', columns: ['id'], where: 'id = ?', whereArgs: [group]);
-        if (local.isEmpty) throw StateError('Groupe local introuvable ou autre groupe partagé.');
+        final local = await localDb.query(
+          'teams',
+          columns: ['id'],
+          where: 'id = ?',
+          whereArgs: [group],
+        );
+        if (local.isEmpty) {
+          throw StateError('Groupe local introuvable ou autre groupe partagé.');
+        }
       }
       return;
     }
@@ -390,12 +438,25 @@ class SharedService {
     String reason = '',
   }) async {
     if (!connected || group != groupId) return;
+    final scope = _syncScope;
+    final actor = accountId;
+    void requireCurrent() {
+      if (_syncScope != scope || !connected) {
+        throw StateError('Connexion modifiée pendant la saisie.');
+      }
+    }
+
     final day =
         (domain == 'finance'
                 ? payload['played_at']
                 : (payload['session'] as Map)['played_at'])
             as String;
-    final identity = await reserveOccurrence(db, group, sessionId, DateTime.parse(day));
+    final identity = await reserveOccurrence(
+      db,
+      group,
+      sessionId,
+      DateTime.parse(day),
+    );
     final occurrence = identity.reference;
     final revisionRows = await db.query(
       'meta',
@@ -407,16 +468,18 @@ class SharedService {
       where: 'key = ?',
       whereArgs: ['shared_generation_${domain}_$sessionId'],
     );
+    requireCurrent();
     final waiting = await db.query(
       'meta',
       where: 'substr(key,1,7) = ?',
       whereArgs: ['outbox_'],
     );
+    requireCurrent();
     for (final row in waiting) {
       final old = jsonDecode(row['value']! as String) as Map;
       if (old['status'] == 'pending' &&
           old['attempted'] != true &&
-          old['actor'] == accountId &&
+          old['actor'] == actor &&
           old['domain'] == domain &&
           old['group_id'] == group &&
           old['local_session_id'] == sessionId) {
@@ -425,10 +488,11 @@ class SharedService {
     }
     if (domain == 'finance') {
       await db.insert('meta', {
-        'key': 'shared_finance_alias_${groupId}_$occurrence',
+        'key': 'shared_finance_alias_${group}_$occurrence',
         'value': sessionId,
       }, conflictAlgorithm: ConflictAlgorithm.ignore);
     }
+    requireCurrent();
     final id = operationId();
     await db.insert('meta', {
       'key': 'outbox_$id',
@@ -447,13 +511,17 @@ class SharedService {
         'local_session_id': sessionId,
         'group_id': group,
         'status': 'pending',
-        'actor': accountId,
+        'actor': actor,
       }),
     }, conflictAlgorithm: ConflictAlgorithm.abort);
     await db.insert('meta', {
       'key': 'shared_owner_${domain}_$sessionId',
-      'value': accountId,
+      'value': actor,
     }, conflictAlgorithm: ConflictAlgorithm.ignore);
+    if (_syncScope == scope) {
+      _outboxStatus[scope] = SyncStatus.pending;
+      _notifySync();
+    }
   }
 
   Future<void> queueSport(
@@ -476,8 +544,16 @@ class SharedService {
     );
     final row = Map<String, dynamic>.from(sessionRows.single);
     if (cancelled) row['status'] = 'CANCELLED';
-    final active = await db.query('meta', where: 'key = ?', whereArgs: ['active_session_id_$group']);
-    final isActive = !cancelled && row['status'] == 'DRAFT' && active.isNotEmpty && active.single['value'] == sessionId;
+    final active = await db.query(
+      'meta',
+      where: 'key = ?',
+      whereArgs: ['active_session_id_$group'],
+    );
+    final isActive =
+        !cancelled &&
+        row['status'] == 'DRAFT' &&
+        active.isNotEmpty &&
+        active.single['value'] == sessionId;
     await db.transaction(
       (txn) => enqueue(
         txn,
@@ -576,8 +652,12 @@ class SharedService {
   Future<void> synchronize() async {
     if (!connected || _syncing) return;
     final generation = _connectionGeneration;
-    bool isCurrent() => connected && generation == _connectionGeneration;
+    final scope = _syncScope;
+    bool isCurrent() =>
+        connected && scope == _syncScope && generation == _connectionGeneration;
     _syncing = true;
+    _runningScope = scope;
+    _notifySync();
     try {
       final db = await database.database;
       if (!isCurrent()) return;
@@ -600,7 +680,8 @@ class SharedService {
         final event =
             jsonDecode(row['value']! as String) as Map<String, dynamic>;
         final documentKey = '${event['domain']}:${event['occurrence_id']}';
-        if (event['status'] != 'pending' || refusedDocuments.contains(documentKey) ||
+        if (event['status'] != 'pending' ||
+            refusedDocuments.contains(documentKey) ||
             event['group_id'] != groupId ||
             event['actor'] != accountId) {
           continue;
@@ -641,19 +722,38 @@ class SharedService {
         } on Object catch (error) {
           if (!isCurrent()) return;
           final apiError = error is SharedApiException ? error : null;
-          final activeConflict = apiError?.statusCode == 409 &&
+          final activeConflict =
+              apiError?.statusCode == 409 &&
               apiError?.code == 'active_session_conflict' &&
-              event['domain'] == 'sport' && (event['payload'] as Map)['is_active'] == true;
-          final permanent = apiError != null &&
-              const [400, 403, 404, 409, 410, 422].contains(apiError.statusCode);
-          event['status'] = activeConflict ? 'blocked' : permanent ? 'rejected' : 'pending';
+              event['domain'] == 'sport' &&
+              (event['payload'] as Map)['is_active'] == true;
+          final permanent =
+              apiError != null &&
+              const [
+                400,
+                403,
+                404,
+                409,
+                410,
+                422,
+              ].contains(apiError.statusCode);
+          event['status'] = activeConflict
+              ? 'blocked'
+              : permanent
+              ? 'rejected'
+              : 'pending';
           event['error'] = apiError?.message ?? '$error';
           if (apiError != null) {
             event['error_status'] = apiError.statusCode;
           } else {
             event.remove('error_status');
           }
-          await db.update('meta', {'value': jsonEncode(event)}, where: 'key = ?', whereArgs: [row['key']]);
+          await db.update(
+            'meta',
+            {'value': jsonEncode(event)},
+            where: 'key = ?',
+            whereArgs: [row['key']],
+          );
           if (!isCurrent()) return;
           if (!permanent) rethrow;
           refusedDocuments.add(documentKey);
@@ -711,6 +811,10 @@ class SharedService {
       } else if (syncWarning != previousWarning) {
         onChanged?.call();
       }
+      if (!isCurrent()) return;
+      await _refreshSyncWarning(db);
+      if (!isCurrent()) return;
+      _successfulScope = scope;
     } on Object catch (error) {
       if (isCurrent()) {
         syncWarning = '$error';
@@ -719,46 +823,96 @@ class SharedService {
       }
     } finally {
       _syncing = false;
+      if (_runningScope == scope) _runningScope = null;
+      _notifySync();
     }
   }
 
   Future<void> _refreshSyncWarning(DatabaseExecutor db) async {
     final generation = _connectionGeneration;
-    final rows = await db.query('meta', where: 'substr(key,1,7) = ?', whereArgs: ['outbox_'], orderBy: 'rowid DESC');
+    final rows = await db.query(
+      'meta',
+      where: 'substr(key,1,7) = ?',
+      whereArgs: ['outbox_'],
+      orderBy: 'rowid DESC',
+    );
+    final scope = _syncScope;
     final latest = <String, Map<String, dynamic>>{};
+    final current = rows
+        .map(
+          (row) => jsonDecode(row['value']! as String) as Map<String, dynamic>,
+        )
+        .where(
+          (event) =>
+              event['group_id'] == groupId && event['actor'] == accountId,
+        )
+        .toList();
+    final latestStatuses = <String, String>{};
+    for (final event in current) {
+      latestStatuses.putIfAbsent(
+        '${event['domain']}:${event['occurrence_id']}',
+        () => '${event['status']}',
+      );
+    }
+    if (generation == _connectionGeneration && scope == _syncScope) {
+      _outboxStatus[scope] =
+          latestStatuses.values.any(
+            (s) => const ['blocked', 'rejected', 'conflict'].contains(s),
+          )
+          ? SyncStatus.review
+          : current.any((e) => e['status'] == 'pending')
+          ? SyncStatus.pending
+          : SyncStatus.upToDate;
+    }
     for (final row in rows) {
       final event = jsonDecode(row['value']! as String) as Map<String, dynamic>;
       if (event['group_id'] == groupId && event['actor'] == accountId) {
         // A queued correction is not yet an acknowledgement of an older refusal.
         if (event['status'] == 'pending' && event['error'] == null) continue;
-        latest.putIfAbsent('${event['domain']}:${event['occurrence_id']}', () => event);
+        latest.putIfAbsent(
+          '${event['domain']}:${event['occurrence_id']}',
+          () => event,
+        );
       }
     }
-    final blocked = latest.values.where((event) =>
-        event['status'] == 'blocked' || event['status'] == 'rejected' ||
-        (event['status'] == 'pending' && event['error'] != null));
+    final blocked = latest.values.where(
+      (event) =>
+          event['status'] == 'blocked' ||
+          event['status'] == 'rejected' ||
+          (event['status'] == 'pending' && event['error'] != null),
+    );
     if (generation != _connectionGeneration) return;
     syncWarning = blocked.isEmpty ? null : '${blocked.first['error']}';
   }
 
-  Set<String> _unpublishedDocuments(List<Map<String, Object?>> rows, String? group) {
+  Set<String> _unpublishedDocuments(
+    List<Map<String, Object?>> rows,
+    String? group,
+  ) {
     final latest = <String, Map<String, dynamic>>{};
     for (final row in rows) {
       final event = jsonDecode(row['value']! as String) as Map<String, dynamic>;
       if (event['group_id'] != group) continue;
-      latest[jsonEncode([event['actor'], event['domain'], event['occurrence_id']])] = event;
+      latest[jsonEncode([
+            event['actor'],
+            event['domain'],
+            event['occurrence_id'],
+          ])] =
+          event;
     }
     return latest.values
-        .where((event) => event['status'] == 'pending' || event['status'] == 'rejected')
+        .where(
+          (event) =>
+              event['status'] == 'pending' || event['status'] == 'rejected',
+        )
         .map((event) => '${event['domain']}:${event['occurrence_id']}')
         .toSet();
   }
 
   Future<void> importSnapshot(Map<String, dynamic> data) async {
     final groupId = this.groupId;
-    Object activityValue(Object? value) => value is bool
-        ? (value ? 1 : 0)
-        : value ?? 1;
+    Object activityValue(Object? value) =>
+        value is bool ? (value ? 1 : 0) : value ?? 1;
     final db = await database.database;
     await db.transaction((txn) async {
       // Keep the server baseline separate from the editable local roster. Read it
@@ -783,7 +937,10 @@ class SharedService {
         'created_at': DateTime.now().toIso8601String(),
       }, conflictAlgorithm: ConflictAlgorithm.ignore);
       if (data['short_name'] is String) {
-        await txn.insert('meta', {'key':'team_short_name_$groupId', 'value':data['short_name']}, conflictAlgorithm: ConflictAlgorithm.replace);
+        await txn.insert('meta', {
+          'key': 'team_short_name_$groupId',
+          'value': data['short_name'],
+        }, conflictAlgorithm: ConflictAlgorithm.replace);
       }
       await txn.insert('meta', {
         'key': 'shared_snapshot_$groupId',
@@ -845,7 +1002,12 @@ class SharedService {
           final baseline = previousMembers[row['id']];
           var hasLocalChanges = false;
           if (baseline != null) {
-            for (final field in ['name', 'nickname', 'avatar_url', 'is_active']) {
+            for (final field in [
+              'name',
+              'nickname',
+              'avatar_url',
+              'is_active',
+            ]) {
               final oldValue = field == 'is_active'
                   ? activityValue(baseline[field])
                   : baseline[field];
@@ -942,7 +1104,9 @@ class SharedService {
         }
         final docKey = '$domain:$occurrence';
         final unpublished = unpublishedDocs.contains(docKey);
-        for (final entry in outboxByDoc[docKey] ?? const <(String, Map<String, dynamic>)>[]) {
+        for (final entry
+            in outboxByDoc[docKey] ??
+                const <(String, Map<String, dynamic>)>[]) {
           final rowKey = entry.$1;
           final event = entry.$2;
           if (event['status'] == 'conflict') {
@@ -1030,17 +1194,33 @@ class SharedService {
         }
       }
       if (data.containsKey('active_session_id')) {
-        final events = await txn.query('meta', where: 'substr(key,1,7) = ?', whereArgs: ['outbox_'], orderBy: 'rowid');
-        final hasPendingSport = _unpublishedDocuments(events, groupId)
-            .any((key) => key.startsWith('sport:'));
+        final events = await txn.query(
+          'meta',
+          where: 'substr(key,1,7) = ?',
+          whereArgs: ['outbox_'],
+          orderBy: 'rowid',
+        );
+        final hasPendingSport = _unpublishedDocuments(
+          events,
+          groupId,
+        ).any((key) => key.startsWith('sport:'));
         if (!hasPendingSport) {
           final active = data['active_session_id'] as String?;
           final key = 'active_session_id_$groupId';
           if (active == null) {
             await txn.delete('meta', where: 'key = ?', whereArgs: [key]);
           } else {
-            final rows = await txn.query('sessions', where: 'id = ? AND team_id = ? AND status = ?', whereArgs: [active, groupId, 'DRAFT']);
-            if (rows.isNotEmpty) await txn.insert('meta', {'key': key, 'value': active}, conflictAlgorithm: ConflictAlgorithm.replace);
+            final rows = await txn.query(
+              'sessions',
+              where: 'id = ? AND team_id = ? AND status = ?',
+              whereArgs: [active, groupId, 'DRAFT'],
+            );
+            if (rows.isNotEmpty) {
+              await txn.insert('meta', {
+                'key': key,
+                'value': active,
+              }, conflictAlgorithm: ConflictAlgorithm.replace);
+            }
           }
         }
       }

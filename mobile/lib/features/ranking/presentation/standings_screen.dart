@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../application/ranking_providers.dart';
 import '../domain/assist_entry.dart';
@@ -56,7 +57,8 @@ class _ViewModeSwitcher extends ConsumerWidget {
         border: Border.all(color: context.colors.background700),
       ),
       padding: const EdgeInsets.all(4),
-      child: Row(
+      child: AdaptiveRow(
+        minimumRowWidth: 320,
         children: [
           Expanded(
             child: _buildSegment(
@@ -126,8 +128,9 @@ class _ViewModeSwitcher extends ConsumerWidget {
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
                     fontSize: 13,
-                    color:
-                        isSelected ? onPrimary : context.colors.foreground400,
+                    color: isSelected
+                        ? onPrimary
+                        : context.colors.foreground400,
                   ),
                 ),
               ),
@@ -234,7 +237,23 @@ class _PointsTab extends ConsumerWidget {
     PlayerFormInfo? form,
   }) {
     final avatarColor = _getPlayerColor(context, entry.playerId);
-
+    Widget points() => Column(
+      crossAxisAlignment: CrossAxisAlignment.end,
+      children: [
+        Text(
+          '${entry.points} pts',
+          style: TextStyle(
+            fontWeight: FontWeight.w800,
+            fontSize: 16,
+            color: context.colors.primary400,
+          ),
+        ),
+        Text(
+          '${entry.goals}B · ${entry.assists}P',
+          style: TextStyle(color: context.colors.foreground500, fontSize: 11),
+        ),
+      ],
+    );
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: InkWell(
@@ -247,114 +266,100 @@ class _PointsTab extends ConsumerWidget {
             borderRadius: BorderRadius.circular(16),
             border: Border.all(color: context.colors.background700),
           ),
-          child: Row(
-            children: [
-              _buildRankBadge(context, entry.rank),
-              const SizedBox(width: 10),
-              InitialAvatar(
-                initial: entry.name.isNotEmpty ? entry.name[0] : '?',
-                baseColor: avatarColor,
-                size: 42,
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Flexible(
-                          child: Text(
-                            entry.name,
-                            style: const TextStyle(
-                              fontWeight: FontWeight.bold,
-                              fontSize: 15,
-                            ),
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                        ),
-                        if (entry.nickname != null &&
-                            entry.nickname!.isNotEmpty) ...[
-                          const SizedBox(width: 6),
-                          Text(
-                            '« ${entry.nickname} »',
-                            style: TextStyle(
-                              color: context.colors.foreground500,
-                              fontSize: 12,
-                            ),
-                          ),
-                        ],
-                      ],
-                    ),
-                    const SizedBox(height: 4),
-                    Row(
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 6,
-                            vertical: 2,
-                          ),
-                          decoration: BoxDecoration(
-                            color: context.colors.background800,
-                            borderRadius: BorderRadius.circular(6),
-                            border: Border.all(
-                              color: context.colors.background700,
-                            ),
-                          ),
-                          child: Text(
-                            'J ${entry.matchesPlayed}',
-                            style: TextStyle(
-                              fontWeight: FontWeight.w700,
-                              fontSize: 11,
-                              color: context.colors.foreground300,
-                            ),
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Text(
-                          '${entry.wins}V · ${entry.draws}N · ${entry.losses}D',
-                          style: TextStyle(
-                            color: context.colors.foreground400,
-                            fontSize: 12,
-                          ),
-                        ),
-                      ],
-                    ),
-                    if (form != null && form.recent.isNotEmpty) ...[
-                      const SizedBox(height: 6),
-                      FormPillsRow(form: form),
-                    ],
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final compact =
+                  constraints.maxWidth <
+                  320 * MediaQuery.textScalerOf(context).scale(16) / 16;
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    '${entry.points} pts',
-                    style: TextStyle(
-                      fontWeight: FontWeight.w800,
-                      fontSize: 16,
-                      color: context.colors.primary400,
-                    ),
+                  Row(
+                    children: [
+                      _buildRankBadge(context, entry.rank),
+                      const SizedBox(width: 10),
+                      InitialAvatar(
+                        scaleWithText: true,
+                        initial: entry.name.isNotEmpty ? entry.name[0] : '?',
+                        baseColor: avatarColor,
+                        size: 42,
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              entry.name,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 15,
+                              ),
+                            ),
+                            if (entry.nickname?.isNotEmpty == true)
+                              Text(
+                                '« ${entry.nickname} »',
+                                style: TextStyle(
+                                  color: context.colors.foreground500,
+                                  fontSize: 12,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                      if (!compact) ...[const SizedBox(width: 8), points()],
+                      const SizedBox(width: 4),
+                      Icon(
+                        Remix.arrow_right_s_line,
+                        color: context.colors.foreground500,
+                        size: 20,
+                      ),
+                    ],
                   ),
-                  Text(
-                    '${entry.goals}B · ${entry.assists}P',
-                    style: TextStyle(
-                      color: context.colors.foreground500,
-                      fontSize: 11,
-                    ),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 6,
+                          vertical: 2,
+                        ),
+                        decoration: BoxDecoration(
+                          color: context.colors.background800,
+                          borderRadius: BorderRadius.circular(6),
+                          border: Border.all(
+                            color: context.colors.background700,
+                          ),
+                        ),
+                        child: Text(
+                          'J ${entry.matchesPlayed}',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontSize: 11,
+                            color: context.colors.foreground300,
+                          ),
+                        ),
+                      ),
+                      Text(
+                        '${entry.wins}V · ${entry.draws}N · ${entry.losses}D',
+                        style: TextStyle(
+                          color: context.colors.foreground400,
+                          fontSize: 12,
+                        ),
+                      ),
+                      if (compact) points(),
+                    ],
                   ),
+                  if (form != null && form.recent.isNotEmpty) ...[
+                    const SizedBox(height: 6),
+                    FormPillsRow(form: form),
+                  ],
                 ],
-              ),
-              const SizedBox(width: 4),
-              Icon(
-                Remix.arrow_right_s_line,
-                color: context.colors.foreground500,
-                size: 20,
-              ),
-            ],
+              );
+            },
           ),
         ),
       ),

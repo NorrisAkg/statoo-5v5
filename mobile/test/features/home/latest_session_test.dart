@@ -233,7 +233,9 @@ void main() {
       () => [summary('cup', 15, tournament: true)],
       router: router,
     );
-    await tester.tap(find.text('Dernière séance'));
+    final shownDate = find.text(summary('cup', 15, tournament: true).formattedDateTime);
+    await tester.ensureVisible(shownDate);
+    await tester.tap(shownDate);
     await tester.pumpAndSettle();
     expect(find.text('Détail cup'), findsOneWidget);
   });

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/soccer_shoe_icon.dart';
@@ -15,7 +16,6 @@ import 'goal_attribution_sheet.dart';
 import 'player_discipline_sheet.dart';
 import 'session_team_colors.dart';
 import 'team_tab_pill.dart';
-
 
 /// Live entry shares the persisted aggregates used by home, finance and ranking.
 class LiveStatsPanel extends ConsumerStatefulWidget {
@@ -43,6 +43,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
           .firstOrNull
           ?.playerName ??
       'Non attribué';
+
   /// Enregistre [action] (ou annule la dernière si `null`) et renvoie
   /// l'identifiant de l'entrée créée dans le journal.
   Future<String?> mutate(Map<String, dynamic>? action, {String? edit}) =>
@@ -75,11 +76,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
 
   /// Saisie d'un but (buteur puis passeur). Les cartons passent par
   /// [_openDisciplineSheet].
-  Future<void> pickGoal({
-    String? player,
-    String? edit,
-    Team? eventTeam,
-  }) async {
+  Future<void> pickGoal({String? player, String? edit, Team? eventTeam}) async {
     if (!writable) return;
     final team = eventTeam ?? selected;
     final players = widget.players
@@ -178,13 +175,10 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
   Widget build(BuildContext context) {
     final s = widget.session;
     final isTournament = s.sessionType == SessionType.tournament3;
-    final teams = [
-      Team.a,
-      Team.b,
-      if (isTournament) Team.c,
-    ];
-    final activeSelected =
-        (!isTournament && selected == Team.c) ? Team.a : selected;
+    final teams = [Team.a, Team.b, if (isTournament) Team.c];
+    final activeSelected = (!isTournament && selected == Team.c)
+        ? Team.a
+        : selected;
     final players = widget.players
         .where((p) => p.participation.team == activeSelected)
         .toList();
@@ -197,7 +191,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Row(
+        AdaptiveRow(
           children: [
             for (int i = 0; i < teams.length; i++) ...[
               if (i > 0) const SizedBox(width: 12),
@@ -217,7 +211,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         ),
         const SizedBox(height: 12),
         if (widget.editable) ...[
-          Row(
+          AdaptiveRow(
             children: [
               Expanded(
                 child: Tooltip(
@@ -228,27 +222,29 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                       padding: const EdgeInsets.symmetric(horizontal: 4),
                     ),
                     onPressed: writable ? pickGoal : null,
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: [
-                          Icon(
-                            Remix.football_line,
-                            size: 20,
-                            color: context.colors.foreground50,
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          Remix.football_line,
+                          size: 20,
+                          color: context.colors.foreground50,
+                        ),
+                        const SizedBox(width: 4),
+                        Icon(
+                          Remix.add_line,
+                          size: 16,
+                          color: context.colors.foreground50,
+                        ),
+                        const SizedBox(width: 6),
+                        const Flexible(
+                          child: Text(
+                            'Ajouter un but',
+                            textAlign: TextAlign.center,
                           ),
-                          const SizedBox(width: 4),
-                          Icon(
-                            Remix.add_line,
-                            size: 16,
-                            color: context.colors.foreground50,
-                          ),
-                          const SizedBox(width: 6),
-                          const Text('Ajouter un but'),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
                   ),
                 ),
@@ -260,12 +256,13 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                     minimumSize: const Size(48, 48),
                     padding: const EdgeInsets.symmetric(horizontal: 4),
                   ),
-                  onPressed: writable && operations.isNotEmpty && !journal.hasError
+                  onPressed:
+                      writable && operations.isNotEmpty && !journal.hasError
                       ? () => mutate(null)
                       : null,
-                  child: const FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text('Annuler la dernière action'),
+                  child: const Text(
+                    'Annuler la dernière action',
+                    textAlign: TextAlign.center,
                   ),
                 ),
               ),
@@ -274,7 +271,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         ],
         if (!isTournament && writable) ...[
           const SizedBox(height: 12),
-          Row(
+          AdaptiveRow(
             children: [
               for (final team in const [Team.a, Team.b]) ...[
                 if (team == Team.b) const SizedBox(width: 10),
@@ -314,7 +311,9 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                       Expanded(
                         child: InkWell(
                           borderRadius: BorderRadius.circular(8),
-                          onTap: writable ? () => _openDisciplineSheet(p) : null,
+                          onTap: writable
+                              ? () => _openDisciplineSheet(p)
+                              : null,
                           child: Padding(
                             padding: const EdgeInsets.symmetric(vertical: 4),
                             child: Row(
@@ -323,13 +322,15 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                                   initial: p.playerName.trim().isNotEmpty
                                       ? p.playerName.trim()[0]
                                       : '?',
-                                  baseColor:
-                                      InitialAvatar.colorForName(p.playerName),
+                                  baseColor: InitialAvatar.colorForName(
+                                    p.playerName,
+                                  ),
                                 ),
                                 const SizedBox(width: 10),
                                 Expanded(
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Text(
                                         p.playerName,
@@ -337,58 +338,70 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                                           fontWeight: FontWeight.w600,
                                         ),
                                       ),
-                                const SizedBox(height: 3),
-                                Semantics(
-                                  label:
-                                      '${p.playerName}: ${p.participation.goals} buts, ${p.participation.assists} passes, ${p.participation.yellowCards} cartons jaunes, ${p.participation.redCards} cartons rouges',
-                                  excludeSemantics: true,
-                                  child: Wrap(
-                                    spacing: 8,
-                                    runSpacing: 4,
-                                    crossAxisAlignment: WrapCrossAlignment.center,
-                                    children: [
-                                      _buildStatItem(
-                                        icon: Icon(
-                                          Remix.football_line,
-                                          size: 13,
-                                          color: context.colors.primary400,
+                                      const SizedBox(height: 3),
+                                      Semantics(
+                                        label:
+                                            '${p.playerName}: ${p.participation.goals} buts, ${p.participation.assists} passes, ${p.participation.yellowCards} cartons jaunes, ${p.participation.redCards} cartons rouges',
+                                        excludeSemantics: true,
+                                        child: Wrap(
+                                          spacing: 8,
+                                          runSpacing: 4,
+                                          crossAxisAlignment:
+                                              WrapCrossAlignment.center,
+                                          children: [
+                                            _buildStatItem(
+                                              icon: Icon(
+                                                Remix.football_line,
+                                                size: 13,
+                                                color:
+                                                    context.colors.primary400,
+                                              ),
+                                              count: p.participation.goals,
+                                              color: context.colors.primary400,
+                                            ),
+                                            _buildStatItem(
+                                              icon: SoccerShoeIcon(
+                                                size: 13,
+                                                color:
+                                                    context.colors.secondary400,
+                                              ),
+                                              count: p.participation.assists,
+                                              color:
+                                                  context.colors.secondary400,
+                                            ),
+                                            _buildStatItem(
+                                              icon: Container(
+                                                width: 7,
+                                                height: 10,
+                                                decoration: BoxDecoration(
+                                                  color: context.colors.card,
+                                                  borderRadius:
+                                                      BorderRadius.circular(
+                                                        1.5,
+                                                      ),
+                                                ),
+                                              ),
+                                              count:
+                                                  p.participation.yellowCards,
+                                              color: context.colors.card,
+                                            ),
+                                            _buildStatItem(
+                                              icon: Container(
+                                                width: 7,
+                                                height: 10,
+                                                decoration: BoxDecoration(
+                                                  color: context.colors.danger,
+                                                  borderRadius:
+                                                      BorderRadius.circular(
+                                                        1.5,
+                                                      ),
+                                                ),
+                                              ),
+                                              count: p.participation.redCards,
+                                              color: context.colors.danger,
+                                            ),
+                                          ],
                                         ),
-                                        count: p.participation.goals,
-                                        color: context.colors.primary400,
-                                      ),
-                                      _buildStatItem(
-                                        icon: SoccerShoeIcon(
-                                          size: 13,
-                                          color: context.colors.secondary400,
-                                        ),
-                                        count: p.participation.assists,
-                                        color: context.colors.secondary400,
-                                      ),
-                                      _buildStatItem(
-                                        icon: Container(
-                                          width: 7,
-                                          height: 10,
-                                          decoration: BoxDecoration(
-                                            color: context.colors.card,
-                                            borderRadius:
-                                                BorderRadius.circular(1.5),
-                                          ),
-                                        ),
-                                        count: p.participation.yellowCards,
-                                        color: context.colors.card,
-                                      ),
-                                      _buildStatItem(
-                                        icon: Container(
-                                          width: 7,
-                                          height: 10,
-                                          decoration: BoxDecoration(
-                                            color: context.colors.danger,
-                                            borderRadius:
-                                                BorderRadius.circular(1.5),
-                                          ),
-                                        ),
-                                        count: p.participation.redCards,
-                                        color: context.colors.danger,
                                       ),
                                     ],
                                   ),
@@ -396,12 +409,9 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                               ],
                             ),
                           ),
-                        ],
+                        ),
                       ),
-                    ),
-                  ),
-                ),
-                if (widget.editable)
+                      if (widget.editable)
                         IconButton(
                           tooltip: 'Ajouter un but pour ${p.playerName}',
                           onPressed: writable
@@ -527,7 +537,6 @@ class _TeamGoalTriggerButton extends StatelessWidget {
               Flexible(
                 child: Text(
                   '+ But $teamName',
-                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     color: context.colors.foreground50,
                     fontWeight: FontWeight.w700,
@@ -651,15 +660,11 @@ class _LivePickerState extends State<_LivePicker> {
             onPressed: () => setState(() => scorer = null),
             icon: const Icon(Remix.arrow_left_line, size: 16),
             label: const Text('Retour au buteur'),
-            style: TextButton.styleFrom(
-              foregroundColor: colors.foreground300,
-            ),
+            style: TextButton.styleFrom(foregroundColor: colors.foreground300),
           ),
         TextButton(
           onPressed: () => Navigator.pop(context),
-          style: TextButton.styleFrom(
-            foregroundColor: colors.foreground400,
-          ),
+          style: TextButton.styleFrom(foregroundColor: colors.foreground400),
           child: Text(
             widget.editing ? 'Annuler la modification' : 'Annuler le but',
           ),
@@ -680,10 +685,7 @@ class _LivePickerState extends State<_LivePicker> {
     final String? subtitleText;
 
     if (assistStep) {
-      headerIcon = SoccerShoeIcon(
-        size: 20,
-        color: colors.secondary400,
-      );
+      headerIcon = SoccerShoeIcon(size: 20, color: colors.secondary400);
       titleText = scorerName != null ? 'But de $scorerName' : 'But';
       subtitleText = 'Qui lui a fait la passe ?';
     } else {
@@ -730,10 +732,7 @@ class _LivePickerState extends State<_LivePicker> {
                   const SizedBox(height: 2),
                   Text(
                     subtitleText,
-                    style: TextStyle(
-                      color: colors.foreground400,
-                      fontSize: 12,
-                    ),
+                    style: TextStyle(color: colors.foreground400, fontSize: 12),
                   ),
                 ],
               ),
@@ -818,11 +817,7 @@ class _LivePickerState extends State<_LivePicker> {
               overflow: TextOverflow.ellipsis,
             ),
           ),
-          Icon(
-            Remix.arrow_right_s_line,
-            size: 18,
-            color: colors.foreground400,
-          ),
+          Icon(Remix.arrow_right_s_line, size: 18, color: colors.foreground400),
         ],
       ),
     );
@@ -858,11 +853,7 @@ class _LivePickerState extends State<_LivePicker> {
               color: colors.background700.withValues(alpha: 0.7),
               shape: BoxShape.circle,
             ),
-            child: Icon(
-              icon,
-              size: 18,
-              color: colors.foreground400,
-            ),
+            child: Icon(icon, size: 18, color: colors.foreground400),
           ),
           const SizedBox(width: 12),
           Expanded(
@@ -880,10 +871,7 @@ class _LivePickerState extends State<_LivePicker> {
                 ),
                 Text(
                   subtitle,
-                  style: TextStyle(
-                    color: colors.foreground500,
-                    fontSize: 11,
-                  ),
+                  style: TextStyle(color: colors.foreground500, fontSize: 11),
                   overflow: TextOverflow.ellipsis,
                 ),
               ],

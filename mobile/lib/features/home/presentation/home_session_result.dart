@@ -22,52 +22,95 @@ class HomeSessionResult extends ConsumerWidget {
     final tournament = session.sessionType == SessionType.tournament3;
     final list = participants.asData?.value;
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (tournament) ...[
-          Text(
-            'Tournoi · 3 équipes',
-            style: TextStyle(color: context.colors.foreground400, fontSize: 12),
-          ),
-          const SizedBox(height: 12),
-          for (final (index, team) in [Team.a, Team.b, Team.c].indexed) ...[
-            if (index > 0)
-              Divider(color: context.colors.background700, height: 24),
-            _tournamentTeamBlock(context, team, list),
-          ],
-        ] else ...[
-          Row(
-            children: [
-              Expanded(child: _teamIdentity(context, Team.a)),
-              Expanded(child: _centralScore(context)),
-              Expanded(child: _teamIdentity(context, Team.b)),
-            ],
-          ),
-          if (_hasClassicScorers(list)) ...[
-            const SizedBox(height: 14),
-            Divider(color: context.colors.background700, height: 1),
-            const SizedBox(height: 10),
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Expanded(child: _classicScorersColumn(context, Team.a, list)),
-                const SizedBox(width: 16),
-                Expanded(child: _classicScorersColumn(context, Team.b, list)),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final compact =
+            constraints.maxWidth <
+            320 * MediaQuery.textScalerOf(context).scale(13) / 13;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (tournament) ...[
+              Text(
+                'Tournoi · 3 équipes',
+                style: TextStyle(
+                  color: context.colors.foreground400,
+                  fontSize: 12,
+                ),
+              ),
+              const SizedBox(height: 12),
+              for (final (index, team) in [Team.a, Team.b, Team.c].indexed) ...[
+                if (index > 0)
+                  Divider(color: context.colors.background700, height: 24),
+                _tournamentTeamBlock(context, team, list, compact: compact),
               ],
-            ),
+            ] else ...[
+              if (compact) ...[
+                _teamIdentity(context, Team.a, horizontal: true),
+                const SizedBox(height: 12),
+                _centralScore(context),
+                const SizedBox(height: 12),
+                _teamIdentity(context, Team.b, horizontal: true),
+              ] else
+                Row(
+                  children: [
+                    Expanded(child: _teamIdentity(context, Team.a)),
+                    Expanded(child: _centralScore(context)),
+                    Expanded(child: _teamIdentity(context, Team.b)),
+                  ],
+                ),
+              if (_hasClassicScorers(list)) ...[
+                const SizedBox(height: 14),
+                Divider(color: context.colors.background700, height: 1),
+                const SizedBox(height: 10),
+                if (compact)
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      for (final team in [Team.a, Team.b])
+                        if (_teamScorers(team, list).isNotEmpty ||
+                            _unassignedGoals(team) > 0)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 10),
+                            child: _classicScorersColumn(
+                              context,
+                              team,
+                              list,
+                              compact: true,
+                            ),
+                          ),
+                    ],
+                  )
+                else
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: _classicScorersColumn(context, Team.a, list),
+                      ),
+                      const SizedBox(width: 16),
+                      Expanded(
+                        child: _classicScorersColumn(context, Team.b, list),
+                      ),
+                    ],
+                  ),
+              ],
+            ],
+            if (participants.isLoading || participants.hasError) ...[
+              const SizedBox(height: 10),
+              Text(
+                participants.hasError
+                    ? 'Buteurs indisponibles'
+                    : 'Chargement des buteurs…',
+                style: TextStyle(
+                  color: context.colors.foreground400,
+                  fontSize: 12,
+                ),
+              ),
+            ],
           ],
-        ],
-        if (participants.isLoading || participants.hasError) ...[
-          const SizedBox(height: 10),
-          Text(
-            participants.hasError
-                ? 'Buteurs indisponibles'
-                : 'Chargement des buteurs…',
-            style: TextStyle(color: context.colors.foreground400, fontSize: 12),
-          ),
-        ],
-      ],
+        );
+      },
     );
   }
 
@@ -84,82 +127,82 @@ class HomeSessionResult extends ConsumerWidget {
     );
   }
 
-  Widget _teamIdentity(BuildContext context, Team team) {
+  Widget _teamIdentity(
+    BuildContext context,
+    Team team, {
+    bool horizontal = false,
+  }) {
     final color = session.teamColor(context, team);
-    return Column(
-      children: [
-        Text(
-          session.teamName(team),
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            color: color,
-            fontWeight: FontWeight.w600,
-            fontSize: 13,
-          ),
-        ),
-        const SizedBox(height: 10),
-        Container(
-          width: 48,
-          height: 54,
-          decoration: BoxDecoration(
-            color: color.withValues(alpha: 0.12),
-            borderRadius: BorderRadius.circular(16),
-          ),
-          child: Icon(Remix.shield_fill, color: color, size: 34),
-        ),
-      ],
+    final name = Text(
+      session.teamName(team),
+      textAlign: horizontal ? TextAlign.start : TextAlign.center,
+      style: TextStyle(color: color, fontWeight: FontWeight.w600, fontSize: 13),
     );
+    final shield = Container(
+      width: 48,
+      height: 54,
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: Icon(Remix.shield_fill, color: color, size: 34),
+    );
+    return horizontal
+        ? Row(
+            children: [
+              shield,
+              const SizedBox(width: 10),
+              Expanded(child: name),
+            ],
+          )
+        : Column(children: [name, const SizedBox(height: 10), shield]);
   }
 
   Widget _centralScore(BuildContext context) {
     final scoreA = session.scoreA ?? 0;
     final scoreB = session.scoreB ?? 0;
-    return Center(
-      child: FittedBox(
-        fit: BoxFit.scaleDown,
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(
-              '$scoreA',
-              semanticsLabel: '$scoreA buts',
-              style: TextStyle(
-                color: context.colors.foreground50,
-                fontSize: 34,
-                fontWeight: FontWeight.w900,
-              ),
-            ),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 8),
-              child: Text(
-                '-',
-                style: TextStyle(
-                  color: context.colors.foreground400,
-                  fontSize: 28,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-            ),
-            Text(
-              '$scoreB',
-              semanticsLabel: '$scoreB buts',
-              style: TextStyle(
-                color: context.colors.foreground50,
-                fontSize: 34,
-                fontWeight: FontWeight.w900,
-              ),
-            ),
-          ],
+    return Wrap(
+      alignment: WrapAlignment.center,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 8,
+      runSpacing: 4,
+      children: [
+        Text(
+          '$scoreA',
+          semanticsLabel: '$scoreA buts',
+          style: TextStyle(
+            color: context.colors.foreground50,
+            fontSize: 34,
+            fontWeight: FontWeight.w900,
+          ),
         ),
-      ),
+        Text(
+          '-',
+          style: TextStyle(
+            color: context.colors.foreground400,
+            fontSize: 28,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        Text(
+          '$scoreB',
+          semanticsLabel: '$scoreB buts',
+          style: TextStyle(
+            color: context.colors.foreground50,
+            fontSize: 34,
+            fontWeight: FontWeight.w900,
+          ),
+        ),
+      ],
     );
   }
 
   Widget _classicScorersColumn(
     BuildContext context,
     Team team,
-    List<SessionParticipantDetail>? participants,
-  ) {
+    List<SessionParticipantDetail>? participants, {
+    bool compact = false,
+  }) {
     final color = session.teamColor(context, team);
     final scorers = _teamScorers(team, participants);
     final unassigned = _unassignedGoals(team);
@@ -167,6 +210,15 @@ class HomeSessionResult extends ConsumerWidget {
       key: ValueKey('home-team-${team.name}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (compact)
+          Text(
+            session.teamName(team),
+            style: TextStyle(
+              color: color,
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
         for (final scorer in scorers)
           _scorer(
             context,
@@ -174,7 +226,7 @@ class HomeSessionResult extends ConsumerWidget {
             scorer.playerName,
             scorer.participation.goals,
             color,
-            centered: true,
+            centered: !compact,
           ),
         if (unassigned > 0)
           _scorer(
@@ -183,7 +235,7 @@ class HomeSessionResult extends ConsumerWidget {
             'Non attribués',
             unassigned,
             color,
-            centered: true,
+            centered: !compact,
           ),
       ],
     );
@@ -192,8 +244,9 @@ class HomeSessionResult extends ConsumerWidget {
   Widget _tournamentTeamBlock(
     BuildContext context,
     Team team,
-    List<SessionParticipantDetail>? participants,
-  ) {
+    List<SessionParticipantDetail>? participants, {
+    required bool compact,
+  }) {
     final color = session.teamColor(context, team);
     final wins = switch (team) {
       Team.a => session.winsA,
@@ -226,17 +279,26 @@ class HomeSessionResult extends ConsumerWidget {
                 style: TextStyle(color: color, fontWeight: FontWeight.w600),
               ),
             ),
-            const SizedBox(width: 12),
-            Text(
-              '$wins V',
-              semanticsLabel: '$wins victoires',
-              style: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.w900,
+            if (!compact) const SizedBox(width: 12),
+            if (!compact)
+              Text(
+                '$wins V',
+                semanticsLabel: '$wins victoires',
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w900,
+                ),
               ),
-            ),
           ],
         ),
+        if (compact) ...[
+          const SizedBox(height: 6),
+          Text(
+            '$wins V',
+            semanticsLabel: '$wins victoires',
+            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
+          ),
+        ],
         if (hasScorers) ...[
           const SizedBox(height: 8),
           for (final scorer in scorers)
@@ -259,18 +321,21 @@ class HomeSessionResult extends ConsumerWidget {
     List<SessionParticipantDetail>? participants,
   ) {
     if (participants == null) return const [];
-    final list = participants
-        .where(
-          (p) =>
-              p.participation.sessionId == session.id &&
-              p.participation.team == team &&
-              p.participation.goals > 0,
-        )
-        .toList()
-      ..sort((a, b) {
-        final goals = b.participation.goals.compareTo(a.participation.goals);
-        return goals != 0 ? goals : a.playerName.compareTo(b.playerName);
-      });
+    final list =
+        participants
+            .where(
+              (p) =>
+                  p.participation.sessionId == session.id &&
+                  p.participation.team == team &&
+                  p.participation.goals > 0,
+            )
+            .toList()
+          ..sort((a, b) {
+            final goals = b.participation.goals.compareTo(
+              a.participation.goals,
+            );
+            return goals != 0 ? goals : a.playerName.compareTo(b.playerName);
+          });
     return list;
   }
 
@@ -303,7 +368,10 @@ class HomeSessionResult extends ConsumerWidget {
             Text(
               name,
               textAlign: centered ? TextAlign.center : TextAlign.start,
-              style: TextStyle(color: context.colors.foreground300, fontSize: 12),
+              style: TextStyle(
+                color: context.colors.foreground300,
+                fontSize: 12,
+              ),
             ),
             Row(
               mainAxisSize: MainAxisSize.min,

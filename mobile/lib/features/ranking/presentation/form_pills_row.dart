@@ -27,12 +27,14 @@ class FormPillsRow extends StatelessWidget {
               child: Container(
                 constraints: const BoxConstraints(minWidth: 20, minHeight: 20),
                 padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                alignment: Alignment.center,
                 decoration: BoxDecoration(
                   color: _outcomeColor(colors, outcome).withValues(alpha: 0.16),
                   borderRadius: BorderRadius.circular(6),
                   border: Border.all(
-                    color: _outcomeColor(colors, outcome).withValues(alpha: 0.45),
+                    color: _outcomeColor(
+                      colors,
+                      outcome,
+                    ).withValues(alpha: 0.45),
                   ),
                 ),
                 child: Text(

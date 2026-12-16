@@ -1,9 +1,12 @@
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:remixicon/remixicon.dart';
+
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../application/team_provider.dart';
 import '../domain/team_info.dart';
@@ -68,7 +71,11 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
                       color: context.colors.primary500.withValues(alpha: 0.15),
                       borderRadius: BorderRadius.circular(10),
                     ),
-                    child: Icon(Remix.group_line, size: 20, color: context.colors.primary500),
+                    child: Icon(
+                      Remix.group_line,
+                      size: 20,
+                      color: context.colors.primary500,
+                    ),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -81,13 +88,6 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
                             color: context.colors.foreground50,
                             fontWeight: FontWeight.bold,
                             fontSize: 18,
-                          ),
-                        ),
-                        Text(
-                          'Basculez entre vos groupes ou créez-en un nouveau',
-                          style: TextStyle(
-                            color: context.colors.foreground400,
-                            fontSize: 12,
                           ),
                         ),
                       ],
@@ -113,7 +113,9 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
                         child: Center(
                           child: Text(
                             'Aucun groupe configuré',
-                            style: TextStyle(color: context.colors.foreground400),
+                            style: TextStyle(
+                              color: context.colors.foreground400,
+                            ),
                           ),
                         ),
                       );
@@ -121,22 +123,38 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
 
                     return ListView.separated(
                       shrinkWrap: true,
-                      itemCount: teams.length,
+                      itemCount: teams.length + 1,
                       separatorBuilder: (_, _) => const SizedBox(height: 10),
                       itemBuilder: (context, index) {
-                        final team = teams[index];
+                        if (index == 0) {
+                          return Padding(
+                            padding: const EdgeInsets.only(bottom: 6),
+                            child: Text(
+                              'Basculez entre vos groupes ou créez-en un nouveau',
+                              style: TextStyle(
+                                color: context.colors.foreground400,
+                                fontSize: 12,
+                              ),
+                            ),
+                          );
+                        }
+                        final team = teams[index - 1];
                         final isActive = team.id == activeTeam?.id;
                         return _TeamTile(
                           team: team,
                           isActive: isActive,
                           onTap: () async {
                             if (!isActive) {
-                              await ref.read(teamInfoProvider.notifier).switchTeam(team.id);
+                              await ref
+                                  .read(teamInfoProvider.notifier)
+                                  .switchTeam(team.id);
                               if (context.mounted) {
                                 Navigator.of(context).pop();
                                 ScaffoldMessenger.of(context).showSnackBar(
                                   SnackBar(
-                                    content: Text('Groupe actif : ${team.name}'),
+                                    content: Text(
+                                      'Groupe actif : ${team.name}',
+                                    ),
                                     duration: const Duration(seconds: 2),
                                   ),
                                 );
@@ -215,7 +233,8 @@ class _TeamTile extends ConsumerWidget {
             width: isActive ? 1.5 : 1,
           ),
         ),
-        child: Row(
+        child: AdaptiveRow(
+          minimumRowWidth: 200,
           children: [
             // Shield avatar
             Container(
@@ -229,9 +248,13 @@ class _TeamTile extends ConsumerWidget {
               ),
               child: Center(
                 child: Text(
-                  team.name.isNotEmpty ? team.name.substring(0, 1).toUpperCase() : 'E',
+                  team.name.isNotEmpty
+                      ? team.name.substring(0, 1).toUpperCase()
+                      : 'E',
                   style: TextStyle(
-                    color: isActive ? context.colors.primary500 : context.colors.foreground200,
+                    color: isActive
+                        ? context.colors.primary500
+                        : context.colors.foreground200,
                     fontWeight: FontWeight.bold,
                     fontSize: 18,
                   ),
@@ -245,7 +268,7 @@ class _TeamTile extends ConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
+                  AdaptiveRow(
                     children: [
                       Flexible(
                         child: Text(
@@ -255,15 +278,19 @@ class _TeamTile extends ConsumerWidget {
                             fontWeight: FontWeight.bold,
                             fontSize: 15,
                           ),
-                          overflow: TextOverflow.ellipsis,
                         ),
                       ),
                       if (isActive) ...[
                         const SizedBox(width: 8),
                         Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 6,
+                            vertical: 2,
+                          ),
                           decoration: BoxDecoration(
-                            color: context.colors.primary500.withValues(alpha: 0.2),
+                            color: context.colors.primary500.withValues(
+                              alpha: 0.2,
+                            ),
                             borderRadius: BorderRadius.circular(6),
                           ),
                           child: Text(
@@ -279,7 +306,7 @@ class _TeamTile extends ConsumerWidget {
                     ],
                   ),
                   const SizedBox(height: 4),
-                  Row(
+                  AdaptiveRow(
                     children: [
                       Text(
                         team.format,
@@ -323,7 +350,11 @@ class _TeamTile extends ConsumerWidget {
             if (isActive)
               Icon(Remix.check_line, color: context.colors.primary500, size: 20)
             else
-              Icon(Remix.arrow_right_s_line, color: context.colors.foreground600, size: 18),
+              Icon(
+                Remix.arrow_right_s_line,
+                color: context.colors.foreground600,
+                size: 18,
+              ),
           ],
         ),
       ),
