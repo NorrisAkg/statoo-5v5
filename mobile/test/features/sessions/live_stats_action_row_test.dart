@@ -10,6 +10,7 @@ import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/live_stats_panel.dart';
+import 'package:statoo/features/sessions/presentation/goal_attribution_sheet.dart';
 
 Widget _buildTestWidget({
   required Session session,
@@ -20,16 +21,20 @@ Widget _buildTestWidget({
 }) {
   return ProviderScope(
     overrides: [
-      liveJournalProvider(session.id).overrideWith((ref) async => [
-        {'id': 'dummy', 'action': {'type': 'goal', 'team': 'A', 'player': 'player1'}},
-      ]),
+      liveJournalProvider(session.id).overrideWith(
+        (ref) async => [
+          {
+            'id': 'dummy',
+            'action': {'type': 'goal', 'team': 'A', 'player': 'player1'},
+          },
+        ],
+      ),
     ],
     child: MaterialApp(
       theme: theme ?? AppTheme.darkTheme,
       builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(textScale),
-        ),
+        data: MediaQuery.of(context)
+            .copyWith(textScaler: TextScaler.linear(textScale)),
         child: child!,
       ),
       home: Scaffold(
@@ -85,10 +90,7 @@ void main() {
       "RED-01: Nom de l'équipe active sous les onglets est supprimé (aucun doublon)",
       (tester) async {
         await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
+          _buildTestWidget(session: testSession, players: testPlayers),
         );
         await tester.pumpAndSettle();
 
@@ -98,8 +100,7 @@ void main() {
         expect(
           teamANodes,
           findsOneWidget,
-          reason:
-              "Le nom de l'équipe ne doit plus être doublonné sous les onglets.",
+          reason: "Le nom de l'équipe ne doit plus être doublonné sous les onglets.",
         );
       },
     );
@@ -108,10 +109,7 @@ void main() {
       'RED-02: Barre supérieure épurée : [Ajouter un but] et [Annuler], aucun carton en haut',
       (tester) async {
         await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
+          _buildTestWidget(session: testSession, players: testPlayers),
         );
         await tester.pumpAndSettle();
 
@@ -121,7 +119,10 @@ void main() {
         expect(find.text('Ajouter un but'), findsOneWidget);
 
         // 2. Bouton Annuler présent
-        final undoButton = find.widgetWithText(OutlinedButton, 'Annuler la dernière action');
+        final undoButton = find.widgetWithText(
+          OutlinedButton,
+          'Annuler la dernière action',
+        );
         expect(undoButton, findsOneWidget);
 
         // 3. Aucun bouton carton d'équipe dans la barre supérieure
@@ -136,60 +137,56 @@ void main() {
       },
     );
 
-    testWidgets(
-      'RED-03: Alignement des 2 actions sur une seule ligne (Row)',
-      (tester) async {
-        await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
-        );
-        await tester.pumpAndSettle();
+    testWidgets('RED-03: Alignement des 2 actions sur une seule ligne (Row)', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _buildTestWidget(session: testSession, players: testPlayers),
+      );
+      await tester.pumpAndSettle();
 
-        final goalButton = find.byTooltip('Ajouter un but');
-        final undoButton = find.widgetWithText(OutlinedButton, 'Annuler la dernière action');
+      final goalButton = find.byTooltip('Ajouter un but');
+      final undoButton = find.widgetWithText(
+        OutlinedButton,
+        'Annuler la dernière action',
+      );
 
-        expect(goalButton, findsOneWidget);
-        expect(undoButton, findsOneWidget);
+      expect(goalButton, findsOneWidget);
+      expect(undoButton, findsOneWidget);
 
-        // Vérification de l'alignement horizontal (même centre vertical Y)
-        final goalCenter = tester.getCenter(goalButton);
-        final undoCenter = tester.getCenter(undoButton);
+      // Vérification de l'alignement horizontal (même centre vertical Y)
+      final goalCenter = tester.getCenter(goalButton);
+      final undoCenter = tester.getCenter(undoButton);
 
-        expect(
-          (goalCenter.dy - undoCenter.dy).abs(),
-          lessThan(2.0),
-          reason: 'Le bouton but et le bouton annuler doivent être alignés sur la même ligne.',
-        );
-      },
-    );
+      expect(
+        (goalCenter.dy - undoCenter.dy).abs(),
+        lessThan(2.0),
+        reason: 'Le bouton but et le bouton annuler doivent être alignés sur la même ligne.',
+      );
+    });
 
     testWidgets(
       'RED-04: Clic sur le bouton But ouvre le dialogue "Qui a marqué ?"',
       (tester) async {
         await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
+          _buildTestWidget(session: testSession, players: testPlayers),
         );
         await tester.pumpAndSettle();
 
         await tester.tap(find.byTooltip('Ajouter un but'));
         await tester.pumpAndSettle();
 
-        expect(find.text('Qui a marqué ?'), findsOneWidget);
+        expect(find.text('1. Buteur'), findsOneWidget);
         expect(
           find.descendant(
-            of: find.byType(AlertDialog),
+            of: find.byType(GoalAttributionSheet),
             matching: find.text('Karim'),
           ),
           findsOneWidget,
         );
         expect(
           find.descendant(
-            of: find.byType(AlertDialog),
+            of: find.byType(GoalAttributionSheet),
             matching: find.text('Youssef'),
           ),
           findsOneWidget,

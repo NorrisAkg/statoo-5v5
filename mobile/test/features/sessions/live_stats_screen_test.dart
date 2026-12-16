@@ -79,21 +79,57 @@ void main() {
 
       // Under player names, raw text labels "buts", "passes", "jaune", "rouge" must be replaced by icons
       final rosterCard = find.byType(AppCard);
-      expect(find.descendant(of: rosterCard, matching: find.textContaining('buts')), findsNothing);
-      expect(find.descendant(of: rosterCard, matching: find.textContaining('passes')), findsNothing);
-      expect(find.descendant(of: rosterCard, matching: find.textContaining('jaune')), findsNothing);
-      expect(find.descendant(of: rosterCard, matching: find.textContaining('rouge')), findsNothing);
+      expect(
+        find.descendant(of: rosterCard, matching: find.textContaining('buts')),
+        findsNothing,
+      );
+      expect(
+        find.descendant(
+          of: rosterCard,
+          matching: find.textContaining('passes'),
+        ),
+        findsNothing,
+      );
+      expect(
+        find.descendant(of: rosterCard, matching: find.textContaining('jaune')),
+        findsNothing,
+      );
+      expect(
+        find.descendant(of: rosterCard, matching: find.textContaining('rouge')),
+        findsNothing,
+      );
 
       // Verify the icons are present for the players
       // For each player (Karim and Youssef), there should be football_line and SoccerShoeIcon
-      expect(find.descendant(of: rosterCard, matching: find.byIcon(Remix.football_line)), findsNWidgets(2));
-      expect(find.descendant(of: rosterCard, matching: find.byType(SoccerShoeIcon)), findsNWidgets(2));
+      expect(
+        find.descendant(
+          of: rosterCard,
+          matching: find.byIcon(Remix.football_line),
+        ),
+        findsNWidgets(2),
+      );
+      expect(
+        find.descendant(of: rosterCard, matching: find.byType(SoccerShoeIcon)),
+        findsNWidgets(2),
+      );
 
       // Verify counts are displayed
-      expect(find.descendant(of: rosterCard, matching: find.text('3')), findsOneWidget); // Karim's goals
-      expect(find.descendant(of: rosterCard, matching: find.text('2')), findsOneWidget); // Karim's assists
-      expect(find.descendant(of: rosterCard, matching: find.text('1')), findsNWidgets(2)); // Karim's yellow and red cards
-      expect(find.descendant(of: rosterCard, matching: find.text('0')), findsNWidgets(4)); // Youssef's 0s
+      expect(
+        find.descendant(of: rosterCard, matching: find.text('3')),
+        findsOneWidget,
+      ); // Karim's goals
+      expect(
+        find.descendant(of: rosterCard, matching: find.text('2')),
+        findsOneWidget,
+      ); // Karim's assists
+      expect(
+        find.descendant(of: rosterCard, matching: find.text('1')),
+        findsNWidgets(2),
+      ); // Karim's yellow and red cards
+      expect(
+        find.descendant(of: rosterCard, matching: find.text('0')),
+        findsNWidgets(4),
+      ); // Youssef's 0s
 
       // Verify accessible semantics are retained
       expect(
@@ -107,10 +143,7 @@ void main() {
       );
       expect(
         find.byWidgetPredicate(
-          (w) =>
-              w is Semantics &&
-              w.properties.label ==
-                  'Youssef: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges',
+          (w) => w is Semantics && w.properties.label == 'Youssef: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges',
         ),
         findsOneWidget,
       );
@@ -176,7 +209,7 @@ void main() {
           );
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
-          final goal = find.byTooltip('Ajouter un but');
+          final goal = find.byKey(const Key('tournament_goal_a'));
           await tester.dragUntilVisible(
             goal.hitTestable(),
             find.byType(ListView).first,
@@ -189,16 +222,10 @@ void main() {
           await tester.ensureVisible(
             find.text('Jean-Baptiste de La Roche Saint-André').last,
           );
-          await tester.tap(
-            find.widgetWithText(
-              TextButton,
-              'Jean-Baptiste de La Roche Saint-André',
-            ),
-          );
+          await tester.tap(find.byKey(const Key('scorer_tile_a')));
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
-          await tester.ensureVisible(find.text('Annuler le but'));
-          await tester.tap(find.text('Annuler le but'));
+          await tester.binding.handlePopRoute();
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
         });
@@ -260,25 +287,23 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(
-        tester
-            .getSize(find.byTooltip('Ajouter un but'))
-            .height,
+        tester.getSize(find.byTooltip('Ajouter un but')).height,
         greaterThanOrEqualTo(48),
       );
       await tester.tap(goal);
       await tester.pumpAndSettle();
-      expect(find.text('Qui a marqué ?'), findsOneWidget);
-      await tester.tap(find.widgetWithText(TextButton, 'Karim'));
+      expect(find.text('1. Buteur'), findsOneWidget);
+      await tester.tap(find.text('Karim').last);
       await tester.pumpAndSettle();
-      expect(find.text('But de Karim'), findsOneWidget);
-      expect(find.text('Aucun passeur'), findsOneWidget);
-      expect(find.text('Retour au buteur'), findsOneWidget);
-      await tester.tap(find.text('Retour au buteur'));
+      expect(find.text('But de Karim !'), findsOneWidget);
+      expect(find.text('But solo (sans passeur)'), findsOneWidget);
+      expect(find.text('← Changer'), findsOneWidget);
+      await tester.tap(find.text('← Changer'));
       await tester.pumpAndSettle();
-      expect(find.text('Qui a marqué ?'), findsOneWidget);
-      await tester.tap(find.text('Annuler le but'));
+      expect(find.text('1. Buteur'), findsOneWidget);
+      await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
-      expect(find.text('Qui a marqué ?'), findsNothing);
+      expect(find.text('1. Buteur'), findsNothing);
       expect(tester.takeException(), isNull);
     });
   }
@@ -373,16 +398,20 @@ void main() {
       expect(tabBDeco.border?.top.color, Colors.transparent);
 
       // Verify player count badges (2 for Team A, 1 for Team B)
-      final counterAText = tester.widget<Text>(find.descendant(
-        of: find.widgetWithText(AnimatedContainer, 'Galactiques'),
-        matching: find.text('2'),
-      ));
+      final counterAText = tester.widget<Text>(
+        find.descendant(
+          of: find.widgetWithText(AnimatedContainer, 'Galactiques'),
+          matching: find.text('2'),
+        ),
+      );
       expect(counterAText.style?.color, colorA);
 
-      final counterBText = tester.widget<Text>(find.descendant(
-        of: find.widgetWithText(AnimatedContainer, 'Invincibles'),
-        matching: find.text('1'),
-      ));
+      final counterBText = tester.widget<Text>(
+        find.descendant(
+          of: find.widgetWithText(AnimatedContainer, 'Invincibles'),
+          matching: find.text('1'),
+        ),
+      );
       expect(counterBText.style?.color, isNot(colorB));
 
       // Verify team A players are visible initially

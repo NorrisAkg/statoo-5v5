@@ -34,6 +34,8 @@ class SessionCelebration extends StatefulWidget {
     this.participants = const [],
     this.mvpWeights = MvpWeights.defaults,
     this.onShareSummary,
+    this.onContinue,
+    this.continueLabel = 'Continuer',
     super.key,
   });
 
@@ -41,6 +43,8 @@ class SessionCelebration extends StatefulWidget {
   final List<SessionParticipantDetail> participants;
   final MvpWeights mvpWeights;
   final VoidCallback? onShareSummary;
+  final VoidCallback? onContinue;
+  final String continueLabel;
 
   @override
   State<SessionCelebration> createState() => _SessionCelebrationState();
@@ -70,16 +74,25 @@ class _SessionCelebrationState extends State<SessionCelebration>
 
   @override
   Widget build(BuildContext context) {
+    final participants = widget.participants
+        .where((p) => p.participation.sessionId == widget.session.id)
+        .toList();
     final mvps = computeMatchMvps(
       widget.session,
-      widget.participants,
+      participants,
       weights: widget.mvpWeights,
     );
     final reduceMotion = MediaQuery.disableAnimationsOf(context);
+    final largeText = MediaQuery.textScalerOf(context).scale(16) > 22;
+    final message = sessionCelebrationMessage(widget.session);
 
     return AlertDialog(
       scrollable: true,
-      title: Text(sessionCelebrationMessage(widget.session)),
+      insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 24),
+      titlePadding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
+      contentPadding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+      actionsPadding: const EdgeInsets.all(16),
+      title: Text(largeText ? 'Séance clôturée' : message),
       content: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -102,6 +115,35 @@ class _SessionCelebrationState extends State<SessionCelebration>
               ),
             ),
           const Text('La séance est clôturée. Merci à tous les participants !'),
+          if (largeText) ...[const SizedBox(height: 12), Text(message)],
+          const SizedBox(height: 14),
+          for (final team
+              in widget.session.sessionType == SessionType.tournament3
+                  ? Team.values
+                  : [Team.a, Team.b]) ...[
+            Text(
+              '${widget.session.teamName(team)} · ${widget.session.sessionType == SessionType.tournament3 ? [widget.session.winsA, widget.session.winsB, widget.session.winsC][team.index] : [widget.session.scoreA ?? 0, widget.session.scoreB ?? 0][team.index]} ${widget.session.sessionType == SessionType.tournament3 ? 'victoires' : 'buts'}',
+              style: Theme.of(context).textTheme.titleSmall,
+            ),
+            for (final player in participants.where(
+              (p) =>
+                  p.participation.team == team &&
+                  (p.participation.goals > 0 || p.participation.assists > 0),
+            ))
+              Text(
+                '${player.displayName} · ${player.participation.goals} but(s) · ${player.participation.assists} passe(s)',
+              ),
+            if ([
+                  widget.session.unassignedGoalsA,
+                  widget.session.unassignedGoalsB,
+                  widget.session.unassignedGoalsC,
+                ][team.index] >
+                0)
+              Text(
+                '${[widget.session.unassignedGoalsA, widget.session.unassignedGoalsB, widget.session.unassignedGoalsC][team.index]} but(s) non attribué(s)',
+              ),
+            const SizedBox(height: 10),
+          ],
           if (mvps.isNotEmpty) ...[
             const SizedBox(height: 14),
             if (reduceMotion)
@@ -140,8 +182,8 @@ class _SessionCelebrationState extends State<SessionCelebration>
           ),
         FilledButton(
           style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),
-          onPressed: () => Navigator.of(context).pop(),
-          child: const Text('Continuer'),
+          onPressed: widget.onContinue ?? () => Navigator.of(context).pop(),
+          child: Text(widget.continueLabel),
         ),
       ],
     );

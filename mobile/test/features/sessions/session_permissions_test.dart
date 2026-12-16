@@ -115,7 +115,7 @@ void main() {
     );
     await tester.tap(goal);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Buteur non renseigné'));
+    await tester.tap(find.byKey(const Key('goal_unattributed_button')));
     await tester.pumpAndSettle();
     expect(find.textContaining('SG a été retiré'), findsWidgets);
     expect(tester.takeException(), isNull);

@@ -7,6 +7,7 @@ import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/soccer_shoe_icon.dart';
+import '../../team/application/team_provider.dart';
 import '../application/sessions_provider.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
@@ -35,6 +36,7 @@ class LiveStatsPanel extends ConsumerStatefulWidget {
 class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
   Team selected = Team.a;
   bool busy = false;
+  bool pickingGoal = false;
   String? message;
   bool get writable => widget.editable && !busy;
   String name(String? id) =>
@@ -77,34 +79,38 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
   /// Saisie d'un but (buteur puis passeur). Les cartons passent par
   /// [_openDisciplineSheet].
   Future<void> pickGoal({String? player, String? edit, Team? eventTeam}) async {
-    if (!writable) return;
+    if (!writable || pickingGoal) return;
+    pickingGoal = true;
+    final sessionId = widget.session.id;
+    final group = ref.read(activeTeamIdProvider);
     final team = eventTeam ?? selected;
     final players = widget.players
-        .where((p) => p.participation.team == team)
+        .where(
+          (p) =>
+              p.participation.team == team &&
+              p.participation.sessionId == sessionId,
+        )
         .toList();
-    final Map<String, dynamic>? action;
-    if (player == null && edit == null) {
-      action = await showGoalAttributionSheet(
+    try {
+      final action = await showGoalAttributionSheet(
         context: context,
         team: team,
         teamName: widget.session.teamName(team),
         teamColor: widget.session.teamColor(context, team),
         players: players,
+        initialScorer: player,
+        editing: edit != null,
       );
-    } else {
-      action = await showDialog<Map<String, dynamic>>(
-        context: context,
-        builder: (context) => _LivePicker(
-          team: team,
-          teamName: widget.session.teamName(team),
-          teamColor: widget.session.teamColor(context, team),
-          players: players,
-          initial: player,
-          editing: edit != null,
-        ),
-      );
+      if (action != null &&
+          mounted &&
+          writable &&
+          widget.session.id == sessionId &&
+          ref.read(activeTeamIdProvider) == group) {
+        await mutate(action, edit: edit);
+      }
+    } finally {
+      pickingGoal = false;
     }
-    if (action != null && mounted) await mutate(action, edit: edit);
   }
 
   Future<void> _openDisciplineSheet(SessionParticipantDetail p) async {
@@ -213,43 +219,44 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         if (widget.editable) ...[
           AdaptiveRow(
             children: [
-              Expanded(
-                child: Tooltip(
-                  message: 'Ajouter un but',
-                  child: OutlinedButton(
-                    style: OutlinedButton.styleFrom(
-                      minimumSize: const Size(48, 48),
-                      padding: const EdgeInsets.symmetric(horizontal: 4),
-                    ),
-                    onPressed: writable ? pickGoal : null,
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Icon(
-                          Remix.football_line,
-                          size: 20,
-                          color: context.colors.foreground50,
-                        ),
-                        const SizedBox(width: 4),
-                        Icon(
-                          Remix.add_line,
-                          size: 16,
-                          color: context.colors.foreground50,
-                        ),
-                        const SizedBox(width: 6),
-                        const Flexible(
-                          child: Text(
-                            'Ajouter un but',
-                            textAlign: TextAlign.center,
+              if (!isTournament)
+                Expanded(
+                  child: Tooltip(
+                    message: 'Ajouter un but',
+                    child: OutlinedButton(
+                      style: OutlinedButton.styleFrom(
+                        minimumSize: const Size(48, 48),
+                        padding: const EdgeInsets.symmetric(horizontal: 4),
+                      ),
+                      onPressed: writable ? pickGoal : null,
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Icon(
+                            Remix.football_line,
+                            size: 20,
+                            color: context.colors.foreground50,
                           ),
-                        ),
-                      ],
+                          const SizedBox(width: 4),
+                          Icon(
+                            Remix.add_line,
+                            size: 16,
+                            color: context.colors.foreground50,
+                          ),
+                          const SizedBox(width: 6),
+                          const Flexible(
+                            child: Text(
+                              'Ajouter un but',
+                              textAlign: TextAlign.center,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
-              ),
-              const SizedBox(width: 8),
+              if (!isTournament) const SizedBox(width: 8),
               Expanded(
                 child: OutlinedButton(
                   style: OutlinedButton.styleFrom(
@@ -461,7 +468,11 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
                       if (widget.editable && type == 'goal')
                         TextButton(
                           onPressed: writable
-                              ? () => pickGoal(edit: entry.key, eventTeam: t)
+                              ? () => pickGoal(
+                                  edit: entry.key,
+                                  eventTeam: t,
+                                  player: a['player'] as String?,
+                                )
                               : null,
                           child: const Text('Modifier ce but'),
                         ),
@@ -552,353 +563,66 @@ class _TeamGoalTriggerButton extends StatelessWidget {
   }
 }
 
-class _LivePicker extends StatefulWidget {
-  const _LivePicker({
-    required this.team,
-    required this.teamName,
-    required this.players,
-    this.teamColor,
-    this.initial,
-    this.editing = false,
-  });
-  final String teamName;
-  final Team team;
-  final List<SessionParticipantDetail> players;
-  final Color? teamColor;
-  final String? initial;
-  final bool editing;
-  @override
-  State<_LivePicker> createState() => _LivePickerState();
-}
-
-class _LivePickerState extends State<_LivePicker> {
-  String? scorer;
-  @override
-  void initState() {
-    super.initState();
-    scorer = widget.initial;
-  }
-
-  void finish(String? player, [String? assist]) => Navigator.pop(context, {
-    'type': 'goal',
-    'team': widget.team.name.toUpperCase(),
-    'player': player,
-    'assist': assist,
-    'delta': 1,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = context.colors;
-    final teamColor = widget.teamColor ?? colors.primary500;
-    final assistStep = scorer != null;
-    final scorerName = widget.players
-        .where((p) => p.participation.id == scorer)
-        .firstOrNull
-        ?.playerName;
-
-    return AlertDialog(
-      backgroundColor: colors.background900,
-      surfaceTintColor: Colors.transparent,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(20),
-        side: BorderSide(color: colors.background700),
-      ),
-      contentPadding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
-      titlePadding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
-      actionsPadding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-      scrollable: true,
-      title: _buildTitle(context, assistStep, scorerName, teamColor),
-      content: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 400),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            if (assistStep) ...[
-              _buildSpecialOption(
-                context,
-                title: 'Aucun passeur',
-                subtitle: 'Action individuelle ou sans passeur direct',
-                icon: Remix.close_circle_line,
-                onTap: () => finish(scorer),
-              ),
-              const SizedBox(height: 8),
-              Divider(color: colors.background700, height: 16),
-              const SizedBox(height: 4),
-            ],
-            for (final p in widget.players.where(
-              (p) => !assistStep || p.participation.id != scorer,
-            )) ...[
-              _buildPlayerTile(
-                context,
-                player: p,
-                onTap: () => assistStep
-                    ? finish(scorer, p.participation.id)
-                    : setState(() => scorer = p.participation.id),
-              ),
-              const SizedBox(height: 8),
-            ],
-            if (!assistStep) ...[
-              const SizedBox(height: 4),
-              Divider(color: colors.background700, height: 16),
-              const SizedBox(height: 4),
-              _buildSpecialOption(
-                context,
-                title: 'Buteur non renseigné',
-                subtitle: 'Attribué au score sans joueur nominatif',
-                icon: Remix.question_line,
-                onTap: () => finish(null),
-              ),
-            ],
-          ],
-        ),
-      ),
-      actions: [
-        if (assistStep)
-          TextButton.icon(
-            onPressed: () => setState(() => scorer = null),
-            icon: const Icon(Remix.arrow_left_line, size: 16),
-            label: const Text('Retour au buteur'),
-            style: TextButton.styleFrom(foregroundColor: colors.foreground300),
-          ),
-        TextButton(
-          onPressed: () => Navigator.pop(context),
-          style: TextButton.styleFrom(foregroundColor: colors.foreground400),
-          child: Text(
-            widget.editing ? 'Annuler la modification' : 'Annuler le but',
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildTitle(
-    BuildContext context,
-    bool assistStep,
-    String? scorerName,
-    Color teamColor,
-  ) {
-    final colors = context.colors;
-    final Widget headerIcon;
-    final String titleText;
-    final String? subtitleText;
-
-    if (assistStep) {
-      headerIcon = SoccerShoeIcon(size: 20, color: colors.secondary400);
-      titleText = scorerName != null ? 'But de $scorerName' : 'But';
-      subtitleText = 'Qui lui a fait la passe ?';
-    } else {
-      headerIcon = Icon(
-        Remix.football_line,
-        size: 20,
-        color: colors.primary400,
-      );
-      titleText = 'Qui a marqué ?';
-      subtitleText = "Sélectionnez le buteur de l'action";
-    }
-
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Row(
-          children: [
-            Container(
-              width: 36,
-              height: 36,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                color: colors.background800,
-                borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: colors.background700),
-              ),
-              child: headerIcon,
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    titleText,
-                    style: TextStyle(
-                      color: colors.foreground50,
-                      fontWeight: FontWeight.bold,
-                      fontSize: 18,
-                    ),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    subtitleText,
-                    style: TextStyle(color: colors.foreground400, fontSize: 12),
-                  ),
-                ],
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 12),
-        Container(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-          decoration: BoxDecoration(
-            color: teamColor.withValues(alpha: 0.14),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(color: teamColor.withValues(alpha: 0.28)),
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Container(
-                width: 7,
-                height: 7,
-                decoration: BoxDecoration(
-                  color: teamColor,
-                  shape: BoxShape.circle,
-                ),
-              ),
-              const SizedBox(width: 6),
-              Flexible(
-                child: Text(
-                  widget.teamName,
-                  style: TextStyle(
-                    color: teamColor,
-                    fontWeight: FontWeight.w600,
-                    fontSize: 12,
-                  ),
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildPlayerTile(
-    BuildContext context, {
-    required SessionParticipantDetail player,
-    required VoidCallback onTap,
-  }) {
-    final colors = context.colors;
-    final initial = player.playerName.trim().isNotEmpty
-        ? player.playerName.trim()[0]
-        : '?';
-
-    return TextButton(
-      onPressed: onTap,
-      style: TextButton.styleFrom(
-        backgroundColor: colors.background800,
-        foregroundColor: colors.foreground50,
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-          side: BorderSide(color: colors.background700),
-        ),
-        minimumSize: const Size(48, 48),
-      ),
-      child: Row(
-        children: [
-          InitialAvatar(
-            initial: initial,
-            baseColor: InitialAvatar.colorForName(player.playerName),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Text(
-              player.playerName,
-              style: TextStyle(
-                color: colors.foreground50,
-                fontSize: 15,
-                fontWeight: FontWeight.w600,
-              ),
-              overflow: TextOverflow.ellipsis,
-            ),
-          ),
-          Icon(Remix.arrow_right_s_line, size: 18, color: colors.foreground400),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildSpecialOption(
-    BuildContext context, {
-    required String title,
-    required String subtitle,
-    required IconData icon,
-    required VoidCallback onTap,
-  }) {
-    final colors = context.colors;
-    return TextButton(
-      onPressed: onTap,
-      style: TextButton.styleFrom(
-        backgroundColor: colors.background800.withValues(alpha: 0.5),
-        foregroundColor: colors.foreground300,
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-          side: BorderSide(color: colors.background700),
-        ),
-        minimumSize: const Size(48, 48),
-      ),
-      child: Row(
-        children: [
-          Container(
-            width: 32,
-            height: 32,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: colors.background700.withValues(alpha: 0.7),
-              shape: BoxShape.circle,
-            ),
-            child: Icon(icon, size: 18, color: colors.foreground400),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  title,
-                  style: TextStyle(
-                    color: colors.foreground300,
-                    fontSize: 14,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                Text(
-                  subtitle,
-                  style: TextStyle(color: colors.foreground500, fontSize: 11),
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class LiveWinsBoard extends ConsumerStatefulWidget {
   const LiveWinsBoard({
     required this.session,
     required this.editable,
+    this.players = const [],
     super.key,
   });
   final Session session;
   final bool editable;
+  final List<SessionParticipantDetail> players;
   @override
   ConsumerState<LiveWinsBoard> createState() => _LiveWinsBoardState();
 }
 
 class _LiveWinsBoardState extends ConsumerState<LiveWinsBoard> {
   bool busy = false;
+  Future<void> goal(Team team) async {
+    if (busy || !widget.editable) return;
+    setState(() => busy = true);
+    final sessionId = widget.session.id;
+    final group = ref.read(activeTeamIdProvider);
+    try {
+      final action = await showGoalAttributionSheet(
+        context: context,
+        team: team,
+        teamName: widget.session.teamName(team),
+        teamColor: widget.session.teamColor(context, team),
+        players: widget.players
+            .where(
+              (p) =>
+                  p.participation.sessionId == sessionId &&
+                  p.participation.team == team,
+            )
+            .toList(),
+      );
+      if (!mounted ||
+          !widget.editable ||
+          widget.session.id != sessionId ||
+          ref.read(activeTeamIdProvider) != group ||
+          action == null) {
+        return;
+      }
+      await ref.read(sessionsControllerProvider).recordLive(sessionId, action);
+    } on Object catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              e is StateError ? e.message : 'Enregistrement impossible : $e',
+            ),
+          ),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => busy = false);
+    }
+  }
+
   Future<void> change(Team team, int delta) async {
-    if (busy) return;
+    if (busy || !widget.editable) return;
     setState(() => busy = true);
     try {
       await ref.read(sessionsControllerProvider).recordLive(widget.session.id, {
@@ -924,40 +648,62 @@ class _LiveWinsBoardState extends ConsumerState<LiveWinsBoard> {
         for (final t in Team.values)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 4),
-            child: Wrap(
-              alignment: WrapAlignment.spaceBetween,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              spacing: 8,
-              runSpacing: 4,
-              children: [
-                Text(
-                  s.teamName(t),
-                  style: TextStyle(
-                    color: s.teamColor(context, t),
-                    fontWeight: FontWeight.w600,
+            child: AppCard(
+              padding: const EdgeInsets.all(12),
+              child: Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  Text(
+                    s.teamName(t),
+                    style: TextStyle(
+                      color: s.teamColor(context, t),
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
-                ),
-                Text('${[s.winsA, s.winsB, s.winsC][t.index]} victoires'),
-                if (widget.editable)
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      IconButton(
-                        tooltip: 'Retirer une victoire à ${s.teamName(t)}',
-                        onPressed:
-                            !busy && [s.winsA, s.winsB, s.winsC][t.index] > 0
-                            ? () => change(t, -1)
-                            : null,
-                        icon: const Icon(Remix.subtract_line),
-                      ),
-                      IconButton(
-                        tooltip: 'Ajouter une victoire à ${s.teamName(t)}',
-                        onPressed: busy ? null : () => change(t, 1),
-                        icon: const Icon(Remix.add_line),
-                      ),
-                    ],
+                  Text('${[s.winsA, s.winsB, s.winsC][t.index]} victoires'),
+                  Text(
+                    '${widget.players.where((p) => p.participation.sessionId == s.id && p.participation.team == t).fold<int>(0, (sum, p) => sum + p.participation.goals) + [s.unassignedGoalsA, s.unassignedGoalsB, s.unassignedGoalsC][t.index]} but(s)',
                   ),
-              ],
+                  if (widget.editable)
+                    Wrap(
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        IconButton(
+                          tooltip: 'Retirer une victoire à ${s.teamName(t)}',
+                          onPressed:
+                              !busy && [s.winsA, s.winsB, s.winsC][t.index] > 0
+                              ? () => change(t, -1)
+                              : null,
+                          icon: const Icon(Remix.subtract_line),
+                        ),
+                        Tooltip(
+                          message: 'Ajouter une victoire à ${s.teamName(t)}',
+                          child: FilledButton.icon(
+                            key: ValueKey('tournament_win_${t.name}'),
+                            style: FilledButton.styleFrom(
+                              minimumSize: const Size(48, 48),
+                            ),
+                            onPressed: busy ? null : () => change(t, 1),
+                            icon: const Icon(Remix.add_line),
+                            label: const Text('+ Victoire'),
+                          ),
+                        ),
+                        OutlinedButton.icon(
+                          key: ValueKey('tournament_goal_${t.name}'),
+                          style: OutlinedButton.styleFrom(
+                            minimumSize: const Size(48, 48),
+                          ),
+                          onPressed: busy ? null : () => goal(t),
+                          icon: const Icon(Remix.football_line),
+                          label: const Text('+ But'),
+                        ),
+                      ],
+                    ),
+                ],
+              ),
             ),
           ),
       ],

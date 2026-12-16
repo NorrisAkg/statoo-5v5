@@ -1,9 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
+import 'package:statoo/features/sessions/domain/participation.dart';
+import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/session_celebration.dart';
 
+import '../../support/sport_capture.dart';
+import '../../support/v2_layout_fixtures.dart';
+
 void main() {
+  setUpAll(initializeV2Fonts);
   final s = Session(
     id: 's',
     playedAt: DateTime(2026),
@@ -44,7 +52,7 @@ void main() {
           ),
         ),
       );
-      expect(find.textContaining('Atlas'), findsOneWidget);
+      expect(find.textContaining('Atlas'), findsWidgets);
       expect(
         find.byKey(const ValueKey('celebration-confetti')),
         reduced ? findsNothing : findsOneWidget,
@@ -55,21 +63,159 @@ void main() {
   for (final width in [320.0, 393.0]) {
     for (final scale in [1.0, 1.3, 2.0]) {
       for (final dark in [false, true]) {
-        testWidgets('REF-10 celebration $width $scale dark=$dark', (tester) async {
+        testWidgets('REF-10 celebration $width $scale dark=$dark', (
+          tester,
+        ) async {
           tester.view.physicalSize = Size(width, 700);
           tester.view.devicePixelRatio = 1;
           addTearDown(tester.view.resetPhysicalSize);
           addTearDown(tester.view.resetDevicePixelRatio);
-          await tester.pumpWidget(MaterialApp(
-            theme: ThemeData(brightness: dark ? Brightness.dark : Brightness.light),
-            home: MediaQuery(data: MediaQueryData(textScaler: TextScaler.linear(scale)),
-              child: SessionCelebration(session: s.copyWith(teamNames: const {'A': 'Association sportive au nom particulièrement long'}))),
-          ));
+          await tester.pumpWidget(
+            RepaintBoundary(
+              key: const ValueKey('sport_capture'),
+              child: MaterialApp(
+                theme: dark ? AppTheme.darkTheme : AppTheme.lightTheme,
+                home: MediaQuery(
+                  data: MediaQueryData(size: Size(width,700), textScaler: TextScaler.linear(scale)),
+                  child: SessionCelebration(
+                    continueLabel: 'Continuer · Point financier',
+                    onShareSummary: () {},
+                    participants: const [
+                      SessionParticipantDetail(
+                        participation: Participation(
+                          id: 'qa',
+                          sessionId: 's',
+                          playerId: 'qa',
+                          team: Team.a,
+                          goals: 2,
+                        ),
+                        playerName: 'Jean-Baptiste de La Fontaine',
+                      ),
+                    ],
+                    session: s.copyWith(
+                      teamNames: const {
+                        'A':
+                            'Association sportive au nom particulièrement long',
+                      },
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          );
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
-          expect(find.text('Continuer'), findsOneWidget);
+          expect(find.text('Continuer · Point financier'), findsOneWidget);
+          for (final element in find.textContaining('Association').evaluate()) {
+            final paragraph = element.renderObject! as RenderParagraph;
+            final text = (element.widget as Text).data!;
+            for (final word in ['Association', 'particulièrement']) {
+              final offset = text.indexOf(word);
+              expect(
+                paragraph.getBoxesForSelection(
+                  TextSelection(
+                    baseOffset: offset,
+                    extentOffset: offset + word.length,
+                  ),
+                ),
+                hasLength(1),
+                reason: 'Le nom du groupe reste lisible, mot entier : $word',
+              );
+            }
+          }
+          await captureSport(tester, 'cloture-$width-$scale-$dark');
         });
       }
     }
   }
+  for (final tournament in [false, true]) {
+    testWidgets(
+      'SP10 final summary includes score, scorers and unassigned goals tournament=$tournament',
+      (tester) async {
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.darkTheme,
+            home: SessionCelebration(
+              session: s.copyWith(
+                status: SessionStatus.closed,
+                sessionType: tournament
+                    ? SessionType.tournament3
+                    : SessionType.classic2,
+                winsA: 3,
+                winsB: 2,
+                winsC: 1,
+                unassignedGoalsA: 1,
+              ),
+              participants: const [
+                SessionParticipantDetail(
+                  participation: Participation(
+                    id: 'p',
+                    sessionId: 's',
+                    playerId: 'p',
+                    team: Team.a,
+                    goals: 1,
+                    assists: 1,
+                  ),
+                  playerName: 'Alexandre du Grand Quartier',
+                ),
+              ],
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(
+          find.text(tournament ? 'Atlas · 3 victoires' : 'Atlas · 2 buts'),
+          findsOneWidget,
+        );
+        expect(
+          find.textContaining('Alexandre du Grand Quartier · 1 but'),
+          findsOneWidget,
+        );
+        expect(find.text('1 but(s) non attribué(s)'), findsOneWidget);
+        expect(
+          find.text(
+            tournament ? 'Sporting · 1 victoires' : 'Sporting · 0 buts',
+          ),
+          tournament ? findsOneWidget : findsNothing,
+        );
+      },
+    );
+  }
+  testWidgets('SP05 final summary and MVP exclude another session', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.darkTheme,
+        home: SessionCelebration(
+          session: s,
+          participants: const [
+            SessionParticipantDetail(
+              participation: Participation(
+                id: 'real',
+                sessionId: 's',
+                playerId: 'real',
+                team: Team.a,
+                goals: 1,
+              ),
+              playerName: 'Real player',
+            ),
+            SessionParticipantDetail(
+              participation: Participation(
+                id: 'foreign',
+                sessionId: 'other',
+                playerId: 'foreign',
+                team: Team.a,
+                goals: 1000,
+              ),
+              playerName: 'Foreign player',
+            ),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Foreign player'), findsNothing);
+    expect(find.textContaining('Real player'), findsWidgets);
+  });
 }

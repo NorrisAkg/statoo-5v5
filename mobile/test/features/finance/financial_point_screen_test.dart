@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -21,6 +22,8 @@ import 'package:statoo/features/shared/data/shared_service.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
 
 import '../../support/field_labels.dart';
+import '../../support/sport_capture.dart';
+import '../../support/v2_layout_fixtures.dart';
 
 final _date = DateTime(2026, 10, 14);
 
@@ -73,6 +76,7 @@ class _Finance extends FinanceRepository {
 
 void main() {
   setUpAll(() async {
+    await initializeV2Fonts();
     GoogleFonts.config.allowRuntimeFetching = false;
     await initializeDateFormatting('fr_FR');
   });
@@ -92,38 +96,42 @@ void main() {
     String name = 'Alice',
   }) async {
     await tester.pumpWidget(
-      ProviderScope(
-        overrides: [
-          activeTeamIdProvider.overrideWith(
-            () => ActiveTeamIdNotifier(initialValue: 'g'),
-          ),
-          financeRepositoryProvider.overrideWithValue(repo),
-          sharedServiceProvider.overrideWithValue(repo.shared),
-          playersListProvider.overrideWith(() => _Players(name)),
-          sessionDetailProvider('s')
-              .overrideWith((ref) async => Session(id: 's', playedAt: _date)),
-          sessionParticipantsProvider('s').overrideWith((ref) async => []),
-          financialDefaultsProvider.overrideWith(
-            (ref) async => const FinancialDefaults(),
-          ),
-        ],
-        child: MaterialApp(
-          theme: dark ? AppTheme.darkTheme : AppTheme.lightTheme,
-          builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(textScaler: TextScaler.linear(scale)),
-            child: child!,
-          ),
-          home: Builder(
-            builder: (context) => Scaffold(
-              body: TextButton(
-                onPressed: () => Navigator.push(
-                  context,
-                  MaterialPageRoute<void>(
-                    builder: (_) => const FinancialPointScreen(sessionId: 's'),
+      RepaintBoundary(
+        key: const ValueKey('sport_capture'),
+        child: ProviderScope(
+          overrides: [
+            activeTeamIdProvider.overrideWith(
+              () => ActiveTeamIdNotifier(initialValue: 'g'),
+            ),
+            financeRepositoryProvider.overrideWithValue(repo),
+            sharedServiceProvider.overrideWithValue(repo.shared),
+            playersListProvider.overrideWith(() => _Players(name)),
+            sessionDetailProvider('s')
+                .overrideWith((ref) async => Session(id: 's', playedAt: _date)),
+            sessionParticipantsProvider('s').overrideWith((ref) async => []),
+            financialDefaultsProvider.overrideWith(
+              (ref) async => const FinancialDefaults(),
+            ),
+          ],
+          child: MaterialApp(
+            theme: dark ? AppTheme.darkTheme : AppTheme.lightTheme,
+            builder: (context, child) => MediaQuery(
+              data: MediaQuery.of(context)
+                  .copyWith(textScaler: TextScaler.linear(scale)),
+              child: child!,
+            ),
+            home: Builder(
+              builder: (context) => Scaffold(
+                body: TextButton(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(
+                      builder: (_) =>
+                          const FinancialPointScreen(sessionId: 's'),
+                    ),
                   ),
+                  child: const Text('Ouvrir'),
                 ),
-                child: const Text('Ouvrir'),
               ),
             ),
           ),
@@ -168,16 +176,27 @@ void main() {
     await open(tester, repo);
     expect(tester.widget<TextField>(amount()).controller!.text, '');
   });
-  testWidgets('REF-03 zero rate stays empty and existing partial stays intact', (tester) async {
-    final repo = _Finance();
-    repo.point = FinancialPoint(playedAt: _date, rate: 0, lines: repo.point.lines);
-    await open(tester, repo);
-    expect(tester.widget<TextField>(amount()).controller!.text, '');
-    await tester.pumpWidget(const SizedBox());
-    repo.point = FinancialPoint(playedAt: _date, rate: 100, lines: const [FinancialLine(memberId: 'a', contribution: 35)]);
-    await open(tester, repo);
-    expect(tester.widget<TextField>(amount()).controller!.text, '35');
-  });
+  testWidgets(
+    'REF-03 zero rate stays empty and existing partial stays intact',
+    (tester) async {
+      final repo = _Finance();
+      repo.point = FinancialPoint(
+        playedAt: _date,
+        rate: 0,
+        lines: repo.point.lines,
+      );
+      await open(tester, repo);
+      expect(tester.widget<TextField>(amount()).controller!.text, '');
+      await tester.pumpWidget(const SizedBox());
+      repo.point = FinancialPoint(
+        playedAt: _date,
+        rate: 100,
+        lines: const [FinancialLine(memberId: 'a', contribution: 35)],
+      );
+      await open(tester, repo);
+      expect(tester.widget<TextField>(amount()).controller!.text, '35');
+    },
+  );
   testWidgets('REF-04 initial prefill asks before discard', (tester) async {
     await open(tester, _Finance());
     await tester.tap(find.byType(BackButton));
@@ -283,14 +302,22 @@ void main() {
   });
   testWidgets('REF-11 cancelled point never prefills', (tester) async {
     final repo = _Finance();
-    repo.point = FinancialPoint(playedAt: _date, rate: 100, lines: repo.point.lines, cancelled: true);
+    repo.point = FinancialPoint(
+      playedAt: _date,
+      rate: 100,
+      lines: repo.point.lines,
+      cancelled: true,
+    );
     await open(tester, repo);
     expect(tester.widget<TextField>(amount()).controller!.text, '');
   });
-  testWidgets('REF-11 cancelling clears untouched prefills and can validate', (tester) async {
+  testWidgets('REF-11 cancelling clears untouched prefills and can validate', (
+    tester,
+  ) async {
     final repo = _Finance();
     await open(tester, repo);
-    tester.widget<TextField>(amount()).controller!.selection = const TextSelection.collapsed(offset: 1);
+    tester.widget<TextField>(amount()).controller!.selection =
+        const TextSelection.collapsed(offset: 1);
     await tester.tap(find.byType(Switch));
     await tester.pumpAndSettle();
     expect(tester.widget<TextField>(amount()).controller!.text, '');
@@ -302,7 +329,9 @@ void main() {
     expect(repo.point.cancelled, true);
     expect(repo.point.received, 0);
   });
-  testWidgets('REF-11 cancelling preserves manually edited contributions', (tester) async {
+  testWidgets('REF-11 cancelling preserves manually edited contributions', (
+    tester,
+  ) async {
     await open(tester, _Finance());
     await tester.enterText(amount(), '35');
     await tester.tap(find.byType(Switch));
@@ -425,7 +454,49 @@ void main() {
           );
           await tester.pumpAndSettle();
           expect(find.text('Cotisation reçue'), findsOneWidget);
+          final paidBadge = find.byKey(const Key('fp_toggle_a'));
+          expect(tester.getSize(paidBadge).height, greaterThanOrEqualTo(48));
+          expect(
+            find.text('Alice au nom de famille particulièrement long'),
+            findsOneWidget,
+          );
+          final nameParagraph = tester.renderObject<RenderParagraph>(
+            find.text('Alice au nom de famille particulièrement long'),
+          );
+          const nameText = 'Alice au nom de famille particulièrement long';
+          final wordStart = nameText.indexOf('particulièrement');
+          final measurement = TextPainter(
+            text: TextSpan(
+              text: 'particulièrement',
+              style: (nameParagraph.text as TextSpan).style,
+            ),
+            textDirection: TextDirection.ltr,
+            textScaler: nameParagraph.textScaler,
+          )..layout();
+          expect(
+            measurement.width,
+            lessThanOrEqualTo(nameParagraph.size.width),
+            reason: 'La largeur utile doit accueillir un mot de ce nom sans réduction de texte',
+          );
+          measurement.dispose();
+          expect(
+            nameParagraph.getBoxesForSelection(
+              TextSelection(
+                baseOffset: wordStart,
+                extentOffset: wordStart + 'particulièrement'.length,
+              ),
+            ),
+            hasLength(1),
+            reason: 'Le nom reste lisible sans couper un mot pour réserver la place de l’avatar',
+          );
+          expect(repo.saves, 0);
           expect(tester.takeException(), isNull);
+          await captureSport(tester, 'finance-$width-$scale-$dark');
+          await tester.ensureVisible(
+            find.text('Alice au nom de famille particulièrement long'),
+          );
+          await tester.pumpAndSettle();
+          await captureSport(tester, 'finance-identite-$width-$scale-$dark');
           await tester.ensureVisible(find.text('Dépenses').first);
           await tester.pumpAndSettle();
           await tester.tap(find.text('Dépenses').first);

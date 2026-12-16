@@ -12,6 +12,7 @@ import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/live_stats_panel.dart';
+import 'package:statoo/features/sessions/presentation/goal_attribution_sheet.dart';
 
 Widget _buildTestWidget({
   required Session session,
@@ -26,9 +27,8 @@ Widget _buildTestWidget({
     child: MaterialApp(
       theme: theme ?? AppTheme.darkTheme,
       builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(textScale),
-        ),
+        data: MediaQuery.of(context)
+            .copyWith(textScaler: TextScaler.linear(textScale)),
         child: child!,
       ),
       home: Scaffold(
@@ -82,10 +82,7 @@ void main() {
       'Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer',
       (tester) async {
         await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
+          _buildTestWidget(session: testSession, players: testPlayers),
         );
         await tester.pumpAndSettle();
 
@@ -93,34 +90,52 @@ void main() {
         await tester.tap(find.byTooltip('Ajouter un but'));
         await tester.pumpAndSettle();
 
-        final dialog = find.byType(AlertDialog);
+        final dialog = find.byType(GoalAttributionSheet);
         expect(dialog, findsOneWidget);
 
         // Header must contain football icon
         expect(
-          find.descendant(of: dialog, matching: find.byIcon(Remix.football_line)),
+          find.descendant(
+            of: dialog,
+            matching: find.byIcon(Remix.football_line),
+          ),
           findsWidgets,
         );
 
         // Header must display styled team badge with team name
         expect(
-          find.descendant(of: dialog, matching: find.text('Les Aigles')),
+          find.descendant(
+            of: dialog,
+            matching: find.text('But pour Les Aigles'),
+          ),
           findsOneWidget,
         );
 
         // Players must display an InitialAvatar
-        final avatars = find.descendant(of: dialog, matching: find.byType(InitialAvatar));
+        final avatars = find.descendant(
+          of: dialog,
+          matching: find.byType(InitialAvatar),
+        );
         expect(avatars, findsNWidgets(2));
-        expect(find.descendant(of: dialog, matching: find.text('K')), findsOneWidget);
-        expect(find.descendant(of: dialog, matching: find.text('Y')), findsOneWidget);
-
-        // "Buteur non renseigné" must display a dedicated question icon
         expect(
-          find.descendant(of: dialog, matching: find.text('Buteur non renseigné')),
+          find.descendant(of: dialog, matching: find.text('K')),
           findsOneWidget,
         );
         expect(
-          find.descendant(of: dialog, matching: find.byIcon(Remix.question_line)),
+          find.descendant(of: dialog, matching: find.text('Y')),
+          findsOneWidget,
+        );
+
+        // "Buteur non renseigné" must display a dedicated question icon
+        expect(
+          find.descendant(of: dialog, matching: find.text('But non attribué')),
+          findsOneWidget,
+        );
+        expect(
+          find.descendant(
+            of: dialog,
+            matching: find.byIcon(Remix.question_line),
+          ),
           findsOneWidget,
         );
       },
@@ -130,10 +145,7 @@ void main() {
       'Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon',
       (tester) async {
         await tester.pumpWidget(
-          _buildTestWidget(
-            session: testSession,
-            players: testPlayers,
-          ),
+          _buildTestWidget(session: testSession, players: testPlayers),
         );
         await tester.pumpAndSettle();
 
@@ -142,12 +154,15 @@ void main() {
         await tester.pumpAndSettle();
 
         // Select Karim as scorer
-        await tester.tap(find.widgetWithText(TextButton, 'Karim'));
+        await tester.tap(find.byKey(const Key('scorer_tile_part-1')));
         await tester.pumpAndSettle();
 
-        final dialog = find.byType(AlertDialog);
-        expect(find.text('But de Karim'), findsOneWidget);
-        expect(find.text('Qui lui a fait la passe ?'), findsOneWidget);
+        final dialog = find.byType(GoalAttributionSheet);
+        expect(find.text('But de Karim !'), findsOneWidget);
+        expect(
+          find.text('Qui fait la passe décisive ? (1 tap pour valider)'),
+          findsOneWidget,
+        );
 
         // Assist header must contain SoccerShoeIcon
         expect(
@@ -157,11 +172,17 @@ void main() {
 
         // "Aucun passeur" must have close_circle_line icon
         expect(
-          find.descendant(of: dialog, matching: find.text('Aucun passeur')),
+          find.descendant(
+            of: dialog,
+            matching: find.text('But solo (sans passeur)'),
+          ),
           findsOneWidget,
         );
         expect(
-          find.descendant(of: dialog, matching: find.byIcon(Remix.close_circle_line)),
+          find.descendant(
+            of: dialog,
+            matching: find.byIcon(Remix.flashlight_line),
+          ),
           findsOneWidget,
         );
 
@@ -170,22 +191,28 @@ void main() {
           find.descendant(of: dialog, matching: find.byType(InitialAvatar)),
           findsOneWidget,
         );
-        expect(find.descendant(of: dialog, matching: find.text('Y')), findsOneWidget);
+        expect(
+          find.descendant(of: dialog, matching: find.text('Y')),
+          findsOneWidget,
+        );
 
         // "Retour au buteur" must have arrow_left_line icon
         expect(
-          find.descendant(of: dialog, matching: find.text('Retour au buteur')),
+          find.descendant(of: dialog, matching: find.text('← Changer')),
           findsOneWidget,
         );
         expect(
-          find.descendant(of: dialog, matching: find.byIcon(Remix.arrow_left_line)),
+          find.descendant(
+            of: dialog,
+            matching: find.byIcon(Remix.arrow_go_back_line),
+          ),
           findsOneWidget,
         );
 
         // Tapping back returns to scorer step
-        await tester.tap(find.text('Retour au buteur'));
+        await tester.tap(find.text('← Changer'));
         await tester.pumpAndSettle();
-        expect(find.text('Qui a marqué ?'), findsOneWidget);
+        expect(find.text('1. Buteur'), findsOneWidget);
       },
     );
 
@@ -223,7 +250,7 @@ void main() {
                 reason: 'No overflow at $width dp / scale $scale (scorer step)',
               );
 
-              await tester.tap(find.widgetWithText(TextButton, 'Karim'));
+              await tester.tap(find.byKey(const Key('scorer_tile_part-1')));
               await tester.pumpAndSettle();
 
               expect(

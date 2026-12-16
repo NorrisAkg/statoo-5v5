@@ -8,6 +8,7 @@ import 'package:intl/intl.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_form_dialog.dart';
 import '../../../core/widgets/initial_avatar.dart';
@@ -689,7 +690,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                 return presence != 0 ? presence : a.name.compareTo(b.name);
               });
         return ListView(
-          padding: const EdgeInsets.all(16),
+          padding: EdgeInsets.symmetric(horizontal: _largeText ? 12 : 16, vertical: 16),
           children: [
             _overview(
               ref.read(sharedServiceProvider).canWrite(_group, 'finance'),
@@ -770,86 +771,105 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
     final colors = context.colors;
 
     return AppCard(
+      padding: EdgeInsets.all(
+        MediaQuery.textScalerOf(context).scale(16) > 24 ? 8 : 20,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
+          AdaptiveRow(
             children: [
-              InitialAvatar(
-                initial: player.name.isEmpty ? '?' : player.name.substring(0, 1),
-                baseColor: InitialAvatar.colorForName(player.name),
-                size: 40,
-              ),
-              const SizedBox(width: 12),
               Expanded(
-                child: Text(
-                  player.name,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w600,
-                  ),
+                child: AdaptiveRow(
+                  minimumRowWidth: 240,
+                  children: [
+                    InitialAvatar(
+                      initial: player.name.isEmpty
+                          ? '?'
+                          : player.name.substring(0, 1),
+                      baseColor: InitialAvatar.colorForName(player.name),
+                      size: 40,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        player.name,
+                        style: const TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
               if (writable && !_cancelled && _point.rate > 0) ...[
                 const SizedBox(width: 8),
-                Semantics(
-                  button: true,
-                  toggled: isPaid,
-                  label: isPaid
-                      ? 'Marquer ${player.name} impayé'
-                      : 'Marquer ${player.name} payé ${_money(_point.rate)} F',
-                  child: Material(
-                    key: Key('fp_toggle_${player.id}'),
-                    color: isPaid
-                        ? colors.primary500.withValues(alpha: 0.16)
-                        : colors.danger.withValues(alpha: 0.12),
-                    borderRadius: BorderRadius.circular(9999),
-                    child: InkWell(
+                Flexible(
+                  child: Semantics(
+                    button: true,
+                    toggled: isPaid,
+                    label: isPaid
+                        ? 'Marquer ${player.name} impayé'
+                        : 'Marquer ${player.name} payé ${_money(_point.rate)} F',
+                    child: Material(
+                      key: Key('fp_toggle_${player.id}'),
+                      color: isPaid
+                          ? colors.primary500.withValues(alpha: 0.16)
+                          : colors.danger.withValues(alpha: 0.12),
                       borderRadius: BorderRadius.circular(9999),
-                      onTap: () {
-                        setState(() {
-                          _untouchedPrefills.remove(player.id);
-                          controller.text = isPaid ? '0' : '${_point.rate}';
-                        });
-                      },
-                      child: Container(
-                        constraints: const BoxConstraints(minHeight: 40),
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 12,
-                          vertical: 8,
-                        ),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(9999),
-                          border: Border.all(
-                            color: isPaid ? colors.primary500 : colors.danger,
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(9999),
+                        onTap: () {
+                          setState(() {
+                            _untouchedPrefills.remove(player.id);
+                            controller.text = isPaid ? '0' : '${_point.rate}';
+                          });
+                        },
+                        child: Container(
+                          constraints: const BoxConstraints(
+                            minHeight: 48,
+                            minWidth: 48,
                           ),
-                        ),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(
-                              isPaid
-                                  ? Remix.checkbox_circle_line
-                                  : Remix.close_circle_line,
-                              size: 16,
-                              color:
-                                  isPaid ? colors.primary400 : colors.danger,
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 12,
+                            vertical: 8,
+                          ),
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(9999),
+                            border: Border.all(
+                              color: isPaid ? colors.primary500 : colors.danger,
                             ),
-                            const SizedBox(width: 6),
-                            Text(
-                              isPaid
-                                  ? 'Payé · ${_money(currentAmount)} F'
-                                  : 'Impayé · ${_money(currentAmount)} F',
-                              style: TextStyle(
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(
+                                isPaid
+                                    ? Remix.checkbox_circle_line
+                                    : Remix.close_circle_line,
+                                size: 16,
                                 color: isPaid
                                     ? colors.primary400
                                     : colors.danger,
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
                               ),
-                            ),
-                          ],
+                              const SizedBox(width: 6),
+                              Flexible(
+                                child: Text(
+                                  isPaid
+                                      ? 'Payé · ${_money(currentAmount)} F'
+                                      : 'Impayé · ${_money(currentAmount)} F',
+                                  style: TextStyle(
+                                    color: isPaid
+                                        ? colors.primary400
+                                        : colors.danger,
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
@@ -859,61 +879,61 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
             ],
           ),
           const SizedBox(height: 16),
-        LayoutBuilder(
-          builder: (context, constraints) {
-            final fields = [
-              _moneyField(
-                _contributions[player.id]!,
-                writable,
-                'Cotisation de ${player.name}',
-                _point.rate,
-                'Cotisation reçue',
-              ),
-              _moneyField(
-                _penalties[player.id]!,
-                writable,
-                'Pénalité payée par ${player.name}',
-                ref.watch(financialDefaultsProvider).value?.latePenalty ?? 0,
-                'Pénalité reçue',
-              ),
-            ];
-            if (constraints.maxWidth < 300 ||
-                MediaQuery.textScalerOf(context).scale(14) > 20) {
-              return Column(
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final fields = [
+                _moneyField(
+                  _contributions[player.id]!,
+                  writable,
+                  'Cotisation de ${player.name}',
+                  _point.rate,
+                  'Cotisation reçue',
+                ),
+                _moneyField(
+                  _penalties[player.id]!,
+                  writable,
+                  'Pénalité payée par ${player.name}',
+                  ref.watch(financialDefaultsProvider).value?.latePenalty ?? 0,
+                  'Pénalité reçue',
+                ),
+              ];
+              if (constraints.maxWidth < 300 ||
+                  MediaQuery.textScalerOf(context).scale(14) > 20) {
+                return Column(
+                  children: [
+                    fields.first,
+                    const SizedBox(height: 16),
+                    fields.last,
+                  ],
+                );
+              }
+              return Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  fields.first,
-                  const SizedBox(height: 16),
-                  fields.last,
+                  Expanded(child: fields.first),
+                  const SizedBox(width: 12),
+                  Expanded(child: fields.last),
                 ],
               );
-            }
-            return Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Expanded(child: fields.first),
-                const SizedBox(width: 12),
-                Expanded(child: fields.last),
-              ],
-            );
-          },
-        ),
-        if ((_due[player.id] ?? 0) > 0)
-          Padding(
-            padding: const EdgeInsets.only(top: 12),
-            child: Text(
-              'Pénalité due : ${_money(_due[player.id]!)} F',
-              style: TextStyle(color: context.colors.warning, fontSize: 13),
+            },
+          ),
+          if ((_due[player.id] ?? 0) > 0)
+            Padding(
+              padding: const EdgeInsets.only(top: 12),
+              child: Text(
+                'Pénalité due : ${_money(_due[player.id]!)} F',
+                style: TextStyle(color: context.colors.warning, fontSize: 13),
+              ),
             ),
-          ),
-        if (writable)
-          TextButton.icon(
-            onPressed: () => unawaited(_assess(player)),
-            icon: const Icon(Remix.time_line, size: 18),
-            label: const Text('Retard / sanction'),
-          ),
-      ],
-    ),
-  );
+          if (writable)
+            TextButton.icon(
+              onPressed: () => unawaited(_assess(player)),
+              icon: const Icon(Remix.time_line, size: 18),
+              label: const Text('Retard / sanction'),
+            ),
+        ],
+      ),
+    );
   }
 
   Widget _moneyField(

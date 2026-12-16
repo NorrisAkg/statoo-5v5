@@ -32,10 +32,7 @@ class MatchMvpCard extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [
-            colors.gold.withValues(alpha: 0.16),
-            colors.background900,
-          ],
+          colors: [colors.gold.withValues(alpha: 0.16), colors.background900],
         ),
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: colors.gold.withValues(alpha: 0.45)),
@@ -52,10 +49,8 @@ class MatchMvpCard extends StatelessWidget {
               Icon(Remix.vip_crown_line, color: colors.gold, size: 18),
               Text(
                 title,
-                style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                  color: colors.gold,
-                  fontWeight: FontWeight.w700,
-                ),
+                style: Theme.of(context).textTheme.labelLarge
+                    ?.copyWith(color: colors.gold, fontWeight: FontWeight.w700),
               ),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
@@ -95,62 +90,75 @@ class _MvpPlayerRow extends StatelessWidget {
     final colors = context.colors;
     final teamColor = session.teamColor(context, mvp.team);
     final teamName = effectiveTeamName(mvp.team, session.teamNames);
-    final initial =
-        mvp.displayName.isNotEmpty ? mvp.displayName.substring(0, 1) : '?';
+    final initial = mvp.displayName.isNotEmpty
+        ? mvp.displayName.substring(0, 1)
+        : '?';
 
-    return Row(
-      children: [
-        InitialAvatar(
-          initial: initial,
-          baseColor: teamColor,
-          size: 38,
-        ),
-        const SizedBox(width: 10),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                mvp.displayName,
-                style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                  color: colors.foreground50,
-                  fontWeight: FontWeight.w700,
+    final children = <Widget>[
+      InitialAvatar(initial: initial, baseColor: teamColor, size: 38),
+      const SizedBox(width: 10),
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              mvp.displayName,
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                color: colors.foreground50,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            const SizedBox(height: 2),
+            Wrap(
+              spacing: 8,
+              runSpacing: 4,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Text(
+                  teamName,
+                  style: Theme.of(context).textTheme.bodySmall
+                      ?.copyWith(color: teamColor, fontWeight: FontWeight.w600),
                 ),
-              ),
-              const SizedBox(height: 2),
-              Wrap(
-                spacing: 8,
-                runSpacing: 4,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                children: [
-                  Text(
-                    teamName,
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: teamColor,
-                      fontWeight: FontWeight.w600,
-                    ),
+                if (mvp.goals > 0)
+                  _StatChip(
+                    icon: Remix.football_line,
+                    label: mvp.goals > 1 ? '×${mvp.goals}' : '1 but',
+                    color: colors.foreground200,
                   ),
-                  if (mvp.goals > 0)
-                    _StatChip(
-                      icon: Remix.football_line,
-                      label: mvp.goals > 1 ? '×${mvp.goals}' : '1 but',
-                      color: colors.foreground200,
-                    ),
-                  if (mvp.assists > 0)
-                    _StatChip(
-                      icon: Remix.magic_line,
-                      label: mvp.assists > 1
-                          ? '${mvp.assists} passes'
-                          : '1 passe',
-                      color: colors.foreground400,
-                    ),
-                ],
-              ),
-            ],
-          ),
+                if (mvp.assists > 0)
+                  _StatChip(
+                    icon: Remix.magic_line,
+                    label: mvp.assists > 1
+                        ? '${mvp.assists} passes'
+                        : '1 passe',
+                    color: colors.foreground400,
+                  ),
+              ],
+            ),
+          ],
         ),
-      ],
-    );
+      ),
+    ];
+    // AlertDialog measures intrinsic sizes: keep this branch free of LayoutBuilder.
+    final stacked =
+        MediaQuery.sizeOf(context).width < 360 ||
+        MediaQuery.textScalerOf(context).scale(16) > 20;
+    if (stacked) {
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          for (final child in children)
+            if (child is Expanded)
+              child.child
+            else if (child is SizedBox)
+              const SizedBox(height: 10)
+            else
+              child,
+        ],
+      );
+    }
+    return Row(children: children);
   }
 }
 
@@ -174,10 +182,8 @@ class _StatChip extends StatelessWidget {
         const SizedBox(width: 3),
         Text(
           label,
-          style: Theme.of(context).textTheme.bodySmall?.copyWith(
-            color: color,
-            fontWeight: FontWeight.w600,
-          ),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: color, fontWeight: FontWeight.w600),
         ),
       ],
     );

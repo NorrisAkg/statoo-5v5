@@ -47,6 +47,8 @@ class SessionDetailScreen extends ConsumerStatefulWidget {
 
 class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
   Team _selectedTeamTab = Team.a;
+  bool _closing = false;
+  bool _savingClose = false;
   bool get _writable => ref.watch(canWriteSessionProvider((domain: 'sport', sessionId: widget.sessionId))).value ?? false;
 
   Future<bool> _sportMutation(Future<void> Function() operation) async {
@@ -63,7 +65,9 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
 
   @override
   Widget build(BuildContext context) {
-    ref.watch(activeTeamProvider);
+    ref
+      ..watch(activeTeamProvider)
+      ..watch(canWriteSessionProvider((domain: 'finance', sessionId: widget.sessionId)));
     final sessionAsync = ref.watch(sessionDetailProvider(widget.sessionId));
     final participantsAsync = ref.watch(sessionParticipantsProvider(widget.sessionId));
     final activeSessionId = ref.watch(activeSessionIdProvider).value;
@@ -356,7 +360,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
       isCurrentActive: isCurrentActive,
       canEdit: false,
       tournamentBoard: session.sessionType == SessionType.tournament3
-          ? LiveWinsBoard(session: session, editable: isCurrentActive && _writable)
+          ? LiveWinsBoard(session: session, players: participants, editable: isCurrentActive && _writable)
           : null,
       onScoreIncrement: (team, delta) {
         unawaited(_sportMutation(() => ref.read(sessionsControllerProvider).incrementScore(
@@ -1043,6 +1047,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
             child: PrimaryButton(
               label: 'Clôturer la séance',
               icon: Remix.check_line,
+              isLoading: _savingClose,
               onPressed: () => unawaited(_confirmClose(context, ref, session, participants)),
             ),
           ),
@@ -1109,32 +1114,85 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     Session session,
     List<SessionParticipantDetail> participants,
   ) async {
+    if (_closing || !_writable) return;
+    _closing = true;
+    final group = ref.read(activeTeamIdProvider);
+    try {
+      await _closeSessionFlow(context, ref, session, participants, group);
+    } finally {
+      _closing = false;
+      if (mounted) setState(() => _savingClose = false);
+    }
+  }
+
+  Future<void> _closeSessionFlow(
+    BuildContext context,
+    WidgetRef ref,
+    Session session,
+    List<SessionParticipantDetail> participants,
+    String? group,
+  ) async {
+    bool isCurrentContext() =>
+        context.mounted &&
+        widget.sessionId == session.id &&
+        ref.read(activeTeamIdProvider) == group &&
+        ModalRoute.of(context)?.isCurrent == true;
     final controller = ref.read(sessionsControllerProvider);
     final isTournament = session.sessionType == SessionType.tournament3;
     final int minimumPlayers;
     try {
-      minimumPlayers = await ref.read(minPlayersPerSessionProvider.notifier).resolve();
+      minimumPlayers = await ref
+          .read(minPlayersPerSessionProvider.notifier)
+          .resolve();
     } on Object catch (error) {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Clôture impossible : réglage du minimum de joueurs illisible ($error).')),
+          SnackBar(
+            content: Text(
+              'Clôture impossible : réglage du minimum de joueurs illisible ($error).',
+            ),
+          ),
         );
       }
       return;
     }
-    if (!context.mounted) return;
+    if (!context.mounted || !isCurrentContext()) return;
 
-    final teamAPlayers = participants.where((p) => p.participation.team == Team.a).toList();
-    final teamBPlayers = participants.where((p) => p.participation.team == Team.b).toList();
-    final teamCPlayers = participants.where((p) => p.participation.team == Team.c).toList();
+    final teamAPlayers = participants
+        .where((p) => p.participation.team == Team.a)
+        .toList();
+    final teamBPlayers = participants
+        .where((p) => p.participation.team == Team.b)
+        .toList();
+    final teamCPlayers = participants
+        .where((p) => p.participation.team == Team.c)
+        .toList();
 
-    final goalsA = teamAPlayers.fold<int>(0, (s, p) => s + p.participation.goals);
-    final goalsB = teamBPlayers.fold<int>(0, (s, p) => s + p.participation.goals);
-    final goalsC = teamCPlayers.fold<int>(0, (s, p) => s + p.participation.goals);
+    final goalsA = teamAPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.goals,
+    );
+    final goalsB = teamBPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.goals,
+    );
+    final goalsC = teamCPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.goals,
+    );
 
-    final assistsA = teamAPlayers.fold<int>(0, (s, p) => s + p.participation.assists);
-    final assistsB = teamBPlayers.fold<int>(0, (s, p) => s + p.participation.assists);
-    final assistsC = teamCPlayers.fold<int>(0, (s, p) => s + p.participation.assists);
+    final assistsA = teamAPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.assists,
+    );
+    final assistsB = teamBPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.assists,
+    );
+    final assistsC = teamCPlayers.fold<int>(
+      0,
+      (s, p) => s + p.participation.assists,
+    );
 
     final blockers = closeBlockers(
       session: session,
@@ -1153,21 +1211,45 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
 
     if (blockers.contains(CloseBlocker.belowMinimumPlayers)) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(_closeBlockerMessage(CloseBlocker.belowMinimumPlayers, session, minimumPlayers))),
+        SnackBar(
+          content: Text(
+            _closeBlockerMessage(
+              CloseBlocker.belowMinimumPlayers,
+              session,
+              minimumPlayers,
+            ),
+          ),
+        ),
       );
       return;
     }
 
     if (blockers.contains(CloseBlocker.unevenTeams)) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(_closeBlockerMessage(CloseBlocker.unevenTeams, session, minimumPlayers))),
+        SnackBar(
+          content: Text(
+            _closeBlockerMessage(
+              CloseBlocker.unevenTeams,
+              session,
+              minimumPlayers,
+            ),
+          ),
+        ),
       );
       return;
     }
 
     if (blockers.contains(CloseBlocker.missingScore)) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(_closeBlockerMessage(CloseBlocker.missingScore, session, minimumPlayers))),
+        SnackBar(
+          content: Text(
+            _closeBlockerMessage(
+              CloseBlocker.missingScore,
+              session,
+              minimumPlayers,
+            ),
+          ),
+        ),
       );
       return;
     }
@@ -1188,7 +1270,9 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
         final scoreC = session.scoreC ?? 0;
         final totalC = goalsC + session.unassignedGoalsC;
         if (totalC != scoreC) {
-          details.add('Équipe C : $totalC but(s) attribués vs $scoreC au score');
+          details.add(
+            'Équipe C : $totalC but(s) attribués vs $scoreC au score',
+          );
         }
       }
       ScaffoldMessenger.of(context).showSnackBar(
@@ -1206,13 +1290,19 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     if (blockers.contains(CloseBlocker.assistsExceedGoals)) {
       final details = <String>[];
       if (assistsA > goalsA) {
-        details.add('Équipe A : $assistsA passe(s) pour $goalsA but(s) marqué(s)');
+        details.add(
+          'Équipe A : $assistsA passe(s) pour $goalsA but(s) marqué(s)',
+        );
       }
       if (assistsB > goalsB) {
-        details.add('Équipe B : $assistsB passe(s) pour $goalsB but(s) marqué(s)');
+        details.add(
+          'Équipe B : $assistsB passe(s) pour $goalsB but(s) marqué(s)',
+        );
       }
       if (isTournament && assistsC > goalsC) {
-        details.add('Équipe C : $assistsC passe(s) pour $goalsC but(s) marqué(s)');
+        details.add(
+          'Équipe C : $assistsC passe(s) pour $goalsC but(s) marqué(s)',
+        );
       }
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -1227,21 +1317,24 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     }
 
     if (blockers.contains(CloseBlocker.selfAssist)) {
-      final culprits = participants.where((p) {
-        final teamGoals = switch (p.participation.team) {
-          Team.a => goalsA,
-          Team.b => goalsB,
-          Team.c => goalsC,
-        };
-        return p.participation.goals + p.participation.assists > teamGoals;
-      }).map((p) {
-        final teamGoals = switch (p.participation.team) {
-          Team.a => goalsA,
-          Team.b => goalsB,
-          Team.c => goalsC,
-        };
-        return '${p.playerName} (${p.participation.goals} but(s), ${p.participation.assists} passe(s) pour $teamGoals but(s) de son équipe)';
-      }).toList();
+      final culprits = participants
+          .where((p) {
+            final teamGoals = switch (p.participation.team) {
+              Team.a => goalsA,
+              Team.b => goalsB,
+              Team.c => goalsC,
+            };
+            return p.participation.goals + p.participation.assists > teamGoals;
+          })
+          .map((p) {
+            final teamGoals = switch (p.participation.team) {
+              Team.a => goalsA,
+              Team.b => goalsB,
+              Team.c => goalsC,
+            };
+            return '${p.playerName} (${p.participation.goals} but(s), ${p.participation.assists} passe(s) pour $teamGoals but(s) de son équipe)';
+          })
+          .toList();
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
@@ -1256,11 +1349,18 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
 
     final String outcome;
     if (isTournament) {
-      final res = computeTournamentResult(session.winsA, session.winsB, session.winsC);
+      final res = computeTournamentResult(
+        session.winsA,
+        session.winsB,
+        session.winsC,
+      );
       outcome = switch (res) {
-        MatchResult.teamA => 'Vainqueur : Équipe A (${session.winsA} victoires) — 3 pts',
-        MatchResult.teamB => 'Vainqueur : Équipe B (${session.winsB} victoires) — 3 pts',
-        MatchResult.teamC => 'Vainqueur : Équipe C (${session.winsC} victoires) — 3 pts',
+        MatchResult.teamA =>
+          'Vainqueur : Équipe A (${session.winsA} victoires) — 3 pts',
+        MatchResult.teamB =>
+          'Vainqueur : Équipe B (${session.winsB} victoires) — 3 pts',
+        MatchResult.teamC =>
+          'Vainqueur : Équipe C (${session.winsC} victoires) — 3 pts',
         MatchResult.drawAB =>
           'Égalité : Équipes A et B (${session.winsA} victoires) — ${session.drawPoints} pt(s) chacune',
         MatchResult.drawBC =>
@@ -1277,13 +1377,15 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
       outcome = scoreA > scoreB
           ? 'Victoire Équipe A ($scoreA – $scoreB)'
           : scoreB > scoreA
-              ? 'Victoire Équipe B ($scoreA – $scoreB)'
-              : 'Match nul ($scoreA – $scoreB)';
+          ? 'Victoire Équipe B ($scoreA – $scoreB)'
+          : 'Match nul ($scoreA – $scoreB)';
     }
 
+    var decided = false;
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         title: const Text('Clôturer la séance ?'),
         content: Column(
           mainAxisSize: MainAxisSize.min,
@@ -1301,14 +1403,20 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
                 children: [
                   Text(
                     outcome,
-                    style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                    style: const TextStyle(
+                      fontWeight: FontWeight.bold,
+                      fontSize: 16,
+                    ),
                   ),
                   const SizedBox(height: 4),
                   Text(
                     session.isRanked
                         ? 'Séance classée · Intégrée au classement général'
                         : 'Séance amicale · Statistiques seules (hors classement)',
-                    style: TextStyle(color: context.colors.foreground400, fontSize: 12),
+                    style: TextStyle(
+                      color: context.colors.foreground400,
+                      fontSize: 12,
+                    ),
                   ),
                 ],
               ),
@@ -1316,26 +1424,43 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
             const SizedBox(height: 12),
             Text(
               'Une fois clôturée, la séance mettra à jour les classements.',
-              style: TextStyle(color: context.colors.foreground300, fontSize: 13),
+              style: TextStyle(
+                color: context.colors.foreground300,
+                fontSize: 13,
+              ),
             ),
           ],
         ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.pop(ctx, false),
+            onPressed: () {
+              if (decided) return;
+              decided = true;
+              Navigator.pop(ctx, false);
+            },
             child: const Text('Annuler'),
           ),
           FilledButton(
-            onPressed: () => Navigator.pop(ctx, true),
+            onPressed: () {
+              if (decided) return;
+              decided = true;
+              Navigator.pop(ctx, true);
+            },
             child: const Text('Clôturer'),
           ),
         ],
       ),
     );
 
-    if (confirmed != true) return;
+    if (confirmed != true ||
+        !context.mounted ||
+        !isCurrentContext() ||
+        !_writable) {
+      return;
+    }
     String message;
     var closed = false;
+    setState(() => _savingClose = true);
     try {
       final remaining = await controller.closeSession(session.id);
       closed = remaining.isEmpty;
@@ -1343,32 +1468,103 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
           ? 'Séance clôturée avec succès !'
           : _closeBlockerMessage(remaining.first, session, minimumPlayers);
     } on SessionCloseException {
-      message = "La séance n'a pas pu être clôturée. Rechargez-la et réessayez.";
+      message =
+          "La séance n'a pas pu être clôturée. Rechargez-la et réessayez.";
     } on Object catch (e) {
       message = 'Erreur lors de la clôture : $e';
     }
-    if (!context.mounted) return;
+    if (!context.mounted || !isCurrentContext()) return;
     if (closed) {
+      final Session? finalSession;
+      final List<SessionParticipantDetail> finalParticipants;
+      try {
+        ref
+          ..invalidate(sessionDetailProvider(session.id))
+          ..invalidate(sessionParticipantsProvider(session.id));
+        finalSession = await ref.read(sessionDetailProvider(session.id).future);
+        finalParticipants = await ref.read(
+          sessionParticipantsProvider(session.id).future,
+        );
+        if (finalSession == null ||
+            finalSession.id != session.id ||
+            finalSession.status != SessionStatus.closed) {
+          throw StateError('Résultat clôturé indisponible');
+        }
+      } on Object catch (_) {
+        if (context.mounted && isCurrentContext()) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(
+              content: Text(
+                'Séance clôturée. Le résumé est indisponible ; rechargez la séance pour le consulter.',
+              ),
+            ),
+          );
+        }
+        return;
+      }
+      if (!context.mounted || !isCurrentContext()) return;
+      Future<bool> canContinueFinance() async {
+        try {
+          return await ref.read(
+            canWriteSessionProvider((domain: 'finance', sessionId: session.id))
+                .future,
+          );
+        } on Object catch (_) {
+          return false;
+        }
+      }
+
+      final financeAllowed =
+          ref
+              .read(
+                canWriteSessionProvider((
+                  domain: 'finance',
+                  sessionId: session.id,
+                )),
+              )
+              .value ??
+          false;
+      if (!context.mounted || !isCurrentContext()) return;
       final weights = ref.read(mvpWeightsProvider).value ?? MvpWeights.defaults;
       var wantShare = false;
+      var wantFinance = false;
+      var finishing = false;
       await showDialog<void>(
         context: context,
         builder: (dialogCtx) => SessionCelebration(
-          session: session,
-          participants: participants,
+          session: finalSession!,
+          participants: finalParticipants,
           mvpWeights: weights,
+          continueLabel: financeAllowed
+              ? 'Continuer · Point financier'
+              : 'Continuer',
+          onContinue: () {
+            if (finishing) return;
+            finishing = true;
+            wantFinance = financeAllowed;
+            Navigator.of(dialogCtx).pop();
+          },
           onShareSummary: () {
+            if (finishing) return;
+            finishing = true;
             wantShare = true;
             Navigator.of(dialogCtx).pop();
           },
         ),
       );
-      if (wantShare && context.mounted) {
-        await _openSummaryPoster(context, ref, session, participants);
+      if (!context.mounted || !isCurrentContext()) return;
+      if (wantShare) {
+        await _openSummaryPoster(context, ref, finalSession, finalParticipants);
+      } else if (wantFinance &&
+          await canContinueFinance() &&
+          context.mounted &&
+          isCurrentContext()) {
+        unawaited(context.push('/seances/${session.id}/finances'));
       }
       return;
     }
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(message)));
   }
 
   Future<void> _openSummaryPoster(

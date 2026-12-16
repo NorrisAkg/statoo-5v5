@@ -1,0 +1,20 @@
+{
+  "commit_precedent": "c064b80",
+  "lot_sportif_commite": true,
+  "flutter_cases_valides": 1178,
+  "reprise_cadrages_finaux": 53,
+  "pwa_tests": 80,
+  "build_web_final": "PASS",
+  "package_assets": 40,
+  "revue_design": "PASS",
+  "revue_code": "PASS",
+  "captures_qa": 72,
+  "sources": {
+    "mobile/lib/features/sessions/presentation/goal_attribution_sheet.dart": "3ba935d8d860b2b49aceea23178a9d243e915dccd104ae70c012e6bd067e8719",
+    "mobile/lib/features/sessions/presentation/live_stats_panel.dart": "39eb47ac8089842d5d7e4881854d3f70bf15bf36423444c696b1fc8378b31363",
+    "mobile/lib/features/sessions/presentation/match_mvp_card.dart": "fb4e3221d55fc768e5dc0a2b8084e865ac9676e143ae49b08ee727bdc084888f",
+    "mobile/lib/features/sessions/presentation/session_celebration.dart": "99b48640d9a8680f03290e983ef3b89153e7ca8af8357d8204b506a3cd043b9d",
+    "mobile/lib/features/sessions/presentation/session_detail_screen.dart": "3829e20390134af5e6691e147f3a39f63d2669f6182ada7c8c78666f34bfdfcf",
+    "mobile/lib/features/finance/presentation/financial_point_screen.dart": "d0aeda13b918fa49a1cc3f98666282a680084de4c3b07a203b322b3f8bf855d5"
+  }
+}

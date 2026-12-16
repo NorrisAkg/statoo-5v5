@@ -2,7 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/adaptive_row.dart';
+import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
+import '../../../core/widgets/soccer_shoe_icon.dart';
 import '../domain/participation.dart';
 import '../domain/session_summary.dart';
 
@@ -15,6 +18,8 @@ Future<Map<String, dynamic>?> showGoalAttributionSheet({
   required String teamName,
   required Color teamColor,
   required List<SessionParticipantDetail> players,
+  String? initialScorer,
+  bool editing = false,
 }) {
   return showModalBottomSheet<Map<String, dynamic>>(
     context: context,
@@ -25,6 +30,8 @@ Future<Map<String, dynamic>?> showGoalAttributionSheet({
       teamName: teamName,
       teamColor: teamColor,
       players: players,
+      initialScorer: initialScorer,
+      editing: editing,
     ),
   );
 }
@@ -35,6 +42,8 @@ class GoalAttributionSheet extends StatefulWidget {
     required this.teamName,
     required this.teamColor,
     required this.players,
+    this.initialScorer,
+    this.editing = false,
     super.key,
   });
 
@@ -42,6 +51,8 @@ class GoalAttributionSheet extends StatefulWidget {
   final String teamName;
   final Color teamColor;
   final List<SessionParticipantDetail> players;
+  final String? initialScorer;
+  final bool editing;
 
   @override
   State<GoalAttributionSheet> createState() => _GoalAttributionSheetState();
@@ -49,6 +60,17 @@ class GoalAttributionSheet extends StatefulWidget {
 
 class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
   SessionParticipantDetail? _selectedScorer;
+  bool _completed = false;
+  List<SessionParticipantDetail> get _players =>
+      widget.players.where((p) => p.participation.team == widget.team).toList();
+
+  @override
+  void initState() {
+    super.initState();
+    _selectedScorer = _players
+        .where((p) => p.participation.id == widget.initialScorer)
+        .firstOrNull;
+  }
 
   String get _teamCode => switch (widget.team) {
     Team.a => 'A',
@@ -56,11 +78,9 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
     Team.c => 'C',
   };
 
-  void _complete({
-    String? playerId,
-    String? assistId,
-    bool ownGoal = false,
-  }) {
+  void _complete({String? playerId, String? assistId, bool ownGoal = false}) {
+    if (_completed) return;
+    _completed = true;
     Navigator.of(context).pop<Map<String, dynamic>>({
       'type': 'goal',
       'team': _teamCode,
@@ -137,8 +157,22 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
                 ],
               ),
               const SizedBox(height: 16),
+              if (widget.editing) ...[
+                const Text('Modifier le but · le score reste inchangé'),
+                const SizedBox(height: 12),
+              ],
 
-              if (!isStep2) _buildScorerStep(context) else _buildAssistStep(context),
+              if (!isStep2)
+                _buildScorerStep(context)
+              else ...[
+                _buildAssistStep(context),
+                const SizedBox(height: 8),
+                TextButton(
+                  style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+                  onPressed: () => Navigator.of(context).pop(),
+                  child: const Text('Annuler'),
+                ),
+              ],
             ],
           ),
         ),
@@ -179,7 +213,7 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
           spacing: 10,
           runSpacing: 10,
           children: [
-            for (final player in widget.players)
+            for (final player in _players)
               _PlayerChoiceTile(
                 key: Key('scorer_tile_${player.participation.id}'),
                 player: player,
@@ -206,7 +240,7 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
         Row(
           children: [
             Expanded(
-              child: OutlinedButton(
+              child: OutlinedButton.icon(
                 key: const Key('goal_unattributed_button'),
                 onPressed: _complete,
                 style: OutlinedButton.styleFrom(
@@ -217,7 +251,8 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
                     borderRadius: BorderRadius.circular(14),
                   ),
                 ),
-                child: const Text('But non attribué'),
+                icon: const Icon(Remix.question_line),
+                label: const Text('But non attribué'),
               ),
             ),
             const SizedBox(width: 10),
@@ -240,29 +275,36 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
   Widget _buildAssistStep(BuildContext context) {
     final colors = context.colors;
     final scorer = _selectedScorer!;
-    final teammates = widget.players
+    final teammates = _players
         .where((p) => p.participation.id != scorer.participation.id)
         .toList();
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Row(
+        AdaptiveRow(
           children: [
-            Icon(Remix.football_fill, size: 18, color: colors.primary400),
-            const SizedBox(width: 8),
             Expanded(
-              child: Text(
-                'But de ${scorer.playerName} !',
-                style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                  color: colors.foreground50,
-                  fontWeight: FontWeight.w700,
-                ),
+              child: Row(
+                children: [
+                  SoccerShoeIcon(size: 18, color: colors.primary400),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      'But de ${scorer.playerName} !',
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                        color: colors.foreground50,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
-            TextButton(
+            TextButton.icon(
               onPressed: () => setState(() => _selectedScorer = null),
-              child: Text(
+              icon: const Icon(Remix.arrow_go_back_line),
+              label: Text(
                 '← Changer',
                 style: TextStyle(color: colors.foreground400),
               ),
@@ -272,9 +314,8 @@ class _GoalAttributionSheetState extends State<GoalAttributionSheet> {
         const SizedBox(height: 4),
         Text(
           'Qui fait la passe décisive ? (1 tap pour valider)',
-          style: Theme.of(context).textTheme.bodySmall?.copyWith(
-            color: colors.foreground400,
-          ),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: colors.foreground400),
         ),
         const SizedBox(height: 14),
         Wrap(
@@ -344,11 +385,7 @@ class _StepPill extends StatelessWidget {
       ),
       child: Text(
         label,
-        style: TextStyle(
-          color: fg,
-          fontSize: 12,
-          fontWeight: FontWeight.w700,
-        ),
+        style: TextStyle(color: fg, fontSize: 12, fontWeight: FontWeight.w700),
       ),
     );
   }
@@ -390,6 +427,13 @@ class _PlayerChoiceTile extends StatelessWidget {
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
+              InitialAvatar(
+                initial: player.playerName.isEmpty
+                    ? '?'
+                    : player.playerName.characters.first.toUpperCase(),
+                baseColor: InitialAvatar.colorForName(player.playerName),
+              ),
+              const SizedBox(width: 8),
               Flexible(
                 child: Text(
                   player.playerName,
