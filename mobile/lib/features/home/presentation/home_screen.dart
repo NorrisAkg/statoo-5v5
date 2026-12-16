@@ -360,146 +360,188 @@ class HomeScreen extends ConsumerWidget {
 
           final monthLabel = _formatMonthLabel(mvp.month);
 
-          return AppCard(
-            child: InkWell(
-              onTap: () {
-                ref
-                    .read(standingsViewModeProvider.notifier)
-                    .selectMode(StandingsViewMode.mvp);
-                context.go('/classement');
-              },
-              borderRadius: BorderRadius.circular(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    crossAxisAlignment: WrapCrossAlignment.center,
+          return Container(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [
+                  context.colors.gold.withValues(alpha: 0.16),
+                  context.colors.background900,
+                ],
+              ),
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(
+                color: context.colors.gold.withValues(alpha: 0.55),
+                width: 1.5,
+              ),
+            ),
+            child: Material(
+              type: MaterialType.transparency,
+              child: InkWell(
+                onTap: () {
+                  ref
+                      .read(standingsViewModeProvider.notifier)
+                      .selectMode(StandingsViewMode.mvp);
+                  context.go('/classement');
+                },
+                borderRadius: BorderRadius.circular(20),
+                child: Padding(
+                  padding: const EdgeInsets.all(18),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Icon(
-                        Remix.trophy_fill,
-                        color: context.colors.gold,
-                        size: 18,
-                      ),
-                      const SizedBox(width: 8),
-                      Text(
-                        monthLabel.isNotEmpty
-                            ? 'Joueur du mois · $monthLabel'
-                            : 'Joueur du mois',
-                        style: TextStyle(
-                          color: context.colors.gold,
-                          fontWeight: FontWeight.bold,
-                          fontSize: 14,
-                        ),
-                      ),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 2,
-                        ),
-                        decoration: BoxDecoration(
-                          color: context.colors.gold.withValues(alpha: 0.15),
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(
-                            color: context.colors.gold.withValues(alpha: 0.4),
-                          ),
-                        ),
-                        child: Text(
-                          '${mvp.score.toStringAsFixed(2)} pts',
-                          style: TextStyle(
-                            color: context.colors.gold,
-                            fontWeight: FontWeight.bold,
-                            fontSize: 12,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-                  Row(
-                    children: [
-                      InitialAvatar(
-                        initial: mvp.name.isNotEmpty
-                            ? mvp.name[0].toUpperCase()
-                            : '?',
-                        baseColor: context.colors.gold,
-                        size: 40,
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Wrap(
-                              spacing: 4,
-                              runSpacing: 4,
+                      Wrap(
+                        spacing: 8,
+                        runSpacing: 8,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 4,
+                            ),
+                            decoration: BoxDecoration(
+                              color: context.colors.gold,
+                              borderRadius: BorderRadius.circular(9999),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
                               children: [
-                                Text(
-                                  mvp.name,
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 16,
-                                  ),
+                                Icon(
+                                  Remix.vip_crown_fill,
+                                  color: context.colors.background950,
+                                  size: 14,
                                 ),
-                                if (mvp.nickname != null &&
-                                    mvp.nickname!.isNotEmpty) ...[
-                                  const SizedBox(width: 4),
-                                  Text(
-                                    '« ${mvp.nickname} »',
+                                const SizedBox(width: 5),
+                                Flexible(
+                                  child: Text(
+                                    monthLabel.isNotEmpty
+                                        ? 'MVP · $monthLabel'
+                                        : 'Joueur du mois',
                                     style: TextStyle(
-                                      color: context.colors.foreground500,
-                                      fontSize: 13,
+                                      color: context.colors.background950,
+                                      fontWeight: FontWeight.w800,
+                                      fontSize: 12,
                                     ),
                                   ),
-                                ],
-                              ],
-                            ),
-                            const SizedBox(height: 6),
-                            Wrap(
-                              spacing: 10,
-                              runSpacing: 4,
-                              crossAxisAlignment: WrapCrossAlignment.center,
-                              children: [
-                                _buildStatIconCount(
-                                  icon: Remix.calendar_event_line,
-                                  count: mvp.matchesPlayed,
-                                  color: context.colors.foreground400,
-                                ),
-                                _buildStatIconCount(
-                                  icon: Remix.football_line,
-                                  count: mvp.goals,
-                                  color: context.colors.primary400,
-                                ),
-                                _buildStatIconCount(
-                                  customIcon: SoccerShoeIcon(
-                                    size: 13,
-                                    color: context.colors.secondary400,
-                                  ),
-                                  count: mvp.assists,
-                                  color: context.colors.secondary400,
-                                ),
-                                _buildCardBadge(
-                                  color: context.colors.card,
-                                  count: mvp.yellowCards,
-                                ),
-                                _buildCardBadge(
-                                  color: context.colors.danger,
-                                  count: mvp.redCards,
                                 ),
                               ],
                             ),
-                          ],
-                        ),
+                          ),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 4,
+                            ),
+                            decoration: BoxDecoration(
+                              color: context.colors.gold.withValues(
+                                alpha: 0.15,
+                              ),
+                              borderRadius: BorderRadius.circular(9999),
+                              border: Border.all(
+                                color: context.colors.gold.withValues(
+                                  alpha: 0.4,
+                                ),
+                              ),
+                            ),
+                            child: Text(
+                              '${mvp.score.toStringAsFixed(2)} pts',
+                              style: TextStyle(
+                                color: context.colors.gold,
+                                fontWeight: FontWeight.bold,
+                                fontSize: 12,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
-                      Icon(
-                        Remix.arrow_right_s_line,
-                        size: 20,
-                        color: context.colors.foreground500,
+                      const SizedBox(height: 14),
+                      Row(
+                        children: [
+                          InitialAvatar(
+                            initial: mvp.name.isNotEmpty
+                                ? mvp.name[0].toUpperCase()
+                                : '?',
+                            baseColor: context.colors.gold,
+                            size: 40,
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Wrap(
+                                  spacing: 4,
+                                  runSpacing: 4,
+                                  children: [
+                                    Text(
+                                      mvp.name,
+                                      style: const TextStyle(
+                                        fontWeight: FontWeight.bold,
+                                        fontSize: 16,
+                                      ),
+                                    ),
+                                    if (mvp.nickname != null &&
+                                        mvp.nickname!.isNotEmpty) ...[
+                                      const SizedBox(width: 4),
+                                      Text(
+                                        '« ${mvp.nickname} »',
+                                        style: TextStyle(
+                                          color: context.colors.foreground500,
+                                          fontSize: 13,
+                                        ),
+                                      ),
+                                    ],
+                                  ],
+                                ),
+                                const SizedBox(height: 6),
+                                Wrap(
+                                  spacing: 10,
+                                  runSpacing: 4,
+                                  crossAxisAlignment: WrapCrossAlignment.center,
+                                  children: [
+                                    _buildStatIconCount(
+                                      icon: Remix.calendar_event_line,
+                                      count: mvp.matchesPlayed,
+                                      color: context.colors.foreground400,
+                                    ),
+                                    _buildStatIconCount(
+                                      icon: Remix.football_line,
+                                      count: mvp.goals,
+                                      color: context.colors.primary400,
+                                    ),
+                                    _buildStatIconCount(
+                                      customIcon: SoccerShoeIcon(
+                                        size: 13,
+                                        color: context.colors.secondary400,
+                                      ),
+                                      count: mvp.assists,
+                                      color: context.colors.secondary400,
+                                    ),
+                                    _buildCardBadge(
+                                      color: context.colors.card,
+                                      count: mvp.yellowCards,
+                                    ),
+                                    _buildCardBadge(
+                                      color: context.colors.danger,
+                                      count: mvp.redCards,
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                          ),
+                          Icon(
+                            Remix.arrow_right_s_line,
+                            size: 20,
+                            color: context.colors.foreground500,
+                          ),
+                        ],
                       ),
                     ],
                   ),
-                ],
+                ),
               ),
             ),
           );

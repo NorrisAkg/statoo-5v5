@@ -3,13 +3,15 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:remixicon/remixicon.dart';
 import 'package:statoo/core/theme/app_theme.dart';
-import 'package:statoo/core/widgets/app_card.dart';
 import 'package:statoo/core/widgets/soccer_shoe_icon.dart';
 import 'package:statoo/features/home/presentation/home_screen.dart';
 import 'package:statoo/features/ranking/application/ranking_providers.dart';
 import 'package:statoo/features/ranking/domain/mvp_entry.dart';
 
+import '../../support/v2_layout_fixtures.dart';
+
 void main() {
+  setUpAll(initializeV2Fonts);
   group('HomeScreen Player of the Month card', () {
     testWidgets('displays Joueur du mois card with icon-based stats and card stats', (tester) async {
       const mockMvp = MvpEntry(
@@ -45,16 +47,16 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.textContaining('Joueur du mois'), findsOneWidget);
+      expect(find.text('MVP · Octobre 2026'), findsOneWidget);
       expect(find.textContaining('Octobre 2026'), findsOneWidget);
       expect(find.text('Karim'), findsOneWidget);
       expect(find.text('« Kaka »'), findsOneWidget);
       expect(find.textContaining('11.33'), findsOneWidget);
 
       final mvpCard = find.ancestor(
-        of: find.textContaining('Joueur du mois'),
-        matching: find.byType(AppCard),
-      );
+        of: find.text('MVP · Octobre 2026'),
+        matching: find.byType(InkWell),
+      ).first;
 
       // Icons must be used instead of text labels within the MVP card
       expect(find.descendant(of: mvpCard, matching: find.byIcon(Remix.football_line)), findsOneWidget);
