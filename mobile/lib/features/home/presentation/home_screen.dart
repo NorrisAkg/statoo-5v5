@@ -9,9 +9,7 @@ import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
-import '../../../core/widgets/responsive_grid.dart';
 import '../../../core/widgets/soccer_shoe_icon.dart';
-import '../../players/application/players_provider.dart';
 import '../../ranking/application/ranking_providers.dart';
 import '../../ranking/domain/standing_entry.dart';
 import '../../sessions/application/sessions_provider.dart';
@@ -23,6 +21,7 @@ import '../../shared/domain/sync_status.dart';
 import '../../stats/application/stats_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../../team/presentation/team_switcher_bottom_sheet.dart';
+import 'home_bento.dart';
 import 'home_session_result.dart';
 
 class HomeScreen extends ConsumerWidget {
@@ -195,9 +194,9 @@ class HomeScreen extends ConsumerWidget {
           const SizedBox(height: 16),
           _buildRanking(context, ref),
           const SizedBox(height: 32),
-          _buildTiles(context, ref),
+          const HomeBento(),
           const SizedBox(height: 16),
-          _buildGroupHubBento(context),
+          _buildStatsLink(context, ref),
           const SizedBox(height: 32),
           _buildFooter(context),
         ],
@@ -910,84 +909,6 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Widget _buildGroupHubBento(BuildContext context) {
-    final colors = context.colors;
-    return ResponsiveGrid(
-      children: [
-        AppCard(
-          key: const Key('home_bento_finances_tile'),
-          padding: const EdgeInsets.all(16),
-          onTap: () => context.push('/finances'),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Icon(Remix.wallet_3_line, size: 20, color: colors.primary400),
-                  Icon(
-                    Remix.arrow_right_s_line,
-                    size: 18,
-                    color: colors.foreground400,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 12),
-              Text(
-                'Finances du groupe',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                  color: colors.foreground50,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Caisse & cotisations',
-                style: Theme.of(context).textTheme.bodySmall
-                    ?.copyWith(color: colors.foreground400),
-              ),
-            ],
-          ),
-        ),
-        AppCard(
-          key: const Key('home_bento_shared_tile'),
-          padding: const EdgeInsets.all(16),
-          onTap: () => context.push('/groupe-partage'),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Icon(Remix.cloud_line, size: 20, color: colors.accent400),
-                  Icon(
-                    Remix.arrow_right_s_line,
-                    size: 18,
-                    color: colors.foreground400,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 12),
-              Text(
-                'Groupe partagé',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                  color: colors.foreground50,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Synchro & rôles',
-                style: Theme.of(context).textTheme.bodySmall
-                    ?.copyWith(color: colors.foreground400),
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-
   Widget _buildEmptyRanking(BuildContext context) {
     return AppCard(
       child: Center(
@@ -1024,19 +945,7 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Widget _buildTiles(BuildContext context, WidgetRef ref) {
-    final playersAsync = ref.watch(playersListProvider);
-    final playersCount = playersAsync.maybeWhen(
-      data: (players) => players.where((p) => p.isActive).length.toString(),
-      orElse: () => '-',
-    );
-
-    final sessionsAsync = ref.watch(sessionsListProvider);
-    final sessionsCount = sessionsAsync.maybeWhen(
-      data: (sessions) => sessions.length.toString(),
-      orElse: () => '0',
-    );
-
+  Widget _buildStatsLink(BuildContext context, WidgetRef ref) {
     final groupTotalsAsync = ref.watch(groupTotalsProvider);
     final statsWidget = groupTotalsAsync.maybeWhen(
       data: (totals) => Wrap(
@@ -1065,76 +974,14 @@ class HomeScreen extends ConsumerWidget {
       ),
     );
 
-    return ResponsiveGrid(
-      maxColumns: 3,
-      minItemWidth: 100,
-      children: [
-        _buildTile(
-          context,
-          Remix.user_line,
-          'Joueurs',
-          value: playersCount,
-          onTap: () => context.go('/joueurs'),
-        ),
-        _buildTile(
-          context,
-          Remix.calendar_event_line,
-          'Séances',
-          value: sessionsCount,
-          onTap: () => context.go('/seances'),
-        ),
-        _buildTile(
-          context,
-          Remix.pie_chart_line,
-          'Stats',
-          customValue: statsWidget,
-          onTap: () => context.go('/stats'),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildTile(
-    BuildContext context,
-    IconData icon,
-    String title, {
-    String? value,
-    Widget? customValue,
-    VoidCallback? onTap,
-  }) {
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(20),
-        child: Padding(
-          padding: const EdgeInsets.all(12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(icon, color: context.colors.primary500, size: 24),
-              const SizedBox(height: 12),
-              Text(
-                title,
-                style: TextStyle(
-                  color: context.colors.foreground400,
-                  fontSize: 12,
-                ),
-              ),
-              const SizedBox(height: 2),
-              if (customValue != null)
-                customValue
-              else if (value != null && value.isNotEmpty)
-                Text(
-                  value,
-                  style: const TextStyle(
-                    fontSize: 20,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-            ],
-          ),
-        ),
+    return TextButton(
+      key: const Key('home_stats_link'),
+      onPressed: () => context.go('/stats'),
+      child: Wrap(
+        spacing: 12,
+        runSpacing: 8,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [const Text('Stats'), statsWidget],
       ),
     );
   }

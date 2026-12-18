@@ -23,6 +23,7 @@ import '../../team/application/team_provider.dart';
 import '../application/shared_providers.dart';
 import '../data/collective_access.dart';
 import '../data/registration_operation.dart';
+import '../domain/account_roles.dart';
 import '../domain/registration_members.dart';
 import 'add_manager_bottom_sheet.dart';
 import 'decision_details.dart';
@@ -30,17 +31,7 @@ import 'readonly_invite_section.dart';
 import 'recovery_confirmation_sheet.dart';
 import 'recovery_request_sheet.dart';
 
-const roleLabels = <String, String>{
-  'ADMIN': 'Admin',
-  'PDT': 'Président',
-  'VP': 'Vice-président',
-  'TR': 'Trésorier',
-  'TGA': 'Trésorier-adjoint',
-  'SG': 'Secrétaire général',
-  'SGA': 'Secrétaire général adjoint',
-  'CENSOR': 'Censeur',
-  'MEMBER': 'Membre',
-};
+export '../domain/account_roles.dart';
 
 class SharedGroupScreen extends ConsumerStatefulWidget {
   const SharedGroupScreen({

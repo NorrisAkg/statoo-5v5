@@ -1,0 +1,11 @@
+{
+  "mobile/lib/features/home/presentation/home_bento.dart": "92ce270dfb0cd55fc28a77c5a8d29ea651997d3b5b45ada60f0c5fa7c5853360",
+  "mobile/lib/features/home/presentation/home_screen.dart": "a5132a60ce97e0daff096b2f587eb39127c588c139ec67c7943b6e33d2cbfd72",
+  "mobile/lib/features/shared/domain/account_roles.dart": "60aaf300d507aaadb76e1dbd2960c5a90a3a5b6b9e6b3b602c9256a2bbb82f37",
+  "mobile/lib/features/shared/presentation/shared_group_screen.dart": "3073b6486f15b5dfe1d54e11404baa3e456f561dc650ef39bf58cf663b85af33",
+  "mobile/test/features/home/home_bento_data_test.dart": "c727e49299ac5c7ba20dc0b8f78e29cfe4ab40aaf8551192281d5bf44ac6e5cc",
+  "mobile/test/features/home/home_tiles_test.dart": "62af11fddb9b5f8a699bb2ec770e5a62ac55a66f10280a4b67b13b418401391d",
+  "mobile/test/features/home/home_v2_lot1_test.dart": "477859333be46b31b3e6fd8942ddde2fdf712c3caa7e076abd1994c90b650816",
+  "mobile/test/accessibility/v2_home_sync_test.dart": "c7965d84c271a64d58be7deb52224bc3ea412cb6e936e8f0ab0f45a0fd204b32",
+  "mobile/test/accessibility/v2_large_text_test.dart": "37253a5843603a6df68b437bf32295b65182beceec2b8c6977636f5c26cebb08"
+}

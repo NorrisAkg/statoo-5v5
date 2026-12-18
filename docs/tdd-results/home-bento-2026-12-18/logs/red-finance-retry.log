@@ -1,0 +1,37 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: B05 retry reloads canonical finance points source
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:351:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:444:14)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 351
+The test description was:
+  B05 retry reloads canonical finance points source
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: B05 retry reloads canonical finance points source [E]
+  Test failed. See exception logs above.
+  The test description was: B05 retry reloads canonical finance points source
+
+00:03 +0 -1: B05 retry reloads canonical finance pending source
+00:04 +1 -1: (tearDownAll)
+00:04 +1 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B05 retry reloads canonical finance points source

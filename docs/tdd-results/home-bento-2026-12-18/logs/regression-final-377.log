@@ -1,0 +1,383 @@
+00:00 +0: loading /tmp/statoo-bento-isolated/mobile/test/features/home/home_tiles_test.dart
+00:00 +0: /tmp/statoo-bento-isolated/mobile/test/features/home/home_tiles_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-bento-isolated/mobile/test/features/home/home_tiles_test.dart: HomeScreen Tiles displays correct values for Joueurs, Séances and Stats tiles
+00:08 +1: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 320.0/1.0/false/tournament=false
+00:11 +2: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:12 +3: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:13 +4: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:13 +5: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:13 +6: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:14 +7: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:14 +8: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:15 +9: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:15 +10: /tmp/statoo-bento-isolated/mobile/test/features/home/home_v2_lot1_test.dart: Lot 1 — HomeScreen shows AppErrorState (not empty state) when standingsProvider fails (UI-005)
+00:15 +11: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +12: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +13: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +14: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +15: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +16: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +17: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +18: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +19: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:16 +20: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:17 +21: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=false tournament=false
+00:17 +22: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 320.0/2.0/true/tournament=true
+00:17 +23: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=false
+00:17 +24: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=false
+00:17 +25: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=false
+00:18 +26: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=true tournament=false
+00:18 +27: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=true tournament=false
+00:18 +28: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=true
+00:18 +29: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=true
+00:18 +30: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-01/02/03 active=true tournament=true
+00:19 +31: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 393.0/1.0/true/tournament=true
+00:19 +32: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 sessions loading=false
+00:19 +33: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-04/05/06/07 session isolation, sorting, empty without placeholder text and unassigned
+00:20 +34: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-04/05/06/07 session isolation, sorting, empty without placeholder text and unassigned
+00:20 +35: /tmp/statoo-bento-isolated/mobile/test/features/home/home_scorers_test.dart: BUT-04/05/06/07 session isolation, sorting, empty without placeholder text and unassigned
+00:20 +36: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 393.0/1.3/false/tournament=true
+00:20 +37: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 finances loading=false
+00:20 +38: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B05 finances loading=false
+00:20 +39: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 393.0/1.3/true/tournament=false
+00:20 +40: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +41: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +42: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +43: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +44: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +45: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +46: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +47: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +48: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +49: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:21 +50: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +51: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +52: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +53: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +54: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +55: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:22 +56: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:23 +57: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:23 +58: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:23 +59: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:23 +60: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: REF-05 hiding player of month removes the block
+00:23 +61: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 1440.0/1.3/false/tournament=false
+00:23 +62: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity protected
+00:23 +63: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores ranked filter
+00:23 +64: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores ranked filter
+00:23 +65: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity expired
+00:23 +66: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity expired
+00:24 +67: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores friendly filter
+00:24 +68: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores friendly filter
+00:24 +69: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity foreign
+00:24 +70: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 1440.0/2.0/false/tournament=false
+00:24 +71: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores draft filter
+00:24 +72: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores draft filter
+00:24 +73: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-01/02/03 latest closed session ignores draft filter
+00:24 +74: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity multi
+00:25 +75: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity multi
+00:25 +76: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity multi
+00:25 +77: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: (setUpAll)
+00:25 +77: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR01-05 Home 1440.0/2.0/true/tournament=true
+00:25 +78: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-05 tournament shows three club colors and victories
+00:25 +79: /tmp/statoo-bento-isolated/mobile/test/features/home/latest_session_test.dart: ACC-05 tournament shows three club colors and victories
+00:25 +80: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity unknown
+00:25 +81: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:25 +82: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:25 +83: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +84: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +85: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +86: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +87: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +88: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +89: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +90: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +91: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +92: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +93: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +94: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:26 +95: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +96: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +97: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +98: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +99: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +100: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +101: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +102: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +103: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +104: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +105: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +106: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +107: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:27 +108: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +109: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +110: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +111: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +112: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +113: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +114: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +115: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +116: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-09
+00:28 +117: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR03/06 score=12 tournament=true participants=data
+00:28 +118: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+00:28 +119: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+00:29 +120: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+00:29 +121: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+00:29 +122: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-12
+00:29 +123: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=false/2026-12
+00:29 +124: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000
+00:29 +125: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000
+00:29 +126: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000
+00:29 +127: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000
+00:29 +128: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=true/2026-09
+00:29 +129: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=false actif=false
+00:29 +130: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=false actif=false
+00:30 +131: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.0/dark=true/2026-12
+00:30 +132: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B09 saved finances refresh the visible hub
+00:30 +133: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=false actif=true
+00:30 +134: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=false actif=true
+00:30 +135: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B09 roster and session invalidations refresh real summaries
+00:30 +136: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.3/dark=false/2026-12
+00:30 +137: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=true actif=false
+00:30 +138: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B08 statistics shortcut remains available
+00:30 +139: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.3/dark=true/2026-09
+00:31 +140: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=true actif=true
+00:31 +141: /tmp/statoo-bento-isolated/mobile/test/features/home/home_result_layout_test.dart: HR07/09 ouvre exactement résultat tournoi=true actif=true
+00:31 +142: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 320.0/1.3/dark=true/2026-12
+00:31 +143: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:31 +144: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:31 +145: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:31 +146: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:31 +147: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +148: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +149: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +150: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +151: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +152: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +153: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +154: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +155: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:32 +156: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:33 +157: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:33 +158: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:33 +159: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:33 +160: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays Joueur du mois card with icon-based stats and card stats
+00:33 +161: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/2.0/false
+00:33 +162: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 393.0/1.3/dark=false/2026-09
+00:33 +163: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays pending state card when MVP is null
+00:33 +164: /tmp/statoo-bento-isolated/mobile/test/features/home/player_of_the_month_card_test.dart: HomeScreen Player of the Month card displays pending state card when MVP is null
+00:33 +165: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 393.0/1.3/dark=false/2026-12
+00:33 +166: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.0/false
+00:34 +167: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 393.0/1.3/dark=true/2026-09
+00:34 +168: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: (setUpAll)
+00:34 +168: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.0/true
+00:34 +169: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.0/true
+00:34 +170: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:34 +171: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:34 +172: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:34 +173: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:34 +174: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +175: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +176: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +177: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +178: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +179: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +180: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +181: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:35 +182: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +183: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +184: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +185: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +186: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +187: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +188: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=1.0
+00:36 +189: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/2.0/false
+00:36 +190: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB01 1440.0/1.3/dark=true/2026-09
+00:36 +191: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=false scale=2.0
+00:36 +192: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/2.0/true
+00:37 +193: /tmp/statoo-bento-isolated/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/2.0/true
+00:37 +194: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=true scale=1.0
+00:37 +195: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home local dark=true scale=1.0
+00:37 +196: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:37 +197: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:37 +198: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:37 +199: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:37 +200: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:37 +201: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +202: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +203: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +204: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +205: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +206: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +207: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +208: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +209: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:38 +210: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +211: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +212: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +213: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +214: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +215: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:39 +216: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:40 +217: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home unverified dark=false scale=1.0
+00:40 +218: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home unverified dark=false scale=1.0
+00:40 +219: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.3 light
+00:40 +220: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.3 light
+00:40 +221: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.3 light
+00:40 +222: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB04 état none
+00:40 +223: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home unverified dark=true scale=1.0
+00:40 +224: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home unverified dark=true scale=1.0
+00:40 +225: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x2.0 light
+00:40 +226: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB04 état error
+00:40 +227: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home unverified dark=true scale=2.0
+00:40 +228: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x1.0 light
+00:40 +229: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB05 navigation mode MVP état=data
+00:41 +230: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB05 navigation mode MVP état=data
+00:41 +231: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB05 navigation mode MVP état=data
+00:41 +232: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home warning dark=false scale=2.0
+00:41 +233: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x2.0 light
+00:41 +234: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB05 navigation mode MVP état=none
+00:41 +235: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_home_sync_test.dart: SY home warning dark=true scale=1.0
+00:41 +236: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.0 light
+00:41 +237: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB06 ancien chargement ignore la réponse après remplacement de scope
+00:41 +238: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB06 ancien chargement ignore la réponse après remplacement de scope
+00:41 +239: /tmp/statoo-bento-isolated/mobile/test/features/home/mvp_badge_layout_test.dart: MB06 ancien chargement ignore la réponse après remplacement de scope
+00:41 +240: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 light
+00:42 +241: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 dark
+00:42 +242: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.3 dark
+00:42 +243: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x2.0 dark
+00:42 +244: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x1.0 dark
+00:42 +245: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x1.3 dark
+00:42 +246: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x2.0 dark
+00:42 +247: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.0 dark
+00:42 +248: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.3 dark
+00:43 +249: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 dark
+00:43 +250: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:43 +251: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.3 light
+00:43 +252: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x2.0 light
+00:43 +253: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x1.0 light
+00:43 +254: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x1.3 light
+00:44 +255: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x2.0 light
+00:44 +256: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.0 light
+00:44 +257: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.3 light
+00:44 +258: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x2.0 light
+00:44 +259: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 dark
+00:44 +260: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.3 dark
+00:44 +261: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x2.0 dark
+00:44 +262: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x1.0 dark
+00:45 +263: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x1.3 dark
+00:45 +264: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x2.0 dark
+00:45 +265: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.0 dark
+00:45 +266: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.3 dark
+00:45 +267: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x2.0 dark
+00:45 +268: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 light
+00:46 +269: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.3 light
+00:46 +270: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x2.0 light
+00:46 +271: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.0 light
+00:47 +272: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.3 light
+00:47 +273: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x2.0 light
+00:47 +274: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.0 light
+00:48 +275: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.3 light
+00:48 +276: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x2.0 light
+00:48 +277: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 dark
+00:49 +278: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.3 dark
+00:49 +279: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x2.0 dark
+00:49 +280: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.0 dark
+00:50 +281: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.3 dark
+00:50 +282: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x2.0 dark
+00:50 +283: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.0 dark
+00:51 +284: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.3 dark
+00:51 +285: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x2.0 dark
+00:51 +286: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.0 light
+00:51 +287: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.3 light
+00:51 +288: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x2.0 light
+00:51 +289: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.0 light
+00:52 +290: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.3 light
+00:52 +291: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x2.0 light
+00:52 +292: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.0 light
+00:52 +293: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.3 light
+00:52 +294: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x2.0 light
+00:52 +295: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.0 dark
+00:52 +296: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.3 dark
+00:52 +297: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x2.0 dark
+00:52 +298: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.0 dark
+00:52 +299: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.3 dark
+00:52 +300: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x2.0 dark
+00:52 +301: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.0 dark
+00:52 +302: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.3 dark
+00:52 +303: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x2.0 dark
+00:52 +304: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.0 light
+00:53 +305: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.3 light
+00:53 +306: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x2.0 light
+00:53 +307: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.0 light
+00:53 +308: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.3 light
+00:53 +309: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x2.0 light
+00:53 +310: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.0 light
+00:53 +311: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.3 light
+00:53 +312: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x2.0 light
+00:53 +313: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.0 dark
+00:54 +314: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.3 dark
+00:54 +315: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x2.0 dark
+00:54 +316: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.0 dark
+00:54 +317: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.3 dark
+00:54 +318: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x2.0 dark
+00:54 +319: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.0 dark
+00:54 +320: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.3 dark
+00:54 +321: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x2.0 dark
+00:54 +322: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.0 light
+00:55 +323: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.3 light
+00:55 +324: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x2.0 light
+00:55 +325: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.0 light
+00:55 +326: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.3 light
+00:55 +327: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x2.0 light
+00:55 +328: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.0 light
+00:55 +329: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.3 light
+00:55 +330: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x2.0 light
+00:55 +331: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.0 dark
+00:56 +332: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.3 dark
+00:56 +333: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x2.0 dark
+00:56 +334: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.0 dark
+00:56 +335: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.3 dark
+00:56 +336: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x2.0 dark
+00:56 +337: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.0 dark
+00:56 +338: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.3 dark
+00:56 +339: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x2.0 dark
+00:56 +340: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.0 light
+00:57 +341: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.3 light
+00:57 +342: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x2.0 light
+00:57 +343: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.0 light
+00:57 +344: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.3 light
+00:57 +345: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x2.0 light
+00:57 +346: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.0 light
+00:57 +347: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.3 light
+00:57 +348: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x2.0 light
+00:58 +349: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.0 dark
+00:58 +350: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.3 dark
+00:58 +351: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x2.0 dark
+00:58 +352: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.0 dark
+00:58 +353: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.3 dark
+00:58 +354: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x2.0 dark
+00:58 +355: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.0 dark
+00:58 +356: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.3 dark
+00:58 +357: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x2.0 dark
+00:58 +358: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.0 light
+00:58 +359: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.3 light
+00:59 +360: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x2.0 light
+00:59 +361: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.0 light
+00:59 +362: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.3 light
+00:59 +363: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x2.0 light
+00:59 +364: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.0 light
+00:59 +365: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.3 light
+00:59 +366: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x2.0 light
+00:59 +367: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.0 dark
+00:59 +368: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.3 dark
+00:59 +369: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x2.0 dark
+00:59 +370: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.0 dark
+00:59 +371: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.3 dark
+00:59 +372: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x2.0 dark
+00:59 +373: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.0 dark
+00:59 +374: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.3 dark
+00:59 +375: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x2.0 dark
+00:59 +376: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: GT01 cinq résultats restent des pastilles compactes
+00:59 +377: /tmp/statoo-bento-isolated/mobile/test/accessibility/v2_large_text_test.dart: (tearDownAll)
+01:00 +377: All tests passed!

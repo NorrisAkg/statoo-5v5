@@ -1,0 +1,62 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: B08 exact canonical or historical identifier #13120987
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "#13120987" descending from widgets
+with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:596:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 596
+The test description was:
+  B08 exact canonical or historical identifier #13120987
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: B08 exact canonical or historical identifier #13120987 [E]
+  Test failed. See exception logs above.
+  The test description was: B08 exact canonical or historical identifier #13120987
+
+00:02 +0 -1: B08 exact canonical or historical identifier team_1600000000000
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "team_1600000000000" descending from
+widgets with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:596:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 596
+The test description was:
+  B08 exact canonical or historical identifier team_1600000000000
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -2: B08 exact canonical or historical identifier team_1600000000000 [E]
+  Test failed. See exception logs above.
+  The test description was: B08 exact canonical or historical identifier team_1600000000000
+
+00:02 +0 -2: (tearDownAll)
+00:03 +0 -2: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000

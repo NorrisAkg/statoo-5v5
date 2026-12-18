@@ -1,0 +1,51 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: B08 clipboard denial remains recoverable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following PlatformException was thrown running a test:
+PlatformException(denied, null, null, null)
+
+When the exception was thrown, this was the stack:
+#0      JSONMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:171:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:365:18)
+<asynchronous suspension>
+#2      Clipboard.setData (package:flutter/src/services/clipboard.dart:36:5)
+<asynchronous suspension>
+#3      HomeBento.build.<anonymous closure> (package:statoo/features/home/presentation/home_bento.dart:238:27)
+<asynchronous suspension>
+
+The test description was:
+  B08 clipboard denial remains recoverable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -1: B08 clipboard denial remains recoverable [E]
+  Test failed. See exception logs above.
+  The test description was: B08 clipboard denial remains recoverable
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test (but after the test had completed):
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Copie impossible. Réessayez.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:187:31)
+#1      _expect (package:matcher/src/expect/expect.dart:182:3)
+#2      expect (package:matcher/src/expect/expect.dart:65:3)
+#3      expect (package:flutter_test/src/widget_tester.dart:473:18)
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:566:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  Test failed. See exception logs above.
+  The test description was: B08 clipboard denial remains recoverable
+
+00:04 +0 -1: (tearDownAll)
+00:04 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B08 clipboard denial remains recoverable

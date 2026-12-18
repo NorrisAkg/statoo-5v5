@@ -6,6 +6,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:statoo/core/data/app_database.dart';
 import 'package:statoo/core/theme/app_theme.dart';
+import 'package:statoo/features/finance/application/finance_providers.dart';
+import 'package:statoo/features/finance/domain/financial_report.dart';
 import 'package:statoo/features/home/presentation/home_screen.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
 import 'package:statoo/features/ranking/application/ranking_providers.dart';
@@ -64,6 +66,13 @@ void main() {
           await tester.pumpWidget(
             ProviderScope(
               overrides: [
+                financialReportProvider.overrideWith(
+                  (ref) async => FinancialReport(
+                    asOf: DateTime(2026),
+                    cash: 0,
+                    members: const {},
+                  ),
+                ),
                 sharedServiceProvider.overrideWithValue(service),
                 activeTeamIdProvider.overrideWith(
                   () => ActiveTeamIdNotifier(initialValue: 'qa'),

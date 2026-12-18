@@ -1,0 +1,1324 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: B01/02 four scoped summaries and real balances
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:131:46)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B01/02 four scoped summaries and real balances
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: B01/02 four scoped summaries and real balances [E]
+  Test failed. See exception logs above.
+  The test description was: B01/02 four scoped summaries and real balances
+
+00:01 +0 -1: B03 exact cash 0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:142:52)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B03 exact cash 0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: B03 exact cash 0 [E]
+  Test failed. See exception logs above.
+  The test description was: B03 exact cash 0
+
+00:01 +0 -2: B03 exact cash -12345
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:142:52)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B03 exact cash -12345
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -3: B03 exact cash -12345 [E]
+  Test failed. See exception logs above.
+  The test description was: B03 exact cash -12345
+
+00:02 +0 -3: B03 exact cash 999999999999
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:142:52)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B03 exact cash 999999999999
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -4: B03 exact cash 999999999999 [E]
+  Test failed. See exception logs above.
+  The test description was: B03 exact cash 999999999999
+
+00:02 +0 -4: B04 missing points are provisional, never falsely up to date
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text containing Provisoire descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:149:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 149
+The test description was:
+  B04 missing points are provisional, never falsely up to date
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -5: B04 missing points are provisional, never falsely up to date [E]
+  Test failed. See exception logs above.
+  The test description was: B04 missing points are provisional, never falsely up to date
+
+00:02 +0 -5: B05 players loading=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:160:37)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B05 players loading=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -6: B05 players loading=false [E]
+  Test failed. See exception logs above.
+  The test description was: B05 players loading=false
+
+00:02 +0 -6: B05 players loading=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:160:37)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B05 players loading=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -7: B05 players loading=true [E]
+  Test failed. See exception logs above.
+  The test description was: B05 players loading=true
+
+00:03 +0 -7: B05 sessions loading=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_sessions_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:160:37)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B05 sessions loading=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -8: B05 sessions loading=false [E]
+  Test failed. See exception logs above.
+  The test description was: B05 sessions loading=false
+
+00:03 +0 -8: B05 sessions loading=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_sessions_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:160:37)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B05 sessions loading=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -9: B05 sessions loading=true [E]
+  Test failed. See exception logs above.
+  The test description was: B05 sessions loading=true
+
+00:03 +0 -9: B05 finances loading=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "—" descending from widgets with key
+[<'home_bento_finances_tile'>]: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:161:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 161
+The test description was:
+  B05 finances loading=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -10: B05 finances loading=false [E]
+  Test failed. See exception logs above.
+  The test description was: B05 finances loading=false
+
+00:03 +0 -10: B05 finances loading=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Chargement…" descending from widgets
+with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:161:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 161
+The test description was:
+  B05 finances loading=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -11: B05 finances loading=true [E]
+  Test failed. See exception logs above.
+  The test description was: B05 finances loading=true
+
+00:04 +0 -11: B05 refresh never exposes cached cash while loading/error
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:172:72)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B05 refresh never exposes cached cash while loading/error
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -12: B05 refresh never exposes cached cash while loading/error [E]
+  Test failed. See exception logs above.
+  The test description was: B05 refresh never exposes cached cash while loading/error
+
+00:04 +0 -12: B06 group change ignores old response and role
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:182:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B06 group change ignores old response and role
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -13: B06 group change ignores old response and role [E]
+  Test failed. See exception logs above.
+  The test description was: B06 group change ignores old response and role
+
+00:04 +0 -13: B07 honest identity local
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Groupe local" descending from widgets
+with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:198:41)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 198
+The test description was:
+  B07 honest identity local
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -14: B07 honest identity local [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity local
+
+00:05 +0 -14: B07 honest identity protected
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Connexion requise" descending from
+widgets with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:199:45)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 199
+The test description was:
+  B07 honest identity protected
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -15: B07 honest identity protected [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity protected
+
+00:05 +0 -15: B07 honest identity expired
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Connexion requise" descending from
+widgets with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:199:45)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 199
+The test description was:
+  B07 honest identity expired
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -16: B07 honest identity expired [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity expired
+
+00:05 +0 -16: B07 honest identity foreign
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Groupe local" descending from widgets
+with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:198:41)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 198
+The test description was:
+  B07 honest identity foreign
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -17: B07 honest identity foreign [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity foreign
+
+00:05 +0 -17: B07 honest identity readonly
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Lecture seule" descending from widgets
+with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:200:27)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 200
+The test description was:
+  B07 honest identity readonly
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -18: B07 honest identity readonly [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity readonly
+
+00:05 +0 -18: B07 honest identity multi
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text containing Trésorier descending from
+widgets with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:201:25)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 201
+The test description was:
+  B07 honest identity multi
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -19: B07 honest identity multi [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity multi
+
+00:06 +0 -19: B07 honest identity unknown
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Rôle non disponible" descending from
+widgets with key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:202:26)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 202
+The test description was:
+  B07 honest identity unknown
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -20: B07 honest identity unknown [E]
+  Test failed. See exception logs above.
+  The test description was: B07 honest identity unknown
+
+00:06 +0 -20: B07 role expiration removes privilege label
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Admin" descending from widgets with
+key [<'home_bento_shared_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:207:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 207
+The test description was:
+  B07 role expiration removes privilege label
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -21: B07 role expiration removes privilege label [E]
+  Test failed. See exception logs above.
+  The test description was: B07 role expiration removes privilege label
+
+00:06 +0 -21: B08 navigate players without mutation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      press (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:119:66)
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:213:64)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B08 navigate players without mutation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -22: B08 navigate players without mutation [E]
+  Test failed. See exception logs above.
+  The test description was: B08 navigate players without mutation
+
+00:06 +0 -22: B08 navigate sessions without mutation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_sessions_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      press (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:119:66)
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:213:64)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B08 navigate sessions without mutation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -23: B08 navigate sessions without mutation [E]
+  Test failed. See exception logs above.
+  The test description was: B08 navigate sessions without mutation
+
+00:06 +0 -23: B08 navigate finances without mutation
+00:07 +1 -23: B08 navigate shared without mutation
+00:07 +2 -23: B08 copy only the active identifier
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_copy_id'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      press (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:119:66)
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:220:46)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B08 copy only the active identifier
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +2 -24: B08 copy only the active identifier [E]
+  Test failed. See exception logs above.
+  The test description was: B08 copy only the active identifier
+
+00:07 +2 -24: B09 saved finances refresh the visible hub
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with key [<'home_bento_cash'>] descending from
+widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+La caisse réelle doit être affichée
+
+When the exception was thrown, this was the stack:
+#4      cashText (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:122:2)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:224:88)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 122
+The test description was:
+  B09 saved finances refresh the visible hub
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +2 -25: B09 saved finances refresh the visible hub [E]
+  Test failed. See exception logs above.
+  The test description was: B09 saved finances refresh the visible hub
+
+00:07 +2 -25: B10 no group never queries finance or claims zero
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with text "Sélectionner un groupe" descending
+from widgets with key [<'home_bento_finances_tile'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:231:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 231
+The test description was:
+  B10 no group never queries finance or claims zero
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +2 -26: B10 no group never queries finance or claims zero [E]
+  Test failed. See exception logs above.
+  The test description was: B10 no group never queries finance or claims zero
+
+00:07 +2 -26: B03 empty loaded group has real zero counts
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:237:53)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B03 empty loaded group has real zero counts
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +2 -27: B03 empty loaded group has real zero counts [E]
+  Test failed. See exception logs above.
+  The test description was: B03 empty loaded group has real zero counts
+
+00:08 +2 -27: B08 keyboard activation opens finance consultation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:248:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 248
+The test description was:
+  B08 keyboard activation opens finance consultation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +2 -28: B08 keyboard activation opens finance consultation [E]
+  Test failed. See exception logs above.
+  The test description was: B08 keyboard activation opens finance consultation
+
+00:08 +2 -28: B08 long identifier copied whole without truncation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_copy_id'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      press (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:119:66)
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:257:11)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B08 long identifier copied whole without truncation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +2 -29: B08 long identifier copied whole without truncation [E]
+  Test failed. See exception logs above.
+  The test description was: B08 long identifier copied whole without truncation
+
+00:08 +2 -29: B11 hub 320.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +2 -30: B11 hub 320.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/1.0/false
+
+00:08 +2 -30: B11 hub 320.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -31: B11 hub 320.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/1.0/true
+
+00:09 +2 -31: B11 hub 320.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -32: B11 hub 320.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/1.3/false
+
+00:09 +2 -32: B11 hub 320.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -33: B11 hub 320.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/1.3/true
+
+00:09 +2 -33: B11 hub 320.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -34: B11 hub 320.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/2.0/false
+
+00:09 +2 -34: B11 hub 320.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 320.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -35: B11 hub 320.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 320.0/2.0/true
+
+00:09 +2 -35: B11 hub 393.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +2 -36: B11 hub 393.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/1.0/false
+
+00:09 +2 -36: B11 hub 393.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +2 -37: B11 hub 393.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/1.0/true
+
+00:10 +2 -37: B11 hub 393.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +2 -38: B11 hub 393.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/1.3/false
+
+00:10 +2 -38: B11 hub 393.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +2 -39: B11 hub 393.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/1.3/true
+
+00:10 +2 -39: B11 hub 393.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +2 -40: B11 hub 393.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/2.0/false
+
+00:10 +2 -40: B11 hub 393.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 393.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +2 -41: B11 hub 393.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 393.0/2.0/true
+
+00:11 +2 -41: B11 hub 1440.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +2 -42: B11 hub 1440.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/1.0/false
+
+00:11 +2 -42: B11 hub 1440.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +2 -43: B11 hub 1440.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/1.0/true
+
+00:11 +2 -43: B11 hub 1440.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +2 -44: B11 hub 1440.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/1.3/false
+
+00:11 +2 -44: B11 hub 1440.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +2 -45: B11 hub 1440.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/1.3/true
+
+00:11 +2 -45: B11 hub 1440.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +2 -46: B11 hub 1440.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/2.0/false
+
+00:11 +2 -46: B11 hub 1440.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'home_bento_players_tile'>]: []>
+   Which: means none were found but one was expected
+Le Bento doit exposer la synthèse demandée
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:115:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart:265:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart line 115
+The test description was:
+  B11 hub 1440.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +2 -47: B11 hub 1440.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: B11 hub 1440.0/2.0/true
+
+00:12 +2 -47: (tearDownAll)
+00:12 +2 -47: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B01/02 four scoped summaries and real balances
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B03 empty loaded group has real zero counts
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B03 exact cash -12345
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/home/home_bento_data_test.dart: B03 exact cash 0
+  ... and 43 more
