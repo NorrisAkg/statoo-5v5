@@ -22,6 +22,35 @@ final financeRepositoryProvider = Provider<FinanceRepository>(
       FinanceRepository(AppDatabase.instance, ref.watch(sharedServiceProvider)),
 );
 
+// A save can finish after its originating form is disposed. This regular
+// provider owns invalidations for the lifetime of the application scope.
+final financialPointSaverProvider = Provider<FinancialPointSaver>(
+  FinancialPointSaver.new,
+);
+
+class FinancialPointSaver {
+  FinancialPointSaver(this._ref);
+  final Ref _ref;
+
+  Future<void> save(
+    String group,
+    String session,
+    FinancialPoint point, {
+    String reason = '',
+  }) async {
+    if (_ref.read(activeTeamIdProvider) != group) {
+      throw StateError('Le groupe actif a changé. Rouvrez ce point financier.');
+    }
+    await _ref
+        .read(financeRepositoryProvider)
+        .savePoint(group, session, point, reason: reason);
+    if (!_ref.mounted) return;
+    _ref
+      ..invalidate(financialPointsProvider)
+      ..invalidate(financialTotalsProvider);
+  }
+}
+
 final financialPointsProvider = FutureProvider<List<FinancialPoint>>((
   ref,
 ) async {

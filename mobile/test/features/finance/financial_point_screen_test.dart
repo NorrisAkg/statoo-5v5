@@ -82,9 +82,9 @@ void main() {
   });
   setUp(() {
     final view =
-        TestWidgetsFlutterBinding.instance.platformDispatcher.views.first;
-    view.physicalSize = const Size(393, 852);
-    view.devicePixelRatio = 1;
+        TestWidgetsFlutterBinding.instance.platformDispatcher.views.first
+          ..physicalSize = const Size(393, 852)
+          ..devicePixelRatio = 1;
     addTearDown(view.resetPhysicalSize);
     addTearDown(view.resetDevicePixelRatio);
   });
@@ -94,6 +94,7 @@ void main() {
     bool dark = false,
     double scale = 1,
     String name = 'Alice',
+    bool compact = false,
   }) async {
     await tester.pumpWidget(
       RepaintBoundary(
@@ -140,9 +141,46 @@ void main() {
     );
     await tester.tap(find.text('Ouvrir'));
     await tester.pumpAndSettle();
+    // Les scénarios historiques couvrent toujours la saisie détaillée explicite.
+    if (!compact) {
+      final details = find.byKey(const Key('fp_details_a'));
+      await tester.scrollUntilVisible(
+        details,
+        200,
+        scrollable: find
+            .descendant(
+              of: find.byType(ListView).first,
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      await tester.ensureVisible(details);
+      await tester.pumpAndSettle();
+      await tester.tap(details);
+      await tester.pumpAndSettle();
+      tester
+          .state<ScrollableState>(
+            find
+                .descendant(
+                  of: find.byType(ListView).first,
+                  matching: find.byType(Scrollable),
+                )
+                .first,
+          )
+          .position
+          .jumpTo(0);
+      await tester.pumpAndSettle();
+    }
   }
 
-  Finder amount() => find.byType(TextField).at(1);
+  Finder amount() => find.descendant(
+    of: find.byWidgetPredicate(
+      (w) =>
+          w is Semantics &&
+          (w.properties.label?.startsWith('Cotisation de ') ?? false),
+    ),
+    matching: find.byType(TextField),
+  );
   testWidgets('REF-01 prefill the configured rate without persisting', (
     tester,
   ) async {
@@ -364,7 +402,20 @@ void main() {
   testWidgets('PF11 changing rate keeps existing contribution', (tester) async {
     await open(tester, _Finance());
     await tester.enterText(amount(), '150');
+    tester
+        .state<ScrollableState>(
+          find
+              .descendant(
+                of: find.byType(ListView).first,
+                matching: find.byType(Scrollable),
+              )
+              .first,
+        )
+        .position
+        .jumpTo(0);
+    await tester.pumpAndSettle();
     await tester.ensureVisible(find.text('Modifier'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Modifier'));
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField).last, '200');
@@ -413,18 +464,19 @@ void main() {
     for (final scale in [1.0, 1.3, 2.0]) {
       for (final dark in [false, true]) {
         testWidgets('PF03/04 $width $scale dark=$dark', (tester) async {
-          tester.view.physicalSize = Size(width, 852);
-          tester.view.devicePixelRatio = 1;
+          tester.view
+            ..physicalSize = Size(width, 852)
+            ..devicePixelRatio = 1;
           addTearDown(tester.view.resetPhysicalSize);
           addTearDown(tester.view.resetDevicePixelRatio);
-          final repo = _Finance();
-          repo.point = FinancialPoint(
-            playedAt: _date,
-            rate: 100,
-            lines: const [
-              FinancialLine(memberId: 'a', contribution: 999999999999),
-            ],
-          );
+          final repo = _Finance()
+            ..point = FinancialPoint(
+              playedAt: _date,
+              rate: 100,
+              lines: const [
+                FinancialLine(memberId: 'a', contribution: 999999999999),
+              ],
+            );
           await open(
             tester,
             repo,

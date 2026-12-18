@@ -1,0 +1,18 @@
+{
+  "base_commit": "7d5f1a3",
+  "committed": true,
+  "flutter_regression_passed": 1232,
+  "screen_cases": 89,
+  "pwa_tests_passed": 80,
+  "flutter_web_build": "PASS",
+  "package_assets": 40,
+  "design_review": "PASS",
+  "code_review": "PASS",
+  "captures": 62,
+  "sources": {
+    "mobile/lib/features/finance/application/finance_providers.dart": "e48533317491bda56fd72daa011fcf09cbc3f2ca81afcd017b3f394fe0c217fe",
+    "mobile/lib/features/finance/presentation/financial_point_screen.dart": "e35bd79f0e71573a193a0c1de44b6e40b9cdd71ed8cae6cf9eafe1a1e9adcaa5",
+    "mobile/test/features/finance/financial_point_screen_test.dart": "4ae137f7652a4141e45a2b689c417896e1e5812d1d893c405ebf29abd7e1b407",
+    "mobile/test/features/finance/financial_point_compact_test.dart": "d539e14b0866777b2cf41246639f4b86bb6e54fdad7aefdfd1866861222044c6"
+  }
+}

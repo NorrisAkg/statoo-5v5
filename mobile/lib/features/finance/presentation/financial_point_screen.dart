@@ -22,15 +22,27 @@ import '../../team/application/team_provider.dart';
 import '../application/finance_providers.dart';
 import '../domain/financial_point.dart';
 
-class FinancialPointScreen extends ConsumerStatefulWidget {
+class FinancialPointScreen extends StatelessWidget {
   const FinancialPointScreen({required this.sessionId, super.key});
   final String sessionId;
+
   @override
-  ConsumerState<FinancialPointScreen> createState() =>
+  Widget build(BuildContext context) =>
+      _FinancialPointForm(key: ValueKey(sessionId), sessionId: sessionId);
+}
+
+// The router can reuse a page for another :id. Keep controllers, outstanding
+// confirmations and loading futures owned by one financial point only.
+class _FinancialPointForm extends ConsumerStatefulWidget {
+  const _FinancialPointForm({required this.sessionId, super.key});
+  final String sessionId;
+
+  @override
+  ConsumerState<_FinancialPointForm> createState() =>
       _FinancialPointScreenState();
 }
 
-class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
+class _FinancialPointScreenState extends ConsumerState<_FinancialPointForm> {
   final Map<String, TextEditingController> _contributions = {};
   final Map<String, TextEditingController> _penalties = {};
   final Map<String, int> _due = {};
@@ -46,11 +58,103 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
   bool _prefilled = false;
   final _untouchedPrefills = <String>{};
   bool _saving = false;
+  bool _bulkOpen = false;
+  final _expandedMembers = <String>{};
   bool _cancelled = false;
   String? _baseline;
   bool _allowExit = false;
   bool _exitDialog = false;
   bool get _largeText => MediaQuery.textScalerOf(context).scale(14) > 20;
+  bool get _permissionCurrent =>
+      ref.read(activeTeamIdProvider) == _group &&
+      ref.read(sharedServiceProvider).canWrite(_group, 'finance');
+  bool get _canSave => _loaded && !_saving && !_bulkOpen && _permissionCurrent;
+  bool get _canMutate => _canSave && !_cancelled;
+
+  Future<void> _markAllPaid(List<Player> displayed) async {
+    if (!_canMutate || _point.rate <= 0) return;
+    final ids = displayed
+        .where(
+          (p) =>
+              p.teamId == _group &&
+              _contributions.containsKey(p.id) &&
+              _amount(_contributions[p.id]!) < _point.rate,
+        )
+        .map((p) => p.id)
+        .toList();
+    if (ids.isEmpty) return;
+    final group = _group;
+    final session = widget.sessionId;
+    final rate = _point.rate;
+    var decided = false;
+    setState(() => _bulkOpen = true);
+    bool? confirmed;
+    try {
+      confirmed = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          scrollable: true,
+          insetPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 24,
+          ),
+          titlePadding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
+          contentPadding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+          actionsPadding: const EdgeInsets.all(16),
+          title: const Text('Marquer les cotisations payées ?'),
+          content: Text(
+            '${ids.length} ${ids.length == 1 ? 'membre affiché sera complété' : 'membres affichés seront complétés'} au tarif de ${_money(rate)} F. Les montants supérieurs et les pénalités restent inchangés. Validez ensuite le point pour enregistrer.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () {
+                if (decided) return;
+                decided = true;
+                Navigator.pop(ctx, false);
+              },
+              child: const Text('Annuler'),
+            ),
+            FilledButton(
+              onPressed: () {
+                if (decided) return;
+                decided = true;
+                Navigator.pop(ctx, true);
+              },
+              child: const Text('Appliquer'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      if (mounted) setState(() => _bulkOpen = false);
+    }
+    if (!mounted ||
+        confirmed != true ||
+        !_canMutate ||
+        _group != group ||
+        widget.sessionId != session ||
+        _point.rate != rate ||
+        ModalRoute.of(context)?.isCurrent != true) {
+      return;
+    }
+    final known =
+        ref
+            .read(playersListProvider)
+            .value
+            ?.where((p) => p.teamId == group)
+            .map((p) => p.id)
+            .toSet() ??
+        <String>{};
+    if (ids.any((id) => !known.contains(id))) return;
+    setState(() {
+      for (final id in ids) {
+        if (_amount(_contributions[id]!) < rate) {
+          _untouchedPrefills.remove(id);
+          _contributions[id]!.text = '$rate';
+        }
+      }
+    });
+  }
 
   String _fingerprint() => jsonEncode({
     'point': _current().toJson(),
@@ -122,7 +226,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
         widget.sessionId,
         session?.playedAt ?? storedPoint!.playedAt,
       );
-      if (!mounted) return;
+      if (!mounted || ref.read(activeTeamIdProvider) != group) return;
       _point = point;
       _cancelled = point.cancelled;
       for (final line in point.lines) {
@@ -196,7 +300,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
   );
 
   Future<void> _save() async {
-    if (_saving) return;
+    if (!_canSave) return;
     if (ref.read(activeTeamIdProvider) != _group) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
@@ -212,6 +316,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
     try {
       point.validate();
       final reason = TextEditingController();
+      var decided = false;
       final confirm = await showAppFormDialog<bool>(
         context: context,
         builder: (ctx) => AlertDialog(
@@ -241,11 +346,19 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
           ),
           actions: [
             TextButton(
-              onPressed: () => Navigator.pop(ctx, false),
+              onPressed: () {
+                if (decided) return;
+                decided = true;
+                Navigator.pop(ctx, false);
+              },
               child: const Text('Revenir'),
             ),
             FilledButton(
-              onPressed: () => Navigator.pop(ctx, true),
+              onPressed: () {
+                if (decided) return;
+                decided = true;
+                Navigator.pop(ctx, true);
+              },
               child: const Text('Confirmer'),
             ),
           ],
@@ -253,13 +366,15 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
       );
       final correction = reason.text.trim();
       reason.dispose();
-      if (confirm != true || !mounted) return;
+      if (confirm != true ||
+          !mounted ||
+          !_permissionCurrent ||
+          ModalRoute.of(context)?.isCurrent != true) {
+        return;
+      }
       await ref
-          .read(financeRepositoryProvider)
-          .savePoint(_group!, widget.sessionId, point, reason: correction);
-      ref
-        ..invalidate(financialPointsProvider)
-        ..invalidate(financialTotalsProvider);
+          .read(financialPointSaverProvider)
+          .save(_group!, widget.sessionId, point, reason: correction);
       if (mounted) {
         _savedBefore = true;
         _baseline = jsonEncode({
@@ -298,6 +413,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
   );
 
   Future<void> _addMovement(bool donation) async {
+    if (!_canMutate) return;
     final label = TextEditingController();
     final amount = TextEditingController();
     final accepted = await showAppFormDialog<bool>(
@@ -343,7 +459,9 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
         text.isNotEmpty &&
         value != null &&
         value > 0 &&
-        mounted) {
+        mounted &&
+        _canMutate &&
+        ModalRoute.of(context)?.isCurrent == true) {
       setState(
         () => (donation ? _donations : _expenses).add(
           FinancialMovement(
@@ -357,6 +475,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
   }
 
   Future<void> _assess(Player player) async {
+    if (!_canMutate) return;
     final amount = TextEditingController(text: '${_due[player.id] ?? 0}');
     final reason = TextEditingController(text: _reasons[player.id] ?? '');
     final accepted = await showAppFormDialog<bool>(
@@ -401,7 +520,10 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
     final text = reason.text.trim();
     amount.dispose();
     reason.dispose();
-    if (accepted == true && mounted) {
+    if (accepted == true &&
+        mounted &&
+        _canMutate &&
+        ModalRoute.of(context)?.isCurrent == true) {
       setState(() {
         _due[player.id] = value;
         _reasons[player.id] = text;
@@ -411,9 +533,11 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
 
   @override
   Widget build(BuildContext context) {
-    ref.watch(sharedStatusProvider);
-    final shared = ref.watch(sharedServiceProvider);
-    final canWrite = shared.canWrite(_group, 'finance');
+    ref
+      ..watch(sharedStatusProvider)
+      ..watch(sharedServiceProvider)
+      ..watch(activeTeamIdProvider);
+    final canWrite = _permissionCurrent;
     return DefaultTabController(
       length: 2,
       child: PopScope(
@@ -436,7 +560,13 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
               ],
             ),
           ),
-          body: _error != null
+          body: _group != null && ref.read(activeTeamIdProvider) != _group
+              ? const Center(
+                  child: Text(
+                    'Le groupe actif a changé. Rouvrez ce point financier.',
+                  ),
+                )
+              : _error != null
               ? Center(child: Text(_error!))
               : !_loaded
               ? const Center(child: CircularProgressIndicator())
@@ -445,8 +575,8 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                     Expanded(
                       child: TabBarView(
                         children: [
-                          _receipts(canWrite && !_cancelled),
-                          _expenseList(canWrite && !_cancelled),
+                          _receipts(_canMutate),
+                          _expenseList(_canMutate),
                         ],
                       ),
                     ),
@@ -585,7 +715,10 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                   label: const Text('Modifier'),
                   onPressed: () async {
                     final value = await _askRate();
-                    if (value != null && mounted) {
+                    if (value != null &&
+                        mounted &&
+                        _canSave &&
+                        ModalRoute.of(context)?.isCurrent == true) {
                       setState(
                         () => _point = FinancialPoint(
                           playedAt: _point.playedAt,
@@ -644,7 +777,9 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
           keyboardType: TextInputType.number,
           inputFormatters: [FilteringTextInputFormatter.digitsOnly],
           // A11Y-004 : nom permanent, la valeur pré-remplie ne nomme pas le champ.
-          decoration: const InputDecoration(labelText: 'Montant par membre (F)'),
+          decoration: const InputDecoration(
+            labelText: 'Montant par membre (F)',
+          ),
         ),
         actions: [
           TextButton(
@@ -677,6 +812,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
             all
                 .where(
                   (p) =>
+                      p.teamId == _group &&
                       _contributions.containsKey(p.id) &&
                       '${p.name} ${p.nickname ?? ''}'.toLowerCase().contains(
                         _search.text.toLowerCase(),
@@ -690,11 +826,12 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                 return presence != 0 ? presence : a.name.compareTo(b.name);
               });
         return ListView(
-          padding: EdgeInsets.symmetric(horizontal: _largeText ? 12 : 16, vertical: 16),
+          padding: EdgeInsets.symmetric(
+            horizontal: _largeText ? 12 : 16,
+            vertical: 16,
+          ),
           children: [
-            _overview(
-              ref.read(sharedServiceProvider).canWrite(_group, 'finance'),
-            ),
+            _overview(_canSave),
             LabeledField(
               label: 'Rechercher un membre',
               child: TextField(
@@ -707,6 +844,21 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
               ),
             ),
             const SizedBox(height: 12),
+            if (writable && _point.rate > 0 && list.isNotEmpty)
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton.icon(
+                  style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+                  onPressed:
+                      list.any(
+                        (p) => _amount(_contributions[p.id]!) < _point.rate,
+                      )
+                      ? () => _markAllPaid(list)
+                      : null,
+                  icon: const Icon(Remix.checkbox_circle_line),
+                  label: const Text('Tout payé'),
+                ),
+              ),
             const Text('Saisissez les montants effectivement reçus.'),
             if (_prefilled && !_savedBefore)
               const Text(
@@ -768,6 +920,14 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
     final controller = _contributions[player.id]!;
     final currentAmount = _amount(controller);
     final isPaid = _point.rate > 0 && currentAmount >= _point.rate;
+    final expanded = _expandedMembers.contains(player.id);
+    final status = _point.rate == 0
+        ? 'Reçu'
+        : isPaid
+        ? 'Payé'
+        : currentAmount > 0
+        ? 'Partiel'
+        : 'Impayé';
     final colors = context.colors;
 
     return AppCard(
@@ -821,6 +981,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                       child: InkWell(
                         borderRadius: BorderRadius.circular(9999),
                         onTap: () {
+                          if (!_canMutate) return;
                           setState(() {
                             _untouchedPrefills.remove(player.id);
                             controller.text = isPaid ? '0' : '${_point.rate}';
@@ -856,9 +1017,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
                               const SizedBox(width: 6),
                               Flexible(
                                 child: Text(
-                                  isPaid
-                                      ? 'Payé · ${_money(currentAmount)} F'
-                                      : 'Impayé · ${_money(currentAmount)} F',
+                                  '$status · ${_money(currentAmount)} F',
                                   style: TextStyle(
                                     color: isPaid
                                         ? colors.primary400
@@ -878,59 +1037,94 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
               ],
             ],
           ),
-          const SizedBox(height: 16),
-          LayoutBuilder(
-            builder: (context, constraints) {
-              final fields = [
-                _moneyField(
-                  _contributions[player.id]!,
-                  writable,
-                  'Cotisation de ${player.name}',
-                  _point.rate,
-                  'Cotisation reçue',
-                ),
-                _moneyField(
-                  _penalties[player.id]!,
-                  writable,
-                  'Pénalité payée par ${player.name}',
-                  ref.watch(financialDefaultsProvider).value?.latePenalty ?? 0,
-                  'Pénalité reçue',
-                ),
-              ];
-              if (constraints.maxWidth < 300 ||
-                  MediaQuery.textScalerOf(context).scale(14) > 20) {
-                return Column(
+          if (!writable || _point.rate == 0)
+            Text('$status · ${_money(currentAmount)} F'),
+          if (!expanded && _amount(_penalties[player.id]!) > 0)
+            Text(
+              'Pénalité reçue : ${_money(_amount(_penalties[player.id]!))} F',
+            ),
+          if (!expanded && (_due[player.id] ?? 0) > 0)
+            Text(
+              'Pénalité due : ${_money(_due[player.id]!)} F',
+              style: TextStyle(color: context.colors.warning),
+            ),
+          TextButton.icon(
+            key: ValueKey('fp_details_${player.id}'),
+            style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+            onPressed: _saving || _bulkOpen
+                ? null
+                : () => setState(() {
+                    if (expanded) {
+                      _expandedMembers.remove(player.id);
+                    } else {
+                      _expandedMembers.add(player.id);
+                    }
+                  }),
+            icon: Icon(expanded ? Remix.arrow_up_s_line : Remix.edit_line),
+            label: Text(
+              expanded
+                  ? 'Réduire'
+                  : writable
+                  ? 'Montant libre / Retard'
+                  : 'Détail des montants',
+            ),
+          ),
+          if (expanded) ...[
+            const SizedBox(height: 16),
+            LayoutBuilder(
+              builder: (context, constraints) {
+                final fields = [
+                  _moneyField(
+                    _contributions[player.id]!,
+                    writable,
+                    'Cotisation de ${player.name}',
+                    _point.rate,
+                    'Cotisation reçue',
+                  ),
+                  _moneyField(
+                    _penalties[player.id]!,
+                    writable,
+                    'Pénalité payée par ${player.name}',
+                    ref.watch(financialDefaultsProvider).value?.latePenalty ??
+                        0,
+                    'Pénalité reçue',
+                  ),
+                ];
+                if (constraints.maxWidth < 300 ||
+                    MediaQuery.textScalerOf(context).scale(14) > 20) {
+                  return Column(
+                    children: [
+                      fields.first,
+                      const SizedBox(height: 16),
+                      fields.last,
+                    ],
+                  );
+                }
+                return Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    fields.first,
-                    const SizedBox(height: 16),
-                    fields.last,
+                    Expanded(child: fields.first),
+                    const SizedBox(width: 12),
+                    Expanded(child: fields.last),
                   ],
                 );
-              }
-              return Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(child: fields.first),
-                  const SizedBox(width: 12),
-                  Expanded(child: fields.last),
-                ],
-              );
-            },
-          ),
-          if ((_due[player.id] ?? 0) > 0)
-            Padding(
-              padding: const EdgeInsets.only(top: 12),
-              child: Text(
-                'Pénalité due : ${_money(_due[player.id]!)} F',
-                style: TextStyle(color: context.colors.warning, fontSize: 13),
+              },
+            ),
+            if ((_due[player.id] ?? 0) > 0)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: Text(
+                  'Pénalité due : ${_money(_due[player.id]!)} F',
+                  style: TextStyle(color: context.colors.warning, fontSize: 13),
+                ),
               ),
-            ),
-          if (writable)
-            TextButton.icon(
-              onPressed: () => unawaited(_assess(player)),
-              icon: const Icon(Remix.time_line, size: 18),
-              label: const Text('Retard / sanction'),
-            ),
+            if (writable)
+              TextButton.icon(
+                onPressed: () => unawaited(_assess(player)),
+                icon: const Icon(Remix.time_line, size: 18),
+                label: const Text('Retard / sanction'),
+              ),
+          ],
         ],
       ),
     );
@@ -970,7 +1164,7 @@ class _FinancialPointScreenState extends ConsumerState<FinancialPointScreen> {
   Widget _expenseList(bool writable) => ListView(
     padding: const EdgeInsets.all(16),
     children: [
-      _overview(ref.read(sharedServiceProvider).canWrite(_group, 'finance')),
+      _overview(_canSave),
       const Text('Les dépenses sont prises dans la caisse.'),
       const SizedBox(height: 16),
       if (_expenses.isEmpty)
