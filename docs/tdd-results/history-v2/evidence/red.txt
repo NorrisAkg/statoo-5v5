@@ -1,0 +1,1192 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: (setUpAll)
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: provider filter all
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: provider filter live
+00:00 +1 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: (setUpAll)
+00:00 +1 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +1 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: provider filter live [E]
+  Expected: ['live']
+    Actual: MappedListIterable<SessionSummaryItem, String>:[
+              'live',
+              'paid',
+              'missing',
+              'tournament',
+              'draft',
+              'future'
+            ]
+     Which: at location [1] is MappedListIterable<SessionSummaryItem, String>:[
+              'live',
+              'paid',
+              'missing',
+              'tournament',
+              'draft',
+              'future'
+            ] which longer than expected
+
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/features/sessions/history_v2_test.dart 54:647  main.<fn>
+
+00:00 +2 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +3 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +4 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +4 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +4 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: provider filter tournament [E]
+  Expected: ['tournament']
+    Actual: MappedListIterable<SessionSummaryItem, String>:[
+              'live',
+              'paid',
+              'missing',
+              'tournament',
+              'draft',
+              'future'
+            ]
+     Which: at location [0] is 'live' instead of 'tournament'
+
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/features/sessions/history_v2_test.dart 54:647  main.<fn>
+
+00:00 +4 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:00 +4 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: provider filter financial [E]
+  Expected: ['live', 'missing', 'tournament', 'draft']
+    Actual: MappedListIterable<SessionSummaryItem, String>:[
+              'live',
+              'paid',
+              'missing',
+              'tournament',
+              'draft',
+              'future'
+            ]
+     Which: at location [1] is 'paid' instead of 'missing'
+
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/features/sessions/history_v2_test.dart 54:647  main.<fn>
+
+00:00 +5 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: legacy ids and same date stay distinct [E]
+  Expected: ['a']
+    Actual: _CompactKeysIterable<String>:[]
+     Which: at location [0] is _CompactKeysIterable<String>:[] which shorter than expected
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/finance/history_finance_read_test.dart 16:111  main.<fn>
+
+00:00 +5 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: canonical aliases resolve without writing metadata [E]
+  Expected: Set:['a', 'b']
+    Actual: Set:[]
+     Which: does not contain 'a'
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/finance/history_finance_read_test.dart 17:310  main.<fn>
+
+00:00 +5 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: group isolation even when references collide [E]
+  Expected: ['b']
+    Actual: _CompactKeysIterable<String>:[]
+     Which: at location [0] is _CompactKeysIterable<String>:[] which shorter than expected
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/finance/history_finance_read_test.dart 18:320  main.<fn>
+
+00:00 +5 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: cancelled is retained and financial-only periods not added as sports [E]
+  Expected: ['a']
+    Actual: _CompactKeysIterable<String>:[]
+     Which: at location [0] is _CompactKeysIterable<String>:[] which shorter than expected
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/finance/history_finance_read_test.dart 19:210  main.<fn>
+
+00:00 +5 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: corrupted saved point errors instead of false pending [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Instance of 'Future<Map<String, FinancialPoint>>'>
+     Which: emitted {}
+
+  package:matcher                                              expectLater
+  package:flutter_test/src/widget_tester.dart 507:8            expectLater
+  test/features/finance/history_finance_read_test.dart 20:137  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                   Zone.registerUnaryCallback
+  test/features/finance/history_finance_read_test.dart 20:71   main.<fn>
+
+00:00 +5 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:00 +5 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata [E]
+  Expected: <500>
+    Actual: <0>
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/finance/history_finance_read_test.dart 21:371  main.<fn>
+
+00:00 +5 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Toutes (6)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:55:89)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 55
+The test description was:
+  real counters and live resume, no duplicate card
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +5 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card [E]
+  Test failed. See exception logs above.
+  The test description was: real counters and live resume, no duplicate card
+
+00:01 +5 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter live and reset
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:56:217)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  tap filter live and reset
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +5 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter live and reset [E]
+  Test failed. See exception logs above.
+  The test description was: tap filter live and reset
+
+00:01 +5 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter ranked and reset
+00:02 +6 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter tournament and reset
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:56:217)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  tap filter tournament and reset
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +6 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter tournament and reset [E]
+  Test failed. See exception logs above.
+  The test description was: tap filter tournament and reset
+
+00:02 +6 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter financial and reset
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:56:217)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  tap filter financial and reset
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +6 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter financial and reset [E]
+  Test failed. See exception logs above.
+  The test description was: tap filter financial and reset
+
+00:02 +6 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter friendly and reset
+00:02 +7 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: tap filter draft and reset
+00:02 +8 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: partial point says recorded, never paid; pending action
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Point financier renseigné": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:57:132)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 57
+The test description was:
+  partial point says recorded, never paid; pending action
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: partial point says recorded, never paid; pending action [E]
+  Test failed. See exception logs above.
+  The test description was: partial point says recorded, never paid; pending action
+
+00:03 +8 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: read-only can consult but cannot create
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Consulter le point financier": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:58:167)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 58
+The test description was:
+  read-only can consult but cannot create
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: read-only can consult but cannot create [E]
+  Test failed. See exception logs above.
+  The test description was: read-only can consult but cannot create
+
+00:03 +8 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: cancelled and future statuses
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Point financier annulé": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:59:188)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 59
+The test description was:
+  cancelled and future statuses
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: cancelled and future statuses [E]
+  Test failed. See exception logs above.
+  The test description was: cancelled and future statuses
+
+00:03 +8 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: sport loading has unknown counts, not false zero
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Toutes (—)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:60:148)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 60
+The test description was:
+  sport loading has unknown counts, not false zero
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: sport loading has unknown counts, not false zero [E]
+  Test failed. See exception logs above.
+  The test description was: sport loading has unknown counts, not false zero
+
+00:03 +8 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: finance loading does not block sports or claim pending
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'history_card_paid'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:61:159)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 61
+The test description was:
+  finance loading does not block sports or claim pending
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: finance loading does not block sports or claim pending [E]
+  Test failed. See exception logs above.
+  The test description was: finance loading does not block sports or claim pending
+
+00:03 +8 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: finance error safe and retry independent
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'history_card_paid'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:62:138)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 62
+The test description was:
+  finance error safe and retry independent
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +8 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: finance error safe and retry independent [E]
+  Test failed. See exception logs above.
+  The test description was: finance error safe and retry independent
+
+00:03 +8 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: sport error safe and actual retry
+00:03 +9 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: filtered empty recovers to all
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Aucune séance en direct.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:64:186)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 64
+The test description was:
+  filtered empty recovers to all
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: filtered empty recovers to all [E]
+  Test failed. See exception logs above.
+  The test description was: filtered empty recovers to all
+
+00:04 +9 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: no group performs no financial reads
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Sélectionnez un groupe pour consulter les
+séances.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:65:196)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 65
+The test description was:
+  no group performs no financial reads
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: no group performs no financial reads [E]
+  Test failed. See exception logs above.
+  The test description was: no group performs no financial reads
+
+00:04 +9 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: switch group clears filter and ignores late financial response
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'all'
+  Actual: 'ranked'
+   Which: is different.
+          Expected: all
+            Actual: ranked
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:66:331)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 66
+The test description was:
+  switch group clears filter and ignores late financial response
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: switch group clears filter and ignores late financial response [E]
+  Test failed. See exception logs above.
+  The test description was: switch group clears filter and ignores late financial response
+
+00:04 +9 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: financial invalidation updates card and filter counter
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Point financier à faire": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:67:126)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 67
+The test description was:
+  financial invalidation updates card and filter counter
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: financial invalidation updates card and filter counter [E]
+  Test failed. See exception logs above.
+  The test description was: financial invalidation updates card and filter counter
+
+00:04 +9 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: before opening excluded from pending, saved point remains visible
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Avant la reprise comptable": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:69:234)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 69
+The test description was:
+  before opening excluded from pending, saved point remains visible
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: before opening excluded from pending, saved point remains visible [E]
+  Test failed. See exception logs above.
+  The test description was: before opening excluded from pending, saved point remains visible
+
+00:04 +9 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: opening boundary included, draft not falsely financially complete
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Point financier à faire": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:70:230)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 70
+The test description was:
+  opening boundary included, draft not falsely financially complete
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: opening boundary included, draft not falsely financially complete [E]
+  Test failed. See exception logs above.
+  The test description was: opening boundary included, draft not falsely financially complete
+
+00:04 +9 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: recorded future is recorded rather than upcoming
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Point financier renseigné": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:71:182)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 71
+The test description was:
+  recorded future is recorded rather than upcoming
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +9 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: recorded future is recorded rather than upcoming [E]
+  Test failed. See exception logs above.
+  The test description was: recorded future is recorded rather than upcoming
+
+00:05 +9 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: stale finance callback cannot open another group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:72:127)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  stale finance callback cannot open another group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +9 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: stale finance callback cannot open another group [E]
+  Test failed. See exception logs above.
+  The test description was: stale finance callback cannot open another group
+
+00:05 +9 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: financial filter failure retains filter controls for recovery
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Suivi financier indisponible.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:73:239)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart line 73
+The test description was:
+  financial filter failure retains filter controls for recovery
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +9 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: financial filter failure retains filter controls for recovery [E]
+  Test failed. See exception logs above.
+  The test description was: financial filter failure retains filter controls for recovery
+
+00:05 +9 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: creation route and keyboard filter activation
+00:05 +10 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +10 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 true
+
+00:05 +10 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +10 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 false
+
+00:05 +10 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 true
+
+00:06 +10 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 false
+
+00:06 +10 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 true
+
+00:06 +10 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 320.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 false
+
+00:06 +10 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 true
+
+00:06 +10 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 false
+
+00:06 +10 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +10 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 true
+
+00:06 +10 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 false
+
+00:07 +10 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 true
+
+00:07 +10 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 393.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 false
+
+00:07 +10 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 true
+
+00:07 +10 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 false
+
+00:07 +10 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 true
+
+00:07 +10 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +10 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 false
+
+00:07 +10 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +10 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 true
+
+00:08 +10 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.drag (package:flutter_test/src/controller.dart:1601:31)
+#8      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:51:90)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart:75:587)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  layout 1440.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +10 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 false
+
+00:08 +10 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/history_v2_test.dart: (tearDownAll)
+00:08 +10 -46: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: cancelled is retained and financial-only periods not added as sports
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: canonical aliases resolve without writing metadata
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/history_finance_read_test.dart: corrupted saved point errors instead of false pending
+  ... and 42 more

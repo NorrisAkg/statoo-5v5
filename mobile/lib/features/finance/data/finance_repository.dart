@@ -196,6 +196,26 @@ class FinanceRepository {
     });
   }
 
+  /// Read-only, bounded query for sports history. Financial-only occurrences
+  /// are not sports sessions; aliases are scoped by the owning group.
+  Future<Map<String, FinancialPoint>> sessionPoints(String group) async {
+    final db = await database.database;
+    final rows = await db.rawQuery(
+      'SELECT s.id, p.value FROM sessions s '
+      "LEFT JOIN meta r ON r.key = 'shared_occurrence_' || s.id "
+      'LEFT JOIN meta a ON a.key = ? || r.value '
+      'JOIN meta p ON p.key = ? || COALESCE(a.value, s.id) '
+      'WHERE s.team_id = ?',
+      ['shared_finance_alias_${group}_', 'finance_point_${group}_', group],
+    );
+    return {
+      for (final row in rows)
+        row['id']! as String: FinancialPoint.fromJson(
+          jsonDecode(row['value']! as String) as Map<String, dynamic>,
+        ),
+    };
+  }
+
   Future<Map<String, FinancialPoint>> periods(String group) async {
     final db = await database.database;
     final prefix = 'finance_point_${group}_';

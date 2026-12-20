@@ -1,0 +1,128 @@
+
+> test:web
+> node --test web/tests/*.test.mjs
+
+TAP version 13
+# Subtest: web/tests/audit-fixes.test.mjs
+ok 1 - web/tests/audit-fixes.test.mjs
+  ---
+  duration_ms: 686.425462
+  type: 'test'
+  ...
+# Subtest: web/tests/client-validation.test.mjs
+ok 2 - web/tests/client-validation.test.mjs
+  ---
+  duration_ms: 361.369072
+  type: 'test'
+  ...
+# Subtest: web/tests/client.test.mjs
+ok 3 - web/tests/client.test.mjs
+  ---
+  duration_ms: 350.025323
+  type: 'test'
+  ...
+# Subtest: web/tests/config.test.mjs
+ok 4 - web/tests/config.test.mjs
+  ---
+  duration_ms: 141.049744
+  type: 'test'
+  ...
+# Subtest: web/tests/desktop.test.mjs
+ok 5 - web/tests/desktop.test.mjs
+  ---
+  duration_ms: 220.940022
+  type: 'test'
+  ...
+# Subtest: web/tests/domain.test.mjs
+ok 6 - web/tests/domain.test.mjs
+  ---
+  duration_ms: 306.040443
+  type: 'test'
+  ...
+# Subtest: web/tests/landing-page.test.mjs
+ok 7 - web/tests/landing-page.test.mjs
+  ---
+  duration_ms: 278.461407
+  type: 'test'
+  ...
+# Subtest: web/tests/offline-registration.test.mjs
+ok 8 - web/tests/offline-registration.test.mjs
+  ---
+  duration_ms: 344.609613
+  type: 'test'
+  ...
+# Subtest: web/tests/pwa.test.mjs
+ok 9 - web/tests/pwa.test.mjs
+  ---
+  duration_ms: 343.665173
+  type: 'test'
+  ...
+# Subtest: web/tests/registration.test.mjs
+ok 10 - web/tests/registration.test.mjs
+  ---
+  duration_ms: 329.082577
+  type: 'test'
+  ...
+# Subtest: web/tests/summary.test.mjs
+ok 11 - web/tests/summary.test.mjs
+  ---
+  duration_ms: 190.085633
+  type: 'test'
+  ...
+# Subtest: web/tests/transparent-logo.test.mjs
+ok 12 - web/tests/transparent-logo.test.mjs
+  ---
+  duration_ms: 129.03129
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-packaging.test.mjs
+ok 13 - web/tests/universal-packaging.test.mjs
+  ---
+  duration_ms: 226.225686
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-precache.test.mjs
+ok 14 - web/tests/universal-precache.test.mjs
+  ---
+  duration_ms: 550.087069
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-pwa.test.mjs
+ok 15 - web/tests/universal-pwa.test.mjs
+  ---
+  duration_ms: 175.00967
+  type: 'test'
+  ...
+# Subtest: web/tests/update-button.test.mjs
+ok 16 - web/tests/update-button.test.mjs
+  ---
+  duration_ms: 178.968357
+  type: 'test'
+  ...
+# Subtest: web/tests/vercel-security-headers.test.mjs
+ok 17 - web/tests/vercel-security-headers.test.mjs
+  ---
+  duration_ms: 169.677979
+  type: 'test'
+  ...
+# Subtest: web/tests/vercel.test.mjs
+ok 18 - web/tests/vercel.test.mjs
+  ---
+  duration_ms: 179.283138
+  type: 'test'
+  ...
+# Subtest: web/tests/welcome.test.mjs
+ok 19 - web/tests/welcome.test.mjs
+  ---
+  duration_ms: 152.908086
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1060.197796

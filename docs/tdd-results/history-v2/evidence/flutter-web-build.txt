@@ -1,0 +1,6 @@
+Compiling lib/main_web.dart for the Web...
+Font asset "remix.ttf" was tree-shaken, reducing it from 613136 to 17132 bytes (97.2% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 2108 bytes (99.9% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib/main_web.dart for the Web...                        101.2s
+✓ Built build/web

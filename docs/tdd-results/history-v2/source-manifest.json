@@ -1,0 +1,15 @@
+{
+  "base": "a2d8f1b236b75d379d45ea22ccf54d300f65b912",
+  "isolated": "/tmp/statoo-history-v2-isolated",
+  "files": {
+    "mobile/lib/features/finance/data/finance_repository.dart": "c35447d6d708f0db0add428d629968e2caa63d173b92b24461fd593c1e1e4d3f",
+    "mobile/lib/features/sessions/application/sessions_provider.dart": "c9f2feb8c3de074efdc6ebe155e5ef3d5aad16cd69e1e57fc684158d078e08f3",
+    "mobile/lib/features/sessions/domain/session_financial_status.dart": "ba8165aba10a81ec47028fedcd99d55e1caebecf5ba717dab8a842188ec8a20d",
+    "mobile/lib/features/sessions/presentation/sessions_screen.dart": "d0f003020e95a80c207d443ad903fb554134167df56e093c8c5f1f9877b4f6d1",
+    "mobile/test/features/sessions/history_v2_test.dart": "1802578c3edcc355e6f96bdca2ad3ba674cd91d7a63f802637b3c56ce78badc1",
+    "mobile/test/features/sessions/session_financial_status_test.dart": "8c025a50dd0872a64aed77d7e92af187a4110e9ce99cf9763c4840d45cf75902",
+    "mobile/test/features/finance/history_finance_read_test.dart": "94192f53b587c83408e29a20b8755e6148b35a6254bb96c5668e28401daadfa9",
+    "mobile/test/features/sessions/sessions_v2_lot3_test.dart": "b98f79be81b678b2b76423b655d6c8246ec9827bcf6abe16b36662b39a177af1",
+    "mobile/test/accessibility/v2_large_text_test.dart": "91e1e7629e1936966dd6ea97e1a36f798ebb41b8aafdc212f29b8f2db73053ea"
+  }
+}

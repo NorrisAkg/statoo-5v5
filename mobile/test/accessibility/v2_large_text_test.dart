@@ -79,6 +79,12 @@ void main() {
             await tester.pumpWidget(
               ProviderScope(
                 overrides: [
+                  allSessionsProvider.overrideWith(
+                    (ref) => ref.watch(sessionsListProvider.future),
+                  ),
+                  historyFinancialStatusProvider.overrideWith(
+                    (ref) async => {},
+                  ),
                   financialReportProvider.overrideWith(
                     (ref) async => FinancialReport(
                       asOf: DateTime(2026),

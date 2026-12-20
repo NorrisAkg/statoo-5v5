@@ -10,6 +10,7 @@ import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/sessions_screen.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
+import 'package:statoo/features/team/application/team_provider.dart';
 
 void main() {
   setUpAll(() async {
@@ -23,6 +24,10 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
+            activeTeamIdProvider.overrideWith(
+              () => ActiveTeamIdNotifier(initialValue: 'qa'),
+            ),
+            historyFinancialStatusProvider.overrideWith((ref) async => {}),
             sessionsListProvider.overrideWith(
               (ref) => Future<List<SessionSummaryItem>>.error(
                 Exception('DB failure'),
@@ -63,6 +68,10 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
+            activeTeamIdProvider.overrideWith(
+              () => ActiveTeamIdNotifier(initialValue: 'qa'),
+            ),
+            historyFinancialStatusProvider.overrideWith((ref) async => {}),
             sessionsListProvider.overrideWith((ref) async => items),
             allSessionsProvider.overrideWith((ref) async => items),
             canWriteProvider('sport').overrideWithValue(true),

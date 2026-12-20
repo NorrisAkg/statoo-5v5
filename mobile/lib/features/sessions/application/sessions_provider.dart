@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/data/app_database.dart';
@@ -14,6 +16,7 @@ import '../data/sessions_repository.dart';
 import '../domain/participation.dart';
 import '../domain/session.dart';
 import '../domain/session_close_rules.dart';
+import '../domain/session_financial_status.dart';
 import '../domain/session_summary.dart';
 import '../domain/team_appearance.dart';
 
@@ -36,7 +39,10 @@ final liveJournalProvider = FutureProvider.autoDispose
 
 class SessionsFilterNotifier extends Notifier<String> {
   @override
-  String build() => 'all';
+  String build() {
+    ref.watch(activeTeamIdProvider);
+    return 'all';
+  }
 
   String get filter => state;
   set filter(String value) => state = value;
@@ -72,11 +78,67 @@ final FutureProvider<List<SessionSummaryItem>> allSessionsProvider =
           .getSessionSummaries(teamId: teamId);
     });
 
+// Refresh calendar eligibility at midnight without a network dependency.
+final historyDateProvider = Provider<DateTime>((ref) {
+  final now = DateTime.now();
+  final timer = Timer(
+    DateTime(now.year, now.month, now.day + 1).difference(now),
+    ref.invalidateSelf,
+  );
+  ref.onDispose(timer.cancel);
+  return now;
+});
+
+final historyFinancialStatusProvider =
+    FutureProvider<Map<String, SessionFinancialStatus>>((ref) async {
+      final group = ref.watch(activeTeamIdProvider);
+      if (group == null) return {};
+      ref.watch(sharedStatusProvider);
+      final now = ref.watch(historyDateProvider);
+      final shared = ref.watch(sharedServiceProvider);
+      final opening = group == shared.groupId
+          ? DateTime.tryParse(
+              '${(shared.snapshot?['opening'] as Map?)?['start_date'] ?? ''}',
+            )
+          : null;
+      final repository = ref.watch(financeRepositoryProvider);
+      final sessionsFuture = ref.watch(allSessionsProvider.future);
+      final sessions = await sessionsFuture;
+      if (!ref.mounted || sessions.isEmpty) return {};
+      await ref.watch(financialPointsProvider.future);
+      if (!ref.mounted) return {};
+      final points = await repository.sessionPoints(group);
+      return {
+        for (final item in sessions)
+          item.session.id: sessionFinancialStatus(
+            playedAt: item.session.playedAt,
+            now: now,
+            opening: opening,
+            point: points[item.session.id],
+          ),
+      };
+    });
+
 final FutureProvider<List<SessionSummaryItem>> sessionsListProvider =
     FutureProvider<List<SessionSummaryItem>>((ref) async {
-      final allSessions = await ref.watch(allSessionsProvider.future);
       final filter = ref.watch(sessionsFilterProvider);
+      final financeFuture = filter == 'financial'
+          ? ref.watch(historyFinancialStatusProvider.future)
+          : null;
+      final allSessions = await ref.watch(allSessionsProvider.future);
+      final finance = financeFuture == null ? null : await financeFuture;
       return switch (filter) {
+        'live' => allSessions.where((s) => s.isInProgress).toList(),
+        'tournament' =>
+          allSessions
+              .where((s) => s.session.sessionType == SessionType.tournament3)
+              .toList(),
+        'financial' =>
+          allSessions
+              .where(
+                (s) => finance?[s.session.id] == SessionFinancialStatus.pending,
+              )
+              .toList(),
         'ranked' => allSessions.where((s) => s.isRanked).toList(),
         'friendly' => allSessions.where((s) => !s.isRanked).toList(),
         'draft' => allSessions.where((s) => s.isDraft).toList(),
