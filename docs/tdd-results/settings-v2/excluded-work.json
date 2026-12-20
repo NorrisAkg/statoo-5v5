@@ -1,0 +1,7 @@
+{
+  "mobile/lib/core/data/app_database.dart": "3909a1d1ad53ec29ecedac46c3223355da14e801af736deec87b034e5ba891e8",
+  "mobile/lib/features/settings/data/backup_service.dart": "63bbb8fac79949bc481cf9046be60256c6079747b9ece99580d2631d687c2d45",
+  "mobile/lib/features/settings/domain/backup_payload.dart": "da1a8f7fc24cc5f8f0fb68034d93bc0164fc9d7c1b9e65bc2f444afe862b4f83",
+  "mobile/pubspec.lock": "e63067d968952e547ea05d203cd1cfbabe1b7bae09c8802ebbffbbbcb5b30346",
+  "docs/web-audit-corrections-results/browser-results.json": "076b24426f2270cfa0016e1bf016023d4af2acb4e58b0e31233ebafaea7ad347"
+}

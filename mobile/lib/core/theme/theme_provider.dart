@@ -1,4 +1,5 @@
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -13,15 +14,42 @@ class ThemeModeNotifier extends _$ThemeModeNotifier {
     return ThemeMode.system;
   }
 
+  int _revision = 0;
+  Future<void> _pending = Future<void>.value();
+
   Future<void> _loadTheme() async {
-    final prefs = await SharedPreferences.getInstance();
-    final themeIndex = prefs.getInt('themeMode') ?? 0;
-    state = ThemeMode.values[themeIndex];
+    final revision = _revision;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final index = prefs.getInt('themeMode') ?? 0;
+      if (!ref.mounted || revision != _revision) return;
+      state = index >= 0 && index < ThemeMode.values.length
+          ? ThemeMode.values[index]
+          : ThemeMode.system;
+    } on Object {
+      // Keep System when the device preference store is unavailable.
+    }
   }
 
-  Future<void> setThemeMode(ThemeMode mode) async {
-    state = mode;
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setInt('themeMode', mode.index);
+  Future<void> setThemeMode(ThemeMode mode) {
+    _revision++;
+    final operation = _pending.then((_) async {
+      final prefs = await SharedPreferences.getInstance();
+      try {
+        if (!await prefs.setInt('themeMode', mode.index)) {
+          throw StateError('Préférence non enregistrée. Réessayez.');
+        }
+      } on Object {
+        try {
+          await prefs.reload();
+        } on Object {
+          /* Preserve the original failure. */
+        }
+        rethrow;
+      }
+      if (ref.mounted) state = mode;
+    });
+    _pending = operation.catchError((Object _) {});
+    return operation;
   }
 }

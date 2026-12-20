@@ -1,0 +1,5 @@
+{
+  version: '0f4736f4291d7063',
+  assets: 40,
+  output: 'web/universal-dist'
+}

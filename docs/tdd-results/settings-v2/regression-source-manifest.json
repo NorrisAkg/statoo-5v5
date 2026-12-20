@@ -1,0 +1,15 @@
+{
+  "base": "a239651f0f9b23d0038e2ebe22571f8240989c6b",
+  "files": {
+    "mobile/lib/core/theme/theme_provider.dart": "d16ddec97632f14160eb1af22958c205376d6ecdb53f7ff4f7cdaff9c1467b78",
+    "mobile/lib/features/settings/application/home_preferences.dart": "da2ffacb02a5decacda70c734e1678a62cba2f96f32d00a1ac728df7b34b308c",
+    "mobile/lib/features/settings/presentation/settings_screen.dart": "474f2342871f5d3f39b560c7f836b7e5edb1d7cc9aff6cacc72de7986a22947f",
+    "mobile/lib/features/settings/presentation/preferences_section.dart": "a33b0675f3a3dbdc045eaecb9ca455c707f110fb823f348627b2d59259f6d019",
+    "mobile/lib/features/sessions/presentation/session_celebration.dart": "2104b12714ddfa3e2e6880fcfe5b37b6eca73f1c3adb8dc28bdbdc5490006d27",
+    "mobile/lib/features/sessions/presentation/session_detail_screen.dart": "80e7405351ae89a14f3c3269c9bef35c7ef57f2f2ce32d8031124f3e0306d6e6",
+    "mobile/test/features/settings/settings_v2_test.dart": "2fb08fbd8874d29d509f2099d71223d4620a6055fe567da6e0b2859acf6c11e6",
+    "mobile/test/features/settings/theme_preference_v2_test.dart": "334089fd97ad8ab528dde26250efbfe632312b0a71448c407567efffa415ddf2",
+    "mobile/test/features/sessions/sport_close_continuation_test.dart": "922171788b0436cdde03b979a7ce3b6d9424fb9a0f5b742eb4195f98df1f9229",
+    "mobile/test/features/settings/settings_shared_group_tile_test.dart": "1599a095c4f815ede8f38cef9098b3946d81e63c290ea665f1b2b1c36ec98cad"
+  }
+}

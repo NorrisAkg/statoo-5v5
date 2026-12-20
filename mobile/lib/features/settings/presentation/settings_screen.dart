@@ -7,19 +7,19 @@ import 'package:intl/intl.dart';
 import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
-import '../../../core/theme/theme_provider.dart';
 import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/primary_button.dart';
 import '../../finance/application/finance_providers.dart';
 import '../../players/application/players_provider.dart';
 import '../../ranking/application/ranking_providers.dart';
+import '../../ranking/presentation/mvp_rules_bottom_sheet.dart';
 import '../../sessions/application/sessions_provider.dart';
 import '../../shared/application/shared_providers.dart';
 import '../../shared/data/collective_access.dart';
 import '../../stats/application/stats_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../../team/presentation/team_switcher_bottom_sheet.dart';
-import '../application/home_preferences.dart';
 import '../application/settings_provider.dart';
 import '../data/backup_service.dart';
 import '../domain/backup_payload.dart';
@@ -27,535 +27,349 @@ import 'collective_access_section.dart';
 import 'confirm_replacement.dart';
 import 'financial_defaults_section.dart';
 import 'mvp_weights_section.dart';
+import 'preferences_section.dart';
 
-class SettingsScreen extends ConsumerWidget {
+class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final themeMode = ref.watch(themeModeProvider);
-    final minPlayers = ref.watch(minPlayersPerSessionProvider);
+  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends ConsumerState<SettingsScreen> {
+  bool _fileBusy = false;
+  bool _ruleBusy = false;
+  String? _ruleError;
+
+  Future<void> _fileAction(Future<void> Function() action) async {
+    if (_fileBusy) return;
+    setState(() => _fileBusy = true);
+    try {
+      await action();
+    } finally {
+      if (mounted) setState(() => _fileBusy = false);
+    }
+  }
+
+  Future<void> _ruleAction(Future<void> Function() action) async {
+    if (_ruleBusy) return;
+    setState(() {
+      _ruleBusy = true;
+      _ruleError = null;
+    });
+    try {
+      await action();
+    } on Object {
+      if (mounted) {
+        setState(
+          () => _ruleError = 'Impossible d’enregistrer la règle. Réessayez.',
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _ruleBusy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final minimum = ref.watch(minPlayersPerSessionProvider);
+    final draw = ref.watch(tournamentDrawPointsProvider);
     ref.watch(sharedStatusProvider);
     final group = ref.watch(activeTeamIdProvider);
     final shared = ref.watch(sharedServiceProvider);
-    final sharedSportSettings =
+    final sharedMinimum =
         group != null &&
         (group == shared.groupId || shared.protectedGroups.contains(group));
-    final tournamentDrawPoints = ref.watch(tournamentDrawPointsProvider);
-
-    final formatEstimate = minPlayers.isEven
-        ? '${minPlayers ~/ 2}v${minPlayers ~/ 2}'
-        : '${minPlayers ~/ 2}v${minPlayers ~/ 2} (+1)';
-
+    final weights = ref.watch(mvpWeightsProvider);
+    final format = minimum.isEven
+        ? '${minimum ~/ 2}v${minimum ~/ 2}'
+        : '${minimum ~/ 2}v${minimum ~/ 2} (+1)';
     return Scaffold(
       appBar: AppBar(
+        title: const Text('Réglages'),
         leading: IconButton(
           tooltip: 'Retour',
           icon: const Icon(Remix.arrow_left_s_line),
-          onPressed: () => context.pop(),
+          onPressed: () {
+            if (Navigator.of(context).canPop()) context.pop();
+          },
         ),
-        title: const Text('Réglages'),
       ),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          _buildSectionTitle(context, 'Groupe & Équipes'),
-          _buildTeamSection(context, ref),
-          if (group != null) ...[
-            AppCard(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: ListTile(
-                contentPadding: EdgeInsets.zero,
-                leading: Icon(
-                  Remix.group_line,
-                  color: context.colors.foreground50,
-                ),
-                title: Text(
-                  shared.groupId == group
-                      ? 'Gérer le groupe partagé'
-                      : 'Activer le groupe partagé',
-                  style: TextStyle(color: context.colors.foreground50),
-                ),
-                subtitle: Text(
-                  shared.groupId == group
-                      ? 'Accès membres, responsables et synchronisation'
-                      : 'Publier ce groupe pour le partager en ligne',
-                  style: TextStyle(
-                    color: context.colors.foreground400,
-                    fontSize: 12,
-                  ),
-                ),
-                trailing: Icon(
-                  Remix.arrow_right_s_line,
-                  color: context.colors.foreground400,
-                ),
-                onTap: () => context.push(
-                  shared.groupId == group
-                      ? '/groupe-partage'
-                      : '/groupe-partage?creation=1',
-                ),
-              ),
-            ),
-            const SizedBox(height: 16),
-          ],
-          if (group != null && CollectiveAccess(shared, group).allowed) ...[
-            const SizedBox(height: 24),
-            CollectiveAccessSection(
-              key: ValueKey('collective-access-$group-${shared.accountId}'),
-              access: CollectiveAccess(shared, group),
-              groupName:
-                  ref.watch(activeTeamProvider).asData?.value?.name ?? group,
-            ),
-          ],
-          const SizedBox(height: 24),
-          _buildSectionTitle(context, 'Séances & Matchs'),
-          AppCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                AdaptiveRow(
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 760),
+          child: ListView(
+            key: const ValueKey('settings-content'),
+            padding: const EdgeInsets.all(16),
+            children: [
+              _buildSectionTitle(context, 'Apparence & Confort'),
+              const PreferencesSection(),
+              const SizedBox(height: 24),
+              _buildSectionTitle(context, 'Terrain & Calcul du MVP'),
+              AppCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Expanded(
-                      child: Row(
-                        children: [
-                          Icon(
-                            Remix.team_line,
-                            color: context.colors.primary500,
-                            size: 22,
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  'Joueurs minimum requis',
-                                  style: TextStyle(
-                                    color: context.colors.foreground50,
-                                    fontWeight: FontWeight.w600,
-                                    fontSize: 15,
-                                  ),
-                                ),
-                                const SizedBox(height: 2),
-                                Text(
-                                  sharedSportSettings
-                                      ? 'Règle commune du groupe : modification par l’Admin dans la PWA.'
-                                      : 'Format estimé : $formatEstimate (défaut : 6 pour 3v3)',
-                                  style: TextStyle(
-                                    color: context.colors.foreground400,
-                                    fontSize: 12,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ],
+                    Text(
+                      sharedMinimum
+                          ? 'Règles communes du groupe partagé · Consultation'
+                          : group == null
+                          ? 'Sélectionnez un groupe pour modifier ses règles.'
+                          : 'Règles de ce groupe sur cet appareil',
+                      style: TextStyle(
+                        color: context.colors.foreground400,
+                        height: 1.5,
                       ),
                     ),
-                    const SizedBox(width: 12),
-                    Row(
-                      mainAxisSize: MainAxisSize.min,
+                    const SizedBox(height: 12),
+                    Text(
+                      'Joueurs minimum requis',
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(height: 1.5),
+                    ),
+                    Text(
+                      'Format estimé : $format',
+                      style: TextStyle(
+                        color: context.colors.foreground400,
+                        height: 1.5,
+                      ),
+                    ),
+                    if (sharedMinimum)
+                      const Text(
+                        'Le minimum est partagé entre les membres ; il reste en consultation sur cet écran.',
+                      ),
+                    Wrap(
+                      spacing: 12,
+                      runSpacing: 8,
+                      crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
                         IconButton(
                           tooltip: 'Diminuer le nombre minimal de joueurs',
-                          icon: const Icon(Remix.subtract_line, size: 18),
-                          color: minPlayers > 2
-                              ? context.colors.foreground200
-                              : context.colors.foreground600,
-                          onPressed: !sharedSportSettings && minPlayers > 2
-                              ? () {
-                                  unawaited(
-                                    ref
-                                        .read(
-                                          minPlayersPerSessionProvider.notifier,
-                                        )
-                                        .setMinPlayers(minPlayers - 1),
-                                  );
-                                }
-                              : null,
+                          onPressed:
+                              group == null ||
+                                  sharedMinimum ||
+                                  _ruleBusy ||
+                                  minimum <= 2
+                              ? null
+                              : () => _ruleAction(
+                                  () => ref
+                                      .read(
+                                        minPlayersPerSessionProvider.notifier,
+                                      )
+                                      .setMinPlayers(minimum - 1),
+                                ),
+                          icon: const Icon(Remix.subtract_line),
                         ),
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 10,
-                            vertical: 6,
-                          ),
-                          decoration: BoxDecoration(
-                            color: context.colors.background800,
-                            borderRadius: BorderRadius.circular(8),
-                            border: Border.all(
-                              color: context.colors.background700,
-                            ),
-                          ),
-                          child: Text(
-                            '$minPlayers',
-                            style: TextStyle(
-                              color: context.colors.primary500,
-                              fontSize: 16,
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
+                        Text(
+                          '$minimum',
+                          style: Theme.of(context).textTheme.titleLarge,
                         ),
                         IconButton(
                           tooltip: 'Augmenter le nombre minimal de joueurs',
-                          icon: const Icon(Remix.add_line, size: 18),
-                          color: minPlayers < 30
-                              ? context.colors.primary500
-                              : context.colors.foreground600,
-                          onPressed: !sharedSportSettings && minPlayers < 30
-                              ? () {
-                                  unawaited(
-                                    ref
+                          onPressed:
+                              group == null ||
+                                  sharedMinimum ||
+                                  _ruleBusy ||
+                                  minimum >= 30
+                              ? null
+                              : () => _ruleAction(
+                                  () => ref
+                                      .read(
+                                        minPlayersPerSessionProvider.notifier,
+                                      )
+                                      .setMinPlayers(minimum + 1),
+                                ),
+                          icon: const Icon(Remix.add_line),
+                        ),
+                      ],
+                    ),
+                    const Divider(height: 24),
+                    const Text('Nul en tournoi (3 équipes)'),
+                    const Text(
+                      'Barème local de ce groupe : points attribués aux deux équipes en tête à égalité.',
+                    ),
+                    Wrap(
+                      spacing: 12,
+                      runSpacing: 8,
+                      children: [
+                        for (final value in [1, 2])
+                          ChoiceChip(
+                            label: Text('$value ${value == 1 ? 'pt' : 'pts'}'),
+                            selected: draw == value,
+                            selectedColor: context.colors.primary500,
+                            backgroundColor: context.colors.background800,
+                            disabledColor: context.colors.background800,
+                            checkmarkColor: Theme.of(context)
+                                .colorScheme
+                                .onPrimary,
+                            labelStyle: Theme.of(context).textTheme.labelLarge
+                                ?.copyWith(
+                                  color:
+                                      draw == value &&
+                                          group != null &&
+                                          !_ruleBusy
+                                      ? Theme.of(context).colorScheme.onPrimary
+                                      : context.colors.foreground50,
+                                ),
+                            onSelected: group == null || _ruleBusy
+                                ? null
+                                : (_) => _ruleAction(
+                                    () => ref
                                         .read(
-                                          minPlayersPerSessionProvider.notifier,
+                                          tournamentDrawPointsProvider.notifier,
                                         )
-                                        .setMinPlayers(minPlayers + 1),
-                                  );
-                                }
-                              : null,
+                                        .setDrawPoints(value),
+                                  ),
+                          ),
+                      ],
+                    ),
+                    if (_ruleError != null)
+                      Semantics(
+                        liveRegion: true,
+                        child: Text(
+                          _ruleError!,
+                          style: TextStyle(color: context.colors.danger),
                         ),
-                      ],
-                    ),
+                      ),
                   ],
                 ),
-                const Divider(height: 24),
-                AdaptiveRow(
-                  children: [
-                    Icon(
-                      Remix.trophy_line,
-                      color: context.colors.primary500,
-                      size: 22,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Nul en tournoi (3 équipes)',
-                            style: TextStyle(
-                              color: context.colors.foreground50,
-                              fontWeight: FontWeight.w600,
-                              fontSize: 15,
-                            ),
-                          ),
-                          const SizedBox(height: 2),
-                          Text(
-                            'Points attribués aux 2 équipes en tête si égalité',
-                            style: TextStyle(
-                              color: context.colors.foreground400,
-                              fontSize: 12,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    SegmentedButton<int>(
-                      segments: const [
-                        ButtonSegment(value: 1, label: Text('1 pt')),
-                        ButtonSegment(value: 2, label: Text('2 pts')),
-                      ],
-                      selected: {tournamentDrawPoints},
-                      onSelectionChanged: (newSelection) {
-                        unawaited(
-                          ref
-                              .read(tournamentDrawPointsProvider.notifier)
-                              .setDrawPoints(newSelection.first),
-                        );
-                      },
-                      style: const ButtonStyle(
-                        visualDensity: VisualDensity.compact,
-                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                      ),
-                    ),
-                  ],
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 32),
-          _buildSectionTitle(context, 'Finances du groupe'),
-          const AppCard(
-            padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            child: FinancialDefaultsSection(),
-          ),
-          const SizedBox(height: 24),
-          _buildSectionTitle(context, 'Joueur du mois'),
-          Consumer(
-            builder: (context, ref, _) {
-              final preference = ref.watch(showPlayerOfMonthProvider);
-              return AppCard(
-                child: Column(
-                  children: [
-                    SwitchListTile(
-                      contentPadding: EdgeInsets.zero,
-                      title: const Text(
-                        'Afficher le joueur du mois sur l’accueil',
-                      ),
-                      subtitle: const Text(
-                        'Préférence personnelle sur cet appareil. Les classements restent inchangés.',
-                      ),
-                      value: preference.value ?? true,
-                      onChanged: preference.isLoading
-                          ? null
-                          : (value) async {
-                              try {
-                                await ref
-                                    .read(showPlayerOfMonthProvider.notifier)
-                                    .setVisible(value);
-                              } on Object catch (e) {
-                                if (context.mounted) {
-                                  ScaffoldMessenger.of(
-                                    context,
-                                  ).showSnackBar(SnackBar(content: Text('$e')));
-                                }
-                              }
-                            },
-                    ),
-                    if (preference.hasError)
+              ),
+              const SizedBox(height: 12),
+              AppCard(
+                child: weights.when(
+                  loading: () => const LinearProgressIndicator(),
+                  error: (error, stack) => Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      const Text('Impossible de charger les pondérations MVP.'),
                       TextButton(
-                        onPressed: () =>
-                            ref.invalidate(showPlayerOfMonthProvider),
-                        child: const Text(
-                          'Réessayer le chargement de la préférence',
-                        ),
+                        onPressed: () => ref.invalidate(mvpWeightsProvider),
+                        child: const Text('Réessayer les pondérations'),
                       ),
+                    ],
+                  ),
+                  data: (value) => ExpansionTile(
+                    tilePadding: EdgeInsets.zero,
+                    title: const Text('Pondération MVP personnalisée'),
+                    subtitle: Text(
+                      'Calcul local du groupe · Victoire ${formatMvpPoints(value.win)} · But ${formatMvpPoints(value.goal)} · Passe ${formatMvpPoints(value.assist)}',
+                    ),
+                    children: const [MvpWeightsSection()],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 24),
+              _buildSectionTitle(context, 'Caisse & Cotisations'),
+              const AppCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text('Montants du groupe · Modification selon vos droits'),
+                    SizedBox(height: 8),
+                    FinancialDefaultsSection(),
                   ],
                 ),
-              );
-            },
-          ),
-          const SizedBox(height: 12),
-          const MvpWeightsSection(),
-          const SizedBox(height: 32),
-          _buildSectionTitle(context, 'Apparence'),
-          AppCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            child: ListTile(
-              contentPadding: EdgeInsets.zero,
-              leading: Icon(
-                Remix.palette_line,
-                color: context.colors.foreground50,
               ),
-              title: Text(
-                'Thème',
-                style: TextStyle(color: context.colors.foreground50),
-              ),
-              trailing: DropdownButton<ThemeMode>(
-                value: themeMode,
-                underline: const SizedBox(),
-                dropdownColor: context.colors.background900,
-                iconEnabledColor: context.colors.foreground50,
-                items: [
-                  DropdownMenuItem(
-                    value: ThemeMode.system,
-                    child: Text(
-                      'Système',
-                      style: TextStyle(color: context.colors.foreground50),
+              const SizedBox(height: 24),
+              _buildSectionTitle(context, 'Sauvegarde locale & Portabilité'),
+              AppCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    const Text('Dernière sauvegarde : non vérifiée'),
+                    const SizedBox(height: 8),
+                    const Text(
+                      'Tous les groupes locaux de cet appareil, leurs joueurs, séances et finances. Les photos portables disponibles sont incluses.',
                     ),
-                  ),
-                  DropdownMenuItem(
-                    value: ThemeMode.light,
-                    child: Text(
-                      'Clair',
-                      style: TextStyle(color: context.colors.foreground50),
+                    const SizedBox(height: 8),
+                    const Text(
+                      'Le partage ou le téléchargement est confié au système. Vérifiez que le fichier est bien conservé hors de cet appareil.',
                     ),
-                  ),
-                  DropdownMenuItem(
-                    value: ThemeMode.dark,
-                    child: Text(
-                      'Sombre',
-                      style: TextStyle(color: context.colors.foreground50),
+                    const SizedBox(height: 12),
+                    PrimaryButton(
+                      label: 'Exporter la sauvegarde',
+                      onPressed: _fileBusy
+                          ? null
+                          : () =>
+                                _fileAction(() => _handleBackup(context, ref)),
                     ),
-                  ),
-                ],
-                onChanged: (mode) {
-                  if (mode != null) {
-                    unawaited(
-                      ref.read(themeModeProvider.notifier).setThemeMode(mode),
-                    );
-                  }
-                },
-              ),
-            ),
-          ),
-          const SizedBox(height: 32),
-          _buildSectionTitle(context, 'Données'),
-          AppCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            child: Column(
-              children: [
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(
-                    Remix.upload_cloud_2_line,
-                    color: context.colors.foreground50,
-                  ),
-                  title: Text(
-                    'Sauvegarder les données',
-                    style: TextStyle(color: context.colors.foreground50),
-                  ),
-                  subtitle: Text(
-                    'Exporter un fichier JSON partageable',
-                    style: TextStyle(
-                      color: context.colors.foreground400,
-                      fontSize: 12,
+                    const SizedBox(height: 12),
+                    OutlinedButton.icon(
+                      icon: const Icon(Remix.download_cloud_2_line),
+                      label: const Text('Restaurer un fichier'),
+                      onPressed: _fileBusy
+                          ? null
+                          : () =>
+                                _fileAction(() => _handleRestore(context, ref)),
                     ),
-                  ),
-                  onTap: () => unawaited(_handleBackup(context, ref)),
+                    if (_fileBusy) ...[
+                      const SizedBox(height: 12),
+                      const Text('Préparation du fichier…'),
+                    ],
+                  ],
                 ),
-                Divider(color: context.colors.background700, height: 1),
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(
-                    Remix.download_cloud_2_line,
-                    color: context.colors.foreground50,
-                  ),
-                  title: Text(
-                    'Restaurer une sauvegarde',
-                    style: TextStyle(color: context.colors.foreground50),
-                  ),
-                  subtitle: Text(
-                    'Importer et fusionner ou remplacer',
-                    style: TextStyle(
-                      color: context.colors.foreground400,
-                      fontSize: 12,
+              ),
+              const SizedBox(height: 24),
+              _buildSectionTitle(context, 'Groupe & Équipes'),
+              _buildTeamSection(context, ref),
+              if (group != null) ...[
+                const SizedBox(height: 12),
+                AppCard(
+                  child: ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    title: Text(
+                      shared.groupId == group
+                          ? 'Gérer le groupe partagé'
+                          : 'Activer le groupe partagé',
+                    ),
+                    subtitle: const Text(
+                      'Accès, invitations, rôles et synchronisation',
+                    ),
+                    trailing: const Icon(Remix.arrow_right_s_line),
+                    onTap: () => context.push(
+                      shared.groupId == group
+                          ? '/groupe-partage'
+                          : '/groupe-partage?creation=1',
                     ),
                   ),
-                  onTap: () => unawaited(_handleRestore(context, ref)),
                 ),
               ],
-            ),
-          ),
-          const SizedBox(height: 32),
-          _buildSectionTitle(context, 'À propos'),
-          AppCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            child: Column(
-              children: [
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(
-                    Remix.information_line,
-                    color: context.colors.foreground50,
-                  ),
-                  title: Text(
-                    'Version',
-                    style: TextStyle(color: context.colors.foreground50),
-                  ),
-                  trailing: Text(
-                    '1.0.0',
-                    style: TextStyle(color: context.colors.foreground400),
-                  ),
-                ),
-                Divider(color: context.colors.background700, height: 1),
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  leading: Icon(
-                    Remix.file_text_line,
-                    color: context.colors.foreground50,
-                  ),
-                  title: Text(
-                    'Mentions légales',
-                    style: TextStyle(color: context.colors.foreground50),
-                  ),
-                  onTap: () {},
+              if (group != null && CollectiveAccess(shared, group).allowed) ...[
+                const SizedBox(height: 12),
+                CollectiveAccessSection(
+                  key: ValueKey('collective-access-$group-${shared.accountId}'),
+                  access: CollectiveAccess(shared, group),
+                  groupName: ref.watch(activeTeamProvider).value?.name ?? group,
                 ),
               ],
-            ),
+              const SizedBox(height: 24),
+              _buildSectionTitle(context, 'À propos'),
+              const AppCard(child: Text('Statoo · Version 1.0.0')),
+            ],
           ),
-        ],
+        ),
       ),
     );
   }
 
   Future<void> _handleBackup(BuildContext context, WidgetRef ref) async {
-    final colors = context.colors;
-    unawaited(
-      showDialog<void>(
-        context: context,
-        barrierDismissible: false,
-        builder: (ctx) => Center(
-          child: Container(
-            padding: const EdgeInsets.all(24),
-            decoration: BoxDecoration(
-              color: colors.background900,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: colors.background700),
-            ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                CircularProgressIndicator(color: colors.primary500),
-                const SizedBox(height: 16),
-                Text(
-                  'Création de la sauvegarde...',
-                  style: TextStyle(color: colors.foreground50, fontSize: 14),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-
     try {
       final payload = await ref
           .read(backupServiceProvider)
           .exportAndShareBackup();
       if (!context.mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
-
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          backgroundColor: colors.background900,
-          behavior: SnackBarBehavior.floating,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: BorderSide(color: colors.primary500.withValues(alpha: 0.4)),
-          ),
-          content: Row(
-            children: [
-              Icon(
-                Remix.checkbox_circle_fill,
-                color: colors.primary500,
-                size: 20,
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  'Sauvegarde exportée (${payload.players.length} joueurs, ${payload.sessions.length} séances)',
-                  style: TextStyle(color: colors.foreground50),
-                ),
-              ),
-            ],
+          content: Text(
+            'Fichier de sauvegarde préparé (${payload.players.length} joueurs, ${payload.sessions.length} séances). Vérifiez son enregistrement.',
           ),
         ),
       );
-    } on Object catch (e) {
+    } on Object {
       if (!context.mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
-
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          backgroundColor: colors.background900,
-          behavior: SnackBarBehavior.floating,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: BorderSide(color: colors.danger.withValues(alpha: 0.4)),
-          ),
-          content: Row(
-            children: [
-              Icon(Remix.error_warning_fill, color: colors.danger, size: 20),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  'Erreur lors de la sauvegarde : $e',
-                  style: TextStyle(color: colors.foreground50),
-                ),
-              ),
-            ],
-          ),
+        const SnackBar(
+          content: Text('Impossible de préparer la sauvegarde. Réessayez.'),
         ),
       );
     }
@@ -584,7 +398,9 @@ class SettingsScreen extends ConsumerWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
-                  e is FormatException ? e.message : 'Erreur de lecture : $e',
+                  e is FormatException
+                      ? e.message
+                      : 'Impossible de lire la sauvegarde. Réessayez.',
                   style: TextStyle(color: colors.foreground50),
                 ),
               ),
@@ -609,7 +425,7 @@ class SettingsScreen extends ConsumerWidget {
       'fr_FR',
     ).format(payload.exportedAt);
 
-    await showDialog<void>(
+    final mode = await showDialog<bool>(
       context: context,
       builder: (dialogCtx) => StatefulBuilder(
         builder: (_, setState) {
@@ -629,42 +445,31 @@ class SettingsScreen extends ConsumerWidget {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Container(
-                        padding: const EdgeInsets.all(10),
-                        decoration: BoxDecoration(
-                          color: colors.primary500.withValues(alpha: 0.15),
-                          shape: BoxShape.circle,
-                        ),
-                        child: Icon(
-                          Remix.download_cloud_2_line,
-                          color: colors.primary500,
-                          size: 24,
+                      Icon(
+                        Remix.download_cloud_2_line,
+                        color: colors.primary500,
+                        size: 28,
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        'Restaurer une sauvegarde',
+                        style: TextStyle(
+                          color: colors.foreground50,
+                          fontSize: 17,
+                          fontWeight: FontWeight.bold,
+                          height: 1.5,
                         ),
                       ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              'Restaurer une sauvegarde',
-                              style: TextStyle(
-                                color: colors.foreground50,
-                                fontSize: 17,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                            const SizedBox(height: 2),
-                            Text(
-                              'Fichier valide détecté',
-                              style: TextStyle(
-                                color: colors.primary500,
-                                fontSize: 12,
-                              ),
-                            ),
-                          ],
+                      const SizedBox(height: 4),
+                      Text(
+                        'Fichier valide détecté',
+                        style: TextStyle(
+                          color: colors.primary500,
+                          fontSize: 12,
+                          height: 1.5,
                         ),
                       ),
                     ],
@@ -698,7 +503,9 @@ class SettingsScreen extends ConsumerWidget {
                           ),
                         ),
                         const Divider(height: 18),
-                        Row(
+                        Wrap(
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          runSpacing: 8,
                           children: [
                             Icon(
                               Remix.user_3_line,
@@ -777,7 +584,8 @@ class SettingsScreen extends ConsumerWidget {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Row(
+                                Wrap(
+                                  runSpacing: 8,
                                   children: [
                                     Text(
                                       'Fusionner',
@@ -886,8 +694,10 @@ class SettingsScreen extends ConsumerWidget {
                     ),
                   ),
                   const SizedBox(height: 24),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.end,
+                  Wrap(
+                    alignment: WrapAlignment.end,
+                    spacing: 12,
+                    runSpacing: 12,
                     children: [
                       TextButton(
                         onPressed: () => Navigator.of(dialogCtx).pop(),
@@ -912,10 +722,7 @@ class SettingsScreen extends ConsumerWidget {
                           ),
                         ),
                         onPressed: () {
-                          Navigator.of(dialogCtx).pop();
-                          unawaited(
-                            _executeRestore(context, ref, payload, isMerge),
-                          );
+                          Navigator.of(dialogCtx).pop(isMerge);
                         },
                         child: Text(
                           isMerge
@@ -936,6 +743,9 @@ class SettingsScreen extends ConsumerWidget {
         },
       ),
     );
+    if (mode != null && context.mounted) {
+      await _executeRestore(context, ref, payload, mode);
+    }
   }
 
   Future<void> _executeRestore(
@@ -944,47 +754,42 @@ class SettingsScreen extends ConsumerWidget {
     BackupPayload payload,
     bool isMerge,
   ) async {
+    final container = ProviderScope.containerOf(context, listen: false);
     Map<String, String>? expectedGroups;
     if (!isMerge) {
-      final teams = await ref.read(allTeamsProvider.future);
+      final teams = await container.read(allTeamsProvider.future);
       if (!context.mounted ||
           !await confirmReplacement(context, payload, teams) ||
-          !context.mounted)
+          !context.mounted) {
         return;
+      }
       expectedGroups = {for (final team in teams) team.id: team.name};
     }
     final colors = context.colors;
 
-    unawaited(
-      showDialog<void>(
-        context: context,
-        barrierDismissible: false,
-        builder: (ctx) => Center(
-          child: Container(
-            padding: const EdgeInsets.all(24),
-            decoration: BoxDecoration(
-              color: colors.background900,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: colors.background700),
-            ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                CircularProgressIndicator(color: colors.primary500),
-                const SizedBox(height: 16),
-                Text(
-                  'Restauration en cours...',
-                  style: TextStyle(color: colors.foreground50, fontSize: 14),
-                ),
-              ],
-            ),
+    final navigator = Navigator.of(context, rootNavigator: true);
+    final progressRoute = DialogRoute<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => const PopScope(
+        canPop: false,
+        child: AlertDialog(
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              CircularProgressIndicator(),
+              SizedBox(height: 16),
+              Text('Restauration en cours...'),
+            ],
           ),
         ),
       ),
     );
+    navigator.push(progressRoute);
+    var restored = false;
 
     try {
-      final result = await ref
+      final result = await container
           .read(backupServiceProvider)
           .restoreBackup(
             payload,
@@ -992,18 +797,19 @@ class SettingsScreen extends ConsumerWidget {
             expectedGroups: expectedGroups,
           );
 
-      await ref.read(sharedServiceProvider).load();
-      ref
+      restored = true;
+      await container.read(sharedServiceProvider).load();
+      container
         ..invalidate(financialPointsProvider)
         ..invalidate(financialTotalsProvider);
 
       // Rechargement des notifiers avec persistance
-      await ref.read(hasTeamProvider.notifier).reloadFromDb();
-      await ref.read(activeTeamIdProvider.notifier).reloadFromDb();
-      await ref.read(minPlayersPerSessionProvider.notifier).reload();
+      await container.read(hasTeamProvider.notifier).reloadFromDb();
+      await container.read(activeTeamIdProvider.notifier).reloadFromDb();
+      await container.read(minPlayersPerSessionProvider.notifier).reload();
 
       // Invalidation de tous les providers pour synchronisation immédiate de l'UI
-      ref
+      container
         ..invalidate(teamInfoProvider)
         ..invalidate(allTeamsProvider)
         ..invalidate(playersListProvider)
@@ -1023,7 +829,7 @@ class SettingsScreen extends ConsumerWidget {
         ..invalidate(playerOfTheMonthProvider);
 
       if (!context.mounted) return;
-      Navigator.of(context, rootNavigator: true).pop(); // dismiss loading
+      if (progressRoute.isActive) navigator.removeRoute(progressRoute);
 
       final message =
           (isMerge
@@ -1062,7 +868,7 @@ class SettingsScreen extends ConsumerWidget {
       );
     } on Object catch (e) {
       if (!context.mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
+      if (progressRoute.isActive) navigator.removeRoute(progressRoute);
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -1078,7 +884,11 @@ class SettingsScreen extends ConsumerWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
-                  'Erreur lors de la restauration : $e',
+                  restored
+                      ? 'Données restaurées. Actualisation impossible ; fermez puis rouvrez l’application.'
+                      : e is FormatException
+                      ? e.message
+                      : 'Impossible de restaurer la sauvegarde. Réessayez.',
                   style: TextStyle(color: colors.foreground50),
                 ),
               ),
@@ -1086,6 +896,8 @@ class SettingsScreen extends ConsumerWidget {
           ),
         ),
       );
+    } finally {
+      if (progressRoute.isActive) navigator.removeRoute(progressRoute);
     }
   }
 
@@ -1248,10 +1060,11 @@ class SettingsScreen extends ConsumerWidget {
     return Padding(
       padding: const EdgeInsets.only(bottom: 12, left: 4),
       child: Text(
-        title.toUpperCase(),
+        title,
         style: TextStyle(
-          color: context.colors.foreground400,
-          fontSize: 12,
+          color: context.colors.foreground50,
+          fontSize: 18,
+          height: 1.5,
           fontWeight: FontWeight.bold,
         ),
       ),

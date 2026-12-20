@@ -1,0 +1,12 @@
+[
+  "mobile/lib/core/theme/theme_provider.dart",
+  "mobile/lib/features/settings/application/home_preferences.dart",
+  "mobile/lib/features/settings/presentation/settings_screen.dart",
+  "mobile/lib/features/settings/presentation/preferences_section.dart",
+  "mobile/lib/features/sessions/presentation/session_celebration.dart",
+  "mobile/lib/features/sessions/presentation/session_detail_screen.dart",
+  "mobile/test/features/settings/settings_v2_test.dart",
+  "mobile/test/features/settings/theme_preference_v2_test.dart",
+  "mobile/test/features/sessions/sport_close_continuation_test.dart",
+  "mobile/test/features/settings/settings_shared_group_tile_test.dart"
+]

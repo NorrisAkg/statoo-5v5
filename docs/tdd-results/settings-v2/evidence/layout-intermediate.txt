@@ -1,0 +1,95 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: (setUpAll)
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:01 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:02 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 palette et hiérarchie des préférences
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with text "1 pt" (considering only hit-testable
+widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:126:3)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:231:5)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart line 126
+The test description was:
+  V2 palette et hiérarchie des préférences
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +8 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:02 +8 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 palette et hiérarchie des préférences [E]
+  Test failed. See exception logs above.
+  The test description was: V2 palette et hiérarchie des préférences
+
+00:03 +9 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:03 +10 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:03 +11 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 effet personnel persistant et sans valeur fictive
+00:04 +12 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:04 +13 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 erreurs de préférence récupérables sans détails techniques
+00:04 +14 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:05 +15 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 1.0
+00:05 +16 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:05 +17 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 2.0
+00:05 +18 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:06 +19 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle success
+00:06 +20 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation blocker
+00:06 +21 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle error
+00:06 +22 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation cancel
+00:06 +23 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle cancel
+00:07 +24 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:07 +25 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde attente protège double clic et sortie
+00:07 +26 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation stale
+00:07 +27 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration effectuée distingue échec actualisation et échec mutation
+00:08 +28 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation reloadError
+00:08 +29 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration attente confirmation et retour protégé merge=true
+00:08 +30 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration attente confirmation et retour protégé merge=true
+00:08 +31 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLost
+00:08 +32 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration attente confirmation et retour protégé merge=false
+00:09 +33 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation double
+00:09 +34 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 portée des règles none
+00:09 +35 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation routeChange
+00:09 +36 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 portée des règles local
+00:09 +37 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation effectsDisabled
+00:10 +38 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation effectsDisabled
+00:10 +39 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 portée des règles protected
+00:10 +40 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 1.0 false
+00:10 +41 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 1.0 true
+00:10 +42 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 1.3 false
+00:11 +43 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 1.3 true
+00:11 +44 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 2.0 false
+00:12 +45 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 2.0 true
+00:12 +46 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 1.0 false
+00:12 +47 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 1.0 true
+00:13 +48 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 1.3 false
+00:13 +49 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 1.3 true
+00:13 +50 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 2.0 false
+00:14 +51 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 2.0 true
+00:14 +52 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.0 false
+00:15 +53 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.0 true
+00:15 +54 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.3 false
+00:16 +55 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.3 true
+00:16 +56 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 2.0 false
+00:17 +57 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 2.0 true
+00:18 +58 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: (tearDownAll)
+00:18 +58 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 palette et hiérarchie des préférences

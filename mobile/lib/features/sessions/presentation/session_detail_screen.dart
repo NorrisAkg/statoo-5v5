@@ -12,6 +12,7 @@ import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../ranking/application/ranking_providers.dart';
 import '../../ranking/domain/mvp_weights.dart';
+import '../../settings/application/home_preferences.dart';
 import '../../settings/application/settings_provider.dart';
 import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
@@ -1526,12 +1527,19 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
           false;
       if (!context.mounted || !isCurrentContext()) return;
       final weights = ref.read(mvpWeightsProvider).value ?? MvpWeights.defaults;
+      try {
+        await ref.read(celebrationEffectsProvider.future);
+      } on Object {
+        // A failed preference load must not enable optional effects.
+      }
+      if (!context.mounted || !isCurrentContext()) return;
       var wantShare = false;
       var wantFinance = false;
       var finishing = false;
       await showDialog<void>(
         context: context,
         builder: (dialogCtx) => SessionCelebration(
+          effectsEnabled: ref.read(celebrationEffectsProvider).value ?? false,
           session: finalSession!,
           participants: finalParticipants,
           mvpWeights: weights,

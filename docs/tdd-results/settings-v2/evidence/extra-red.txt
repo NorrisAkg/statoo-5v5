@@ -1,0 +1,93 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 erreurs de préférence récupérables sans détails techniques
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Sombre": []" (used in a call to "tap()") could not find any
+matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:98:41)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  V2 erreurs de préférence récupérables sans détails techniques
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: V2 erreurs de préférence récupérables sans détails techniques [E]
+  Test failed. See exception logs above.
+  The test description was: V2 erreurs de préférence récupérables sans détails techniques
+
+00:01 +0 -1: V2 aperçu restauration lisible et annulation sans écriture 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with text "Restaurer un fichier" (considering
+only hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:58:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:108:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart line 58
+The test description was:
+  V2 aperçu restauration lisible et annulation sans écriture 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -2: V2 aperçu restauration lisible et annulation sans écriture 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: V2 aperçu restauration lisible et annulation sans écriture 1.0
+
+00:03 +0 -2: V2 aperçu restauration lisible et annulation sans écriture 2.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with text "Restaurer un fichier" (considering
+only hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:58:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:108:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart line 58
+The test description was:
+  V2 aperçu restauration lisible et annulation sans écriture 2.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -3: V2 aperçu restauration lisible et annulation sans écriture 2.0 [E]
+  Test failed. See exception logs above.
+  The test description was: V2 aperçu restauration lisible et annulation sans écriture 2.0
+
+00:04 +0 -3: (tearDownAll)
+00:04 +0 -3: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 1.0
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 2.0
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 erreurs de préférence récupérables sans détails techniques

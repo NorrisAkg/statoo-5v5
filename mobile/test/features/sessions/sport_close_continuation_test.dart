@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/core/widgets/primary_button.dart';
 import 'package:statoo/features/ranking/application/ranking_providers.dart';
@@ -57,8 +58,12 @@ void main() {
     'permissionLost',
     'double',
     'routeChange',
+    'effectsDisabled',
   ]) {
     testWidgets('SP10-16 closure continuation $scenario', (tester) async {
+      SharedPreferences.setMockInitialValues({
+        'celebration_effects': scenario != 'effectsDisabled',
+      });
       final root = ProviderContainer();
       addTearDown(root.dispose);
       var current = Session(
@@ -70,7 +75,8 @@ void main() {
       );
       var closed = false;
       var calls = 0;
-      var financeAllowed = scenario != 'sportOnly';
+      var financeAllowed =
+          scenario != 'sportOnly' && scenario != 'effectsDisabled';
       final gate = Completer<void>();
       final controller = _Closer(root.read(_ref), () async {
         calls++;
@@ -228,6 +234,12 @@ void main() {
         return;
       }
       expect(find.byType(SessionCelebration), findsOneWidget);
+      if (scenario == 'effectsDisabled') {
+        expect(
+          find.byKey(const ValueKey('celebration-confetti')),
+          findsNothing,
+        );
+      }
       expect(
         tester
             .widget<SessionCelebration>(find.byType(SessionCelebration))
@@ -258,6 +270,7 @@ void main() {
           FilledButton,
           [
                 'sportOnly',
+                'effectsDisabled',
                 'permissionError',
                 'permissionLoading',
               ].contains(scenario)

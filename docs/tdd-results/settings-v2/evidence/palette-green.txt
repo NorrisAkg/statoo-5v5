@@ -1,0 +1,5 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 palette et hiérarchie des préférences
+00:01 +1: (tearDownAll)
+00:01 +1: All tests passed!

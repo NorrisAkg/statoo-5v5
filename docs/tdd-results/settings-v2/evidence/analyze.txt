@@ -1,0 +1,29 @@
+Analyzing theme_provider.dart, home_preferences.dart, settings_screen.dart, preferences_section.dart, session_celebration.dart, session_detail_screen.dart, settings_v2_test.dart, theme_preference_v2_test.dart, settings_shared_group_tile_test.dart, sport_close_continuation_test.dart...
+
+   info - lib/core/theme/theme_provider.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/sessions/presentation/session_celebration.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/sessions/presentation/session_detail_screen.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/settings/presentation/settings_screen.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/settings/presentation/settings_screen.dart:14:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - lib/features/settings/presentation/settings_screen.dart:64:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/features/settings/presentation/settings_screen.dart:760:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/features/settings/presentation/settings_screen.dart:783:5 - Unnecessary use of 'unawaited'. Try removing the use of 'unawaited', as the unawaited element is annotated with '@awaitNotRequired'. - unnecessary_unawaited
+   info - test/features/sessions/sport_close_continuation_test.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/sessions/sport_close_continuation_test.dart:8:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/sessions/sport_close_continuation_test.dart:238:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/features/settings/settings_shared_group_tile_test.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/settings/settings_shared_group_tile_test.dart:5:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_shared_group_tile_test.dart:7:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_shared_group_tile_test.dart:9:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_shared_group_tile_test.dart:13:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_v2_test.dart:14:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_v2_test.dart:28:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/settings/settings_v2_test.dart:64:20 - Multiple variables declared on a single line. Try splitting the variable declarations into multiple lines. - avoid_multiple_declarations_per_line
+   info - test/features/settings/settings_v2_test.dart:75:5 - Returning a 'Future' without 'await'. Try adding an 'await' or making the body non-async. - async_return_with_no_await
+   info - test/features/settings/settings_v2_test.dart:97:5 - Returning a 'Future' without 'await'. Try adding an 'await' or making the body non-async. - async_return_with_no_await
+   info - test/features/settings/settings_v2_test.dart:122:3 - Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private. - library_private_types_in_public_api
+   info - test/features/settings/settings_v2_test.dart:166:25 - Unnecessary use of a null check ('!'). Try removing the null check. - unnecessary_null_checks
+   info - test/features/settings/settings_v2_test.dart:422:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/features/settings/settings_v2_test.dart:438:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+
+25 issues found.

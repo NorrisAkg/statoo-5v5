@@ -1,0 +1,66 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: (setUpAll)
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:01 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:02 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 préférences en tête et thème explicite
+00:03 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_shared_group_tile_test.dart: SettingsScreen affiche Activer le groupe partagé quand non publié
+00:04 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_shared_group_tile_test.dart: SettingsScreen affiche Activer le groupe partagé quand non publié
+00:05 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_shared_group_tile_test.dart: SettingsScreen affiche Activer le groupe partagé quand non publié
+00:05 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 mots entiers à 320/200 sombre=true
+00:05 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_shared_group_tile_test.dart: SettingsScreen affiche Gérer le groupe partagé quand déjà publié
+00:06 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 effet personnel persistant et sans valeur fictive
+00:06 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_shared_group_tile_test.dart: (tearDownAll)
+00:06 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 erreurs de préférence récupérables sans détails techniques
+00:06 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 1.0
+00:07 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 aperçu restauration lisible et annulation sans écriture 2.0
+00:07 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle success
+00:08 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle error
+00:08 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde information fidèle cancel
+00:09 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 sauvegarde attente protège double clic et sortie
+00:09 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration effectuée distingue échec actualisation et échec mutation
+00:10 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration attente confirmation et retour protégé merge=true
+00:11 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 restauration attente confirmation et retour protégé merge=false
+00:12 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:13 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:14 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:14 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:15 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:16 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:16 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:16 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 1.3 false
+00:17 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:17 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:18 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:18 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 320.0 2.0 true
+00:18 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:19 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:19 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 1.0 true
+00:19 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:20 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:20 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:20 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 393.0 2.0 false
+00:21 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:21 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:21 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.0 false
+00:22 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation blocker
+00:22 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.0 true
+00:22 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation cancel
+00:23 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation cancel
+00:23 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 réglages cadrés 1440.0 1.3 true
+00:23 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:23 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:24 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:24 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation stale
+00:25 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation reloadError
+00:25 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation groupChange
+00:26 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLost
+00:27 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation double
+00:28 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation routeChange
+00:28 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation effectsDisabled
+00:29 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/sport_close_continuation_test.dart: (tearDownAll)
+00:29 +61: All tests passed!

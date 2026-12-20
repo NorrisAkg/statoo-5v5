@@ -36,6 +36,7 @@ class SessionCelebration extends StatefulWidget {
     this.onShareSummary,
     this.onContinue,
     this.continueLabel = 'Continuer',
+    this.effectsEnabled = true,
     super.key,
   });
 
@@ -45,6 +46,7 @@ class SessionCelebration extends StatefulWidget {
   final VoidCallback? onShareSummary;
   final VoidCallback? onContinue;
   final String continueLabel;
+  final bool effectsEnabled;
 
   @override
   State<SessionCelebration> createState() => _SessionCelebrationState();
@@ -60,7 +62,7 @@ class _SessionCelebrationState extends State<SessionCelebration>
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (!_started && !MediaQuery.disableAnimationsOf(context)) {
+    if (!_started && widget.effectsEnabled && !MediaQuery.disableAnimationsOf(context)) {
       _started = true;
       _animation.forward();
     }
@@ -82,7 +84,7 @@ class _SessionCelebrationState extends State<SessionCelebration>
       participants,
       weights: widget.mvpWeights,
     );
-    final reduceMotion = MediaQuery.disableAnimationsOf(context);
+    final reduceMotion = !widget.effectsEnabled || MediaQuery.disableAnimationsOf(context);
     final largeText = MediaQuery.textScalerOf(context).scale(16) > 22;
     final message = sessionCelebrationMessage(widget.session);
 

@@ -1,0 +1,129 @@
+
+> build:web
+> node scripts/app.mjs build-web
+
+TAP version 13
+# Subtest: web/tests/audit-fixes.test.mjs
+ok 1 - web/tests/audit-fixes.test.mjs
+  ---
+  duration_ms: 1235.917513
+  type: 'test'
+  ...
+# Subtest: web/tests/client-validation.test.mjs
+ok 2 - web/tests/client-validation.test.mjs
+  ---
+  duration_ms: 1219.452354
+  type: 'test'
+  ...
+# Subtest: web/tests/client.test.mjs
+ok 3 - web/tests/client.test.mjs
+  ---
+  duration_ms: 1236.417049
+  type: 'test'
+  ...
+# Subtest: web/tests/config.test.mjs
+ok 4 - web/tests/config.test.mjs
+  ---
+  duration_ms: 539.184619
+  type: 'test'
+  ...
+# Subtest: web/tests/desktop.test.mjs
+ok 5 - web/tests/desktop.test.mjs
+  ---
+  duration_ms: 787.728726
+  type: 'test'
+  ...
+# Subtest: web/tests/domain.test.mjs
+ok 6 - web/tests/domain.test.mjs
+  ---
+  duration_ms: 794.697162
+  type: 'test'
+  ...
+# Subtest: web/tests/landing-page.test.mjs
+ok 7 - web/tests/landing-page.test.mjs
+  ---
+  duration_ms: 1241.560625
+  type: 'test'
+  ...
+# Subtest: web/tests/offline-registration.test.mjs
+ok 8 - web/tests/offline-registration.test.mjs
+  ---
+  duration_ms: 161.560141
+  type: 'test'
+  ...
+# Subtest: web/tests/pwa.test.mjs
+ok 9 - web/tests/pwa.test.mjs
+  ---
+  duration_ms: 506.859838
+  type: 'test'
+  ...
+# Subtest: web/tests/registration.test.mjs
+ok 10 - web/tests/registration.test.mjs
+  ---
+  duration_ms: 548.550805
+  type: 'test'
+  ...
+# Subtest: web/tests/summary.test.mjs
+ok 11 - web/tests/summary.test.mjs
+  ---
+  duration_ms: 459.469078
+  type: 'test'
+  ...
+# Subtest: web/tests/transparent-logo.test.mjs
+ok 12 - web/tests/transparent-logo.test.mjs
+  ---
+  duration_ms: 106.982015
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-packaging.test.mjs
+ok 13 - web/tests/universal-packaging.test.mjs
+  ---
+  duration_ms: 394.290142
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-precache.test.mjs
+ok 14 - web/tests/universal-precache.test.mjs
+  ---
+  duration_ms: 833.734802
+  type: 'test'
+  ...
+# Subtest: web/tests/universal-pwa.test.mjs
+ok 15 - web/tests/universal-pwa.test.mjs
+  ---
+  duration_ms: 344.018017
+  type: 'test'
+  ...
+# Subtest: web/tests/update-button.test.mjs
+ok 16 - web/tests/update-button.test.mjs
+  ---
+  duration_ms: 139.555628
+  type: 'test'
+  ...
+# Subtest: web/tests/vercel-security-headers.test.mjs
+ok 17 - web/tests/vercel-security-headers.test.mjs
+  ---
+  duration_ms: 132.397481
+  type: 'test'
+  ...
+# Subtest: web/tests/vercel.test.mjs
+ok 18 - web/tests/vercel.test.mjs
+  ---
+  duration_ms: 264.856783
+  type: 'test'
+  ...
+# Subtest: web/tests/welcome.test.mjs
+ok 19 - web/tests/welcome.test.mjs
+  ---
+  duration_ms: 117.271502
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2085.47938
+PWA tests passed and static portal packaged.

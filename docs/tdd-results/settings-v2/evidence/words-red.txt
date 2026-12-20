@@ -1,0 +1,62 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 mots entiers à 320/200 sombre=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+Mot entier : classements
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:182:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:216:114)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart line 182
+The test description was:
+  V2 mots entiers à 320/200 sombre=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: V2 mots entiers à 320/200 sombre=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 mots entiers à 320/200 sombre=false
+
+00:01 +0 -1: V2 mots entiers à 320/200 sombre=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+Mot entier : classements
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:182:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart:216:114)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart line 182
+The test description was:
+  V2 mots entiers à 320/200 sombre=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: V2 mots entiers à 320/200 sombre=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 mots entiers à 320/200 sombre=true
+
+00:01 +0 -2: (tearDownAll)
+00:01 +0 -2: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 mots entiers à 320/200 sombre=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/settings/settings_v2_test.dart: V2 mots entiers à 320/200 sombre=true
