@@ -1,0 +1,68 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: FG09 stale create callback after group change is ignored
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TypeWidgetFinder:<Found 1 widget with type "DatePickerDialog": [
+            DatePickerDialog(dependencies: [InheritedCupertinoTheme, MediaQuery,
+UnmanagedRestorationScope, _InheritedTheme, _LocalizationsScope-[GlobalKey#a55b7]], state:
+_DatePickerDialogState#ea7c5),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:785:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 785
+The test description was:
+  FG09 stale create callback after group change is ignored
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: FG09 stale create callback after group change is ignored [E]
+  Test failed. See exception logs above.
+  The test description was: FG09 stale create callback after group change is ignored
+
+00:02 +0 -1: FG09 stale create callback after permission change is ignored
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TypeWidgetFinder:<Found 1 widget with type "DatePickerDialog": [
+            DatePickerDialog(dependencies: [InheritedCupertinoTheme, MediaQuery,
+UnmanagedRestorationScope, _InheritedTheme, _LocalizationsScope-[GlobalKey#b8692]], state:
+_DatePickerDialogState#c39f1),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:785:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 785
+The test description was:
+  FG09 stale create callback after permission change is ignored
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -2: FG09 stale create callback after permission change is ignored [E]
+  Test failed. See exception logs above.
+  The test description was: FG09 stale create callback after permission change is ignored
+
+00:02 +0 -2: (tearDownAll)
+00:03 +0 -2: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after group change is ignored
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after permission change is ignored

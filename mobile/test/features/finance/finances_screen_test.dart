@@ -9,6 +9,7 @@ import 'package:statoo/features/finance/domain/financial_report.dart';
 import 'package:statoo/features/finance/presentation/finances_screen.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
 import 'package:statoo/features/players/domain/player.dart';
+import 'package:statoo/features/team/application/team_provider.dart';
 
 class FakePlayers extends PlayersNotifier {
   @override
@@ -40,6 +41,9 @@ void main() {
         await tester.pumpWidget(
           ProviderScope(
             overrides: [
+              activeTeamIdProvider.overrideWith(
+                () => ActiveTeamIdNotifier(initialValue: 'g'),
+              ),
               playersListProvider.overrideWith(FakePlayers.new),
               financialReportProvider.overrideWith(
                 (ref) async => FinancialReport(

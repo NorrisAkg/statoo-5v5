@@ -1,0 +1,229 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart
+00:00 +0: FG01 zero complete=true
+00:00 +0 -1: FG01 zero complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -1: FG01 paid complete=true
+00:00 +0 -2: FG01 paid complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -2: FG01 contribution debt complete=true
+00:00 +0 -3: FG01 contribution debt complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -3: FG01 penalty debt complete=true
+00:00 +0 -4: FG01 penalty debt complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -4: FG01 advance complete=true
+00:00 +0 -5: FG01 advance complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -5: FG01 mixed complete=true
+00:00 +0 -6: FG01 mixed complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -6: FG01 penalty credit complete=true
+00:00 +0 -7: FG01 penalty credit complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -7: FG01 penalty credit cannot pay contributions complete=true
+00:00 +0 -8: FG01 penalty credit cannot pay contributions complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -8: FG01 opening debt complete=true
+00:00 +0 -9: FG01 opening debt complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -9: FG01 opening advance and penalty complete=true
+00:00 +0 -10: FG01 opening advance and penalty complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -10: FG01 large advance complete=true
+00:00 +0 -11: FG01 large advance complete=true [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -11: FG01 zero complete=false
+00:00 +0 -12: FG01 zero complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -12: FG01 paid complete=false
+00:00 +0 -13: FG01 paid complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -13: FG01 contribution debt complete=false
+00:00 +0 -14: FG01 contribution debt complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -14: FG01 penalty debt complete=false
+00:00 +0 -15: FG01 penalty debt complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -15: FG01 advance complete=false
+00:00 +0 -16: FG01 advance complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -16: FG01 mixed complete=false
+00:00 +0 -17: FG01 mixed complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -17: FG01 penalty credit complete=false
+00:00 +0 -18: FG01 penalty credit complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -18: FG01 penalty credit cannot pay contributions complete=false
+00:00 +0 -19: FG01 penalty credit cannot pay contributions complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -19: FG01 opening debt complete=false
+00:00 +0 -20: FG01 opening debt complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -20: FG01 opening advance and penalty complete=false
+00:00 +0 -21: FG01 opening advance and penalty complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -21: FG01 large advance complete=false
+00:00 +0 -22: FG01 large advance complete=false [E]
+  Expected: <true>
+    Actual: <false>
+  all
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/finance/financial_member_filter_test.dart 23:5  main.<fn>
+
+00:00 +0 -22: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 advance complete=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 advance complete=true
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 contribution debt complete=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 contribution debt complete=true
+  ... and 18 more

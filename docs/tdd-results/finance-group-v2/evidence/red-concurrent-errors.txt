@@ -1,0 +1,87 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: FG06 known report error is actionable while other source loads
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Réessayer": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:187:26)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 187
+The test description was:
+  FG06 known report error is actionable while other source loads
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: FG06 known report error is actionable while other source loads [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 known report error is actionable while other source loads
+
+00:00 +0 -1: FG06 known players error is actionable while other source loads
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Réessayer": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:187:26)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 187
+The test description was:
+  FG06 known players error is actionable while other source loads
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -2: FG06 known players error is actionable while other source loads [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 known players error is actionable while other source loads
+
+00:00 +0 -2: FG06 modal known error remains actionable while roster reloads
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Impossible de charger ce détail.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:194:3)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 194
+The test description was:
+  FG06 modal known error remains actionable while roster reloads
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -3: FG06 modal known error remains actionable while roster reloads [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 modal known error remains actionable while roster reloads
+
+00:01 +0 -3: (tearDownAll)
+00:01 +0 -3: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known players error is actionable while other source loads
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known report error is actionable while other source loads
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 modal known error remains actionable while roster reloads

@@ -1,0 +1,12 @@
+{
+  "base": "a5a1f8afb393122f52a9fbbbb01ad8ba589cbe0f",
+  "files": {
+    "mobile/lib/features/finance/domain/financial_member_filter.dart": "d62a9d63fab958ca0b233d78bf652843b81b775dcb09f3152a6575ceeab77934",
+    "mobile/lib/features/finance/presentation/finance_format.dart": "32423ba9ee27fa8afbc91caa697df3722e05386adb8dc91cc414a4ea2b1bbc9f",
+    "mobile/lib/features/finance/presentation/financial_member_card.dart": "4ee0ebea0893028ab1acfd9e1dffefb6158a80fc3411b6f1bd3c2e732ab7f90b",
+    "mobile/lib/features/finance/presentation/finances_screen.dart": "d422455fc562b56e9d80904ed3691c4ec28ca71f7f1bd2f5dd069b0c14c451f1",
+    "mobile/test/features/finance/financial_member_filter_test.dart": "304a4c0839279fb71100ababa56168036dc989c25d493f1d11e23f2eee8239bd",
+    "mobile/test/features/finance/finance_group_v2_test.dart": "4287e52dcf22fb48302eb8d9bafa5b7596fe582b1c70fd0636525154a4a3d08b",
+    "mobile/test/features/finance/finances_screen_test.dart": "5fea56577768841e981099abfd6aa33ce161fa625ad92f088762b364c61728f2"
+  }
+}

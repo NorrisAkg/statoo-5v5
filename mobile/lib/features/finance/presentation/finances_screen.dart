@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -18,8 +19,11 @@ import '../../players/domain/player.dart';
 import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../application/finance_providers.dart';
+import '../domain/financial_member_filter.dart';
 import '../domain/financial_point.dart';
 import '../domain/financial_report.dart';
+import 'finance_format.dart';
+import 'financial_member_card.dart';
 
 final financialPeriodsProvider = FutureProvider<Map<String, FinancialPoint>>((
   ref,
@@ -57,23 +61,70 @@ String _nameKey(String value) {
   return key;
 }
 
-String _money(int amount, {bool compact = false, bool signed = false}) {
-  final value = compact && amount.abs() >= 10000
-      ? NumberFormat.compact(locale: 'fr_FR').format(amount.abs())
-      : NumberFormat.decimalPattern('fr_FR').format(amount.abs());
-  if (amount < 0) return '−$value';
-  if (signed && amount > 0) return '+$value';
-  return value;
+PreferredSizeWidget _financeAppBar(
+  BuildContext context, {
+  VoidCallback? onPeriods,
+}) {
+  const title = 'Finances du groupe';
+  final style =
+      Theme.of(context).appBarTheme.titleTextStyle ??
+      Theme.of(context).textTheme.titleLarge!;
+  final available = math.max<double>(
+    48,
+    MediaQuery.sizeOf(context).width -
+        (Navigator.of(context).canPop() ? 56 : 0) -
+        (onPeriods == null ? 0 : 48) -
+        40,
+  );
+  final painter = TextPainter(
+    text: TextSpan(text: title, style: style),
+    textDirection: Directionality.of(context),
+    textScaler: MediaQuery.textScalerOf(context),
+  )..layout(maxWidth: available);
+  final height = math.max(kToolbarHeight, painter.height + 16);
+  painter.dispose();
+  return AppBar(
+    toolbarHeight: height,
+    title: DefaultTextStyle(
+      style: style,
+      overflow: TextOverflow.visible,
+      child: const Text(title),
+    ),
+    actions: [
+      if (onPeriods != null)
+        IconButton(
+          tooltip: 'Échéances du groupe',
+          icon: const Icon(Remix.calendar_line),
+          onPressed: onPeriods,
+        ),
+    ],
+  );
 }
 
-class FinancesScreen extends ConsumerStatefulWidget {
+class FinancesScreen extends ConsumerWidget {
   const FinancesScreen({super.key});
   @override
-  ConsumerState<FinancesScreen> createState() => _FinancesScreenState();
+  Widget build(BuildContext context, WidgetRef ref) {
+    final group = ref.watch(activeTeamIdProvider);
+    if (group == null) {
+      return Scaffold(
+        appBar: _financeAppBar(context),
+        body: const Center(child: Text('Sélectionner un groupe')),
+      );
+    }
+    return _FinancesGroupView(key: ValueKey(group), groupId: group);
+  }
 }
 
-class _FinancesScreenState extends ConsumerState<FinancesScreen> {
-  bool get _largeText => MediaQuery.textScalerOf(context).scale(14) > 20;
+class _FinancesGroupView extends ConsumerStatefulWidget {
+  const _FinancesGroupView({required this.groupId, super.key});
+  final String groupId;
+  @override
+  ConsumerState<_FinancesGroupView> createState() => _FinancesScreenState();
+}
+
+class _FinancesScreenState extends ConsumerState<_FinancesGroupView> {
+  FinancialMemberFilter _filter = FinancialMemberFilter.all;
   final _search = TextEditingController();
   String _query = '';
 
@@ -84,6 +135,11 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
   }
 
   Future<void> _createPeriod() async {
+    if (!mounted ||
+        ref.read(activeTeamIdProvider) != widget.groupId ||
+        !ref.read(sharedServiceProvider).canWrite(widget.groupId, 'finance')) {
+      return;
+    }
     final container = ProviderScope.containerOf(context, listen: false);
     final group = container.read(activeTeamIdProvider);
     if (group == null) return;
@@ -165,209 +221,295 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
     Color? color,
   }) => Padding(
     padding: const EdgeInsets.symmetric(vertical: 7),
-    child: Row(
-      children: [
-        Expanded(
-          child: Text(
-            label,
-            style: TextStyle(color: context.colors.foreground400, fontSize: 13),
+    child: LayoutBuilder(
+      builder: (context, constraints) {
+        final title = Text(
+          label,
+          style: TextStyle(color: context.colors.foreground400, fontSize: 13),
+        );
+        final amount = Text(
+          '${financeMoney(value, signed: signed)} F',
+          style: TextStyle(
+            color: color ?? context.colors.foreground50,
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
           ),
-        ),
-        const SizedBox(width: 12),
-        Flexible(
-          child: Text(
-            '${_money(value, signed: signed)} F',
-            textAlign: TextAlign.right,
-            style: TextStyle(
-              color: color ?? context.colors.foreground50,
-              fontSize: 14,
-              fontWeight: FontWeight.w600,
-            ),
-          ),
-        ),
-      ],
+        );
+        if (constraints.maxWidth <
+            440 * MediaQuery.textScalerOf(context).scale(14) / 14) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [title, const SizedBox(height: 4), amount],
+          );
+        }
+        return Row(
+          children: [
+            Expanded(child: title),
+            const SizedBox(width: 12),
+            Flexible(child: amount),
+          ],
+        );
+      },
     ),
   );
 
-  Future<void> _memberDetail(
-    Player player,
-    MemberFinancialPosition position,
-    FinancialReport report,
-  ) async {
+  Widget _sheetChanged(BuildContext context) => SafeArea(
+    child: Padding(
+      padding: const EdgeInsets.all(24),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Text('Le groupe actif a changé.'),
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('Fermer'),
+          ),
+        ],
+      ),
+    ),
+  );
+
+  Future<void> _memberDetail(Player player) async {
+    if (!mounted ||
+        ref.read(activeTeamIdProvider) != widget.groupId ||
+        player.teamId != widget.groupId) {
+      return;
+    }
+    final playerId = player.id;
     await showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
       backgroundColor: context.colors.background950,
-      builder: (ctx) => SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                player.name,
-                style: TextStyle(
-                  color: ctx.colors.foreground50,
-                  fontSize: 20,
-                  fontWeight: FontWeight.w600,
-                ),
+      builder: (ctx) => Consumer(
+        builder: (ctx, sheetRef, _) {
+          if (!mounted ||
+              sheetRef.watch(activeTeamIdProvider) != widget.groupId) {
+            return _sheetChanged(ctx);
+          }
+          final reportAsync = sheetRef.watch(financialReportProvider);
+          final playersAsync = sheetRef.watch(playersListProvider);
+          if ((!reportAsync.isLoading && reportAsync.hasError) ||
+              (!playersAsync.isLoading && playersAsync.hasError)) {
+            return SafeArea(
+              child: AppErrorState(
+                message: 'Impossible de charger ce détail.',
+                onRetry: () {
+                  sheetRef
+                    ..invalidate(financialPointsProvider)
+                    ..invalidate(financialReportProvider)
+                    ..invalidate(playersListProvider);
+                },
               ),
-              const SizedBox(height: 4),
-              Text(
-                'Situation au ${DateFormat('d MMM yyyy', 'fr_FR').format(report.asOf)}',
-                style: TextStyle(color: ctx.colors.foreground400, fontSize: 12),
+            );
+          }
+          if (reportAsync.isLoading || playersAsync.isLoading) {
+            return const SafeArea(
+              child: Padding(
+                padding: EdgeInsets.all(48),
+                child: CircularProgressIndicator(),
               ),
-              const SizedBox(height: 20),
-              AppCard(
-                child: Column(
-                  children: [
-                    _detailRow(ctx, 'Payé / crédits reportés', position.paid),
-                    _detailRow(ctx, 'Total attendu', position.expected),
-                    Divider(color: ctx.colors.background700),
-                    _detailRow(
-                      ctx,
-                      'Écart global',
-                      position.difference,
-                      signed: true,
+            );
+          }
+          final report = reportAsync.value!;
+          final player = playersAsync.value
+              ?.where((p) => p.id == playerId && p.teamId == widget.groupId)
+              .firstOrNull;
+          if (player == null) {
+            return const SafeArea(
+              child: Padding(
+                padding: EdgeInsets.all(24),
+                child: Text('Membre indisponible'),
+              ),
+            );
+          }
+          final position =
+              report.members[playerId] ?? const MemberFinancialPosition();
+          return SafeArea(
+            child: SingleChildScrollView(
+              key: const Key('finance_member_detail'),
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    player.name,
+                    style: TextStyle(
+                      color: ctx.colors.foreground50,
+                      fontSize: 20,
+                      fontWeight: FontWeight.w600,
                     ),
-                    _detailRow(
-                      ctx,
-                      'Reste à régler',
-                      position.amountToSettle,
-                      color: position.amountToSettle > 0
-                          ? ctx.colors.danger
-                          : null,
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    'Situation au ${DateFormat('d MMM yyyy', 'fr_FR').format(report.asOf)}',
+                    style: TextStyle(
+                      color: ctx.colors.foreground400,
+                      fontSize: 12,
                     ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-              Text(
-                'Cotisations',
-                style: TextStyle(
-                  color: ctx.colors.foreground50,
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              const SizedBox(height: 8),
-              AppCard(
-                child: Column(
-                  children: [
-                    _detailRow(
-                      ctx,
-                      'Cotisations attendues',
-                      position.contributionsExpected,
+                  ),
+                  const SizedBox(height: 20),
+                  AppCard(
+                    child: Column(
+                      children: [
+                        _detailRow(
+                          ctx,
+                          'Payé / crédits reportés',
+                          position.paid,
+                        ),
+                        _detailRow(ctx, 'Total attendu', position.expected),
+                        Divider(color: ctx.colors.background700),
+                        _detailRow(
+                          ctx,
+                          'Écart global',
+                          position.difference,
+                          signed: true,
+                        ),
+                        _detailRow(
+                          ctx,
+                          'Reste à régler',
+                          position.amountToSettle,
+                          color: position.amountToSettle > 0
+                              ? ctx.colors.danger
+                              : null,
+                        ),
+                      ],
                     ),
-                    _detailRow(
-                      ctx,
-                      'Cotisations versées',
-                      position.contributionsPaid,
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    'Cotisations',
+                    style: TextStyle(
+                      color: ctx.colors.foreground50,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
                     ),
-                    if (position.openingContributionBalance != 0)
-                      _detailRow(
-                        ctx,
-                        'Report initial',
-                        position.openingContributionBalance,
-                        signed: true,
-                      ),
-                    Divider(color: ctx.colors.background700),
-                    _detailRow(
-                      ctx,
-                      position.contributionBalance >= 0
-                          ? 'Avance disponible'
-                          : 'Cotisations impayées',
-                      position.contributionBalance >= 0
-                          ? position.advance
-                          : position.contributionDebt,
+                  ),
+                  const SizedBox(height: 8),
+                  AppCard(
+                    child: Column(
+                      children: [
+                        _detailRow(
+                          ctx,
+                          'Cotisations attendues',
+                          position.contributionsExpected,
+                        ),
+                        _detailRow(
+                          ctx,
+                          'Cotisations versées',
+                          position.contributionsPaid,
+                        ),
+                        if (position.openingContributionBalance != 0)
+                          _detailRow(
+                            ctx,
+                            'Report initial',
+                            position.openingContributionBalance,
+                            signed: true,
+                          ),
+                        Divider(color: ctx.colors.background700),
+                        _detailRow(
+                          ctx,
+                          position.contributionBalance >= 0
+                              ? 'Avance disponible'
+                              : 'Cotisations impayées',
+                          position.contributionBalance >= 0
+                              ? position.advance
+                              : position.contributionDebt,
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-              Text(
-                'Pénalités',
-                style: TextStyle(
-                  color: ctx.colors.foreground50,
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              const SizedBox(height: 8),
-              AppCard(
-                child: Column(
-                  children: [
-                    _detailRow(
-                      ctx,
-                      'Pénalités attribuées',
-                      position.penaltiesExpected,
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    'Pénalités',
+                    style: TextStyle(
+                      color: ctx.colors.foreground50,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
                     ),
-                    if (position.openingPenaltyDebt != 0)
-                      _detailRow(
-                        ctx,
-                        'Dette initiale',
-                        position.openingPenaltyDebt,
-                      ),
-                    _detailRow(ctx, 'Pénalités payées', position.penaltiesPaid),
-                    Divider(color: ctx.colors.background700),
-                    _detailRow(
-                      ctx,
-                      'Pénalités impayées',
-                      position.penaltyDebt,
-                      color: position.penaltyDebt > 0
-                          ? ctx.colors.danger
-                          : null,
+                  ),
+                  const SizedBox(height: 8),
+                  AppCard(
+                    child: Column(
+                      children: [
+                        _detailRow(
+                          ctx,
+                          'Pénalités attribuées',
+                          position.penaltiesExpected,
+                        ),
+                        if (position.openingPenaltyDebt != 0)
+                          _detailRow(
+                            ctx,
+                            'Dette initiale',
+                            position.openingPenaltyDebt,
+                          ),
+                        _detailRow(
+                          ctx,
+                          'Pénalités payées',
+                          position.penaltiesPaid,
+                        ),
+                        Divider(color: ctx.colors.background700),
+                        _detailRow(
+                          ctx,
+                          position.penaltyDebt < 0
+                              ? 'Crédit de pénalités'
+                              : 'Pénalités impayées',
+                          position.penaltyDebt < 0
+                              ? -position.penaltyDebt
+                              : position.penaltyDebt,
+                          color: position.penaltyDebt > 0
+                              ? ctx.colors.danger
+                              : null,
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-              Text(
-                'L’avance de cotisation ne règle pas les pénalités.',
-                style: TextStyle(
-                  color: ctx.colors.foreground400,
-                  fontSize: 12,
-                  height: 1.5,
-                ),
-              ),
-              if (position.hasOpeningBalance)
-                Padding(
-                  padding: const EdgeInsets.only(top: 8),
-                  child: Text(
-                    'Les reports initiaux sont inclus dans Payé ou Attendu. Ils ne sont pas de nouveaux encaissements.',
+                  ),
+                  const SizedBox(height: 16),
+                  Text(
+                    'L’avance de cotisation ne règle pas les pénalités.',
                     style: TextStyle(
                       color: ctx.colors.foreground400,
                       fontSize: 12,
                       height: 1.5,
                     ),
                   ),
-                ),
-              if (!report.isComplete)
-                Padding(
-                  padding: const EdgeInsets.only(top: 8),
-                  child: Text(
-                    'Certaines échéances restent à renseigner : ces montants sont provisoires.',
-                    style: TextStyle(
-                      color: ctx.colors.warning,
-                      fontSize: 12,
-                      height: 1.5,
+                  if (position.hasOpeningBalance)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 8),
+                      child: Text(
+                        'Les reports initiaux sont inclus dans Payé ou Attendu. Ils ne sont pas de nouveaux encaissements.',
+                        style: TextStyle(
+                          color: ctx.colors.foreground400,
+                          fontSize: 12,
+                          height: 1.5,
+                        ),
+                      ),
                     ),
-                  ),
-                ),
-            ],
-          ),
-        ),
+                  if (!report.isComplete)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 8),
+                      child: Text(
+                        'Certaines échéances restent à renseigner : ces montants sont provisoires.',
+                        style: TextStyle(
+                          color: ctx.colors.warning,
+                          fontSize: 12,
+                          height: 1.5,
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          );
+        },
       ),
     );
   }
 
-  Future<void> _periods(FinancialReport? report) async {
-    final group = ref.read(activeTeamIdProvider);
-    final writable =
-        group != null &&
-        ref.read(sharedServiceProvider).canWrite(group, 'finance');
+  Future<void> _periods() async {
+    if (!mounted || ref.read(activeTeamIdProvider) != widget.groupId) return;
+    final group = widget.groupId;
     await showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
@@ -378,7 +520,30 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
           height: MediaQuery.sizeOf(ctx).height * 0.75,
           child: Consumer(
             builder: (sheetContext, sheetRef, _) {
+              if (!mounted || sheetRef.watch(activeTeamIdProvider) != group) {
+                return _sheetChanged(sheetContext);
+              }
+              sheetRef
+                ..watch(sharedStatusProvider)
+                ..watch(sharedSyncStatusProvider(group));
+              final writable = sheetRef
+                  .watch(sharedServiceProvider)
+                  .canWrite(group, 'finance');
+              final reportAsync = sheetRef.watch(financialReportProvider);
+              final report = !reportAsync.isLoading && !reportAsync.hasError
+                  ? reportAsync.value
+                  : null;
               final periods = sheetRef.watch(financialPeriodsProvider);
+              void retryPeriods() {
+                if (!mounted || sheetRef.read(activeTeamIdProvider) != group) {
+                  return;
+                }
+                sheetRef
+                  ..invalidate(financialPointsProvider)
+                  ..invalidate(financialReportProvider)
+                  ..invalidate(financialPeriodsProvider);
+              }
+
               return Column(
                 children: [
                   Padding(
@@ -404,90 +569,113 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
                     ),
                   ),
                   Expanded(
-                    child: periods.when(
-                      loading: () =>
-                          const Center(child: CircularProgressIndicator()),
-                      error: (_, _) => AppErrorState(
-                        message: 'Impossible de charger les échéances.',
-                        onRetry: () => ref.invalidate(financialPeriodsProvider),
-                      ),
-                      data: (data) {
-                        final entries = data.entries.toList()
-                          ..sort(
-                            (a, b) =>
-                                b.value.playedAt.compareTo(a.value.playedAt),
-                          );
-                        return ListView(
-                          padding: const EdgeInsets.symmetric(horizontal: 16),
-                          children: [
-                            for (final pending
-                                in report?.pendingPeriods ??
-                                    <PendingFinancialPeriod>[])
-                              ListTile(
-                                contentPadding: EdgeInsets.zero,
-                                title: Text(
-                                  DateFormat(
-                                    'd MMM yyyy',
-                                    'fr_FR',
-                                  ).format(pending.date),
-                                  style: TextStyle(
-                                    color: ctx.colors.foreground50,
-                                    fontSize: 14,
-                                    fontWeight: FontWeight.w600,
+                    child: !periods.isLoading && periods.hasError
+                        ? AppErrorState(
+                            message: 'Impossible de charger les échéances.',
+                            onRetry: retryPeriods,
+                          )
+                        : reportAsync.isLoading
+                        ? const Center(child: CircularProgressIndicator())
+                        : reportAsync.hasError
+                        ? AppErrorState(
+                            message:
+                                'Impossible de charger le bilan des échéances.',
+                            onRetry: retryPeriods,
+                          )
+                        : periods.when(
+                            skipLoadingOnRefresh: false,
+                            skipLoadingOnReload: false,
+                            loading: () => const Center(
+                              child: CircularProgressIndicator(),
+                            ),
+                            error: (_, _) => AppErrorState(
+                              message: 'Impossible de charger les échéances.',
+                              onRetry: retryPeriods,
+                            ),
+                            data: (data) {
+                              final entries = data.entries.toList()
+                                ..sort(
+                                  (a, b) => b.value.playedAt.compareTo(
+                                    a.value.playedAt,
                                   ),
+                                );
+                              return ListView(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 16,
                                 ),
-                                subtitle: Text(
-                                  'Point financier à renseigner',
-                                  style: TextStyle(
-                                    color: ctx.colors.warning,
-                                    fontSize: 12,
-                                  ),
-                                ),
-                                trailing: const Icon(Remix.arrow_right_s_line),
-                                onTap: () =>
-                                    _openPeriod(ctx, pending.sessionId),
-                              ),
-                            for (final entry in entries)
-                              ListTile(
-                                contentPadding: EdgeInsets.zero,
-                                title: Text(
-                                  DateFormat(
-                                    'd MMM yyyy',
-                                    'fr_FR',
-                                  ).format(entry.value.playedAt),
-                                  style: TextStyle(
-                                    color: ctx.colors.foreground50,
-                                    fontSize: 14,
-                                    fontWeight: FontWeight.w600,
-                                  ),
-                                ),
-                                subtitle: Text(
-                                  entry.value.cancelled
-                                      ? 'Annulée · Cotisations dues'
-                                      : 'Encaissé ${_money(entry.value.received)} F · Dépensé ${_money(entry.value.spent)} F',
-                                  style: TextStyle(
-                                    color: ctx.colors.foreground400,
-                                    fontSize: 12,
-                                  ),
-                                ),
-                                trailing: const Icon(Remix.arrow_right_s_line),
-                                onTap: () => _openPeriod(ctx, entry.key),
-                              ),
-                            if (entries.isEmpty &&
-                                (report?.pendingPeriods.isEmpty ?? true))
-                              Padding(
-                                padding: const EdgeInsets.all(24),
-                                child: Text(
-                                  'Aucune échéance enregistrée.',
-                                  style: TextStyle(
-                                    color: ctx.colors.foreground400,
-                                  ),
-                                ),
-                              ),
-                          ],
-                        );
-                      },
-                    ),
+                                children: [
+                                  for (final pending
+                                      in report?.pendingPeriods ??
+                                          <PendingFinancialPeriod>[])
+                                    ListTile(
+                                      contentPadding: EdgeInsets.zero,
+                                      title: Text(
+                                        DateFormat(
+                                          'd MMM yyyy',
+                                          'fr_FR',
+                                        ).format(pending.date),
+                                        style: TextStyle(
+                                          color: ctx.colors.foreground50,
+                                          fontSize: 14,
+                                          fontWeight: FontWeight.w600,
+                                        ),
+                                      ),
+                                      subtitle: Text(
+                                        'Point financier à renseigner',
+                                        style: TextStyle(
+                                          color: ctx.colors.warning,
+                                          fontSize: 12,
+                                        ),
+                                      ),
+                                      trailing: const Icon(
+                                        Remix.arrow_right_s_line,
+                                      ),
+                                      onTap: () =>
+                                          _openPeriod(ctx, pending.sessionId),
+                                    ),
+                                  for (final entry in entries)
+                                    ListTile(
+                                      contentPadding: EdgeInsets.zero,
+                                      title: Text(
+                                        DateFormat(
+                                          'd MMM yyyy',
+                                          'fr_FR',
+                                        ).format(entry.value.playedAt),
+                                        style: TextStyle(
+                                          color: ctx.colors.foreground50,
+                                          fontSize: 14,
+                                          fontWeight: FontWeight.w600,
+                                        ),
+                                      ),
+                                      subtitle: Text(
+                                        entry.value.cancelled
+                                            ? 'Annulée · Cotisations dues'
+                                            : 'Encaissé ${financeMoney(entry.value.received)} F · Dépensé ${financeMoney(entry.value.spent)} F',
+                                        style: TextStyle(
+                                          color: ctx.colors.foreground400,
+                                          fontSize: 12,
+                                        ),
+                                      ),
+                                      trailing: const Icon(
+                                        Remix.arrow_right_s_line,
+                                      ),
+                                      onTap: () => _openPeriod(ctx, entry.key),
+                                    ),
+                                  if (entries.isEmpty &&
+                                      (report?.pendingPeriods.isEmpty ?? true))
+                                    Padding(
+                                      padding: const EdgeInsets.all(24),
+                                      child: Text(
+                                        'Aucune échéance enregistrée.',
+                                        style: TextStyle(
+                                          color: ctx.colors.foreground400,
+                                        ),
+                                      ),
+                                    ),
+                                ],
+                              );
+                            },
+                          ),
                   ),
                   if (writable)
                     Padding(
@@ -511,6 +699,7 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
   }
 
   void _openPeriod(BuildContext sheetContext, String id) {
+    if (!mounted || ref.read(activeTeamIdProvider) != widget.groupId) return;
     Navigator.pop(sheetContext);
     unawaited(context.push('/seances/$id/finances'));
   }
@@ -523,416 +712,289 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
       if (shared.connected && shared.groupId == group) {
         await shared.synchronize();
       }
+      if (!mounted || container.read(activeTeamIdProvider) != group) return;
       container
         ..invalidate(financialPointsProvider)
         ..invalidate(playersListProvider)
         ..invalidate(financialReportProvider);
       await container.read(financialReportProvider.future);
-    } on Object catch (error) {
+    } on Object {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text('$error')));
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Actualisation impossible. Réessayez.')),
+        );
       }
     }
-  }
-
-  Widget _amountCell(
-    int amount,
-    String label, {
-    bool signed = false,
-    Color? color,
-  }) => Expanded(
-    flex: 2,
-    child: Tooltip(
-      message: '$label : ${_money(amount, signed: signed)} F',
-      child: Semantics(
-        label: '$label : ${_money(amount, signed: signed)} F',
-        child: Text(
-          _money(amount, compact: true, signed: signed),
-          textAlign: TextAlign.right,
-          maxLines: 1,
-          style: TextStyle(
-            color: color ?? context.colors.foreground200,
-            fontSize: 13,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-    ),
-  );
-
-  Widget _memberRow(Player player, FinancialReport report) {
-    final position =
-        report.members[player.id] ?? const MemberFinancialPosition();
-    final status = position.penaltyDebt > 0
-        ? 'Pénalités impayées : ${_money(position.penaltyDebt)} F'
-        : position.contributionDebt > 0
-        ? 'Cotisations impayées'
-        : !report.isComplete
-        ? 'À compléter'
-        : position.advance > 0
-        ? 'En avance'
-        : 'À jour';
-    final differenceColor = position.penaltyDebt > 0
-        ? context.colors.warning
-        : position.difference < 0
-        ? context.colors.danger
-        : position.difference > 0
-        ? context.colors.primary400
-        : context.colors.foreground400;
-    return InkWell(
-      onTap: () => unawaited(_memberDetail(player, position, report)),
-      borderRadius: BorderRadius.circular(12),
-      child: Padding(
-        key: ValueKey('member-${player.id}'),
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        child: _largeText
-            ? Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    player.name,
-                    style: TextStyle(
-                      color: context.colors.foreground50,
-                      fontSize: 16,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    status,
-                    style: TextStyle(
-                      color: position.penaltyDebt > 0
-                          ? context.colors.danger
-                          : context.colors.foreground400,
-                      fontSize: 12,
-                    ),
-                  ),
-                  if (!player.isActive)
-                    Text(
-                      'Membre archivé',
-                      style: TextStyle(
-                        color: context.colors.foreground500,
-                        fontSize: 12,
-                      ),
-                    ),
-                  const SizedBox(height: 12),
-                  _detailRow(context, 'Payé', position.paid),
-                  _detailRow(context, 'Attendu', position.expected),
-                  _detailRow(
-                    context,
-                    'Écart',
-                    position.difference,
-                    signed: true,
-                    color: differenceColor,
-                  ),
-                ],
-              )
-            : Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(
-                    flex: 4,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          player.name,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            color: context.colors.foreground50,
-                            fontSize: 14,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          status,
-                          style: TextStyle(
-                            color: position.penaltyDebt > 0
-                                ? context.colors.danger
-                                : context.colors.foreground400,
-                            fontSize: 11,
-                            height: 1.4,
-                          ),
-                        ),
-                        if (!player.isActive)
-                          Text(
-                            'Membre archivé',
-                            style: TextStyle(
-                              color: context.colors.foreground500,
-                              fontSize: 10,
-                            ),
-                          ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  _amountCell(position.paid, 'Payé'),
-                  const SizedBox(width: 6),
-                  _amountCell(position.expected, 'Attendu'),
-                  const SizedBox(width: 6),
-                  _amountCell(
-                    position.difference,
-                    'Écart',
-                    signed: true,
-                    color: differenceColor,
-                  ),
-                ],
-              ),
-      ),
-    );
   }
 
   Widget _content(FinancialReport report, List<Player> players) {
     final members =
         players
             .where(
-              (p) =>
-                  _nameKey('${p.name} ${p.nickname ?? ''}')
-                      .contains(_nameKey(_query)),
+              (player) =>
+                  _nameKey('${player.name} ${player.nickname ?? ''}')
+                      .contains(_nameKey(_query)) &&
+                  _filter.matches(
+                    report.members[player.id] ??
+                        const MemberFinancialPosition(),
+                    reportComplete: report.isComplete,
+                  ),
             )
             .toList()
           ..sort((a, b) {
             final byName = _nameKey(a.name).compareTo(_nameKey(b.name));
             return byName != 0 ? byName : a.id.compareTo(b.id);
           });
-    return RefreshIndicator(
-      onRefresh: _refresh,
-      child: ListView(
-        physics: const AlwaysScrollableScrollPhysics(),
-        padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
-        children: [
-          AppCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+    final labels = <FinancialMemberFilter, String>{
+      FinancialMemberFilter.all: 'Tous',
+      FinancialMemberFilter.toSettle: 'À régulariser',
+      FinancialMemberFilter.upToDate: 'À jour',
+      FinancialMemberFilter.inAdvance: 'En avance',
+    };
+    final header = <Widget>[
+      AppCard(
+        key: const Key('finance_cash_summary'),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
               children: [
-                Row(
-                  children: [
-                    Icon(
-                      Remix.wallet_line,
-                      color: context.colors.primary400,
-                      size: 22,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Text(
-                        'Caisse du groupe',
-                        style: TextStyle(
-                          color: context.colors.foreground200,
-                          fontSize: 14,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ),
-                  ],
+                Icon(
+                  Remix.wallet_line,
+                  color: context.colors.primary400,
+                  size: 22,
                 ),
-                const SizedBox(height: 12),
-                Text(
-                  '${_money(report.cash)} F',
-                  style: TextStyle(
-                    color: context.colors.foreground50,
-                    fontSize: 28,
-                    fontWeight: FontWeight.w700,
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    'Caisse du groupe',
+                    style: Theme.of(context).textTheme.bodyMedium,
                   ),
                 ),
-                const SizedBox(height: 6),
-                Text(
-                  'Au ${DateFormat('d MMM yyyy', 'fr_FR').format(report.asOf)}',
-                  style: TextStyle(
-                    color: context.colors.foreground400,
-                    fontSize: 12,
-                  ),
-                ),
-                if (report.openingDate != null)
-                  Text(
-                    'Depuis le ${DateFormat('d MMM yyyy', 'fr_FR').format(report.openingDate!)} · reports initiaux inclus',
-                    style: TextStyle(
-                      color: context.colors.foreground400,
-                      fontSize: 11,
-                    ),
-                  ),
               ],
             ),
-          ),
-          if (!report.isComplete) ...[
-            const SizedBox(height: 16),
-            AppCard(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    'Bilan à compléter',
-                    style: TextStyle(
-                      color: context.colors.warning,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    '${report.pendingPeriods.length} échéance(s) sans point financier. Les montants et statuts affichés sont provisoires.',
-                    style: TextStyle(
-                      color: context.colors.foreground400,
-                      fontSize: 12,
-                      height: 1.5,
-                    ),
-                  ),
-                  TextButton(
-                    onPressed: () => unawaited(_periods(report)),
-                    child: const Text('Voir les échéances'),
-                  ),
-                ],
+            const SizedBox(height: 12),
+            Text(
+              '${financeMoney(report.cash)} F',
+              key: const Key('finance_cash'),
+              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                fontSize: 28,
+                fontWeight: FontWeight.w700,
+                color: report.cash < 0
+                    ? context.colors.danger
+                    : context.colors.primary400,
               ),
             ),
-          ],
-          const SizedBox(height: 24),
-          Row(
-            children: [
-              Expanded(
-                child: Text(
-                  'Situation des membres',
-                  style: TextStyle(
-                    color: context.colors.foreground50,
-                    fontSize: 16,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-              ),
+            const SizedBox(height: 6),
+            Text(
+              'Au ${DateFormat('d MMM yyyy', 'fr_FR').format(report.asOf)}',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+            if (report.openingDate != null)
               Text(
-                '${players.length} membres',
-                style: TextStyle(
-                  color: context.colors.foreground400,
-                  fontSize: 12,
-                ),
+                'Depuis le ${DateFormat('d MMM yyyy', 'fr_FR').format(report.openingDate!)} · reports initiaux inclus',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+          ],
+        ),
+      ),
+      if (!report.isComplete) ...[
+        const SizedBox(height: 16),
+        AppCard(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Bilan à compléter',
+                style: Theme.of(context).textTheme.titleSmall
+                    ?.copyWith(color: context.colors.warning),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                '${report.pendingPeriods.length} échéance(s) sans point financier. Les montants et statuts affichés sont provisoires.',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+              TextButton(
+                onPressed: () => unawaited(_periods()),
+                child: const Text('Voir les échéances'),
               ),
             ],
           ),
-          const SizedBox(height: 12),
-          LabeledField(
-            label: 'Rechercher un membre',
-            child: TextField(
-              controller: _search,
-              onChanged: (value) => setState(() => _query = value),
-              style: TextStyle(color: context.colors.foreground50, fontSize: 14),
-              decoration: InputDecoration(
-                hintText: 'Nom ou surnom',
-                hintStyle: TextStyle(color: context.colors.foreground500, fontSize: 14),
-                prefixIconConstraints: const BoxConstraints(minWidth: 32, minHeight: 48),
-                prefixIcon: Icon(
-                  Remix.search_line,
-                  color: context.colors.foreground400,
-                  size: 18,
-                ),
-                suffixIcon: _query.isEmpty
-                    ? null
-                    : IconButton(
-                        tooltip: 'Effacer la recherche',
-                        icon: const Icon(Remix.close_line),
-                        onPressed: () {
-                          _search.clear();
-                          setState(() => _query = '');
-                        },
-                      ),
-                filled: true,
-                fillColor: context.colors.background900,
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(16),
-                  borderSide: BorderSide(color: context.colors.background700),
-                ),
-                enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(16),
-                  borderSide: BorderSide(color: context.colors.background700),
-                ),
-                focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(16),
-                  borderSide: BorderSide(
-                    color: context.colors.primary500,
-                    width: 2,
-                  ),
-                ),
-              ),
-            ),
-          ),
-          const SizedBox(height: 12),
+        ),
+      ],
+      const SizedBox(height: 24),
+      Wrap(
+        spacing: 12,
+        runSpacing: 8,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
           Text(
-            'Montants en F · touchez un membre pour le détail',
-            style: TextStyle(color: context.colors.foreground400, fontSize: 11),
+            'Situation des membres',
+            style: Theme.of(context).textTheme.titleMedium,
           ),
-          const SizedBox(height: 12),
-          AppCard(
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            child: Column(
-              children: [
-                if (!_largeText) ...[
-                  Row(
-                    children: [
-                      Expanded(
-                        flex: 4,
-                        child: Text(
-                          'Membre',
-                          style: TextStyle(
-                            color: context.colors.foreground400,
-                            fontSize: 11,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      for (final title in ['Payé', 'Attendu', 'Écart']) ...[
-                        Expanded(
-                          flex: 2,
-                          child: Text(
-                            title,
-                            textAlign: TextAlign.right,
-                            style: TextStyle(
-                              color: context.colors.foreground400,
-                              fontSize: 11,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                        ),
-                        if (title != 'Écart') const SizedBox(width: 6),
-                      ],
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Divider(color: context.colors.background700, height: 1),
-                ],
-                if (members.isEmpty)
-                  Padding(
-                    padding: const EdgeInsets.all(20),
-                    child: Text(
-                      players.isEmpty
-                          ? 'Aucun membre dans ce groupe.'
-                          : 'Aucun membre trouvé.',
-                      style: TextStyle(
-                        color: context.colors.foreground400,
-                        fontSize: 13,
-                      ),
-                    ),
-                  ),
-                for (var i = 0; i < members.length; i++) ...[
-                  _memberRow(members[i], report),
-                  if (i < members.length - 1)
-                    Divider(color: context.colors.background700, height: 1),
-                ],
-              ],
-            ),
-          ),
-          const SizedBox(height: 12),
           Text(
-            'L’écart ne compense pas les deux comptes : une avance peut coexister avec des pénalités impayées.',
-            style: TextStyle(
-              color: context.colors.foreground400,
-              fontSize: 11,
-              height: 1.5,
-            ),
+            '${players.length} membres',
+            style: Theme.of(context).textTheme.bodySmall,
           ),
         ],
       ),
+      const SizedBox(height: 12),
+      LayoutBuilder(
+        builder: (context, constraints) => Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final candidate in FinancialMemberFilter.values)
+              ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: constraints.maxWidth),
+                child: Semantics(
+                  key: Key('finance_filter_${candidate.name}'),
+                  button: true,
+                  selected: _filter == candidate,
+                  child: OutlinedButton(
+                    onPressed: () => setState(() => _filter = candidate),
+                    style: OutlinedButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 10,
+                      ),
+                      foregroundColor: _filter == candidate
+                          ? context.colors.primary400
+                          : context.colors.foreground200,
+                      backgroundColor: _filter == candidate
+                          ? context.colors.primary500.withValues(alpha: 0.12)
+                          : context.colors.background900,
+                      side: BorderSide(
+                        color: _filter == candidate
+                            ? context.colors.primary400
+                            : context.colors.background700,
+                      ),
+                    ),
+                    child: Text(
+                      '${labels[candidate]} (${players.where((p) => candidate.matches(report.members[p.id] ?? const MemberFinancialPosition(), reportComplete: report.isComplete)).length})',
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+      const SizedBox(height: 8),
+      Text(
+        'Une avance de cotisation et une dette peuvent coexister : les filtres ne s’additionnent pas.',
+        style: Theme.of(context).textTheme.bodySmall,
+      ),
+      const SizedBox(height: 16),
+      LabeledField(
+        label: 'Rechercher un membre',
+        child: TextField(
+          controller: _search,
+          onChanged: (value) => setState(() => _query = value),
+          decoration: InputDecoration(
+            hintText: 'Nom ou surnom',
+            prefixIcon: const Icon(Remix.search_line),
+            suffixIcon: _query.isEmpty
+                ? null
+                : IconButton(
+                    tooltip: 'Effacer la recherche',
+                    icon: const Icon(Remix.close_line),
+                    onPressed: () {
+                      _search.clear();
+                      setState(() => _query = '');
+                    },
+                  ),
+            filled: true,
+            fillColor: context.colors.background900,
+            border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: context.colors.background700),
+            ),
+            enabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: context.colors.background700),
+            ),
+            focusedBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(
+                color: context.colors.primary500,
+                width: 2,
+              ),
+            ),
+          ),
+        ),
+      ),
+      const SizedBox(height: 12),
+      Text(
+        '${members.length} sur ${players.length} membres · montants en F',
+        style: Theme.of(context).textTheme.bodySmall,
+      ),
+      const SizedBox(height: 8),
+      if (members.isEmpty)
+        AppCard(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                players.isEmpty
+                    ? 'Aucun membre dans ce groupe.'
+                    : _query.isNotEmpty
+                    ? 'Aucun membre ne correspond à cette recherche et à ce filtre.'
+                    : 'Aucun membre pour ce filtre.',
+              ),
+              if (players.isNotEmpty)
+                TextButton(
+                  onPressed: () {
+                    _search.clear();
+                    setState(() {
+                      _query = '';
+                      _filter = FinancialMemberFilter.all;
+                    });
+                  },
+                  child: const Text('Réinitialiser les filtres'),
+                ),
+            ],
+          ),
+        ),
+    ];
+    return RefreshIndicator(
+      onRefresh: _refresh,
+      child: ListView.builder(
+        key: const Key('finance_members_list'),
+        physics: const AlwaysScrollableScrollPhysics(),
+        padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
+        itemCount: header.length + members.length + 1,
+        itemBuilder: (context, index) {
+          if (index < header.length) return header[index];
+          final memberIndex = index - header.length;
+          if (memberIndex == members.length) {
+            return const Padding(
+              padding: EdgeInsets.only(top: 12),
+              child: Text(
+                'L’écart ne compense pas les deux comptes : une avance peut coexister avec des pénalités impayées.',
+              ),
+            );
+          }
+          final player = members[memberIndex];
+          return Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: FinancialMemberCard(
+              player: player,
+              position:
+                  report.members[player.id] ?? const MemberFinancialPosition(),
+              complete: report.isComplete,
+              onTap: () => unawaited(_memberDetail(player)),
+            ),
+          );
+        },
+      ),
     );
+  }
+
+  void _retryReport() {
+    ref
+      ..invalidate(financialPointsProvider)
+      ..invalidate(financialReportProvider);
   }
 
   @override
@@ -940,27 +1002,30 @@ class _FinancesScreenState extends ConsumerState<FinancesScreen> {
     ref.watch(sharedStatusProvider);
     final report = ref.watch(financialReportProvider);
     final players = ref.watch(playersListProvider);
+    Widget body;
+    if (!report.isLoading && (report.hasError || report.value == null)) {
+      body = AppErrorState(
+        message: 'Impossible de charger les soldes.',
+        onRetry: _retryReport,
+      );
+    } else if (!players.isLoading &&
+        (players.hasError || players.value == null)) {
+      body = AppErrorState(
+        message: 'Impossible de charger les membres.',
+        onRetry: () => ref.invalidate(playersListProvider),
+      );
+    } else if (report.isLoading || players.isLoading) {
+      body = const Center(child: CircularProgressIndicator());
+    } else {
+      body = _content(
+        report.value!,
+        players.value!.where((p) => p.teamId == widget.groupId).toList(),
+      );
+    }
     return Scaffold(
       backgroundColor: context.colors.background950,
-      appBar: AppBar(
-        title: const Text('Finances du groupe'),
-        actions: [
-          IconButton(
-            tooltip: 'Échéances du groupe',
-            icon: const Icon(Remix.calendar_line),
-            onPressed: () => unawaited(_periods(report.value)),
-          ),
-        ],
-      ),
-      body: report.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
-        error: (error, _) => Center(child: Text('$error')),
-        data: (value) => players.when(
-          loading: () => const Center(child: CircularProgressIndicator()),
-          error: (error, _) => Center(child: Text('$error')),
-          data: (members) => _content(value, members),
-        ),
-      ),
+      appBar: _financeAppBar(context, onPeriods: () => unawaited(_periods())),
+      body: body,
     );
   }
 }

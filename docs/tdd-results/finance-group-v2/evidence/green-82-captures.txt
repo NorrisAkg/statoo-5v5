@@ -1,0 +1,86 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 zero complete=true
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 paid complete=true
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 contribution debt complete=true
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty debt complete=true
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 advance complete=true
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 mixed complete=true
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty credit complete=true
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty credit cannot pay contributions complete=true
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 opening debt complete=true
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 opening advance and penalty complete=true
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 large advance complete=true
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 zero complete=false
+00:00 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 paid complete=false
+00:00 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 contribution debt complete=false
+00:00 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty debt complete=false
+00:00 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 advance complete=false
+00:00 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 mixed complete=false
+00:00 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty credit complete=false
+00:00 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 penalty credit cannot pay contributions complete=false
+00:00 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 opening debt complete=false
+00:00 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 opening advance and penalty complete=false
+00:00 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/financial_member_filter_test.dart: FG01 large advance complete=false
+00:00 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: (setUpAll)
+00:00 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:02 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:02 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter upToDate
+00:02 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter inAdvance
+00:02 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 search intersects filter without changing counters or cash
+00:03 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 nickname, empty state and reset
+00:03 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter selection is accessible and keyboard usable
+00:03 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 0
+00:04 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash -500
+00:04 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 999999999999
+00:04 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG04 detail exposes unnetted accounts and opening balance
+00:04 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG04 penalty credit never hides contribution debt
+00:04 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 finance title remains whole at 320/200
+00:04 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG05 incomplete never calls a member up to date
+00:05 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG05 data refresh recomputes counters and preserves selected filter
+00:05 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 report loading=false
+00:05 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 report loading=true
+00:05 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 players loading=false
+00:05 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 players loading=true
+00:05 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known report error is actionable while other source loads
+00:05 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known players error is actionable while other source loads
+00:05 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 modal known error remains actionable while roster reloads
+00:05 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG08 open detail reads fresh balances
+00:05 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 removed member disappears from open detail
+00:06 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 period error actionable while report loads
+00:06 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 cached report hidden during reload
+00:06 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 retry real points source
+00:06 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG06 retry real pending source
+00:06 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 group switch resets search and filter, ignores late report
+00:06 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 open detail never mixes groups
+00:07 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 open periods never mixes groups
+00:07 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 late roster never leaks foreign data
+00:07 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG07 no group no finance or roster read
+00:07 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG08 saved point refreshes cash and counters
+00:07 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG08 old refresh cannot invalidate a new group
+00:07 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [MEMBER]
+00:07 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [TR]
+00:07 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [ADMIN]
+00:07 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after group change is ignored
+00:08 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after permission change is ignored
+00:08 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG09 existing period opens common financial route
+00:08 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 empty group remains explicit
+00:08 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.0/false
+00:08 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.0/true
+00:08 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.3/false
+00:08 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.3/true
+00:09 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/2.0/false
+00:09 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/2.0/true
+00:09 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.0/false
+00:09 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.0/true
+00:10 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.3/false
+00:10 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.3/true
+00:10 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/2.0/false
+00:10 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/2.0/true
+00:11 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.0/false
+00:11 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.0/true
+00:11 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.3/false
+00:12 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.3/true
+00:12 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/2.0/false
+00:12 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/2.0/true
+00:13 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: (tearDownAll)
+00:13 +82: All tests passed!

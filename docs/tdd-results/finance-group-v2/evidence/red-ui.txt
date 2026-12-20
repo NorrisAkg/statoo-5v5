@@ -1,0 +1,1207 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: FG02 real counters, foreign excluded, overlapping balances
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Tous (7)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:106:85)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG02 real counters, foreign excluded, overlapping balances
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: FG02 real counters, foreign excluded, overlapping balances [E]
+  Test failed. See exception logs above.
+  The test description was: FG02 real counters, foreign excluded, overlapping balances
+
+00:01 +0 -1: FG03 filter toSettle
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_toSettle'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:113:26)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 filter toSettle
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: FG03 filter toSettle [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 filter toSettle
+
+00:01 +0 -2: FG03 filter upToDate
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_upToDate'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:113:26)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 filter upToDate
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -3: FG03 filter upToDate [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 filter upToDate
+
+00:02 +0 -3: FG03 filter inAdvance
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_inAdvance'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:113:26)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 filter inAdvance
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -4: FG03 filter inAdvance [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 filter inAdvance
+
+00:02 +0 -4: FG03 search intersects filter without changing counters or cash
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_toSettle'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:120:25)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 search intersects filter without changing counters or cash
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -5: FG03 search intersects filter without changing counters or cash [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 search intersects filter without changing counters or cash
+
+00:02 +0 -5: FG03 nickname, empty state and reset
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_inAdvance'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:127:25)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 nickname, empty state and reset
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -6: FG03 nickname, empty state and reset [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 nickname, empty state and reset
+
+00:03 +0 -6: FG03 filter selection is accessible and keyboard usable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_toSettle'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:135:25)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG03 filter selection is accessible and keyboard usable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -7: FG03 filter selection is accessible and keyboard usable [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 filter selection is accessible and keyboard usable
+
+00:03 +0 -7: FG04 exact cash 0
+00:03 +1 -7: FG04 exact cash -500
+00:03 +2 -7: FG04 exact cash 999999999999
+00:03 +3 -7: FG04 detail exposes unnetted accounts and opening balance
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with key [<'member-Claire'>] (considering only
+hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:32)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:145:25)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG04 detail exposes unnetted accounts and opening balance
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -8: FG04 detail exposes unnetted accounts and opening balance [E]
+  Test failed. See exception logs above.
+  The test description was: FG04 detail exposes unnetted accounts and opening balance
+
+00:03 +3 -8: FG05 incomplete never calls a member up to date
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_upToDate'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:151:63)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG05 incomplete never calls a member up to date
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +3 -9: FG05 incomplete never calls a member up to date [E]
+  Test failed. See exception logs above.
+  The test description was: FG05 incomplete never calls a member up to date
+
+00:04 +3 -9: FG05 data refresh recomputes counters and preserves selected filter
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_upToDate'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:157:25)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG05 data refresh recomputes counters and preserves selected filter
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +3 -10: FG05 data refresh recomputes counters and preserves selected filter [E]
+  Test failed. See exception logs above.
+  The test description was: FG05 data refresh recomputes counters and preserves selected filter
+
+00:04 +3 -10: FG06 report loading=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing private: [
+            Text("Bad state: private report failure", dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:164:26)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 164
+The test description was:
+  FG06 report loading=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +3 -11: FG06 report loading=false [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 report loading=false
+
+00:04 +3 -11: FG06 report loading=true
+00:04 +4 -11: FG06 players loading=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing private: [
+            Text("Bad state: private roster failure", dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:164:26)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 164
+The test description was:
+  FG06 players loading=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +4 -12: FG06 players loading=false [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 players loading=false
+
+00:04 +4 -12: FG06 players loading=true
+00:04 +5 -12: FG06 cached report hidden during reload
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _WidgetPredicateWidgetFinder:<Found 1 widget with widget matching predicate: [
+            Text("18 500 F", inherit: true, color: Color(alpha: 1.0000, red: 0.0588, green: 0.0902,
+blue: 0.1647, colorSpace: ColorSpace.sRGB), size: 28.0, weight: 700, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:172:3)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 172
+The test description was:
+  FG06 cached report hidden during reload
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +5 -13: FG06 cached report hidden during reload [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 cached report hidden during reload
+
+00:05 +5 -13: FG06 retry real points source
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Réessayer": []" (used in a call to "tap()") could not find
+any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:177:72)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  FG06 retry real points source
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +5 -14: FG06 retry real points source [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 retry real points source
+
+00:05 +5 -14: FG06 retry real pending source
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Réessayer": []" (used in a call to "tap()") could not find
+any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:177:72)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  FG06 retry real pending source
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +5 -15: FG06 retry real pending source [E]
+  Test failed. See exception logs above.
+  The test description was: FG06 retry real pending source
+
+00:05 +5 -15: FG07 group switch resets search and filter, ignores late report
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_inAdvance'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:181:25)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG07 group switch resets search and filter, ignores late report
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +5 -16: FG07 group switch resets search and filter, ignores late report [E]
+  Test failed. See exception logs above.
+  The test description was: FG07 group switch resets search and filter, ignores late report
+
+00:05 +5 -16: FG07 open detail never mixes groups
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with key [<'member-Claire'>] (considering only
+hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:32)
+<asynchronous suspension>
+#5      tap (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:100:58)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:190:24)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG07 open detail never mixes groups
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +5 -17: FG07 open detail never mixes groups [E]
+  Test failed. See exception logs above.
+  The test description was: FG07 open detail never mixes groups
+
+00:05 +5 -17: FG07 open periods never mixes groups
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Le groupe actif a changé.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:192:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 192
+The test description was:
+  FG07 open periods never mixes groups
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +5 -18: FG07 open periods never mixes groups [E]
+  Test failed. See exception logs above.
+  The test description was: FG07 open periods never mixes groups
+
+00:06 +5 -18: FG07 late roster never leaks foreign data
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with key [<'member-Hugo'>] (considering only
+hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:32)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:198:106)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG07 late roster never leaks foreign data
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +5 -19: FG07 late roster never leaks foreign data [E]
+  Test failed. See exception logs above.
+  The test description was: FG07 late roster never leaks foreign data
+
+00:06 +5 -19: FG07 no group no finance or roster read
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <0>
+  Actual: <1>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:201:36)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 201
+The test description was:
+  FG07 no group no finance or roster read
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +5 -20: FG07 no group no finance or roster read [E]
+  Test failed. See exception logs above.
+  The test description was: FG07 no group no finance or roster read
+
+00:06 +5 -20: FG08 saved point refreshes cash and counters
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_toSettle'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:204:41)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG08 saved point refreshes cash and counters
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +5 -21: FG08 saved point refreshes cash and counters [E]
+  Test failed. See exception logs above.
+  The test description was: FG08 saved point refreshes cash and counters
+
+00:06 +5 -21: FG08 old refresh cannot invalidate a new group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <2>
+  Actual: <3>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:214:3)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 214
+The test description was:
+  FG08 old refresh cannot invalidate a new group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +5 -22: FG08 old refresh cannot invalidate a new group [E]
+  Test failed. See exception logs above.
+  The test description was: FG08 old refresh cannot invalidate a new group
+
+00:07 +5 -22: FG09 current financial permission [MEMBER]
+00:07 +6 -22: FG09 current financial permission [TR]
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Nouvelle échéance": [
+            Text("Nouvelle échéance", textAlign: center, dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:220:142)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 220
+The test description was:
+  FG09 current financial permission [TR]
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +6 -23: FG09 current financial permission [TR] [E]
+  Test failed. See exception logs above.
+  The test description was: FG09 current financial permission [TR]
+
+00:07 +6 -23: FG09 current financial permission [ADMIN]
+00:07 +7 -23: FG09 existing period opens common financial route
+00:07 +8 -23: FG03 empty group remains explicit
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Tous (0)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:227:107)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 227
+The test description was:
+  FG03 empty group remains explicit
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +8 -24: FG03 empty group remains explicit [E]
+  Test failed. See exception logs above.
+  The test description was: FG03 empty group remains explicit
+
+00:07 +8 -24: FG10 320.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -25: FG10 320.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/1.0/false
+
+00:08 +8 -25: FG10 320.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -26: FG10 320.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/1.0/true
+
+00:08 +8 -26: FG10 320.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -27: FG10 320.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/1.3/false
+
+00:08 +8 -27: FG10 320.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -28: FG10 320.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/1.3/true
+
+00:08 +8 -28: FG10 320.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -29: FG10 320.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/2.0/false
+
+00:08 +8 -29: FG10 320.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 320.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +8 -30: FG10 320.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 320.0/2.0/true
+
+00:08 +8 -30: FG10 393.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -31: FG10 393.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/1.0/false
+
+00:09 +8 -31: FG10 393.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -32: FG10 393.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/1.0/true
+
+00:09 +8 -32: FG10 393.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -33: FG10 393.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/1.3/false
+
+00:09 +8 -33: FG10 393.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -34: FG10 393.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/1.3/true
+
+00:09 +8 -34: FG10 393.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -35: FG10 393.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/2.0/false
+
+00:09 +8 -35: FG10 393.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 393.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +8 -36: FG10 393.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 393.0/2.0/true
+
+00:09 +8 -36: FG10 1440.0/1.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/1.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -37: FG10 1440.0/1.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/1.0/false
+
+00:10 +8 -37: FG10 1440.0/1.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/1.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -38: FG10 1440.0/1.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/1.0/true
+
+00:10 +8 -38: FG10 1440.0/1.3/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/1.3/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -39: FG10 1440.0/1.3/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/1.3/false
+
+00:10 +8 -39: FG10 1440.0/1.3/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/1.3/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -40: FG10 1440.0/1.3/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/1.3/true
+
+00:10 +8 -40: FG10 1440.0/2.0/false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/2.0/false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -41: FG10 1440.0/2.0/false [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/2.0/false
+
+00:10 +8 -41: FG10 1440.0/2.0/true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'finance_filter_all'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:98:2)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart:234:4)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart line 98
+The test description was:
+  FG10 1440.0/2.0/true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +8 -42: FG10 1440.0/2.0/true [E]
+  Test failed. See exception logs above.
+  The test description was: FG10 1440.0/2.0/true
+
+00:10 +8 -42: (tearDownAll)
+00:10 +8 -42: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 empty group remains explicit
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter inAdvance
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter selection is accessible and keyboard usable
+  ... and 38 more
