@@ -1,0 +1,20 @@
+{
+  "base": "1e897f82b12be4dc77532e9ffc8ebbb4a88d4791",
+  "isolated": "/tmp/statoo-stats-v2-regression",
+  "files": {
+    "mobile/lib/features/stats/application/stats_providers.dart": "855b19cb632d3f698274c13e1009d995a48de8077b0ebb46f34f17bfd070ad36",
+    "mobile/lib/features/stats/presentation/group_records_section.dart": "071d30cb39f8e6ee5159c31afd08fa5f2dcc0273422acaea184980ba735acdbe",
+    "mobile/lib/features/stats/presentation/stats_screen.dart": "18d5adb577c56b5e6b3743ab5139c3324eb83ad08c6c6ab86ec25e44e37a7bf3",
+    "mobile/lib/features/stats/data/group_stats_repository.dart": "a3a4823670311975b643355b3311cf3ca106aab70dd53a06b059f49a33ffdb89",
+    "mobile/lib/features/stats/data/group_records_repository.dart": "41f4f0ac3c40da9deb2482f52e99d9f8581efdbd229c325528d8cb1045f3946e",
+    "mobile/lib/features/stats/domain/group_stats.dart": "6183a59868d0e16cea726c89c9fb2b1c4472eb8c2426f6a9e693c2e343a876db",
+    "mobile/lib/features/stats/domain/group_records.dart": "ada2dc3066a45911d4216753cd7b871b387dcaa8f668b3b5282a0e58c71372a4",
+    "mobile/test/features/stats/group_stats_v2_domain_test.dart": "ac86bb01e491cdbf0912dad3bad060f5f7cec0050ee07ce9f71530d084d97f10",
+    "mobile/test/features/stats/stats_v2_repository_test.dart": "1468703b159b18e1e7651e32990da81b7870634e5aef450e487338cbbeef9ee6",
+    "mobile/test/features/stats/stats_v2_screen_test.dart": "0eb02d154ab48262088959c7c0526734d9133df7c560871014e6ef6d5973bb6f",
+    "mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart": "b3fee996699de55f40460798fe55e94e1ed839c9d964663e7708d291f7b67514",
+    "mobile/test/design/small_screen_responsive_test.dart": "2135af1f9503e5c46ef6e0cef8b32005719f710ea07af8f4cd5073ec7d78d511"
+  },
+  "build_isolated": "/tmp/statoo-stats-v2-final",
+  "small_isolated": "/tmp/statoo-stats-v2-small"
+}

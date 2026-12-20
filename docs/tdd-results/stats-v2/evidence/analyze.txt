@@ -1,0 +1,8 @@
+Analyzing stats, group_stats_v2_domain_test.dart, stats_v2_repository_test.dart, stats_v2_screen_test.dart, ranking_stats_v2_lot5_test.dart, small_screen_responsive_test.dart...
+
+   info - lib/features/stats/presentation/group_records_section.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/stats/presentation/stats_screen.dart:4:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/design/small_screen_responsive_test.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/ranking/ranking_stats_v2_lot5_test.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+4 issues found.

@@ -1,0 +1,96 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart: GroupTotals deserialization from SQL view v_group_totals GroupTotals parses correctly from map
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart: GroupTotals deserialization from SQL view v_group_totals GroupTotals handles empty or zero values gracefully
+00:01 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: (setUpAll)
+00:01 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: computeGroupRecords calcule match le plus fou, plus grosse raclée, roi du nul et meilleur passeur sur 1 match
+00:01 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: computeGroupRecords retourne une liste vide sans séances
+00:01 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: GroupRecordsRepository respecte le scoping multi-tenant team_id
+00:01 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: (tearDownAll)
+00:02 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: empty is neutral, no computed ratios or false integrity
+00:02 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: closed only, mobilized distinct and archived still count
+00:02 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: per-session and per-team mismatches cannot cancel
+00:02 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: explicit unassigned is not fully attributed
+00:02 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: tournament ignores stale classic score, three teams and unassigned
+00:02 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: tournament-only cannot claim independent score verification
+00:02 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: missing classic score unknown, not zero or success
+00:02 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: zero-zero is valid, ratio undefined
+00:02 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: excess assists are not clamped or shown as reliable ratio
+00:02 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: assists cannot compensate between teams
+00:02 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: self-assist false cannot verify ratio or record
+00:02 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unassigned goals cannot justify assists false
+00:02 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: valid teammate assists false remain counted
+00:02 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: self-assist true cannot verify ratio or record
+00:02 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unassigned goals cannot justify assists true
+00:02 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: valid teammate assists true remain counted
+00:02 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: foreign or orphan participation invalidates success
+00:02 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative goals rejected
+00:02 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative assists rejected
+00:02 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative yellow rejected
+00:02 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative red rejected
+00:02 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative score rejected
+00:02 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: duplicate player/session rejected instead of double count
+00:02 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: homonyms do not merge draw records
+00:02 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: draw ties explicitly name distinct winners
+00:02 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unbeaten current streak stops at latest loss, not historic best
+00:02 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unbeaten ignores absence and friendly, draws count, threshold two
+00:02 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_AB respects third team loss
+00:02 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_AC respects third team loss
+00:02 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_BC respects third team loss
+00:02 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_ALL respects third team loss
+00:02 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: known win then tournament draw yields current unbeaten
+00:02 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: contradictory classic result cannot invent an unbeaten streak
+00:02 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: invalid assist record excluded, valid other session retained
+00:02 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unknown latest result breaks unbeaten
+00:02 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: suspense excludes tournaments, counts classic one-goal margins only
+00:02 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: record ties deterministic on date and id, latest explicit
+00:02 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: records ignore unrelated participant session and remain immutable input
+00:03 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: (setUpAll)
+00:03 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+00:05 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+00:05 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: empty explains absent data and never integrity verified
+00:05 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: loading never rendered as zero or empty
+00:05 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: safe error and actual retry
+00:06 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: null group no queries
+00:06 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:06 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: legacy total invalidation reloads the entire snapshot
+00:06 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: refresh awaits query and reloads records
+00:06 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: record navigation available to readers and target at least 48
+00:07 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: keyboard can focus and activate record action
+00:07 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: integrity verified at per-session level
+00:07 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: integrity warning at per-session level
+00:08 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: invalid-only participation does not say zero sessions to check
+00:09 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: tournament-only neutral independent score notice
+00:09 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: unknown classic goals not displayed as known total
+00:09 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 true
+00:13 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 false
+00:15 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 true
+00:16 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 false
+00:17 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 true
+00:17 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 true
+00:18 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 false
+00:18 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 true
+00:19 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 false
+00:20 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 true
+00:20 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 false
+00:21 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 true
+00:22 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 false
+00:22 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: (setUpAll)
+00:22 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+00:23 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+00:23 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+00:23 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+00:23 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+00:23 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: read is immutable, 500 sessions bounded queries
+00:23 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+00:23 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+00:23 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+00:23 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+00:23 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+00:23 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 true
+00:24 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 false
+00:24 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 true
+00:25 +86: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 false
+00:26 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: Lot 5 — StandingsScreen segmented switcher uses onPrimary contrast & >= 48dp height
+00:26 +88: /home/norris/my-projects/statoo-5v5/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: Lot 5 — StatsScreen uses shared AppErrorState on provider failure
+00:28 +89: /home/norris/my-projects/statoo-5v5/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: (tearDownAll)
+00:28 +89: All tests passed!

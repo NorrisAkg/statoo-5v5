@@ -1,0 +1,608 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart: GroupTotals deserialization from SQL view v_group_totals GroupTotals parses correctly from map
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_totals_test.dart: GroupTotals deserialization from SQL view v_group_totals GroupTotals handles empty or zero values gracefully
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: (setUpAll)
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: computeGroupRecords calcule match le plus fou, plus grosse raclée, roi du nul et meilleur passeur sur 1 match
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: computeGroupRecords retourne une liste vide sans séances
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: GroupRecordsRepository respecte le scoping multi-tenant team_id
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_records_test.dart: (tearDownAll)
+00:01 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: empty is neutral, no computed ratios or false integrity
+00:01 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: closed only, mobilized distinct and archived still count
+00:01 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: per-session and per-team mismatches cannot cancel
+00:01 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: explicit unassigned is not fully attributed
+00:01 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: tournament ignores stale classic score, three teams and unassigned
+00:01 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: tournament-only cannot claim independent score verification
+00:01 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: missing classic score unknown, not zero or success
+00:01 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: zero-zero is valid, ratio undefined
+00:01 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: excess assists are not clamped or shown as reliable ratio
+00:01 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: foreign or orphan participation invalidates success
+00:01 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative goals rejected
+00:01 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative assists rejected
+00:01 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative yellow rejected
+00:01 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative red rejected
+00:01 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: negative score rejected
+00:01 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: duplicate player/session rejected instead of double count
+00:01 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: homonyms do not merge draw records
+00:01 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: draw ties explicitly name distinct winners
+00:01 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unbeaten current streak stops at latest loss, not historic best
+00:01 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unbeaten ignores absence and friendly, draws count, threshold two
+00:01 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_AB respects third team loss
+00:01 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_AC respects third team loss
+00:01 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_BC respects third team loss
+00:01 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: partial tournament result DRAW_ALL respects third team loss
+00:01 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: known win then tournament draw yields current unbeaten
+00:01 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: unknown latest result breaks unbeaten
+00:01 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: suspense excludes tournaments, counts classic one-goal margins only
+00:01 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: record ties deterministic on date and id, latest explicit
+00:01 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: records ignore unrelated participant session and remain immutable input
+00:07 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: (setUpAll)
+00:07 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+00:08 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+00:09 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+00:09 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: empty explains absent data and never integrity verified
+00:09 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: loading never rendered as zero or empty
+00:09 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: safe error and actual retry
+00:09 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: empty group retains roster without invented mobilization
+00:09 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: null group no queries
+00:09 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: closed group-scoped archived included drafts and foreign sessions excluded
+00:09 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:09 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:09 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:09 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:09 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+00:09 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: empty team id never reads a foreign group
+00:09 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: legacy total invalidation reloads the entire snapshot
+00:10 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: legacy total invalidation reloads the entire snapshot
+00:10 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: refresh awaits query and reloads records
+00:10 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: record navigation available to readers and target at least 48
+00:10 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: keyboard can focus and activate record action
+00:10 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: integrity verified at per-session level
+00:10 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: integrity warning at per-session level
+00:11 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: tournament-only neutral independent score notice
+00:11 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: unknown classic goals not displayed as known total
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 2 widgets with text containing Score manquant: [
+            Text("Score manquant · total non vérifiable", debugLabel: ((englishLike bodySmall
+2021).merge(unknown)).copyWith, inherit: false, color: Color(alpha: 1.0000, red: 0.5804, green:
+0.6392, blue: 0.7216, colorSpace: ColorSpace.sRGB), family: Poppins_regular, familyFallback:
+[Poppins], size: 12.0, weight: 400, letterSpacing: 0.4, baseline: alphabetic, height: 1.3x,
+leadingDistribution: even, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Score manquant : total et moyenne des buts non vérifiables.", dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:396:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 396
+The test description was:
+  unknown classic goals not displayed as known total
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +57 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: unknown classic goals not displayed as known total [E]
+  Test failed. See exception logs above.
+  The test description was: unknown classic goals not displayed as known total
+
+00:11 +57 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +57 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 true
+
+00:11 +57 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +57 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 false
+
+00:11 +57 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 true
+
+00:12 +57 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 false
+
+00:12 +57 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 true
+
+00:12 +57 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 320.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 false
+
+00:12 +57 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 true
+
+00:12 +57 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +57 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 false
+
+00:12 +57 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 true
+
+00:13 +57 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 false
+
+00:13 +57 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 true
+
+00:13 +57 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 393.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 false
+
+00:13 +57 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 true
+
+00:13 +57 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <40.1>
+  Actual: <42.39999771118164>
+   Which: is not a value less than or equal to <40.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +57 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 false
+
+00:13 +57 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +57 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 true
+
+00:14 +57 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <52.1>
+  Actual: <55.1199951171875>
+   Which: is not a value less than or equal to <52.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +57 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 false
+
+00:14 +57 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +57 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 true
+
+00:14 +57 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <80.1>
+  Actual: <84.79999542236328>
+   Which: is not a value less than or equal to <80.1>
+Glyph clipped 2
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:183:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart:409:11)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart line 183
+The test description was:
+  layout 1440.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +57 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 false
+
+00:14 +57 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: (tearDownAll)
+00:14 +57 -19: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 true
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.3 true
+  ... and 15 more

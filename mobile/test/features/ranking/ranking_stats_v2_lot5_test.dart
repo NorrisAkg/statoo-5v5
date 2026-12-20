@@ -9,8 +9,10 @@ import 'package:statoo/features/ranking/domain/standing_entry.dart';
 import 'package:statoo/features/ranking/presentation/standings_screen.dart';
 import 'package:statoo/features/stats/application/stats_providers.dart';
 import 'package:statoo/features/stats/domain/group_records.dart';
+import 'package:statoo/features/stats/domain/group_stats.dart';
 import 'package:statoo/features/stats/domain/group_totals.dart';
 import 'package:statoo/features/stats/presentation/stats_screen.dart';
+import 'package:statoo/features/team/application/team_provider.dart';
 
 void main() {
   setUpAll(() => GoogleFonts.config.allowRuntimeFetching = false);
@@ -53,6 +55,8 @@ void main() {
             groupTotalsProvider.overrideWith(
               (ref) => Future<GroupTotals>.error(Exception('Stats DB error')),
             ),
+            activeTeamIdProvider.overrideWith(() => ActiveTeamIdNotifier(initialValue:'qa')),
+            groupStatsProvider.overrideWith((ref)=>Future<GroupStats>.error(Exception('Stats DB error'))),
             groupRecordsProvider.overrideWith(
               (ref) async => const <FunRecord>[],
             ),

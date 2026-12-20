@@ -1,0 +1,16 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: legacy records API also excludes impossible assist records
+00:00 +0 -1: legacy records API also excludes impossible assist records [E]
+  Expected: empty
+    Actual: WhereIterable<FunRecord>:[Instance of 'FunRecord']
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/stats/stats_v2_repository_test.dart 153:5  main.<fn>
+
+00:00 +0 -1: (tearDownAll)
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/stats_v2_repository_test.dart: legacy records API also excludes impossible assist records

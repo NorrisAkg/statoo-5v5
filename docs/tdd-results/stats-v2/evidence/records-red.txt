@@ -1,0 +1,29 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart
+00:00 +0: contradictory classic result cannot invent an unbeaten streak
+00:00 +0 -1: contradictory classic result cannot invent an unbeaten streak [E]
+  Expected: empty
+    Actual: WhereIterable<FunRecord>:[Instance of 'FunRecord']
+
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/features/stats/group_stats_v2_domain_test.dart 283:5  main.<fn>
+
+00:00 +0 -1: invalid assist record excluded, valid other session retained
+00:00 +0 -2: invalid assist record excluded, valid other session retained [E]
+  Expected: '2 passes'
+    Actual: '3 passes'
+     Which: is different.
+            Expected: 2 passes
+              Actual: 3 passes
+                      ^
+             Differ at offset 0
+
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/features/stats/group_stats_v2_domain_test.dart 288:5  main.<fn>
+
+00:00 +0 -2: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: contradictory classic result cannot invent an unbeaten streak
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/stats/group_stats_v2_domain_test.dart: invalid assist record excluded, valid other session retained

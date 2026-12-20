@@ -25,6 +25,7 @@ import 'package:statoo/features/settings/presentation/settings_screen.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
 import 'package:statoo/features/shared/presentation/shared_group_screen.dart';
 import 'package:statoo/features/stats/application/stats_providers.dart';
+import 'package:statoo/features/stats/domain/group_stats.dart';
 import 'package:statoo/features/stats/domain/group_totals.dart';
 import 'package:statoo/features/stats/presentation/stats_screen.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
@@ -185,6 +186,19 @@ void main() {
                               ]
                             : [],
                       ),
+                      if (page == 'stats' || page == 'stats-rich')
+                        activeTeamIdProvider.overrideWith(
+                          () => ActiveTeamIdNotifier(initialValue: 'g'),
+                        ),
+                      groupStatsProvider.overrideWith(
+                        (ref) async => GroupStats(
+                          totals: await ref.watch(groupTotalsProvider.future),
+                          mobilizedPlayers: page == 'stats-rich' ? 12345 : 0,
+                          averageAttendance: page == 'stats-rich' ? 10.2 : null,
+                          classicSessions: page == 'stats-rich' ? 12 : 0,
+                          sessionsToCheck: page == 'stats-rich' ? 12 : 0,
+                        ),
+                      ),
                       groupTotalsProvider.overrideWith(
                         (ref) async =>
                             page == 'stats-rich' || page == 'home-rich'
@@ -230,7 +244,10 @@ void main() {
                   expect(tester.takeException(), isNull);
                 }
                 if (page == 'stats' || page == 'stats-rich') {
-                  final target = find.text('Score global des séances');
+                  final target = find.descendant(
+                    of:find.byKey(const Key('stats_kpi_goals')),
+                    matching:find.textContaining('moy.'),
+                  );
                   await tester.scrollUntilVisible(
                     target,
                     180,
@@ -363,7 +380,10 @@ void main() {
                         .didExceedMaxLines,
                     isFalse,
                   );
-                  for (final label in ['Nom ou prénom *', 'Surnom (facultatif)']) {
+                  for (final label in [
+                    'Nom ou prénom *',
+                    'Surnom (facultatif)',
+                  ]) {
                     expect(find.text(label), findsWidgets, reason: label);
                     expect(labelCut(label), isFalse, reason: label);
                   }
