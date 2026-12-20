@@ -1,0 +1,1765 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: empty proposes attendance 0/5 rather than demo wins
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: current ranked streak 2/3 and permanent threshold unchanged
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current B
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current DRAW
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current null
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: permanent achievement not relocked after loss
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: friendly ignored for streak and counts appearances; drafts excluded
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.hatTrick
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.playmaker
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: five closed appearances unlock attendance including friendlies
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: foreign identity never contributes
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: duplicate own session rejected
+00:00 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: equal dates deterministic by session id and reversed input
+00:00 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: disciplinary badge not suggested as a goal
+00:00 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: all positive goals achieved yields no next badge
+00:00 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team A
+00:00 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team B
+00:00 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team C
+00:00 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team A
+00:00 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team B
+00:00 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team C
+00:00 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team A
+00:00 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team B
+00:00 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team C
+00:00 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team A
+00:00 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team B
+00:00 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team C
+00:00 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team A
+00:00 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team B
+00:00 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team C
+00:00 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team A
+00:00 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team B
+00:00 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team C
+00:00 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team A
+00:00 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team B
+00:00 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team C
+00:00 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: unknown outcome neutral not defeat
+00:00 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament stale scores never unlock clean sheet
+00:00 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: partial draw third team breaks streak, winner C progresses
+00:08 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: (setUpAll)
+00:08 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+00:09 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+00:09 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+00:09 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+00:10 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty selected segment and no result are distinct
+00:10 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty global and no group no reads
+00:10 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster loading counts unknown and recoverable error
+00:11 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: group switch resets query and status and masks old rows
+00:11 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster read-only and explicit management action
+00:11 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: keyboard can activate archived tab
+00:11 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile shows real next target 2/3 and history navigation
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:436:5)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +49 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile shows real next target 2/3 and history navigation [E]
+  Test failed. See exception logs above.
+  The test description was: profile shows real next target 2/3 and history navigation
+
+00:12 +49 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: history loading no fake badge or delete eligibility
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:456:11)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +49 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: history loading no fake badge or delete eligibility [E]
+  Test failed. See exception logs above.
+  The test description was: history loading no fake badge or delete eligibility
+
+00:12 +49 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile stats error safe and retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:483:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 483
+The test description was:
+  profile stats error safe and retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +49 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile stats error safe and retry [E]
+  Test failed. See exception logs above.
+  The test description was: profile stats error safe and retry
+
+00:13 +49 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile history error safe and retry
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:481:13)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+'package:flutter/src/semantics/semantics.dart': Failed assertion: line 5156 pos 14:
+'node.parent?._dirty != true': is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5156:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:481:7)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (2) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:483:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 483
+The test description was:
+  profile history error safe and retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +49 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile history error safe and retry [E]
+  Test failed. See exception logs above.
+  The test description was: profile history error safe and retry
+
+00:13 +49 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile player error safe and retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:483:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 483
+The test description was:
+  profile player error safe and retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +49 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile player error safe and retry [E]
+  Test failed. See exception logs above.
+  The test description was: profile player error safe and retry
+
+00:13 +49 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile chemistry error safe and retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:483:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 483
+The test description was:
+  profile chemistry error safe and retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +49 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile chemistry error safe and retry [E]
+  Test failed. See exception logs above.
+  The test description was: profile chemistry error safe and retry
+
+00:14 +49 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stats loading never substitutes a zero synthesis
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:488:5)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +49 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stats loading never substitutes a zero synthesis [E]
+  Test failed. See exception logs above.
+  The test description was: stats loading never substitutes a zero synthesis
+
+00:14 +49 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty ranked denominator has no false rate or ratio
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "0 sur 5", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:496:5)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +49 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty ranked denominator has no false rate or ratio [E]
+  Test failed. See exception logs above.
+  The test description was: empty ranked denominator has no false rate or ratio
+
+00:14 +49 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: foreign history never contributes or leaks
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "0 sur 5", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:508:5)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +49 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: foreign history never contributes or leaks [E]
+  Test failed. See exception logs above.
+  The test description was: foreign history never contributes or leaks
+
+00:14 +49 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stale archive dialog cannot mutate another group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:531:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 531
+The test description was:
+  stale archive dialog cannot mutate another group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +49 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stale archive dialog cannot mutate another group [E]
+  Test failed. See exception logs above.
+  The test description was: stale archive dialog cannot mutate another group
+
+00:15 +49 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: revoked role prevents old profile archive callback
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:534:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +49 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: revoked role prevents old profile archive callback [E]
+  Test failed. See exception logs above.
+  The test description was: revoked role prevents old profile archive callback
+
+00:15 +49 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: archive mutation failure visible and identity retained
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:550:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:559:5)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (2) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:565:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 565
+The test description was:
+  archive mutation failure visible and identity retained
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +49 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: archive mutation failure visible and identity retained [E]
+  Test failed. See exception logs above.
+  The test description was: archive mutation failure visible and identity retained
+
+00:15 +49 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster old management sheet cannot act after group change
+00:16 +50 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: successful archive keeps history and statistics
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:579:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:584:5)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +50 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: successful archive keeps history and statistics [E]
+  Test failed. See exception logs above.
+  The test description was: successful archive keeps history and statistics
+
+00:16 +50 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: cancel archive never mutates
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:591:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:596:5)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +50 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: cancel archive never mutates [E]
+  Test failed. See exception logs above.
+  The test description was: cancel archive never mutates
+
+00:16 +50 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: delete requires explicit confirmation and repository approval
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "0 sur 5", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:607:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "0 sur 5", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:613:5)
+<asynchronous suspension>
+#19     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#20     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +50 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: delete requires explicit confirmation and repository approval [E]
+  Test failed. See exception logs above.
+  The test description was: delete requires explicit confirmation and repository approval
+
+00:16 +50 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: late roster response cannot expose previous group
+00:16 +51 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:17 +52 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:276:11)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:647:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:652:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 320.0 1.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +52 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 true detail=true
+
+00:17 +52 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=false
+00:17 +53 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:276:11)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:647:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:652:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 320.0 1.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +53 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.0 false detail=true
+
+00:17 +53 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=false
+00:18 +54 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:672:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 672
+The test description was:
+  layout 320.0 1.3 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +54 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 true detail=true
+
+00:18 +54 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=false
+00:18 +55 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Progress bar value, minValue, and maxValue must be valid numbers. value: "2
+sur 3", minValue: "0", maxValue: "100">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:672:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 672
+The test description was:
+  layout 320.0 1.3 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +55 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 1.3 false detail=true
+
+00:19 +55 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: false
+  Actual: <true>
+Nom ou surnom
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:286:5)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 286
+The test description was:
+  layout 320.0 2.0 true detail=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +55 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 true detail=false
+
+00:19 +55 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 320.0 2.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +55 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 true detail=true
+
+00:19 +55 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: false
+  Actual: <true>
+Nom ou surnom
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:286:5)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 286
+The test description was:
+  layout 320.0 2.0 false detail=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +55 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=false [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 false detail=false
+
+00:19 +55 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 320.0 2.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +55 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 320.0 2.0 false detail=true
+
+00:19 +55 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=false
+00:20 +56 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 1.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +56 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 true detail=true
+
+00:20 +56 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=false
+00:20 +57 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 1.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +57 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.0 false detail=true
+
+00:20 +57 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=false
+00:20 +58 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:276:11)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:647:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <21.1>
+  Actual: <21.545997619628906>
+   Which: is not a value less than or equal to <21.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:652:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 1.3 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +58 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 true detail=true
+
+00:21 +58 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=false
+00:21 +59 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+#18     reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:276:11)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:647:15)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <21.1>
+  Actual: <21.545997619628906>
+   Which: is not a value less than or equal to <21.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:652:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 1.3 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +59 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 1.3 false detail=true
+
+00:21 +59 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=false
+00:21 +60 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 2.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +60 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 true detail=true
+
+00:21 +60 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=false
+00:21 +61 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 393.0 2.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +61 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 393.0 2.0 false detail=true
+
+00:22 +61 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=false
+00:22 +62 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 1.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +62 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 true detail=true
+
+00:22 +62 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=false
+00:22 +63 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <16.1>
+  Actual: <16.419998168945312>
+   Which: is not a value less than or equal to <16.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 1.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +63 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.0 false detail=true
+
+00:23 +63 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=false
+00:23 +64 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <21.1>
+  Actual: <21.545997619628906>
+   Which: is not a value less than or equal to <21.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 1.3 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +64 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 true detail=true
+
+00:23 +64 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=false
+00:23 +65 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=true
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+Progress bar value, minValue, and maxValue must be valid numbers. value: "2 sur 3", minValue: "0",
+maxValue: "100"
+
+When the exception was thrown, this was the stack:
+#0      SemanticsNode._addToUpdate.<anonymous closure> (package:flutter/src/semantics/semantics.dart:4174:9)
+#1      SemanticsNode._addToUpdate (package:flutter/src/semantics/semantics.dart:4177:6)
+#2      SemanticsOwner.sendSemanticsUpdate (package:flutter/src/semantics/semantics.dart:5168:14)
+#3      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1657:24)
+#4      PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1659:15)
+#5      AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2553:35)
+#6      RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#7      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#8      SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#9      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#13     WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#15     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#16     WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#17     frames (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:157:13)
+<asynchronous suspension>
+#18     mount (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:254:3)
+<asynchronous suspension>
+#19     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:633:13)
+<asynchronous suspension>
+#20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <21.1>
+  Actual: <21.545997619628906>
+   Which: is not a value less than or equal to <21.1>
+Glyph clipped 3+ buts en un match
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 1.3 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +65 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 1.3 false detail=true
+
+00:23 +65 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=false
+00:24 +66 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 2.0 true detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +66 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 true detail=true
+
+00:24 +66 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=false
+00:24 +67 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <76.1>
+  Actual: <96.9739990234375>
+   Which: is not a value less than or equal to <76.1>
+Glyph clipped J
+
+When the exception was thrown, this was the stack:
+#4      paragraphs (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:290:7)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart:640:13)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart line 290
+The test description was:
+  layout 1440.0 2.0 false detail=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +67 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=true [E]
+  Test failed. See exception logs above.
+  The test description was: layout 1440.0 2.0 false detail=true
+
+00:24 +67 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: (tearDownAll)
+00:24 +67 -35: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: archive mutation failure visible and identity retained
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: cancel archive never mutates
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: delete requires explicit confirmation and repository approval
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty ranked denominator has no false rate or ratio
+  ... and 31 more

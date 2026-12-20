@@ -15,16 +15,16 @@ class PlayerDetailStats {
   });
 
   const PlayerDetailStats.empty()
-      : matchesPlayed = 0,
-        wins = 0,
-        draws = 0,
-        losses = 0,
-        points = 0,
-        goals = 0,
-        assists = 0,
-        yellowCards = 0,
-        redCards = 0,
-        appearances = 0;
+    : matchesPlayed = 0,
+      wins = 0,
+      draws = 0,
+      losses = 0,
+      points = 0,
+      goals = 0,
+      assists = 0,
+      yellowCards = 0,
+      redCards = 0,
+      appearances = 0;
 
   factory PlayerDetailStats.fromMap(Map<String, dynamic> map) {
     return PlayerDetailStats(
@@ -72,6 +72,7 @@ class PlayerMatchHistoryItem {
     this.scoreA,
     this.scoreB,
     this.result,
+    this.isTournament = false,
   });
 
   factory PlayerMatchHistoryItem.fromMap(Map<String, dynamic> map) {
@@ -90,6 +91,7 @@ class PlayerMatchHistoryItem {
       scoreA: (map['score_a'] as num?)?.toInt(),
       scoreB: (map['score_b'] as num?)?.toInt(),
       result: map['result'] as String?,
+      isTournament: map['session_type'] == 'TOURNAMENT_3',
     );
   }
 
@@ -107,28 +109,64 @@ class PlayerMatchHistoryItem {
   final int? scoreA;
   final int? scoreB;
   final String? result;
+  final bool isTournament;
 
   bool get isClosed => status == 'CLOSED';
-  bool get isWin => isClosed && isRanked && ((result == 'A' && team == 'A') || (result == 'B' && team == 'B'));
-  bool get isDraw => isClosed && isRanked && result == 'DRAW';
-  bool get isLoss => isClosed && isRanked && ((result == 'A' && team == 'B') || (result == 'B' && team == 'A'));
-
-  String get outcomeText {
-    if (!isClosed) return 'En cours';
-    if (!isRanked) return 'Amical';
-    if (isWin) return 'Victoire';
-    if (isDraw) return 'Nul';
-    return 'Défaite';
+  String? get _outcome {
+    if (!isClosed ||
+        !isRanked ||
+        !(isTournament ? ['A', 'B', 'C'] : ['A', 'B']).contains(team)) {
+      return null;
+    }
+    if (!isTournament) {
+      if (scoreA == null || scoreB == null || scoreA! < 0 || scoreB! < 0) {
+        return null;
+      }
+      final expected = scoreA == scoreB
+          ? 'DRAW'
+          : scoreA! > scoreB!
+          ? 'A'
+          : 'B';
+      if (result != expected) return null;
+    }
+    if (['A', 'B', if (isTournament) 'C'].contains(result)) {
+      return result == team ? 'Victoire' : 'Défaite';
+    }
+    if ((!isTournament && result == 'DRAW') ||
+        (isTournament && result == 'DRAW_ALL')) {
+      return 'Nul';
+    }
+    if (isTournament) {
+      final drawn = switch (result) {
+        'DRAW_AB' => ['A', 'B'],
+        'DRAW_AC' => ['A', 'C'],
+        'DRAW_BC' => ['B', 'C'],
+        _ => <String>[],
+      };
+      if (drawn.isNotEmpty) return drawn.contains(team) ? 'Nul' : 'Défaite';
+    }
+    return null;
   }
 
-  String get scoreText {
-    if (scoreA == null || scoreB == null) return '- - -';
-    return '$scoreA - $scoreB';
-  }
+  bool get isWin => _outcome == 'Victoire';
+  bool get isDraw => _outcome == 'Nul';
+  bool get isLoss => _outcome == 'Défaite';
+  String get outcomeText => !isClosed
+      ? 'En cours'
+      : !isRanked
+      ? 'Amical'
+      : _outcome ?? 'Résultat indisponible';
+  String get scoreText => isTournament
+      ? 'Tournoi'
+      : scoreA == null || scoreB == null
+      ? 'Score indisponible'
+      : '$scoreA - $scoreB';
 
   String get formattedDate {
     final now = DateTime.now();
-    if (playedAt.year == now.year && playedAt.month == now.month && playedAt.day == now.day) {
+    if (playedAt.year == now.year &&
+        playedAt.month == now.month &&
+        playedAt.day == now.day) {
       return "Aujourd'hui";
     }
     return DateFormat('EEE d MMM', 'fr_FR').format(playedAt);

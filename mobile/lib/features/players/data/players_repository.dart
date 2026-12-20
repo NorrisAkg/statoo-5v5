@@ -134,6 +134,7 @@ class SqlitePlayersRepository implements PlayersRepository {
         s.played_at,
         s.status,
         s.is_ranked,
+        s.session_type,
         s.score_a,
         s.score_b,
         s.result
@@ -141,7 +142,7 @@ class SqlitePlayersRepository implements PlayersRepository {
       JOIN sessions s ON s.id = pt.session_id
       WHERE pt.player_id = ? AND s.team_id = ?
         AND pt.player_id IN (SELECT id FROM players WHERE team_id = ?)
-      ORDER BY s.played_at DESC
+      ORDER BY s.played_at DESC, s.id DESC
     ''', [id, teamId, teamId]);
 
     return rows.map(PlayerMatchHistoryItem.fromMap).toList();

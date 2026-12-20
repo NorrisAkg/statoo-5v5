@@ -22,7 +22,7 @@ class PlayerBadgesSection extends StatelessWidget {
         Text(
           'TROPHÉES & BADGES (${unlocked.length})',
           style: TextStyle(
-            color: colors.foreground400,
+            height:1.5, color: colors.foreground400,
             fontSize: 12,
             fontWeight: FontWeight.bold,
           ),
@@ -97,7 +97,7 @@ class _BadgeTile extends StatelessWidget {
                     Text(
                       badge.title,
                       style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                        color: colors.foreground50,
+                        height:1.5, color: colors.foreground50,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
@@ -115,7 +115,7 @@ class _BadgeTile extends StatelessWidget {
                           showMultiplier,
                           style: Theme.of(context).textTheme.labelSmall
                               ?.copyWith(
-                                color: accent,
+                                height:1.5, color: accent,
                                 fontWeight: FontWeight.w700,
                               ),
                         ),
@@ -125,7 +125,7 @@ class _BadgeTile extends StatelessWidget {
                 Text(
                   badge.description,
                   style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: colors.foreground400,
+                    height:1.5, color: colors.foreground400,
                   ),
                 ),
               ],

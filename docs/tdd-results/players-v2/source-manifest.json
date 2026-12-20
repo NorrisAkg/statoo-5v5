@@ -1,0 +1,32 @@
+{
+  "base": "99e63b661b685a22fd4e0f70c50b58dda64f0771",
+  "isolated": "/tmp/statoo-players-v2-final-own",
+  "build_isolated": "/tmp/statoo-players-v2-final-build",
+  "files": {
+    "mobile/lib/features/players/domain/player_badges.dart": "c782d66d8bd3b6b993318d6e7b53d47adc9eecc9ff7dc744418d81e96c7b2334",
+    "mobile/lib/features/players/domain/player_badge_progress.dart": "d6a74c083840523f54f4d97e249eeeb581711e359dd4479485580ff0e81cd30e",
+    "mobile/lib/features/players/domain/player_detail_data.dart": "7590abcb52e3c1611d3f0bcd53d7aaae93d0a3ea7d896e7a07dfcda492f5371b",
+    "mobile/lib/features/players/data/players_repository.dart": "cfe8e55bdf7c4d07095cf5c359b869932eb7655991a6660beca80ff4b800da4e",
+    "mobile/lib/features/players/presentation/players_screen.dart": "247263e8f16381a854313e6ed786fdfc51834b47e1bbc6efd63c41ad6b19dd2f",
+    "mobile/lib/features/players/presentation/player_detail_screen.dart": "285cecf544ed0733c331c3cc6a684917336c2bc4d5bbe1f024008b2a7cc9193f",
+    "mobile/lib/features/players/presentation/player_badges_section.dart": "39ca2e2077bb143d3fbb28ea5f2449bf511705482dc9271464c9cb163342bed9",
+    "mobile/test/features/players/player_progress_v2_test.dart": "464953b9e2d95d981e2030898cc90b4aa48207d4d6201d657b584664030fdd72",
+    "mobile/test/features/players/players_profile_v2_test.dart": "eb2e2c91f41e340262d8ce6484ebde2cfc878ba164ae244415f03d0c0c2ee7cc",
+    "mobile/test/features/players/player_history_v2_repository_test.dart": "e72f9b86147170b37f5c6011b2c0c5a88b4f692875cfc89160f975f612454e3a",
+    "mobile/test/features/players/players_v2_lot4_test.dart": "898b42a69d78bce7f2be3d8f7a23f8f5bcb492b5dcb8d418b4e3cc5ea143088a"
+  },
+  "broad_isolated": "/tmp/statoo-players-v2-final-test",
+  "broad_files": {
+    "mobile/lib/features/players/domain/player_badges.dart": "c782d66d8bd3b6b993318d6e7b53d47adc9eecc9ff7dc744418d81e96c7b2334",
+    "mobile/lib/features/players/domain/player_badge_progress.dart": "d6a74c083840523f54f4d97e249eeeb581711e359dd4479485580ff0e81cd30e",
+    "mobile/lib/features/players/domain/player_detail_data.dart": "7590abcb52e3c1611d3f0bcd53d7aaae93d0a3ea7d896e7a07dfcda492f5371b",
+    "mobile/lib/features/players/data/players_repository.dart": "cfe8e55bdf7c4d07095cf5c359b869932eb7655991a6660beca80ff4b800da4e",
+    "mobile/lib/features/players/presentation/players_screen.dart": "aa6646f499dfbc9c425fb75659c514ec348b2e5545ce12273c23f04d162d6830",
+    "mobile/lib/features/players/presentation/player_detail_screen.dart": "8e47e8a88687b89517c3911d5c14187325573a365fc9679fb56a7ac4076ea0b0",
+    "mobile/lib/features/players/presentation/player_badges_section.dart": "39ca2e2077bb143d3fbb28ea5f2449bf511705482dc9271464c9cb163342bed9",
+    "mobile/test/features/players/player_progress_v2_test.dart": "464953b9e2d95d981e2030898cc90b4aa48207d4d6201d657b584664030fdd72",
+    "mobile/test/features/players/players_profile_v2_test.dart": "c30f8d9084d0f1c9b70284e45daa61401ffb1ee8f3f2f4444dc912ccdd58f41c",
+    "mobile/test/features/players/player_history_v2_repository_test.dart": "e72f9b86147170b37f5c6011b2c0c5a88b4f692875cfc89160f975f612454e3a",
+    "mobile/test/features/players/players_v2_lot4_test.dart": "898b42a69d78bce7f2be3d8f7a23f8f5bcb492b5dcb8d418b4e3cc5ea143088a"
+  }
+}

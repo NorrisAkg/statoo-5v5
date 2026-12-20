@@ -1,0 +1,160 @@
+00:00 +0: loading /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart
+00:00 +0: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 0/3 cannot unlock a streak
+00:00 +1: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result null/3 cannot unlock a streak
+00:00 +2: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 3/null cannot unlock a streak
+00:00 +3: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result -1/0 cannot unlock a streak
+00:00 +4: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic A/A keeps its outcome
+00:00 +5: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic A/B keeps its outcome
+00:00 +6: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic B/A keeps its outcome
+00:00 +7: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic B/B keeps its outcome
+00:00 +8: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic DRAW/A keeps its outcome
+00:00 +9: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: valid classic DRAW/B keeps its outcome
+00:00 +10: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: contradictory classic draw is unknown rather than a draw
+00:00 +11: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: empty proposes attendance 0/5 rather than demo wins
+00:00 +12: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: current ranked streak 2/3 and permanent threshold unchanged
+00:00 +13: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current B
+00:00 +14: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current DRAW
+00:00 +15: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current null
+00:00 +16: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: permanent achievement not relocked after loss
+00:00 +17: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: friendly ignored for streak and counts appearances; drafts excluded
+00:00 +18: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.hatTrick
+00:00 +19: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.playmaker
+00:00 +20: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: five closed appearances unlock attendance including friendlies
+00:00 +21: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: foreign identity never contributes
+00:00 +22: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: duplicate own session rejected
+00:00 +23: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: equal dates deterministic by session id and reversed input
+00:00 +24: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: disciplinary badge not suggested as a goal
+00:00 +25: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: all positive goals achieved yields no next badge
+00:00 +26: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament A team A
+00:00 +27: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament A team B
+00:00 +28: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament A team C
+00:00 +29: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament B team A
+00:00 +30: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament B team B
+00:00 +31: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament B team C
+00:00 +32: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament C team A
+00:00 +33: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament C team B
+00:00 +34: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament C team C
+00:00 +35: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team A
+00:00 +36: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team B
+00:00 +37: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team C
+00:00 +38: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team A
+00:00 +39: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team B
+00:00 +40: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team C
+00:00 +41: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team A
+00:00 +42: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team B
+00:00 +43: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team C
+00:00 +44: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team A
+00:00 +45: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team B
+00:00 +46: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team C
+00:00 +47: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: unknown outcome neutral not defeat
+00:00 +48: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: tournament stale scores never unlock clean sheet
+00:00 +49: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_progress_v2_test.dart: partial draw third team breaks streak, winner C progresses
+00:14 +50: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_chemistry_test.dart: (setUpAll)
+00:14 +50: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_chemistry_test.dart: computePlayerChemistry ignore les paires sous le seuil minMatches (3) et identifie Meilleur complice + Bête noire
+00:14 +51: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_chemistry_test.dart: PlayerChemistryRepository respecte le scoping multi-tenant team_id
+00:14 +52: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_chemistry_test.dart: (tearDownAll)
+00:24 +52: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_v2_lot4_test.dart: (setUpAll)
+00:24 +52: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_v2_lot4_test.dart: Lot 4 — PlayersScreen shows AppErrorState (not raw error text) on provider error
+00:25 +53: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_v2_lot4_test.dart: Lot 4 — PlayersScreen shows AppErrorState (not raw error text) on provider error
+00:27 +54: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_screen_test.dart: PlayersScreen filters players by name and nickname
+00:27 +55: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_screen_test.dart: PlayersScreen filters players by name and nickname
+00:28 +56: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:29 +57: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:31 +58: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:31 +59: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:31 +60: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:31 +61: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:32 +62: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:32 +63: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:32 +64: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: cancel
+00:33 +65: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_fun_widgets_test.dart: PlayerBadgesSection et PlayerChemistryCard s’affichent sans débordement à 320 dp / 200 %
+00:33 +66: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_fun_widgets_test.dart: PlayerBadgesSection et PlayerChemistryCard s’affichent sans débordement à 320 dp / 200 %
+00:33 +67: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: invalid
+00:34 +68: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.0 dark false
+00:34 +69: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.0 dark true
+00:34 +70: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark false
+00:35 +71: /tmp/statoo-players-v2-final-own/mobile/test/features/players/player_history_v2_repository_test.dart: archived player history transports tournament type and C result
+00:35 +72: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark true
+00:35 +73: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark true
+00:35 +74: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark true
+00:35 +75: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 2.0 dark false
+00:35 +76: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 2.0 dark true
+00:35 +77: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.0 dark false
+00:35 +78: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.0 dark true
+00:35 +79: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.3 dark false
+00:35 +80: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.3 dark true
+00:36 +81: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 2.0 dark false
+00:36 +82: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 2.0 dark true
+00:36 +83: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard keeps creation controls visible and can be dismissed without losing input
+00:36 +84: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet refocuses name field after creating player with createAnother button
+00:36 +85: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet shows inline error message when attempting to add duplicate player name
+00:36 +86: /tmp/statoo-players-v2-final-own/mobile/test/features/players/new_player_bottom_sheet_test.dart: A11Y004 la feuille Nouveau joueur nomme ses champs et le bouton +
+00:50 +87: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: (setUpAll)
+00:50 +87: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+00:52 +88: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: empty selected segment and no result are distinct
+00:52 +89: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: empty global and no group no reads
+00:53 +90: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: roster loading counts unknown and recoverable error
+00:53 +91: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: group switch resets query and status and masks old rows
+00:53 +92: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: roster read-only and explicit management action
+00:54 +93: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: keyboard can activate archived tab
+00:54 +94: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: profile shows real next target 2/3 and history navigation
+00:54 +95: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: history loading no fake badge or delete eligibility
+00:55 +96: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: profile stats error safe and retry
+00:55 +97: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: profile history error safe and retry
+00:55 +98: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: profile player error safe and retry
+00:55 +99: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: profile chemistry error safe and retry
+00:56 +100: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: stats loading never substitutes a zero synthesis
+00:56 +101: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: empty ranked denominator has no false rate or ratio
+00:56 +102: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: foreign history never contributes or leaks
+00:56 +103: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: stale archive dialog cannot mutate another group
+00:57 +104: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: revoked role prevents old profile archive callback
+00:57 +105: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: archive mutation failure visible and identity retained
+00:57 +106: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: roster old management sheet cannot act after group change
+00:57 +107: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: successful archive keeps history and statistics
+00:58 +108: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: cancel archive never mutates
+00:58 +109: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: delete requires explicit confirmation and repository approval
+00:58 +110: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: late roster response cannot expose previous group
+00:58 +111: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: destructive confirmation keeps danger semantics profile=false
+00:59 +112: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: destructive confirmation keeps danger semantics profile=true
+00:59 +113: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:59 +114: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:59 +115: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:59 +116: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:59 +117: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+00:59 +118: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=true
+00:59 +119: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=false
+01:00 +120: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=true
+01:00 +121: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=false
+01:00 +122: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=true
+01:00 +123: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=false
+01:00 +124: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=true
+01:01 +125: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=false
+01:01 +126: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=true
+01:01 +127: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=false
+01:01 +128: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=true
+01:02 +129: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=false
+01:02 +130: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=true
+01:02 +131: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=false
+01:02 +132: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=true
+01:03 +133: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=false
+01:03 +134: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=true
+01:03 +135: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=false
+01:03 +136: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=true
+01:03 +137: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=false
+01:04 +138: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=true
+01:04 +139: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=false
+01:04 +140: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=true
+01:04 +141: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=false
+01:05 +142: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=true
+01:05 +143: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=false
+01:05 +144: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=true
+01:06 +145: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=false
+01:06 +146: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=true
+01:06 +147: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=false
+01:06 +148: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=true
+01:07 +149: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=false
+01:07 +150: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=true
+01:07 +151: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=false
+01:08 +152: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=true
+01:08 +153: /tmp/statoo-players-v2-final-own/mobile/test/features/players/players_profile_v2_test.dart: (tearDownAll)
+01:08 +153: All tests passed!

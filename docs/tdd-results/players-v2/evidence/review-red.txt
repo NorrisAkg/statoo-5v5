@@ -1,0 +1,65 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart
+00:00 +0: corrupt classic result 0/3 cannot unlock a streak
+00:00 +0 -1: corrupt classic result 0/3 cannot unlock a streak [E]
+  Expected: false
+    Actual: <true>
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/players/player_progress_v2_test.dart 47:7  main.<fn>
+
+00:00 +0 -1: corrupt classic result null/3 cannot unlock a streak
+00:00 +0 -2: corrupt classic result null/3 cannot unlock a streak [E]
+  Expected: false
+    Actual: <true>
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/players/player_progress_v2_test.dart 47:7  main.<fn>
+
+00:00 +0 -2: corrupt classic result 3/null cannot unlock a streak
+00:00 +0 -3: corrupt classic result 3/null cannot unlock a streak [E]
+  Expected: false
+    Actual: <true>
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/players/player_progress_v2_test.dart 47:7  main.<fn>
+
+00:00 +0 -3: corrupt classic result -1/0 cannot unlock a streak
+00:00 +0 -4: corrupt classic result -1/0 cannot unlock a streak [E]
+  Expected: false
+    Actual: <true>
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/players/player_progress_v2_test.dart 47:7  main.<fn>
+
+00:00 +0 -4: valid classic A/A keeps its outcome
+00:00 +1 -4: valid classic A/B keeps its outcome
+00:00 +2 -4: valid classic B/A keeps its outcome
+00:00 +3 -4: valid classic B/B keeps its outcome
+00:00 +4 -4: valid classic DRAW/A keeps its outcome
+00:00 +5 -4: valid classic DRAW/B keeps its outcome
+00:00 +6 -4: contradictory classic draw is unknown rather than a draw
+00:00 +6 -5: contradictory classic draw is unknown rather than a draw [E]
+  Expected: 'Résultat indisponible'
+    Actual: 'Nul'
+     Which: is different.
+            Expected: Résultat i ...
+              Actual: Nul
+                      ^
+             Differ at offset 0
+
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/features/players/player_progress_v2_test.dart 58:5  main.<fn>
+
+00:00 +6 -5: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: contradictory classic draw is unknown rather than a draw
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result -1/0 cannot unlock a streak
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 0/3 cannot unlock a streak
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 3/null cannot unlock a streak
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result null/3 cannot unlock a streak

@@ -1,0 +1,10 @@
+Analyzing player_badges.dart, player_badge_progress.dart, player_detail_data.dart, players_repository.dart, players_screen.dart, player_detail_screen.dart, player_badges_section.dart, player_progress_v2_test.dart, players_profile_v2_test.dart, player_history_v2_repository_test.dart, players_v2_lot4_test.dart...
+
+   info - lib/features/players/presentation/player_badges_section.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/players/presentation/player_detail_screen.dart:4:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib/features/players/presentation/players_screen.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/players/players_v2_lot4_test.dart:1:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/players/players_v2_lot4_test.dart:65:40 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - test/features/players/players_v2_lot4_test.dart:66:40 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+
+6 issues found.

@@ -1,0 +1,161 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 0/3 cannot unlock a streak
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result null/3 cannot unlock a streak
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result 3/null cannot unlock a streak
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: corrupt classic result -1/0 cannot unlock a streak
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic A/A keeps its outcome
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic A/B keeps its outcome
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic B/A keeps its outcome
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic B/B keeps its outcome
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic DRAW/A keeps its outcome
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: valid classic DRAW/B keeps its outcome
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: contradictory classic draw is unknown rather than a draw
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: empty proposes attendance 0/5 rather than demo wins
+00:00 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: current ranked streak 2/3 and permanent threshold unchanged
+00:00 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current B
+00:00 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current DRAW
+00:00 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: loss draw unknown reset current null
+00:00 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: permanent achievement not relocked after loss
+00:00 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: friendly ignored for streak and counts appearances; drafts excluded
+00:00 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.hatTrick
+00:00 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: single-session progress not cumulative PlayerBadgeId.playmaker
+00:00 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: five closed appearances unlock attendance including friendlies
+00:00 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: foreign identity never contributes
+00:00 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: duplicate own session rejected
+00:00 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: equal dates deterministic by session id and reversed input
+00:00 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: disciplinary badge not suggested as a goal
+00:00 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: all positive goals achieved yields no next badge
+00:00 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team A
+00:00 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team B
+00:00 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament A team C
+00:00 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team A
+00:00 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team B
+00:00 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament B team C
+00:00 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team A
+00:00 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team B
+00:00 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament C team C
+00:00 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team A
+00:00 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team B
+00:00 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AB team C
+00:00 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team A
+00:00 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team B
+00:00 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_AC team C
+00:00 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team A
+00:00 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team B
+00:00 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_BC team C
+00:00 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team A
+00:00 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team B
+00:00 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament DRAW_ALL team C
+00:00 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: unknown outcome neutral not defeat
+00:00 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: tournament stale scores never unlock clean sheet
+00:00 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_progress_v2_test.dart: partial draw third team breaks streak, winner C progresses
+00:06 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_chemistry_test.dart: (setUpAll)
+00:06 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_chemistry_test.dart: computePlayerChemistry ignore les paires sous le seuil minMatches (3) et identifie Meilleur complice + Bête noire
+00:06 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_chemistry_test.dart: PlayerChemistryRepository respecte le scoping multi-tenant team_id
+00:07 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_chemistry_test.dart: (tearDownAll)
+00:29 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_v2_lot4_test.dart: (setUpAll)
+00:29 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_v2_lot4_test.dart: Lot 4 — PlayersScreen shows AppErrorState (not raw error text) on provider error
+00:31 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_v2_lot4_test.dart: Lot 4 — PlayersScreen reserves bottom padding so FAB never covers last player
+00:32 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_v2_lot4_test.dart: (tearDownAll)
+00:41 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_screen_test.dart: InitialAvatar.colorForName produces deterministic colors
+00:41 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_screen_test.dart: PlayersScreen filters players by name and nickname
+00:44 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:45 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:47 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:47 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:47 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:48 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:48 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:48 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:49 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:49 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_detail_screen_test.dart: PlayerDetailScreen resolves active team and displays player when activeTeamIdProvider starts uninitialized (page refresh scenario)
+00:50 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: invalid
+00:51 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.0 dark false
+00:51 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.0 dark true
+00:51 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark false
+00:51 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark true
+00:52 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 2.0 dark false
+00:52 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 2.0 dark true
+00:52 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.0 dark false
+00:52 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.0 dark true
+00:52 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.3 dark false
+00:52 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.3 dark true
+00:52 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 2.0 dark false
+00:52 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 2.0 dark true
+00:52 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard keeps creation controls visible and can be dismissed without losing input
+00:52 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet refocuses name field after creating player with createAnother button
+00:53 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet shows inline error message when attempting to add duplicate player name
+00:53 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: A11Y004 la feuille Nouveau joueur nomme ses champs et le bouton +
+01:06 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_fun_widgets_test.dart: PlayerBadgesSection et PlayerChemistryCard s’affichent sans débordement à 320 dp / 200 %
+01:13 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_history_v2_repository_test.dart: (setUpAll)
+01:13 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_history_v2_repository_test.dart: archived player history transports tournament type and C result
+01:13 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_history_v2_repository_test.dart: team and player isolation retained
+01:14 +86: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_history_v2_repository_test.dart: read-only history retains data and stable tie order
+01:14 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_history_v2_repository_test.dart: (tearDownAll)
+01:14 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: (setUpAll)
+01:14 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+01:15 +88: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+01:15 +89: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+01:15 +90: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+01:15 +91: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: segmentation group counts stable while searching and clearing
+01:16 +92: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty selected segment and no result are distinct
+01:17 +93: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty global and no group no reads
+01:17 +94: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster loading counts unknown and recoverable error
+01:17 +95: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: group switch resets query and status and masks old rows
+01:18 +96: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster read-only and explicit management action
+01:18 +97: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: keyboard can activate archived tab
+01:18 +98: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile shows real next target 2/3 and history navigation
+01:19 +99: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: history loading no fake badge or delete eligibility
+01:19 +100: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile stats error safe and retry
+01:20 +101: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile history error safe and retry
+01:20 +102: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile player error safe and retry
+01:20 +103: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: profile chemistry error safe and retry
+01:21 +104: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stats loading never substitutes a zero synthesis
+01:21 +105: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: empty ranked denominator has no false rate or ratio
+01:21 +106: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: foreign history never contributes or leaks
+01:21 +107: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: stale archive dialog cannot mutate another group
+01:21 +108: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: revoked role prevents old profile archive callback
+01:22 +109: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: archive mutation failure visible and identity retained
+01:22 +110: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: roster old management sheet cannot act after group change
+01:22 +111: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: successful archive keeps history and statistics
+01:23 +112: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: cancel archive never mutates
+01:24 +113: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: delete requires explicit confirmation and repository approval
+01:24 +114: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: late roster response cannot expose previous group
+01:24 +115: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=false
+01:25 +116: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 true detail=true
+01:25 +117: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=false
+01:25 +118: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.0 false detail=true
+01:25 +119: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=false
+01:26 +120: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 true detail=true
+01:26 +121: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=false
+01:26 +122: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 1.3 false detail=true
+01:26 +123: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=false
+01:26 +124: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 true detail=true
+01:26 +125: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=false
+01:26 +126: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 320.0 2.0 false detail=true
+01:27 +127: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=false
+01:27 +128: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 true detail=true
+01:27 +129: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=false
+01:27 +130: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.0 false detail=true
+01:27 +131: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=false
+01:27 +132: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 true detail=true
+01:28 +133: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=false
+01:28 +134: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 1.3 false detail=true
+01:28 +135: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=false
+01:28 +136: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 true detail=true
+01:28 +137: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=false
+01:28 +138: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 393.0 2.0 false detail=true
+01:29 +139: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=false
+01:29 +140: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 true detail=true
+01:29 +141: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=false
+01:29 +142: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.0 false detail=true
+01:30 +143: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=false
+01:30 +144: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 true detail=true
+01:30 +145: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=false
+01:30 +146: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 1.3 false detail=true
+01:30 +147: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=false
+01:30 +148: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 true detail=true
+01:31 +149: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=false
+01:31 +150: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: layout 1440.0 2.0 false detail=true
+01:31 +151: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/players_profile_v2_test.dart: (tearDownAll)
+01:31 +151: All tests passed!

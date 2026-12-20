@@ -10,6 +10,7 @@ import 'package:statoo/features/players/presentation/players_screen.dart';
 import 'package:statoo/features/ranking/application/ranking_providers.dart';
 import 'package:statoo/features/ranking/domain/standing_entry.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
+import 'package:statoo/features/team/application/team_provider.dart';
 
 class _ErrorPlayersNotifier extends PlayersNotifier {
   @override
@@ -33,6 +34,7 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
+            activeTeamIdProvider.overrideWith(()=>ActiveTeamIdNotifier(initialValue:'t1')),
             playersListProvider.overrideWith(_ErrorPlayersNotifier.new),
             deletablePlayerIdsProvider.overrideWith((ref) async => const <String>{}),
             standingsProvider.overrideWith((ref) async => const <StandingEntry>[]),
@@ -68,6 +70,7 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
+            activeTeamIdProvider.overrideWith(()=>ActiveTeamIdNotifier(initialValue:'t1')),
             playersListProvider.overrideWith(() => _StubPlayersNotifier(players)),
             deletablePlayerIdsProvider.overrideWith((ref) async => const <String>{}),
             standingsProvider.overrideWith((ref) async => const <StandingEntry>[]),

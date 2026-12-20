@@ -25,11 +25,34 @@ class PlayerBadge {
   final bool unlocked;
 }
 
+abstract final class PlayerBadgeRules {
+  static const goals = 3;
+  static const assists = 3;
+  static const wins = 3;
+  static const appearances = 5;
+}
+
+List<PlayerMatchHistoryItem> closedBadgeHistory(
+  List<PlayerMatchHistoryItem> history,
+) {
+  final closed = history.where((m) => m.isClosed).toList()
+    ..sort((a, b) {
+      final date = a.playedAt.compareTo(b.playedAt);
+      return date != 0 ? date : a.sessionId.compareTo(b.sessionId);
+    });
+  final seen = <String, Set<String>>{};
+  for (final m in closed) {
+    if (!seen.putIfAbsent(m.playerId, () => {}).add(m.sessionId)) {
+      throw const FormatException('Participation en double dans l’historique.');
+    }
+  }
+  return closed;
+}
+
 /// Computes all unlockable player badges directly from closed match history
 /// (`participations` remains the single source of truth).
 List<PlayerBadge> computePlayerBadges(List<PlayerMatchHistoryItem> history) {
-  final closed = history.where((m) => m.isClosed).toList()
-    ..sort((a, b) => a.playedAt.compareTo(b.playedAt));
+  final closed = closedBadgeHistory(history);
 
   var hatTricks = 0;
   var playmakers = 0;
@@ -39,11 +62,11 @@ List<PlayerBadge> computePlayerBadges(List<PlayerMatchHistoryItem> history) {
   var maxWinStreak = 0;
 
   for (final match in closed) {
-    if (match.goals >= 3) hatTricks++;
-    if (match.assists >= 3) playmakers++;
+    if (match.goals >= PlayerBadgeRules.goals) hatTricks++;
+    if (match.assists >= PlayerBadgeRules.assists) playmakers++;
     redCardsTotal += match.redCards;
 
-    if (match.isWin) {
+    if (match.isWin && !match.isTournament) {
       final isCleanSheet =
           (match.team == 'A' && match.scoreB == 0 && (match.scoreA ?? 0) > 0) ||
           (match.team == 'B' && match.scoreA == 0 && (match.scoreB ?? 0) > 0);
@@ -84,7 +107,7 @@ List<PlayerBadge> computePlayerBadges(List<PlayerMatchHistoryItem> history) {
       title: 'Série de feu',
       description: '3 victoires de suite',
       count: maxWinStreak,
-      unlocked: maxWinStreak >= 3,
+      unlocked: maxWinStreak >= PlayerBadgeRules.wins,
     ),
     PlayerBadge(
       id: PlayerBadgeId.cleanSheet,
@@ -98,7 +121,7 @@ List<PlayerBadge> computePlayerBadges(List<PlayerMatchHistoryItem> history) {
       title: 'Fidèle au poste',
       description: '5+ séances jouées',
       count: appearances,
-      unlocked: appearances >= 5,
+      unlocked: appearances >= PlayerBadgeRules.appearances,
     ),
     PlayerBadge(
       id: PlayerBadgeId.friendlyButcher,
