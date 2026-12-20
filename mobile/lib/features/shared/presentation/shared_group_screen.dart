@@ -30,16 +30,19 @@ import 'decision_details.dart';
 import 'readonly_invite_section.dart';
 import 'recovery_confirmation_sheet.dart';
 import 'recovery_request_sheet.dart';
+import 'shared_group_identity_card.dart';
 
 export '../domain/account_roles.dart';
 
 class SharedGroupScreen extends ConsumerStatefulWidget {
   const SharedGroupScreen({
     this.initialCreate = false,
+    this.initialJoin = false,
     this.setup = false,
     super.key,
   });
   final bool initialCreate;
+  final bool initialJoin;
   final bool setup;
   @override
   ConsumerState<SharedGroupScreen> createState() => _SharedGroupScreenState();
@@ -58,6 +61,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
   final _sharedUser = TextEditingController(text: 'membres');
   final _sharedPassword = TextEditingController();
   bool _create = false;
+  bool _joining = false;
   bool _readonly = false;
   bool _connectionFailed = false;
   bool _busy = false;
@@ -140,6 +144,16 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
   void initState() {
     super.initState();
     _create = widget.initialCreate;
+    _joining = widget.initialJoin;
+  }
+
+  @override
+  void didUpdateWidget(covariant SharedGroupScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.initialJoin != widget.initialJoin) {
+      _joining = widget.initialJoin;
+      _connectionFailed = false;
+    }
   }
 
   Future<void> _finishSetup() async {
@@ -249,6 +263,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
       registration: registration,
     );
     }
+    if (mounted) setState(() => _joining = false);
     await container
         .read(activeTeamIdProvider.notifier)
         .selectTeam(service.groupId!);
@@ -448,7 +463,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
     return TextButton.icon(
       icon: const Icon(Remix.link_m),
       label: const Text("Code d'invitation lecture seule"),
-      onPressed: _busy || _decisionOpen
+      onPressed: _busy || _decisionOpen || !service.identityValid
           ? null
           : () => unawaited(_openReadonlyInvite()),
     );
@@ -457,7 +472,7 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
   Future<void> _openReadonlyInvite() async {
     final service = ref.read(sharedServiceProvider);
     final group = service.groupId;
-    if (group == null || !service.permits('admin')) {
+    if (group == null || !service.identityValid || !service.permits('admin')) {
       return;
     }
     _decisionOpen = true;
@@ -467,12 +482,20 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
         builder: (ctx) => AlertDialog(
           scrollable: true,
           contentPadding: const EdgeInsets.all(8),
-          content: SizedBox(
-            width: 420,
-            child: ReadonlyInviteSection(
-              service: service,
-              groupName: service.snapshot?['name'] as String? ?? group,
-            ),
+          content: Consumer(
+            builder: (context, ref, _) {
+              ref
+                ..watch(sharedStatusProvider)
+                ..watch(sharedSyncStatusProvider(group));
+              final current = ref.watch(sharedServiceProvider);
+              return SizedBox(
+                width: 420,
+                child: ReadonlyInviteSection(
+                  service: current,
+                  groupName: current.snapshot?['name'] as String? ?? group,
+                ),
+              );
+            },
           ),
           actions: [
             TextButton(
@@ -1263,22 +1286,6 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
     onTap: _busy ? null : onTap,
   );
 
-  Widget _badge(String label) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-    decoration: BoxDecoration(
-      color: context.colors.primary500.withValues(alpha: 0.12),
-      borderRadius: BorderRadius.circular(9999),
-    ),
-    child: Text(
-      label,
-      style: TextStyle(
-        color: context.colors.primary400,
-        fontSize: 11,
-        fontWeight: FontWeight.w600,
-      ),
-    ),
-  );
-
   Future<void> _publishMembers() async {
     await _perform(() async {
       final service = ref.read(sharedServiceProvider);
@@ -1592,14 +1599,14 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
 
   List<Widget> _management() {
     final service = ref.watch(sharedServiceProvider);
-    if (widget.setup && service.roles.contains('ADMIN')) {
+    if (widget.setup && service.permits('admin')) {
       return _responsibilitySetup();
     }
     final documents =
         (service.snapshot?['documents'] as Map<String, dynamic>? ?? {}).values
             .cast<Map<String, dynamic>>()
             .toList();
-    final admin = service.roles.contains('ADMIN');
+    final admin = service.permits('admin');
     final arbiter = service.roles.any(['PDT', 'VP'].contains);
     final accounts = (service.snapshot?['accounts'] as List<dynamic>? ?? [])
         .cast<Map<String, dynamic>>();
@@ -1619,59 +1626,31 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
         ),
         const SizedBox(height: 16),
       ],
-      AppCard(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(
-                  Remix.team_line,
-                  color: context.colors.primary400,
-                  size: 28,
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Text(
-                    service.snapshot?['name'] as String? ?? 'Votre groupe',
-                    style: TextStyle(
-                      color: context.colors.foreground50,
-                      fontSize: 18,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                ),
-                _badge('Partagé'),
-              ],
-            ),
-            const SizedBox(height: 16),
-            Wrap(
-              spacing: 6,
-              runSpacing: 6,
-              children: [
-                for (final role in service.roles)
-                  _badge(roleLabels[role] ?? role),
-              ],
-            ),
-            const SizedBox(height: 16),
-            Text(
-              'Identifiant du groupe',
-              style: TextStyle(
-                color: context.colors.foreground400,
-                fontSize: 12,
+      const SharedGroupIdentityCard(),
+      if (service.permits('admin')) ...[
+        const SizedBox(height: 16),
+        AppCard(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text('Invitation rapide · Lecture seule',
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.w600, height: 1.5)),
+              const SizedBox(height: 8),
+              const Text('Invitez les membres à consulter le groupe. Le code ne donne aucun droit de modification.'),
+              const SizedBox(height: 12),
+              OutlinedButton.icon(
+                icon: const Icon(Remix.link_m),
+                label: const Text('Gérer l’invitation'),
+                onPressed: _busy || _decisionOpen || !service.identityValid
+                    ? null : () => unawaited(_openReadonlyInvite()),
               ),
-            ),
-            const SizedBox(height: 4),
-            SelectableText(
-              service.groupId ?? '',
-              style: TextStyle(
-                color: context.colors.foreground200,
-                fontSize: 12,
-              ),
-            ),
-          ],
+              if (!service.identityValid)
+                const Text('Reconnectez-vous pour gérer les invitations.'),
+            ],
+          ),
         ),
-      ),
+      ],
       const SizedBox(height: 24),
       _heading('Synchronisation'),
       AppCard(
@@ -1901,10 +1880,13 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
                 )
               : null,
         ),
-        body: ListView(
+        body: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 760),
+            child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 24, 16, 32),
           children: [
-            ...service.connected && !_connectionFailed
+            ...service.connected && !_connectionFailed && !_joining
                 ? _management()
                 : _connection(),
             if (_busy) ...[
@@ -1940,6 +1922,8 @@ class _SharedGroupScreenState extends ConsumerState<SharedGroupScreen> {
               ),
             ],
           ],
+            ),
+          ),
         ),
       ),
     );

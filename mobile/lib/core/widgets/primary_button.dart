@@ -29,7 +29,8 @@ class PrimaryButton extends StatelessWidget {
         ),
         padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 16),
         minimumSize: const Size(48, 52),
-        textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+        textStyle: Theme.of(context).textTheme.labelLarge
+            ?.copyWith(fontSize: 16, fontWeight: FontWeight.bold),
       ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,

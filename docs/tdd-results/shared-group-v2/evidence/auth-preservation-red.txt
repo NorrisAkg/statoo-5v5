@@ -1,0 +1,224 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart
+00:00 +0: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false
+00:00 +0 -1: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -1: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=true
+00:00 +0 -2: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=true [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -2: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=false
+00:00 +0 -3: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=false [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -3: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=true
+00:00 +0 -4: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=true [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -4: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=false
+00:00 +0 -5: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=false [E]
+  Expected: 'A'
+    Actual: 'B'
+     Which: is different.
+            Expected: A
+              Actual: B
+                      ^
+             Differ at offset 0
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -5: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=true
+00:00 +0 -6: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=true [E]
+  Expected: 'A'
+    Actual: 'B'
+     Which: is different.
+            Expected: A
+              Actual: B
+                      ^
+             Differ at offset 0
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -6: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=false
+00:00 +0 -7: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=false [E]
+  Expected: 'A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -7: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=true
+00:00 +0 -8: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=true [E]
+  Expected: 'A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -8: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=false
+00:00 +0 -9: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=false [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:00 +0 -9: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=true
+00:01 +0 -10: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=true [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -10: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=false
+00:01 +0 -11: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=false [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -11: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=true
+00:01 +0 -12: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=true [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -12: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=false
+00:01 +0 -13: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=false [E]
+  Expected: 'A'
+    Actual: 'B'
+     Which: is different.
+            Expected: A
+              Actual: B
+                      ^
+             Differ at offset 0
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -13: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=true
+00:01 +0 -14: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=true [E]
+  Expected: 'A'
+    Actual: 'B'
+     Which: is different.
+            Expected: A
+              Actual: B
+                      ^
+             Differ at offset 0
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -14: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=false
+00:01 +0 -15: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=false [E]
+  Expected: 'A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -15: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=true
+00:01 +0 -16: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=true [E]
+  Expected: 'A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:5   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 84:17  main.<fn>
+
+00:01 +0 -16: V2 pendant une tentative en attente A reste utilisable ; succès publie B ensemble
+00:01 +0 -17: V2 pendant une tentative en attente A reste utilisable ; succès publie B ensemble [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/shared/shared_join_preservation_test.dart 54:33  main.expectA
+  test/features/shared/shared_join_preservation_test.dart 96:15  main.<fn>
+
+00:01 +0 -17: V2 tentative B tardive ne remplace pas la décision C succès=false
+00:01 +0 -18: V2 tentative B tardive ne remplace pas la décision C succès=false [E]
+  Expected: 'token-A'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                 expect
+  package:flutter_test/src/widget_tester.dart 473:18              expect
+  test/features/shared/shared_join_preservation_test.dart 54:33   main.expectA
+  test/features/shared/shared_join_preservation_test.dart 118:18  main.<fn>
+
+00:01 +0 -18: V2 tentative B tardive ne remplace pas la décision C succès=true
+00:01 +1 -18: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 pendant une tentative en attente A reste utilisable ; succès publie B ensemble
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=true
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=false
+  ... and 14 more

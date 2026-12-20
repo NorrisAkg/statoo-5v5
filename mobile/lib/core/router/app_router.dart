@@ -84,7 +84,7 @@ GoRouter appRouter(Ref ref) {
     routes: [
       GoRoute(path: '/bienvenue', parentNavigatorKey: _rootNavigatorKey, builder: (context, state) => const GroupEntryScreen()),
       GoRoute(path: '/finances', parentNavigatorKey: _rootNavigatorKey, builder: (context, state) => const FinancesScreen()),
-      GoRoute(path: '/groupe-partage', parentNavigatorKey: _rootNavigatorKey, builder: (context, state) => SharedGroupScreen(initialCreate: state.uri.queryParameters['creation'] == '1', setup: state.uri.queryParameters['installation'] == '1')),
+      GoRoute(path: '/groupe-partage', parentNavigatorKey: _rootNavigatorKey, builder: (context, state) => SharedGroupScreen(initialJoin: state.uri.queryParameters['rejoindre'] == '1', initialCreate: state.uri.queryParameters['creation'] == '1', setup: state.uri.queryParameters['installation'] == '1')),
       GoRoute(path: '/seances/:id/finances', parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => FinancialPointScreen(sessionId: state.pathParameters['id']!)),
       StatefulShellRoute.indexedStack(

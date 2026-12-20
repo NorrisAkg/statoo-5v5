@@ -88,6 +88,16 @@ class DisconnectService extends SharedService {
   }
 
   @override
+  Future<Map<String, dynamic>> requestAuthentication(
+    String url,
+    String path,
+    Map<String, dynamic> body,
+  ) async {
+    calls.add((method: 'POST', path: path, token: null));
+    return respond == null ? <String, dynamic>{} : await respond!('POST', path);
+  }
+
+  @override
   Future<void> synchronize() async {
     if (timerProbe) {
       automaticCalls++;

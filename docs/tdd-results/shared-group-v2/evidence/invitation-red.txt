@@ -1,0 +1,350 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+00:01 +1: ReadonlyInviteSection supporte 320 dp et texte 200 % sans débordement
+00:01 +2: ReadonlyInviteSection affiche une erreur API en ligne sans crash
+00:01 +3: V2 invitation : refus copie récupérable sans exception ou faux succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following PlatformException was thrown running a test:
+PlatformException(denied, SECRET, null, null)
+
+When the exception was thrown, this was the stack:
+#0      JSONMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:171:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:365:18)
+<asynchronous suspension>
+#2      Clipboard.setData (package:flutter/src/services/clipboard.dart:36:5)
+<asynchronous suspension>
+#3      _ReadonlyInviteSectionState._copyCode (package:statoo/features/shared/presentation/readonly_invite_section.dart:97:5)
+<asynchronous suspension>
+
+The test description was:
+  V2 invitation : refus copie récupérable sans exception ou faux succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +3 -1: V2 invitation : refus copie récupérable sans exception ou faux succès [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : refus copie récupérable sans exception ou faux succès
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test (but after the test had completed):
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Impossible de copier l’invitation.
+Réessayez.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:187:31)
+#1      _expect (package:matcher/src/expect/expect.dart:182:3)
+#2      expect (package:matcher/src/expect/expect.dart:65:3)
+#3      expect (package:flutter_test/src/widget_tester.dart:473:18)
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:217:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : refus copie récupérable sans exception ou faux succès
+
+00:01 +3 -1: V2 invitation : copie différée et contexte same
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte same
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +3 -2: V2 invitation : copie différée et contexte same [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte same
+
+00:01 +3 -2: V2 invitation : copie différée et contexte group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +3 -3: V2 invitation : copie différée et contexte group [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte group
+
+00:02 +3 -3: V2 invitation : copie différée et contexte account
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte account
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +3 -4: V2 invitation : copie différée et contexte account [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte account
+
+00:02 +3 -4: V2 invitation : copie différée et contexte server
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte server
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +3 -5: V2 invitation : copie différée et contexte server [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte server
+
+00:02 +3 -5: V2 invitation : copie différée et contexte roles
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte roles
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +3 -6: V2 invitation : copie différée et contexte roles [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte roles
+
+00:02 +3 -6: V2 invitation : copie différée et contexte expiry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte expiry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +3 -7: V2 invitation : copie différée et contexte expiry [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte expiry
+
+00:02 +3 -7: V2 invitation : copie différée et contexte logout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:235:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 235
+The test description was:
+  V2 invitation : copie différée et contexte logout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -8: V2 invitation : copie différée et contexte logout [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : copie différée et contexte logout
+
+00:03 +3 -8: V2 invitation : aucune commande avec accès member
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Activer et générer un code": [
+            Text("Activer et générer un code", textAlign: center, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:260:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 260
+The test description was:
+  V2 invitation : aucune commande avec accès member
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -9: V2 invitation : aucune commande avec accès member [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : aucune commande avec accès member
+
+00:03 +3 -9: V2 invitation : aucune commande avec accès shared
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Activer et générer un code": [
+            Text("Activer et générer un code", textAlign: center, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:260:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 260
+The test description was:
+  V2 invitation : aucune commande avec accès shared
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -10: V2 invitation : aucune commande avec accès shared [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : aucune commande avec accès shared
+
+00:03 +3 -10: V2 invitation : aucune commande avec accès expired
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Activer et générer un code": [
+            Text("Activer et générer un code", textAlign: center, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:260:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 260
+The test description was:
+  V2 invitation : aucune commande avec accès expired
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -11: V2 invitation : aucune commande avec accès expired [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : aucune commande avec accès expired
+
+00:03 +3 -11: V2 invitation : aucune commande avec accès logout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Activer et générer un code": [
+            Text("Activer et générer un code", textAlign: center, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart:260:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart line 260
+The test description was:
+  V2 invitation : aucune commande avec accès logout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +3 -12: V2 invitation : aucune commande avec accès logout [E]
+  Test failed. See exception logs above.
+  The test description was: V2 invitation : aucune commande avec accès logout
+
+00:03 +3 -12: (tearDownAll)
+00:03 +3 -12: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès expired
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès logout
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès member
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès shared
+  ... and 8 more

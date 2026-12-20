@@ -1,0 +1,150 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: (setUpAll)
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+00:04 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+00:05 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+00:07 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+00:07 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 boutons principaux conservent Poppins à grand texte
+00:07 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: ReadonlyInviteSection supporte 320 dp et texte 200 % sans débordement
+00:07 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: ReadonlyInviteSection supporte 320 dp et texte 200 % sans débordement
+00:08 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel reconnect
+00:08 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: ReadonlyInviteSection affiche une erreur API en ligne sans crash
+00:08 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel unverified
+00:08 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : refus copie récupérable sans exception ou faux succès
+00:09 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : refus copie récupérable sans exception ou faux succès
+00:09 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : refus copie récupérable sans exception ou faux succès
+00:09 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel review
+00:10 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+00:10 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+00:10 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+00:11 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false
+00:11 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false
+00:11 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte group
+00:11 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 refus presse-papiers affiché sans faux succès
+00:11 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 refus presse-papiers affiché sans faux succès
+00:11 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 refus presse-papiers affiché sans faux succès
+00:11 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+00:12 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+00:12 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+00:12 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte group invalide le succès
+00:12 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=true
+00:12 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+00:13 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+00:13 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte account invalide le succès
+00:13 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte account invalide le succès
+00:13 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte roles
+00:13 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte roles
+00:13 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte server invalide le succès
+00:14 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=true
+00:14 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte expiry
+00:14 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte expiry
+00:14 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte expiry
+00:14 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:14 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:15 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:16 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:16 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:17 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:17 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:18 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:18 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:19 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:20 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:20 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:20 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:21 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:21 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:22 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:22 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:22 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:23 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:24 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:25 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:25 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 1.3 sombre=false
+00:26 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 7
+00:27 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 7
+00:28 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 2.0 sombre=false
+00:28 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 422: [{input: SECRET, msg: string_too_short}]
+00:30 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 422: [{input: SECRET, msg: string_too_short}]
+00:31 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 422: [{input: SECRET, msg: string_too_short}]
+00:31 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.0 sombre=true
+00:32 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 409: username taken
+00:33 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 409: username taken
+00:34 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.3 sombre=true
+00:34 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedNetworkException Impossible de joindre Statoo. Vérifiez votre connexion puis réessayez dans quelques instants. Votre groupe reste conservé sur cet appareil.
+00:35 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedNetworkException Impossible de joindre Statoo. Vérifiez votre connexion puis réessayez dans quelques instants. Votre groupe reste conservé sur cet appareil.
+00:36 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 2.0 sombre=true
+00:36 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 500: Trace SECRET
+00:38 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 500: Trace SECRET
+00:38 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+00:39 +86: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V02/04 valid credentials sent once while pending
+00:40 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V02/04 valid credentials sent once while pending
+00:41 +88: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=true
+00:42 +89: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=true
+00:42 +90: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.0 false
+00:43 +91: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=false
+00:43 +92: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.0 true
+00:44 +93: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=true
+00:44 +94: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.3 false
+00:45 +95: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.0 sombre=false
+00:45 +96: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.3 true
+00:45 +97: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.3 true
+00:45 +98: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.3 sombre=false
+00:46 +99: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 2.0 false
+00:46 +100: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 2.0 false
+00:46 +101: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 2.0 sombre=false
+00:46 +102: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 2.0 true
+00:47 +103: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 2.0 true
+00:47 +104: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.0 sombre=false
+00:47 +105: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 false
+00:48 +106: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 false
+00:48 +107: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.3 sombre=false
+00:48 +108: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 true
+00:48 +109: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 true
+00:49 +110: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 2.0 sombre=false
+00:49 +111: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 false
+00:49 +112: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 false
+00:49 +113: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.0 sombre=false
+00:50 +114: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 true
+00:50 +115: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 true
+00:50 +116: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.3 sombre=false
+00:50 +117: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 false
+00:50 +118: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 false
+00:51 +119: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 2.0 sombre=false
+00:51 +120: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 true
+00:51 +121: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 true
+00:51 +122: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles empty 320.0 2.0 sombre=false
+00:52 +123: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V05 cancel sends nothing
+00:52 +124: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V05 cancel sends nothing
+00:52 +125: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V05 cancel sends nothing
+00:52 +126: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+00:53 +127: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-01/02/03/04 search player by name, accent-insensitive, case-insensitive, and nickname
+00:53 +128: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-05/06 no match shows message, editing or clearing resets selected member and disables submit
+00:54 +129: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-07 empty player list shows Aucun joueur trouvé
+00:54 +130: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.0 dark=false
+00:55 +131: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.0 dark=true
+00:55 +132: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.3 dark=false
+00:55 +133: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.3 dark=true
+00:55 +134: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=2.0 dark=false
+00:56 +135: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=2.0 dark=true
+00:56 +136: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.0 dark=false
+00:56 +137: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.0 dark=true
+00:57 +138: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.3 dark=false
+00:57 +139: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.3 dark=true
+00:57 +140: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=2.0 dark=false
+00:58 +141: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=2.0 dark=true
+00:58 +142: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-09 member search field is disabled while sending
+00:58 +143: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-01 opens as a Modal BottomSheet with drag handle and close button, not an AlertDialog
+00:59 +144: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-02 close button dismisses bottom sheet without saving
+00:59 +145: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable
+00:59 +146: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: (tearDownAll)
+01:00 +146: All tests passed!

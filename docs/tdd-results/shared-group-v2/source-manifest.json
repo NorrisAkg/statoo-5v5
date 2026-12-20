@@ -1,0 +1,30 @@
+{
+  "base": "f182ae370d39558196cb85e1ab4dc2ef90c77e4c",
+  "files": {
+    "mobile/test/accessibility/v2_large_text_test.dart": "9d5fcc3d45e8182dc077888e72139586b082ee72aefdbd763117fc0ef53f87b7",
+    "mobile/lib/features/shared/data/shared_service.dart": "fe4dd7b2a1df3e05c814956003edb7ab70518406fa9c4d78a93497b5888e917a",
+    "mobile/test/features/shared/shared_join_preservation_test.dart": "5c995448e75b0ef28ff546f1decec3eb735bc02b455103f6a647b7a289be5c19",
+    "mobile/test/features/shared/disconnect_test.dart": "9c9eb1c9b9e66e6858d9cc98516858f632d440023530c1567c70990297d458a0",
+    "mobile/test/features/shared/manager_validation_test.dart": "cdf48207d4f7e586b64b8bed1916a13949880d04dcd9dc8450f068d18efe4a42",
+    "mobile/test/features/shared/shared_group_screen_test.dart": "f841c3d032af9fe4debbfc75a7ed0636f5cc2f9b7afb547551ed09cc1c14949d",
+    "mobile/lib/core/router/app_router.dart": "a0aa21c05ccff8323bd847ac4d9728c44a278029fb1b8f0ac163ad29df5299e4",
+    "mobile/lib/core/widgets/primary_button.dart": "ccca409a4b1bd31cb976a693adcf14afef6f994198063928d39638b48f921f65",
+    "mobile/lib/features/shared/presentation/shared_group_identity_card.dart": "1b806acfe334ddca71bc4cc72e3d84b8e215709058ee49c2ffd5b77e9deccbd3",
+    "mobile/lib/features/shared/presentation/shared_group_screen.dart": "e25a45723ee734d72745b1b816956f66c4a041f450e26178cdd129a2aa7c4bbc",
+    "mobile/lib/features/shared/presentation/readonly_invite_section.dart": "27ad7d0681986e4571980ee44b6a54c682cc6a3af560b7346f89e301643fde5f",
+    "mobile/lib/features/team/presentation/team_switcher_bottom_sheet.dart": "ebfd81f583476aa22f57c5bdf1ca25ff82ae2b803a667ba18ca94cabfc865607",
+    "mobile/test/features/shared/shared_group_v2_test.dart": "a898783f0fd55d4f432959bad103b71e0fc38657f242837c65dd312b30e3eb75",
+    "mobile/test/features/shared/readonly_invite_section_test.dart": "88220aba2a26aeee41421ad8a282e755a4a7e9a111cb83954847efd441ae8d9a"
+  },
+  "validation": {
+    "flutterTestsPassed": 2301,
+    "focusedTestsPassed": 146,
+    "pwaShellTestsPassed": 19,
+    "captures": 75,
+    "applicationMatchesReleaseBuildAndRegression": true,
+    "regressionSnapshot": "regression-source-manifest.json",
+    "testOnlyFormattingAfterSnapshot": [
+      "mobile/test/features/shared/shared_join_preservation_test.dart"
+    ]
+  }
+}

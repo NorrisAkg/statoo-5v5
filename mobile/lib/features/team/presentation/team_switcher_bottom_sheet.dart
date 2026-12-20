@@ -45,67 +45,69 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
         top: false,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              // Handle
-              Center(
-                child: Container(
-                  width: 40,
-                  height: 4,
-                  decoration: BoxDecoration(
-                    color: context.colors.background700,
-                    borderRadius: BorderRadius.circular(2),
+          child: SingleChildScrollView(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                // Handle
+                Center(
+                  child: Container(
+                    width: 40,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: context.colors.background700,
+                      borderRadius: BorderRadius.circular(2),
+                    ),
                   ),
                 ),
-              ),
-              const SizedBox(height: 16),
+                const SizedBox(height: 16),
 
-              // Title bar
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.all(8),
-                    decoration: BoxDecoration(
-                      color: context.colors.primary500.withValues(alpha: 0.15),
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: Icon(
-                      Remix.group_line,
-                      size: 20,
-                      color: context.colors.primary500,
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Vos groupes',
-                          style: TextStyle(
-                            color: context.colors.foreground50,
-                            fontWeight: FontWeight.bold,
-                            fontSize: 18,
-                          ),
+                // Title bar
+                Row(
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(8),
+                      decoration: BoxDecoration(
+                        color: context.colors.primary500.withValues(
+                          alpha: 0.15,
                         ),
-                      ],
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Icon(
+                        Remix.group_line,
+                        size: 20,
+                        color: context.colors.primary500,
+                      ),
                     ),
-                  ),
-                  IconButton(
-                    tooltip: 'Fermer',
-                    icon: const Icon(Remix.close_line),
-                    color: context.colors.foreground400,
-                    onPressed: () => Navigator.of(context).pop(),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 16),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            'Vos groupes',
+                            style: TextStyle(
+                              color: context.colors.foreground50,
+                              fontWeight: FontWeight.bold,
+                              fontSize: 18,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: 'Fermer',
+                      icon: const Icon(Remix.close_line),
+                      color: context.colors.foreground400,
+                      onPressed: () => Navigator.of(context).pop(),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 16),
 
-              // Teams list
-              Flexible(
-                child: allTeamsAsync.when(
+                // Teams list
+                allTeamsAsync.when(
                   data: (teams) {
                     if (teams.isEmpty) {
                       return Padding(
@@ -123,6 +125,7 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
 
                     return ListView.separated(
                       shrinkWrap: true,
+                      physics: const NeverScrollableScrollPhysics(),
                       itemCount: teams.length + 1,
                       separatorBuilder: (_, _) => const SizedBox(height: 10),
                       itemBuilder: (context, index) {
@@ -130,7 +133,7 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
                           return Padding(
                             padding: const EdgeInsets.only(bottom: 6),
                             child: Text(
-                              'Basculez entre vos groupes ou créez-en un nouveau',
+                              'Basculez entre vos groupes, créez-en un ou rejoignez un groupe partagé.',
                               style: TextStyle(
                                 color: context.colors.foreground400,
                                 fontSize: 12,
@@ -175,25 +178,35 @@ class TeamSwitcherBottomSheet extends ConsumerWidget {
                     padding: const EdgeInsets.symmetric(vertical: 24),
                     child: Center(
                       child: Text(
-                        'Erreur: $err',
+                        'Impossible de charger vos groupes. Réessayez.',
                         style: TextStyle(color: context.colors.danger),
                       ),
                     ),
                   ),
                 ),
-              ),
-              const SizedBox(height: 16),
+                const SizedBox(height: 16),
 
-              // Add team button
-              PrimaryButton(
-                label: 'Créer un nouveau groupe',
-                icon: Remix.add_line,
-                onPressed: () {
-                  Navigator.of(context).pop();
-                  unawaited(context.push('/creer-equipe'));
-                },
-              ),
-            ],
+                // Add team button
+                PrimaryButton(
+                  label: 'Créer un nouveau groupe',
+                  icon: Remix.add_line,
+                  onPressed: () {
+                    Navigator.of(context).pop();
+                    unawaited(context.push('/creer-equipe'));
+                  },
+                ),
+                const SizedBox(height: 12),
+                OutlinedButton.icon(
+                  icon: const Icon(Remix.group_line),
+                  label: const Text('Rejoindre un groupe'),
+                  onPressed: () {
+                    final router = GoRouter.of(context);
+                    Navigator.of(context).pop();
+                    unawaited(router.push('/groupe-partage?rejoindre=1'));
+                  },
+                ),
+              ],
+            ),
           ),
         ),
       ),

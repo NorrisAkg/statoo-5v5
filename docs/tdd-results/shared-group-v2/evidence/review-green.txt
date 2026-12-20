@@ -1,0 +1,123 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=false
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false 401 autreServeur=true
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=false
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false network autreServeur=true
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=false
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-token autreServeur=true
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=false
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=false bad-group autreServeur=true
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=false
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true 401 autreServeur=true
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=false
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true network autreServeur=true
+00:00 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=false
+00:00 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true bad-token autreServeur=true
+00:00 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=false
+00:00 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 rejoindre refusé préserve A : lectureSeule=true bad-group autreServeur=true
+00:00 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 pendant une tentative en attente A reste utilisable ; succès publie B ensemble
+00:00 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 tentative B tardive ne remplace pas la décision C succès=false
+00:00 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_join_preservation_test.dart: V2 tentative B tardive ne remplace pas la décision C succès=true
+00:03 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT01 successful logout clears local state and uses the previous token
+00:03 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT02/03 remote failure Impossible de joindre Statoo. Vérifiez votre connexion puis réessayez dans quelques instants. Votre groupe reste conservé sur cet appareil. does not prevent durable logout
+00:03 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT02/03 remote failure 401: Expired does not prevent durable logout
+00:03 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT02/03 remote failure 403: Forbidden does not prevent durable logout
+00:03 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT02/03 remote failure 500: Unavailable does not prevent durable logout
+00:03 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT02/03 remote failure FormatException: Invalid remote response does not prevent durable logout
+00:03 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT04 local logout finishes while remote revocation is suspended
+00:03 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT05 other contexts, local data and protected outbox survive
+00:03 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT06 repeated logout cancels the automatic timer
+00:04 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT07 late snapshot GET 1 cannot revive credentials
+00:04 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT07 late snapshot GET 2 cannot revive credentials
+00:04 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT08 pending secure write cannot resurrect the saved connection
+00:04 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT09 late login response is cancelled by logout
+00:04 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT09 late initial load cannot restore the old connection
+00:05 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT11 notification failure cannot interrupt credential deletion
+00:05 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT12 old synchronization cannot overwrite a fresh connection
+00:05 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/disconnect_test.dart: OUT10 storage deletion failure is surfaced after memory is cleared
+00:17 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: (setUpAll)
+00:17 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 0
+00:21 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V01 invalid credentials stay in dialog password length 7
+00:22 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 422: [{input: SECRET, msg: string_too_short}]
+00:23 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 409: username taken
+00:24 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedNetworkException Impossible de joindre Statoo. Vérifiez votre connexion puis réessayez dans quelques instants. Votre groupe reste conservé sur cet appareil.
+00:25 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V03 failure stays editable SharedApiException 500: Trace SECRET
+00:25 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V02/04 valid credentials sent once while pending
+00:26 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+00:27 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+00:28 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+00:29 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+00:30 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.3 false
+00:30 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: PAR18 every connection input keeps an explanatory placeholder
+00:30 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 320.0 1.3 true
+00:30 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+00:31 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+00:32 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+00:32 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 false
+00:33 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: join and share forms remain usable on a narrow screen (dark: false)
+00:33 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.0 true
+00:33 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: join and share forms remain usable on a narrow screen (dark: true)
+00:34 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 false
+00:34 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 false
+00:34 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: management shows only permitted actions (admin: true)
+00:34 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 1.3 true
+00:35 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: COL-ACC Collective member access COL-ACC-01/02 admin can access collective credentials from Comptes et rôles
+00:35 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 false
+00:35 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 false
+00:35 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_screen_test.dart: COL-ACC Collective member access COL-ACC-05 non-admin cannot see collective access button in Comptes et rôles
+00:35 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V06 dialog 393.0 2.0 true
+00:36 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: V05 cancel sends nothing
+00:37 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-01/02/03/04 search player by name, accent-insensitive, case-insensitive, and nickname
+00:38 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-05/06 no match shows message, editing or clearing resets selected member and disables submit
+00:39 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-07 empty player list shows Aucun joueur trouvé
+00:39 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.0 dark=false
+00:39 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.0 dark=true
+00:40 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.3 dark=false
+00:40 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=1.3 dark=true
+00:40 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=2.0 dark=false
+00:41 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 320.0 scale=2.0 dark=true
+00:41 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.0 dark=false
+00:41 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.0 dark=true
+00:42 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.3 dark=false
+00:42 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=1.3 dark=true
+00:43 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=2.0 dark=false
+00:43 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-08 open search list with long name fits 393.0 scale=2.0 dark=true
+00:44 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-SEARCH-09 member search field is disabled while sending
+00:44 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-01 opens as a Modal BottomSheet with drag handle and close button, not an AlertDialog
+00:45 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-02 close button dismisses bottom sheet without saving
+00:45 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.isEmpty (dart:core/iterable.dart:560:33)
+#4      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2477:52)
+#6      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#7      WidgetController.dragUntilVisible (package:flutter_test/src/controller.dart:2475:27)
+#8      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetController.scrollUntilVisible (package:flutter_test/src/controller.dart:2426:27)
+#12     main.<anonymous closure>.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart:590:17)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 4 frames from dart:async, dart:async-patch, and package:stack_trace)
+
+The test description was:
+  MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +85 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable [E]
+  Test failed. See exception logs above.
+  The test description was: MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable
+
+00:46 +85 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: (tearDownAll)
+00:46 +85 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/manager_validation_test.dart: MGR-BOTTOM-SHEET Design System compliance MGR-SHEET-03 bottom sheet respects keyboard insets and remains scrollable

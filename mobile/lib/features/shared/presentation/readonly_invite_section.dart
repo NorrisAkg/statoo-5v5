@@ -25,6 +25,34 @@ class ReadonlyInviteSection extends StatefulWidget {
 }
 
 class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
+  late final Object _origin;
+  bool _invalidated = false;
+
+  Object get _scope => (
+    widget.service,
+    widget.service.identity,
+    widget.service.baseUrl,
+    widget.service.groupId,
+    widget.service.accountId,
+    widget.service.token,
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    _origin = _scope;
+  }
+
+  bool get _canManage {
+    if (_scope != _origin ||
+        !widget.service.identityValid ||
+        !widget.service.permits('admin') ||
+        widget.service.groupId == null) {
+      _invalidated = true;
+    }
+    return !_invalidated;
+  }
+
   bool _busy = false;
   bool _confirmingRevoke = false;
   bool _copied = false;
@@ -37,7 +65,7 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
   }
 
   Future<void> _rotate() async {
-    if (_busy) return;
+    if (_busy || !_canManage) return;
     setState(() {
       _busy = true;
       _error = null;
@@ -46,15 +74,15 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
     });
     try {
       final result = await widget.service.rotateReadonlyInvite();
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() {
         _generatedCode = result['invite_code'] as String?;
       });
     } on SharedApiException catch (error) {
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() => _error = error.message);
     } on Object catch (error) {
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() => _error = '$error');
     } finally {
       if (mounted) {
@@ -64,7 +92,7 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
   }
 
   Future<void> _revoke() async {
-    if (_busy) return;
+    if (_busy || !_canManage) return;
     setState(() {
       _busy = true;
       _error = null;
@@ -72,16 +100,16 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
     });
     try {
       await widget.service.revokeReadonlyInvite();
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() {
         _generatedCode = null;
         _confirmingRevoke = false;
       });
     } on SharedApiException catch (error) {
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() => _error = error.message);
     } on Object catch (error) {
-      if (!mounted) return;
+      if (!mounted || !_canManage) return;
       setState(() => _error = '$error');
     } finally {
       if (mounted) {
@@ -91,22 +119,42 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
   }
 
   Future<void> _copyCode() async {
+    if (_busy || !_canManage) return;
     final code = _generatedCode;
     final groupId = widget.service.groupId;
     if (code == null || groupId == null) return;
-    await Clipboard.setData(
-      ClipboardData(
-        text:
-            'Groupe : ${widget.groupName} ($groupId)\n'
-            "Code d'invitation lecture seule : $code",
-      ),
-    );
-    if (!mounted) return;
-    setState(() => _copied = true);
+    setState(() {
+      _busy = true;
+      _copied = false;
+      _error = null;
+    });
+    try {
+      await Clipboard.setData(
+        ClipboardData(
+          text:
+              'Groupe : ${widget.groupName} ($groupId)\n'
+              "Code d'invitation lecture seule : $code",
+        ),
+      );
+      if (!mounted || !_canManage) return;
+      setState(() => _copied = true);
+    } on Object {
+      if (!mounted || !_canManage) return;
+      setState(() => _error = 'Impossible de copier l’invitation. Réessayez.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   @override
   Widget build(BuildContext context) {
+    if (!_canManage) {
+      return const AppCard(
+        child: Text(
+          'Accès administrateur requis. Fermez cette fenêtre puis reconnectez-vous au groupe concerné.',
+        ),
+      );
+    }
     final colors = context.colors;
     final enabled = _enabled;
 
@@ -155,9 +203,8 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
             enabled
                 ? "Les membres peuvent consulter le groupe avec son identifiant et ce code d'invitation. Régénérer ou révoquer déconnecte les accès précédents."
                 : "Aucun code d'invitation actif. Activez-en un pour permettre aux membres de consulter le groupe en lecture seule.",
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-              color: colors.foreground400,
-            ),
+            style: Theme.of(context).textTheme.bodySmall
+                ?.copyWith(color: colors.foreground400),
           ),
           if (_error != null) ...[
             const SizedBox(height: 12),
@@ -189,9 +236,8 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
                   const SizedBox(height: 6),
                   Text(
                     'Copiez ce code maintenant : il ne sera plus affiché après fermeture.',
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: colors.foreground400,
-                    ),
+                    style: Theme.of(context).textTheme.bodySmall
+                        ?.copyWith(color: colors.foreground400),
                   ),
                   const SizedBox(height: 8),
                   Wrap(
@@ -259,9 +305,8 @@ class _ReadonlyInviteSectionState extends State<ReadonlyInviteSection> {
                   children: [
                     Text(
                       "Révoquer le code d'invitation ? Les membres connectés en lecture seule seront déconnectés.",
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: colors.foreground50,
-                      ),
+                      style: Theme.of(context).textTheme.bodySmall
+                          ?.copyWith(color: colors.foreground50),
                     ),
                     const SizedBox(height: 10),
                     Wrap(

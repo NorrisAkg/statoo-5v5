@@ -186,6 +186,14 @@ class SharedService {
         },
   );
 
+  /// Authenticate without replacing the transport of the current connection.
+  /// In particular, the current group's bearer token must never accompany login.
+  Future<Map<String, dynamic>> requestAuthentication(
+    String url,
+    String path,
+    Map<String, dynamic> body,
+  ) => sendSharedRequest('POST', Uri.parse('$url$path'), null, body);
+
   Future<void> _authenticateWith(
     String url,
     String path,
@@ -206,12 +214,24 @@ class SharedService {
       }
     }
 
-    baseUrl = url.trim().replaceAll(RegExp(r'/$'), '');
-    token = null;
-    final result = await request('POST', path, body);
+    final targetUrl = url.trim().replaceAll(RegExp(r'/+$'), '');
+    final result = await requestAuthentication(targetUrl, path, body);
     requireCurrentConnection();
+    final nextToken = result['token'];
+    final nextGroup = result['group_id'];
+    if (nextToken is! String ||
+        nextToken.isEmpty ||
+        nextGroup is! String ||
+        nextGroup.isEmpty) {
+      throw const FormatException('Réponse de connexion invalide.');
+    }
+    // Publish the accepted identity and its transport together. A refused or
+    // superseded attempt has not changed the current connection or its storage.
+    baseUrl = targetUrl;
+    token = nextToken;
     identity = result;
-    token = result['token'] as String;
+    snapshot = null;
+    syncWarning = null;
     final saved = jsonEncode({
       'identity': result,
       'url': baseUrl,

@@ -1,0 +1,589 @@
+00:00 +0: loading /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/opening_calendar_date_test.dart
+00:00 +0: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/opening_calendar_date_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/opening_calendar_date_test.dart: FinancialTotals et FinancialReport comparent openingDate par date calendaire (parité backend)
+00:00 +1: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/opening_calendar_date_test.dart: SessionsRepository.closeSession bloque sous minimumPlayers en défense en profondeur
+00:00 +2: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/opening_calendar_date_test.dart: (tearDownAll)
+00:02 +2: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: (setUpAll)
+00:02 +2: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: empty group has no points
+00:03 +3: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: legacy ids and same date stay distinct
+00:03 +4: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: canonical aliases resolve without writing metadata
+00:03 +5: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: group isolation even when references collide
+00:03 +6: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: cancelled is retained and financial-only periods not added as sports
+00:03 +7: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: corrupted saved point errors instead of false pending
+00:03 +8: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:04 +9: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:04 +10: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:04 +11: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:04 +12: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:05 +13: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: 500 sessions read in batch without new metadata
+00:05 +14: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/history_finance_read_test.dart: (tearDownAll)
+00:21 +14: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: (setUpAll)
+00:21 +14: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:25 +15: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:25 +16: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +17: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +18: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +19: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +20: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +21: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +22: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finances_screen_test.dart: narrow table sorts, searches and exposes separate balances (false)
+00:26 +23: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +24: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +25: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +26: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +27: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +28: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +29: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +30: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +31: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +32: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +33: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +34: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +35: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +36: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +37: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +38: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +39: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +40: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +41: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +42: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +43: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +44: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:27 +45: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:28 +46: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:29 +47: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_report_test.dart: expected includes five contributions and assessed penalties
+00:29 +48: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +49: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +50: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +51: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +52: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +53: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:29 +54: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:30 +55: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter upToDate
+00:31 +56: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter inAdvance
+00:32 +57: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 search intersects filter without changing counters or cash
+00:34 +58: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 nickname, empty state and reset
+00:35 +59: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter selection is accessible and keyboard usable
+00:36 +60: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 0
+00:37 +61: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash -500
+00:37 +62: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 999999999999
+00:37 +63: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG04 detail exposes unnetted accounts and opening balance
+00:39 +64: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG04 penalty credit never hides contribution debt
+00:40 +65: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:40 +66: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:42 +67: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:44 +68: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:44 +69: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:44 +70: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:45 +71: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:45 +72: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:46 +73: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:46 +74: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:46 +75: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:46 +76: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:47 +77: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C01 compact, partial, received penalty and no implicit save
+00:47 +78: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C01 compact, partial, received penalty and no implicit save
+00:48 +79: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C01 compact, partial, received penalty and no implicit save
+00:48 +80: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-02 keep saved zero and partial contributions
+00:49 +81: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-02 keep saved zero and partial contributions
+00:50 +82: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:50 +83: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:51 +84: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:51 +85: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:52 +86: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:52 +87: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:54 +88: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:54 +89: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG07 group switch resets search and filter, ignores late report
+00:55 +90: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-04 initial prefill asks before discard
+00:55 +91: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:56 +92: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +93: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +94: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +95: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +96: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +97: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +98: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:57 +99: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:58 +100: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:58 +101: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF06 search empty state and amount retained
+00:59 +102: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF06 search empty state and amount retained
+00:59 +103: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+00:59 +104: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:00 +105: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:00 +106: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:01 +107: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:01 +108: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +109: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +110: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +111: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +112: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +113: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +114: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +115: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +116: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +117: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +118: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +119: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +120: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +121: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +122: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +123: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +124: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +125: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +126: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +127: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +128: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +129: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +130: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +131: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +132: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +133: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +134: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +135: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +136: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +137: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +138: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +139: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +140: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +141: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +142: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +143: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +144: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +145: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +146: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +147: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+01:02 +148: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF09 read only keeps values without mutation actions
+01:02 +149: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG09 existing period opens common financial route
+01:03 +150: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:03 +151: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:04 +152: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:04 +153: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:05 +154: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:05 +155: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+01:05 +156: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.3/true
+01:05 +157: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF08 add and remove expense changes saved totals
+01:06 +158: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF08 add and remove expense changes saved totals
+01:07 +159: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk back
+01:07 +160: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk back
+01:08 +161: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk back
+01:08 +162: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk back
+01:08 +163: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelled point never prefills
+01:09 +164: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.0/true
+01:09 +165: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:09 +166: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:10 +167: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:10 +168: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:11 +169: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:11 +170: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+01:12 +171: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling clears untouched prefills and can validate
+01:12 +172: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:12 +173: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:13 +174: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:13 +175: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:14 +176: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:14 +177: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: Bento uses real mobilization not active roster and ratio
+01:14 +178: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk rights
+01:14 +179: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:14 +180: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:14 +181: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:15 +182: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:15 +183: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:16 +184: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:16 +185: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:16 +186: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:17 +187: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:17 +188: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:17 +189: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:17 +190: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+01:17 +191: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+01:18 +192: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: group switch discards late data and stale record callback
+01:19 +193: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+01:19 +194: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+01:20 +195: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+01:20 +196: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C09 failed save retains bulk draft and retries
+01:21 +197: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C09 failed save retains bulk draft and retries
+01:22 +198: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C09 failed save retains bulk draft and retries
+01:23 +199: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF17 large text tabs and compact fixed footer
+01:23 +200: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: keyboard can focus and activate record action
+01:24 +201: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C09 save confirmation cannot write after group switch
+01:25 +202: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.0 dark=false
+01:25 +203: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: integrity verified at per-session level
+01:25 +204: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: integrity verified at per-session level
+01:25 +205: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/pack_c_widgets_test.dart: FormPillsRow et GroupRecordsSection s’affichent sans débordement à 320 dp / 200 %
+01:26 +206: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/pack_c_widgets_test.dart: FormPillsRow et GroupRecordsSection s’affichent sans débordement à 320 dp / 200 %
+01:26 +207: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/pack_c_widgets_test.dart: FormPillsRow et GroupRecordsSection s’affichent sans débordement à 320 dp / 200 %
+01:27 +208: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/pack_c_widgets_test.dart: FormPillsRow et GroupRecordsSection s’affichent sans débordement à 320 dp / 200 %
+01:27 +209: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.0 dark=true
+01:27 +210: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.0 dark=true
+01:27 +211: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C06 revoke rights during sanction detail
+01:27 +212: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: unknown classic goals not displayed as known total
+01:28 +213: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.3 dark=false
+01:28 +214: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.3 dark=false
+01:29 +215: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.3 dark=false
+01:29 +216: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.0 false
+01:29 +217: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C08 saved callback cannot mutate during validation
+01:30 +218: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C08 saved callback cannot mutate during validation
+01:30 +219: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C08 saved callback cannot mutate during validation
+01:31 +220: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 1.3 false
+01:31 +221: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=false
+01:31 +222: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=false
+01:32 +223: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=false
+01:32 +224: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 320.0 2.0 true
+01:32 +225: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=false
+01:34 +226: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=true
+01:34 +227: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=true
+01:34 +228: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+01:35 +229: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+01:35 +230: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+01:36 +231: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+01:36 +232: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+01:36 +233: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.0 dark=true
+01:37 +234: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.0 dark=true
+01:37 +235: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during normal
+01:38 +236: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 393.0 2.0 true
+01:38 +237: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.3 dark=false
+01:38 +238: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during bulk
+01:39 +239: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during bulk
+01:39 +240: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during bulk
+01:39 +241: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.3 dark=true
+01:39 +242: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 1.0 false
+01:40 +243: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+01:40 +244: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+01:41 +245: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+01:41 +246: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+01:41 +247: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_screen_test.dart: layout 1440.0 2.0 true
+01:41 +248: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 2.0 dark=true
+01:42 +249: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 2.0 dark=true
+01:43 +250: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during load
+01:43 +251: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_repository_test.dart: empty group retains roster without invented mobilization
+01:43 +252: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-01 clean point exits without confirmation
+01:43 +253: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-01 clean point exits without confirmation
+01:43 +254: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/false
+01:43 +255: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/false
+01:44 +256: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/false
+01:44 +257: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-02/04 dirty point stays with values on continue
+01:44 +258: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_repository_test.dart: read is immutable, 500 sessions bounded queries
+01:45 +259: /tmp/statoo-shared-v2-final-test/mobile/test/features/stats/stats_v2_repository_test.dart: read is immutable, 500 sessions bounded queries
+01:46 +260: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-03/05 system back asks before explicit discard
+01:46 +261: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-03/05 system back asks before explicit discard
+01:46 +262: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/true
+01:46 +263: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/true
+01:46 +264: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.0/true
+01:46 +265: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-09 reverting values clears dirty state
+01:46 +266: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-09 reverting values clears dirty state
+01:47 +267: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.0/true
+01:47 +268: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-14 success establishes a new clean baseline
+01:48 +269: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_screen_test.dart: UX02-14 success establishes a new clean baseline
+01:48 +270: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.3/false
+01:49 +271: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.3/true
+01:49 +272: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.3/true
+01:50 +273: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/2.0/false
+01:51 +274: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/2.0/false
+01:51 +275: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/2.0/true
+01:52 +276: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/2.0/true
+01:53 +277: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.0/false
+01:53 +278: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.0/false
+01:54 +279: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.0/true
+01:54 +280: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.0/true
+01:55 +281: /tmp/statoo-shared-v2-final-test/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.3/false
+01:56 +282: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1
+01:56 +283: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1
+01:57 +284: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1
+01:57 +285: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1
+01:57 +286: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: GroupEntryScreen: Créer un groupe navigue vers /creer-equipe sans ?partage=1
+01:58 +287: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_test.dart: OnboardingScreen renders first slide with Suivez vos matchs and Passer button
+01:58 +288: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_test.dart: OnboardingScreen renders first slide with Suivez vos matchs and Passer button
+01:59 +289: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_test.dart: OnboardingScreen renders first slide with Suivez vos matchs and Passer button
+01:59 +290: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: AddTeamPlayersScreen: terminer navigue directement vers / (accueil)
+01:59 +291: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_direct_home_test.dart: AddTeamPlayersScreen: terminer navigue directement vers / (accueil)
+01:59 +292: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/onboarding_test.dart: OnboardingScreen swipes to slide 2 and slide 3 showing Commencer button
+02:00 +293: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Proposition 1 affiche le hero terrain, les pilules, les 2 cartes et le pied hors ligne
+02:00 +294: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Proposition 1 affiche le hero terrain, les pilules, les 2 cartes et le pied hors ligne
+02:01 +295: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Actions Créer et Rejoindre naviguent vers les bonnes routes
+02:02 +296: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=1.0 dark=false
+02:02 +297: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=1.0 dark=true
+02:02 +298: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=1.3 dark=false
+02:02 +299: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=1.3 dark=true
+02:02 +300: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=2.0 dark=false
+02:02 +301: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=320.0 scale=2.0 dark=true
+02:02 +302: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=1.0 dark=false
+02:03 +303: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=1.0 dark=true
+02:03 +304: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=1.3 dark=false
+02:03 +305: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=1.3 dark=true
+02:03 +306: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=2.0 dark=false
+02:03 +307: /tmp/statoo-shared-v2-final-test/mobile/test/features/onboarding/group_entry_screen_test.dart: Responsive sans débordement width=393.0 scale=2.0 dark=true
+02:04 +308: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/decision_details_test.dart: D02-03 additions and removals differ from zero; unchanged values are expandable
+02:06 +309: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+02:06 +310: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: Admin active, copie, régénère puis révoque le code d’invitation lecture seule
+02:07 +311: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: ReadonlyInviteSection supporte 320 dp et texte 200 % sans débordement
+02:07 +312: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY09 provider réactif suit succès puis écriture sans invalider les données
+02:07 +313: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY09 provider réactif suit succès puis écriture sans invalider les données
+02:08 +314: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY09 provider réactif suit succès puis écriture sans invalider les données
+02:08 +315: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+02:08 +316: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+02:08 +317: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+02:08 +318: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+02:08 +319: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte same
+02:08 +320: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY12 modification locale nickname attend confirmation distante
+02:08 +321: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte group
+02:08 +322: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte group
+02:08 +323: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte group
+02:08 +324: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte group
+02:08 +325: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY01-03 local, protégé, expiré et cache non vérifié
+02:08 +326: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+02:08 +327: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+02:08 +328: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+02:08 +329: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+02:08 +330: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte account
+02:08 +331: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY06 conflict ne produit pas un faux succès
+02:08 +332: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+02:08 +333: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+02:09 +334: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+02:09 +335: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte server
+02:09 +336: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/sync_indicator_test.dart: SY06 enqueue retire immédiatement le succès
+02:09 +337: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte roles
+02:09 +338: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte expiry
+02:09 +339: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : copie différée et contexte logout
+02:09 +340: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès member
+02:09 +341: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès shared
+02:09 +342: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès expired
+02:09 +343: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: V2 invitation : aucune commande avec accès logout
+02:09 +344: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_invite_section_test.dart: (tearDownAll)
+02:16 +344: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +345: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +346: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +347: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +348: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +349: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +350: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +351: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +352: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +353: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +354: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +355: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +356: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +357: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:16 +358: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +359: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +360: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +361: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +362: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +363: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +364: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +365: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +366: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +367: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +368: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +369: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +370: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +371: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +372: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +373: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +374: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:17 +375: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+02:18 +376: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=true
+02:18 +377: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD03 first visit guards /bienvenue
+02:18 +378: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ORD03 first visit guards /groupe-partage?installation=1
+02:19 +379: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:19 +380: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:20 +381: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:20 +382: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:20 +383: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:20 +384: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF01 open player stats refresh after a remote match
+02:20 +385: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=true
+02:21 +386: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF02 open history receives new and corrected matches
+02:21 +387: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=true
+02:21 +388: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=true
+02:21 +389: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/player_sync_refresh_test.dart: REF03 deletable set refreshes after first remote participation
+02:21 +390: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ENT04 direct setup explains Admin and later responsibilities
+02:21 +391: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/group_entry_test.dart: ENT04 direct setup explains Admin and later responsibilities
+02:21 +392: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:21 +393: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:22 +394: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:22 +395: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:22 +396: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:22 +397: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:22 +398: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:24 +399: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:24 +400: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:24 +401: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: UX-003 refus de connexion : message explicite sans code HTTP
+02:24 +402: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:24 +403: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:24 +404: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:24 +405: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:24 +406: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +407: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +408: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +409: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +410: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +411: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +412: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +413: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+02:25 +414: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+02:26 +415: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+02:26 +416: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: CPT-06/07 individual creation requires member and responsibility
+02:26 +417: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:26 +418: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:26 +419: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:26 +420: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:26 +421: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:26 +422: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +423: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +424: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +425: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +426: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +427: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +428: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +429: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +430: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.joinReadonly normalise # et envoie invite_code à /groups/join-readonly
+02:27 +431: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel review
+02:27 +432: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: COL-ACC Collective member access COL-ACC-01/02 admin can access collective credentials from Comptes et rôles
+02:27 +433: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: COL-ACC Collective member access COL-ACC-01/02 admin can access collective credentials from Comptes et rôles
+02:27 +434: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_screen_test.dart: COL-ACC Collective member access COL-ACC-01/02 admin can access collective credentials from Comptes et rôles
+02:27 +435: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:27 +436: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +437: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +438: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +439: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +440: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +441: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +442: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:28 +443: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +444: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +445: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +446: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +447: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +448: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +449: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +450: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +451: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +452: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +453: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +454: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +455: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +456: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +457: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +458: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +459: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +460: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +461: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +462: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedService.rotateReadonlyInvite et revokeReadonlyInvite appellent les endpoints Admin
+02:29 +463: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/disconnect_test.dart: OUT06 repeated logout cancels the automatic timer
+02:30 +464: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/disconnect_test.dart: OUT06 repeated logout cancels the automatic timer
+02:30 +465: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +466: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +467: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +468: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +469: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +470: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +471: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +472: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +473: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +474: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +475: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +476: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +477: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:30 +478: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:31 +479: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:31 +480: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:31 +481: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:31 +482: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:31 +483: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:32 +484: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/readonly_join_test.dart: SharedGroupScreen: mode Accès membre (lecture seule) demande le code d’invitation sans identifiant/mot de passe
+02:32 +485: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.3 sombre=true
+02:32 +486: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 2.0 sombre=false
+02:32 +487: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 2.0 sombre=true
+02:32 +488: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=false
+02:33 +489: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/collective_access_test.dart: ACC01/04/05 remembers verified access across instances and checks current username on copy
+02:33 +490: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +491: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +492: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +493: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +494: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +495: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +496: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +497: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +498: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+02:33 +499: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=false
+02:33 +500: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=true
+02:33 +501: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=false
+02:33 +502: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=true
+02:33 +503: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles état=data à 320/200%
+02:34 +504: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles état=empty à 320/200%
+02:34 +505: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles état=loading à 320/200%
+02:34 +506: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles état=error à 320/200%
+02:34 +507: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/member_sync_test.dart: MEM01 repeated imports retain rename, cleared nickname and archive
+02:34 +508: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +509: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +510: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +511: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +512: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +513: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +514: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +515: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +516: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +517: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:34 +518: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+02:35 +519: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/shared_group_v2_test.dart: (tearDownAll)
+02:36 +519: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +520: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +521: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +522: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +523: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +524: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +525: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +526: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +527: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +528: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +529: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +530: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +531: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts identifiant vide = erreur locale et aucun appel reseau
+02:38 +532: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +533: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +534: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +535: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +536: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +537: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +538: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/lifecycle_sync_test.dart: PAR22 competing offline start is recoverable and does not block the outbox
+02:38 +539: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:38 +540: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:38 +541: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:39 +542: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:39 +543: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:39 +544: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+02:39 +545: /tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart: AddManagerBottomSheet - Validation et Toasts erreur backend 409 conflit affiche un showTopToast en haut
+unhandled error during finalization of test:
+/tmp/statoo-shared-v2-final-test/mobile/test/features/shared/manager_access_test.dart
+PathNotFoundException: Deletion failed, path = '/tmp/flutter_tools.VTFJHR/flutter_test_listener.WDIEBV' (OS Error: No such file or directory, errno = 2)
+#0      _Directory._deleteSync (dart:io/directory_impl.dart:216:7)
+#1      FileSystemEntity.deleteSync (dart:io/file_system_entity.dart:425:7)
+#2      ForwardingFileSystemEntity.deleteSync (package:file/src/forwarding/forwarding_file_system_entity.dart:70:16)
+#3      ErrorHandlingDirectory.deleteSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:716:22)
+#4      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1116:16)
+#5      ErrorHandlingDirectory.deleteSync (package:flutter_tools/src/base/error_handling_io.dart:715:12)
+#6      ErrorHandlingDirectory.deleteSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:716:22)
+#7      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1116:16)
+#8      ErrorHandlingDirectory.deleteSync (package:flutter_tools/src/base/error_handling_io.dart:715:12)
+#9      FlutterPlatform._createListenerDart.<anonymous closure> (package:flutter_tools/src/test/flutter_platform.dart:827:15)
+#10     FlutterPlatform._startTest.finalize (package:flutter_tools/src/test/flutter_platform.dart:597:26)
+<asynchronous suspension>
+#11     asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>
+
+unhandled error during finalization of test:
+/tmp/statoo-shared-v2-final-test/mobile/test/features/shared/recovery_and_manager_validation_test.dart
+PathNotFoundException: Deletion failed, path = '/tmp/flutter_tools.VTFJHR/flutter_test_listener.TEJKFL' (OS Error: No such file or directory, errno = 2)
+#0      _Directory._deleteSync (dart:io/directory_impl.dart:216:7)
+#1      FileSystemEntity.deleteSync (dart:io/file_system_entity.dart:425:7)
+#2      ForwardingFileSystemEntity.deleteSync (package:file/src/forwarding/forwarding_file_system_entity.dart:70:16)
+#3      ErrorHandlingDirectory.deleteSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:716:22)
+#4      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1116:16)
+#5      ErrorHandlingDirectory.deleteSync (package:flutter_tools/src/base/error_handling_io.dart:715:12)
+#6      ErrorHandlingDirectory.deleteSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:716:22)
+#7      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1116:16)
+#8      ErrorHandlingDirectory.deleteSync (package:flutter_tools/src/base/error_handling_io.dart:715:12)
+#9      FlutterPlatform._createListenerDart.<anonymous closure> (package:flutter_tools/src/test/flutter_platform.dart:827:15)
+#10     FlutterPlatform._startTest.finalize (package:flutter_tools/src/test/flutter_platform.dart:597:26)
+<asynchronous suspension>
+#11     asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>

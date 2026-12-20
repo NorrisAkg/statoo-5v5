@@ -144,7 +144,8 @@ Future<void> open(
     ),
   );
   await t.pumpAndSettle();
-  await t.tap(find.text('Ajouter un gestionnaire'));
+  await revealManager(t);
+    await t.tap(find.text('Ajouter un gestionnaire'));
   await t.pumpAndSettle();
   await t.tap(find.widgetWithText(TextField, 'Membre'));
   await t.pumpAndSettle();
@@ -162,6 +163,15 @@ Future<void> fill(
   final identifiantField = find.widgetWithText(TextField, 'Identifiant');
   await t.enterText(identifiantField, name);
   expect(find.byType(TextField), findsNWidgets(2));
+}
+
+Future<void> revealManager(WidgetTester tester) async {
+  final target = find.text('Ajouter un gestionnaire');
+  for (var i = 0; i < 40 && target.hitTestable().evaluate().isEmpty; i++) {
+    await tester.drag(find.byType(ListView).first, const Offset(0, -160));
+    await tester.pumpAndSettle();
+  }
+  expect(target.hitTestable(), findsOneWidget);
 }
 
 void main() {
@@ -294,7 +304,8 @@ void main() {
         ),
       );
       await t.pumpAndSettle();
-      await t.tap(find.text('Ajouter un gestionnaire'));
+      await revealManager(t);
+    await t.tap(find.text('Ajouter un gestionnaire'));
       await t.pumpAndSettle();
       final memberField = find.widgetWithText(TextField, 'Membre');
       expect(memberField, findsOneWidget);
@@ -392,6 +403,7 @@ void main() {
       ),
     );
     await t.pumpAndSettle();
+    await revealManager(t);
     await t.tap(find.text('Ajouter un gestionnaire'));
     await t.pumpAndSettle();
     await t.tap(find.widgetWithText(TextField, 'Membre'));
@@ -434,7 +446,8 @@ void main() {
               ),
             );
             await t.pumpAndSettle();
-            await t.tap(find.text('Ajouter un gestionnaire'));
+            await revealManager(t);
+    await t.tap(find.text('Ajouter un gestionnaire'));
             await t.pumpAndSettle();
             await t.tap(find.widgetWithText(TextField, 'Membre'));
             await t.pumpAndSettle();
@@ -489,7 +502,8 @@ void main() {
         );
         await t.pumpAndSettle();
 
-        await t.tap(find.text('Ajouter un gestionnaire'));
+        await revealManager(t);
+    await t.tap(find.text('Ajouter un gestionnaire'));
         await t.pumpAndSettle();
 
         // Must be a Modal BottomSheet and NOT an AlertDialog
@@ -535,7 +549,8 @@ void main() {
         );
         await t.pumpAndSettle();
 
-        await t.tap(find.text('Ajouter un gestionnaire'));
+        await revealManager(t);
+    await t.tap(find.text('Ajouter un gestionnaire'));
         await t.pumpAndSettle();
 
         expect(find.byType(BottomSheet), findsOneWidget);
@@ -572,11 +587,7 @@ void main() {
         );
         await t.pumpAndSettle();
 
-        await t.scrollUntilVisible(
-          find.text('Ajouter un gestionnaire').first,
-          100,
-          scrollable: find.byType(Scrollable).first,
-        );
+        await revealManager(t);
         await t.tap(find.text('Ajouter un gestionnaire').first);
         await t.pumpAndSettle();
 

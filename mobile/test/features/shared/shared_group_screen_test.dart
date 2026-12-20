@@ -220,6 +220,14 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('Notre groupe'), findsOneWidget);
+      if (admin) {
+        final target = find.text('Ajouter un gestionnaire');
+        for (var i = 0; i < 30 && target.hitTestable().evaluate().isEmpty; i++) {
+          await tester.drag(find.byType(ListView).first, const Offset(0, -160));
+          await tester.pumpAndSettle();
+        }
+        expect(target.hitTestable(), findsOneWidget);
+      }
       expect(
         find.text('Comptes et rôles'),
         admin ? findsOneWidget : findsNothing,

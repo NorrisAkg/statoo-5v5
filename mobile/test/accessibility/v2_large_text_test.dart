@@ -277,7 +277,7 @@ void main() {
               expect(
                 find.ancestor(
                   of: find.text(
-                    'Basculez entre vos groupes ou créez-en un nouveau',
+                    'Basculez entre vos groupes, créez-en un ou rejoignez un groupe partagé.',
                   ),
                   matching: find.byType(Scrollable),
                 ),

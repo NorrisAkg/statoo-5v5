@@ -1,0 +1,301 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 statut réactif à expiration sans changer le groupe affiché
+00:01 +1: V2 invitation expirée désactivée et explicite
+00:01 +2: V2 état réel local
+00:01 +3: V2 état réel reconnect
+00:01 +4: V2 état réel unverified
+00:01 +5: V2 état réel syncing
+00:01 +6: V2 état réel pending
+00:01 +7: V2 état réel review
+00:01 +8: V2 état réel retry
+00:01 +9: V2 état réel upToDate
+00:01 +10: V2 copie uniquement ID avec confirmation après le presse-papiers
+00:02 +11: V2 refus presse-papiers affiché sans faux succès
+00:02 +12: V2 copie différée : contexte group invalide le succès
+00:02 +13: V2 copie différée : contexte account invalide le succès
+00:02 +14: V2 copie différée : contexte server invalide le succès
+00:02 +15: V2 copie différée : contexte logout invalide le succès
+00:02 +16: V2 copie différée : contexte unmount invalide le succès
+00:02 +17: V2 copie différée : contexte group-inplace invalide le succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Identifiant copié": [
+            Text("Identifiant copié", inherit: true, color: Color(alpha: 1.0000, red: 0.0510, green:
+0.4314, blue: 0.2431, colorSpace: ColorSpace.sRGB), height: 1.5x, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:229:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 229
+The test description was:
+  V2 copie différée : contexte group-inplace invalide le succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +17 -1: V2 copie différée : contexte group-inplace invalide le succès [E]
+  Test failed. See exception logs above.
+  The test description was: V2 copie différée : contexte group-inplace invalide le succès
+
+00:03 +17 -1: V2 copie différée : contexte account-inplace invalide le succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Identifiant copié": [
+            Text("Identifiant copié", inherit: true, color: Color(alpha: 1.0000, red: 0.0510, green:
+0.4314, blue: 0.2431, colorSpace: ColorSpace.sRGB), height: 1.5x, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:229:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 229
+The test description was:
+  V2 copie différée : contexte account-inplace invalide le succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +17 -2: V2 copie différée : contexte account-inplace invalide le succès [E]
+  Test failed. See exception logs above.
+  The test description was: V2 copie différée : contexte account-inplace invalide le succès
+
+00:03 +17 -2: V2 copie différée : contexte token invalide le succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Identifiant copié": [
+            Text("Identifiant copié", inherit: true, color: Color(alpha: 1.0000, red: 0.0510, green:
+0.4314, blue: 0.2431, colorSpace: ColorSpace.sRGB), height: 1.5x, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:229:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 229
+The test description was:
+  V2 copie différée : contexte token invalide le succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +17 -3: V2 copie différée : contexte token invalide le succès [E]
+  Test failed. See exception logs above.
+  The test description was: V2 copie différée : contexte token invalide le succès
+
+00:03 +17 -3: V2 invitation visible uniquement admin individuel [ADMIN] collectif=false
+00:04 +18 -3: V2 invitation visible uniquement admin individuel [ADMIN] collectif=true
+00:04 +19 -3: V2 invitation visible uniquement admin individuel [TR] collectif=false
+00:04 +20 -3: V2 invitation visible uniquement admin individuel [TR] collectif=true
+00:04 +21 -3: V2 invitation visible uniquement admin individuel [PDT] collectif=false
+00:04 +22 -3: V2 invitation visible uniquement admin individuel [PDT] collectif=true
+00:04 +23 -3: V2 invitation visible uniquement admin individuel [MEMBER] collectif=false
+00:04 +24 -3: V2 invitation visible uniquement admin individuel [MEMBER] collectif=true
+00:04 +25 -3: V2 invitation visible uniquement admin individuel [] collectif=false
+00:04 +26 -3: V2 invitation visible uniquement admin individuel [] collectif=true
+00:04 +27 -3: V2 identité cadrée 320.0 1.0 sombre=false
+00:05 +28 -3: V2 identité cadrée 320.0 1.0 sombre=true
+00:05 +29 -3: V2 identité cadrée 320.0 1.3 sombre=false
+00:05 +30 -3: V2 identité cadrée 320.0 1.3 sombre=true
+00:05 +31 -3: V2 identité cadrée 320.0 2.0 sombre=false
+00:05 +32 -3: V2 identité cadrée 320.0 2.0 sombre=true
+00:05 +33 -3: V2 identité cadrée 393.0 1.0 sombre=false
+00:06 +34 -3: V2 identité cadrée 393.0 1.0 sombre=true
+00:06 +35 -3: V2 identité cadrée 393.0 1.3 sombre=false
+00:06 +36 -3: V2 identité cadrée 393.0 1.3 sombre=true
+00:06 +37 -3: V2 identité cadrée 393.0 2.0 sombre=false
+00:06 +38 -3: V2 identité cadrée 393.0 2.0 sombre=true
+00:06 +39 -3: V2 identité cadrée 1440.0 1.0 sombre=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 1.0 sombre=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +39 -4: V2 identité cadrée 1440.0 1.0 sombre=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 1.0 sombre=false
+
+00:06 +39 -4: V2 identité cadrée 1440.0 1.0 sombre=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 1.0 sombre=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +39 -5: V2 identité cadrée 1440.0 1.0 sombre=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 1.0 sombre=true
+
+00:07 +39 -5: V2 identité cadrée 1440.0 1.3 sombre=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 1.3 sombre=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +39 -6: V2 identité cadrée 1440.0 1.3 sombre=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 1.3 sombre=false
+
+00:07 +39 -6: V2 identité cadrée 1440.0 1.3 sombre=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 1.3 sombre=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +39 -7: V2 identité cadrée 1440.0 1.3 sombre=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 1.3 sombre=true
+
+00:07 +39 -7: V2 identité cadrée 1440.0 2.0 sombre=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 2.0 sombre=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +39 -8: V2 identité cadrée 1440.0 2.0 sombre=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 2.0 sombre=false
+
+00:07 +39 -8: V2 identité cadrée 1440.0 2.0 sombre=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <728>
+  Actual: <1408.0>
+   Which: is not a value less than or equal to <728>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart:278:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart line 278
+The test description was:
+  V2 identité cadrée 1440.0 2.0 sombre=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +39 -9: V2 identité cadrée 1440.0 2.0 sombre=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 identité cadrée 1440.0 2.0 sombre=true
+
+00:08 +39 -9: V2 sélecteur rejoindre et créer accessibles état=data à 320/200%
+00:08 +40 -9: V2 sélecteur rejoindre et créer accessibles état=empty à 320/200%
+00:08 +41 -9: V2 sélecteur rejoindre et créer accessibles état=loading à 320/200%
+00:08 +42 -9: V2 sélecteur rejoindre et créer accessibles état=error à 320/200%
+00:08 +43 -9: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+00:08 +44 -9: (tearDownAll)
+00:08 +44 -9: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte account-inplace invalide le succès
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte group-inplace invalide le succès
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte token invalide le succès
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=false
+  ... and 5 more
