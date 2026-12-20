@@ -1,0 +1,71 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/ranking/podium_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: R01 0 real positions without duplicates
+00:00 +1: R01 1 real positions without duplicates
+00:01 +2: R01 2 real positions without duplicates
+00:01 +3: R01 3 real positions without duplicates
+00:01 +4: R01 5 real positions without duplicates
+00:01 +5: R02 canonical rank wins over incoming order and points
+00:01 +6: R02 missing rank never invents bronze
+00:01 +7: R03 podium retains real performances and nickname
+00:01 +8: R03 exact points and match count 0
+00:01 +9: R03 exact points and match count 999999999
+00:01 +10: R04 navigate real player 1
+00:02 +11: R04 navigate real player 2
+00:02 +12: R04 navigate real player 3
+00:02 +13: R04 navigate real player 4
+00:02 +14: R04 navigate real player 5
+00:02 +15: R04 keyboard activates the first podium player
+00:02 +16: R05 error remains generic and retry reloads source
+00:02 +17: R05 cached podium hidden while loading and error
+00:03 +18: R05 refresh updates canonical ranks
+00:03 +19: R06 form loading never hides standings or invents form
+00:03 +20: R06 form error never hides standings or invents form
+00:03 +21: R06 form empty never hides standings or invents form
+00:03 +22: R06 refresh hides old form until it resolves
+00:03 +23: R07 group change ignores late standings and old form
+00:03 +24: R07 late form cannot contaminate another group
+00:03 +25: R05 failed refresh settles with recoverable UI
+00:03 +26: R07 month change keeps real scoped provider
+00:03 +27: R07 no team does not query ranking repository
+00:03 +28: R08 shared avatar source and fallback null
+00:03 +29: R08 shared avatar source and fallback data:image/png;base64,not-an-image
+00:04 +30: R09 review keeps large point total whole at 320/200
+00:04 +31: R09 320.0/1.0/false/long=false
+00:04 +32: R09 320.0/1.0/false/long=true
+00:04 +33: R09 320.0/1.0/true/long=false
+00:04 +34: R09 320.0/1.0/true/long=true
+00:04 +35: R09 320.0/1.3/false/long=false
+00:04 +36: R09 320.0/1.3/false/long=true
+00:04 +37: R09 320.0/1.3/true/long=false
+00:05 +38: R09 320.0/1.3/true/long=true
+00:05 +39: R09 320.0/2.0/false/long=false
+00:05 +40: R09 320.0/2.0/false/long=true
+00:05 +41: R09 320.0/2.0/true/long=false
+00:05 +42: R09 320.0/2.0/true/long=true
+00:05 +43: R09 393.0/1.0/false/long=false
+00:06 +44: R09 393.0/1.0/false/long=true
+00:06 +45: R09 393.0/1.0/true/long=false
+00:06 +46: R09 393.0/1.0/true/long=true
+00:06 +47: R09 393.0/1.3/false/long=false
+00:06 +48: R09 393.0/1.3/false/long=true
+00:06 +49: R09 393.0/1.3/true/long=false
+00:06 +50: R09 393.0/1.3/true/long=true
+00:07 +51: R09 393.0/2.0/false/long=false
+00:07 +52: R09 393.0/2.0/false/long=true
+00:07 +53: R09 393.0/2.0/true/long=false
+00:07 +54: R09 393.0/2.0/true/long=true
+00:07 +55: R09 1440.0/1.0/false/long=false
+00:07 +56: R09 1440.0/1.0/false/long=true
+00:08 +57: R09 1440.0/1.0/true/long=false
+00:08 +58: R09 1440.0/1.0/true/long=true
+00:08 +59: R09 1440.0/1.3/false/long=false
+00:08 +60: R09 1440.0/1.3/false/long=true
+00:09 +61: R09 1440.0/1.3/true/long=false
+00:09 +62: R09 1440.0/1.3/true/long=true
+00:09 +63: R09 1440.0/2.0/false/long=false
+00:09 +64: R09 1440.0/2.0/false/long=true
+00:09 +65: R09 1440.0/2.0/true/long=false
+00:10 +66: R09 1440.0/2.0/true/long=true
+00:10 +67: (tearDownAll)
+00:10 +67: All tests passed!

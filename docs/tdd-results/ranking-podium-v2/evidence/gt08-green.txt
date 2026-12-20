@@ -1,0 +1,6 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/accessibility/v2_large_text_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: ranking 393.0 x1.0 light
+00:01 +1: ranking 393.0 x1.0 dark
+00:01 +2: (tearDownAll)
+00:01 +2: All tests passed!

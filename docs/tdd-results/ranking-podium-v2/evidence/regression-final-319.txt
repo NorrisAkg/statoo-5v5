@@ -1,0 +1,329 @@
+00:00 +0: loading /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart
+00:00 +0: /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart: computePlayerForms calcule les 5 derniers résultats et le delta de rang entre N-1 et N
+00:00 +1: /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart: computePlayerForms limite la forme récente aux 5 derniers matchs
+00:00 +2: /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart: PlayerFormRepository isole strictement par team_id
+00:00 +3: /tmp/statoo-podium-isolated/mobile/test/features/ranking/player_form_test.dart: (tearDownAll)
+00:01 +3: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: (setUpAll)
+00:01 +3: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 0 real positions without duplicates
+00:02 +4: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 0 real positions without duplicates
+00:02 +5: /tmp/statoo-podium-isolated/mobile/test/features/ranking/monthly_mvp_repository_test.dart: Monthly Rankings & MVP Repository Tests getMvpRanking calculates correct scores, eligibility and ordering
+00:02 +6: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 1 real positions without duplicates
+00:02 +7: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 1 real positions without duplicates
+00:02 +8: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 1 real positions without duplicates
+00:02 +9: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 1 real positions without duplicates
+00:02 +10: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 1 real positions without duplicates
+00:02 +11: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 2 real positions without duplicates
+00:02 +12: /tmp/statoo-podium-isolated/mobile/test/features/ranking/multi_tenant_isolation_and_archived_players_test.dart: Multi-tenant isolation and archived players in standings (Chantier 4) v_standings preserves archived players with their historical points and stats
+00:02 +13: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 3 real positions without duplicates
+00:02 +14: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 3 real positions without duplicates
+00:02 +15: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 3 real positions without duplicates
+00:02 +16: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R01 5 real positions without duplicates
+00:02 +17: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R02 canonical rank wins over incoming order and points
+00:03 +18: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R02 missing rank never invents bronze
+00:03 +19: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R03 podium retains real performances and nickname
+00:03 +20: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R03 exact points and match count 0
+00:03 +21: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R03 exact points and match count 999999999
+00:03 +22: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 navigate real player 1
+00:03 +23: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 navigate real player 2
+00:03 +24: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 navigate real player 3
+00:03 +25: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 navigate real player 4
+00:03 +26: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 navigate real player 5
+00:04 +27: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R04 keyboard activates the first podium player
+00:04 +28: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 error remains generic and retry reloads source
+00:04 +29: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +30: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +31: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +32: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +33: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +34: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +35: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +36: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +37: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 cached podium hidden while loading and error
+00:04 +38: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_calculator_test.dart: MvpCalculator eligibility rules when totalSessions is 1, player with 1 match is eligible
+00:04 +39: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +40: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +41: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +42: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +43: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +44: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +45: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:04 +46: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 refresh updates canonical ranks
+00:05 +47: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R06 form loading never hides standings or invents form
+00:05 +48: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R06 form error never hides standings or invents form
+00:05 +49: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R06 form empty never hides standings or invents form
+00:05 +50: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R06 refresh hides old form until it resolves
+00:05 +51: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R07 group change ignores late standings and old form
+00:05 +52: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R07 late form cannot contaminate another group
+00:05 +53: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R05 failed refresh settles with recoverable UI
+00:05 +54: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R07 month change keeps real scoped provider
+00:05 +55: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R07 no team does not query ranking repository
+00:05 +56: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R08 shared avatar source and fallback null
+00:05 +57: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R08 shared avatar source and fallback data:image/png;base64,not-an-image
+00:05 +58: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 review keeps large point total whole at 320/200
+00:05 +59: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.0/false/long=false
+00:06 +60: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.0/false/long=true
+00:06 +61: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.0/true/long=false
+00:06 +62: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.0/true/long=true
+00:06 +63: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.3/false/long=false
+00:06 +64: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.3/false/long=true
+00:06 +65: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.3/true/long=false
+00:06 +66: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/1.3/true/long=true
+00:07 +67: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/2.0/false/long=false
+00:07 +68: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/2.0/false/long=true
+00:07 +69: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/2.0/true/long=false
+00:07 +70: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 320.0/2.0/true/long=true
+00:07 +71: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_per_match_view_test.dart: archived players are excluded from the points per match standings
+00:07 +72: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/false/long=false
+00:07 +73: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/false/long=false
+00:07 +74: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/false/long=false
+00:07 +75: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/false/long=true
+00:07 +76: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/true/long=false
+00:07 +77: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.0/true/long=true
+00:07 +78: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.3/false/long=false
+00:08 +79: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.3/false/long=true
+00:08 +80: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.3/true/long=false
+00:08 +81: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/1.3/true/long=true
+00:08 +82: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/2.0/false/long=false
+00:08 +83: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/2.0/false/long=true
+00:08 +84: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/2.0/true/long=false
+00:08 +85: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 393.0/2.0/true/long=true
+00:08 +86: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.0/false/long=false
+00:08 +87: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.0/false/long=true
+00:08 +88: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.0/true/long=false
+00:09 +89: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.0/true/long=true
+00:09 +90: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.3/false/long=false
+00:09 +91: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.3/false/long=true
+00:09 +92: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.3/true/long=false
+00:09 +93: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/1.3/true/long=true
+00:09 +94: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/2.0/false/long=false
+00:09 +95: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/2.0/false/long=true
+00:09 +96: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/2.0/true/long=false
+00:09 +97: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: R09 1440.0/2.0/true/long=true
+00:09 +98: /tmp/statoo-podium-isolated/mobile/test/features/ranking/podium_v2_test.dart: (tearDownAll)
+00:12 +98: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: (setUpAll)
+00:12 +98: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: Lot 5 — StandingsScreen segmented switcher uses onPrimary contrast & >= 48dp height
+00:12 +99: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: Lot 5 — StatsScreen uses shared AppErrorState on provider failure
+00:13 +100: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_stats_v2_lot5_test.dart: (tearDownAll)
+00:13 +100: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +101: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +102: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +103: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +104: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +105: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +106: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +107: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +108: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:14 +109: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) renders Championship with 5 tabs and switches to MVP du mois view
+00:15 +110: /tmp/statoo-podium-isolated/mobile/test/features/ranking/mvp_tab_test.dart: StandingsScreen 2 View Modes (Championnat & MVP du mois) shows empty state when no matches in selected month
+00:21 +111: /tmp/statoo-podium-isolated/mobile/test/features/ranking/application/stats_export_service_test.dart: StatsExportService export nominal saison complète génère le bon nom et transmet le CSV
+00:21 +112: /tmp/statoo-podium-isolated/mobile/test/features/ranking/application/stats_export_service_test.dart: StatsExportService export filtré par mois génère le format classement_<team>_<mois>_<timestamp>.csv
+00:21 +113: /tmp/statoo-podium-isolated/mobile/test/features/ranking/application/stats_export_service_test.dart: StatsExportService gestion du cas vide (aucun joueur classé) : StatsExportResult.empty() et pas d'export
+00:21 +114: /tmp/statoo-podium-isolated/mobile/test/features/ranking/application/stats_export_service_test.dart: StatsExportService isolation multi-tenant : vérifie que le repository est interrogé avec le teamId exact
+00:21 +115: /tmp/statoo-podium-isolated/mobile/test/features/ranking/application/stats_export_service_test.dart: StatsExportService lève une StateError si teamId est null ou vide
+00:24 +116: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views StandingEntry parses correctly from v_standings row
+00:24 +117: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views StandingPerMatchEntry parses correctly from v_standings_per_match row
+00:24 +118: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views StandingPerMatchEntry handles non-eligible player correctly
+00:24 +119: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views ScorerEntry parses correctly from v_top_scorers row
+00:24 +120: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views AssistEntry parses correctly from v_top_assists row
+00:24 +121: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views CardEntry parses correctly from v_top_cards row
+00:24 +122: /tmp/statoo-podium-isolated/mobile/test/features/ranking/ranking_models_test.dart: Ranking domain models deserialization from SQL views MvpEntry parses correctly from row
+00:26 +123: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +124: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +125: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +126: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +127: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +128: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +129: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +130: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +131: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:27 +132: /tmp/statoo-podium-isolated/mobile/test/features/ranking/standings_screen_test.dart: StandingsScreen Cartons tab renders all 5 tabs including Cartons and navigates to Cartons view
+00:28 +133: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: (setUpAll)
+00:29 +133: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.0 light
+00:30 +134: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x1.3 light
+00:30 +135: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 320.0 x2.0 light
+00:30 +136: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x1.0 light
+00:30 +137: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x1.3 light
+00:30 +138: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 393.0 x2.0 light
+00:30 +139: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.0 light
+00:30 +140: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.3 light
+00:30 +141: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 light
+00:30 +142: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:30 +143: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:30 +144: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:31 +145: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:31 +146: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:31 +147: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:31 +148: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.0
+00:31 +149: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.0 dark
+00:31 +150: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=false scale=1.3
+00:31 +151: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.3 dark
+00:31 +152: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x1.3 dark
+00:31 +153: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=false dark=true scale=1.0
+00:31 +154: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 dark
+00:31 +155: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 dark
+00:31 +156: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: players 1440.0 x2.0 dark
+00:31 +157: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT12 initiale entière wrapper=true dark=false scale=1.0
+00:31 +158: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +159: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +160: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +161: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +162: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +163: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +164: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +165: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +166: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +167: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +168: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +169: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +170: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +171: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 light
+00:31 +172: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:31 +173: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:31 +174: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +175: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +176: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +177: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +178: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +179: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +180: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +181: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=false
+00:32 +182: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT13 portrait réel stable et fallback lisible valid=true scale=1.3
+00:32 +183: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT13 portrait réel stable et fallback lisible valid=true scale=1.3
+00:32 +184: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.0 dark=true
+00:32 +185: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.3 light
+00:32 +186: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_avatar_test.dart: GT13 portrait réel stable et fallback lisible valid=true scale=2.0
+00:32 +187: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.3 dark=false
+00:32 +188: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.3 dark=false
+00:32 +189: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.3 dark=false
+00:32 +190: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x1.0 dark
+00:32 +191: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.3 dark=true
+00:32 +192: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 1.3 dark=true
+00:32 +193: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 320.0 x2.0 dark
+00:33 +194: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 2.0 dark=false
+00:33 +195: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 2.0 dark=false
+00:33 +196: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 393.0 x1.3 dark
+00:33 +197: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 2.0 dark=true
+00:33 +198: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 320.0 2.0 dark=true
+00:33 +199: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x1.0 dark
+00:33 +200: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 393.0 1.0 dark=false
+00:33 +201: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 393.0 1.0 dark=false
+00:33 +202: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: ranking 1440.0 x2.0 dark
+00:33 +203: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 393.0 1.0 dark=true
+00:33 +204: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 light
+00:33 +205: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 light
+00:33 +206: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 light
+00:33 +207: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: avatar fits 393.0 2.0 dark=false
+00:33 +208: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.3 light
+00:34 +209: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.3 light
+00:34 +210: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: changed source does not display previous portrait while loading
+00:34 +211: /tmp/statoo-podium-isolated/mobile/test/core/media/player_photo_test.dart: changed source does not display previous portrait while loading
+00:34 +212: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.0 light
+00:34 +213: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.0 light
+00:34 +214: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.3 light
+00:34 +215: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x2.0 light
+00:34 +216: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.0 light
+00:35 +217: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.3 light
+00:35 +218: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x2.0 light
+00:35 +219: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.0 dark
+00:35 +220: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x1.3 dark
+00:36 +221: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 320.0 x2.0 dark
+00:36 +222: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.0 dark
+00:36 +223: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x1.3 dark
+00:36 +224: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 393.0 x2.0 dark
+00:36 +225: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.0 dark
+00:36 +226: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x1.3 dark
+00:36 +227: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: settings 1440.0 x2.0 dark
+00:37 +228: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.0 light
+00:37 +229: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.3 light
+00:37 +230: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x2.0 light
+00:37 +231: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.0 light
+00:37 +232: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.3 light
+00:37 +233: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x2.0 light
+00:37 +234: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.0 light
+00:37 +235: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.3 light
+00:37 +236: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x2.0 light
+00:37 +237: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.0 dark
+00:37 +238: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x1.3 dark
+00:37 +239: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 320.0 x2.0 dark
+00:37 +240: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.0 dark
+00:37 +241: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x1.3 dark
+00:37 +242: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 393.0 x2.0 dark
+00:37 +243: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.0 dark
+00:37 +244: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x1.3 dark
+00:38 +245: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: switcher 1440.0 x2.0 dark
+00:38 +246: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.0 light
+00:38 +247: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.3 light
+00:38 +248: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x2.0 light
+00:38 +249: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.0 light
+00:38 +250: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.3 light
+00:38 +251: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x2.0 light
+00:38 +252: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.0 light
+00:38 +253: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.3 light
+00:38 +254: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x2.0 light
+00:38 +255: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.0 dark
+00:38 +256: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x1.3 dark
+00:38 +257: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 320.0 x2.0 dark
+00:38 +258: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.0 dark
+00:38 +259: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x1.3 dark
+00:39 +260: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 393.0 x2.0 dark
+00:39 +261: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.0 dark
+00:39 +262: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x1.3 dark
+00:39 +263: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: history 1440.0 x2.0 dark
+00:39 +264: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.0 light
+00:39 +265: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.3 light
+00:39 +266: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x2.0 light
+00:39 +267: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.0 light
+00:39 +268: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.3 light
+00:39 +269: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x2.0 light
+00:39 +270: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.0 light
+00:39 +271: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.3 light
+00:39 +272: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x2.0 light
+00:39 +273: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.0 dark
+00:39 +274: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x1.3 dark
+00:39 +275: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 320.0 x2.0 dark
+00:40 +276: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.0 dark
+00:40 +277: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x1.3 dark
+00:40 +278: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 393.0 x2.0 dark
+00:40 +279: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.0 dark
+00:40 +280: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x1.3 dark
+00:40 +281: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-classic 1440.0 x2.0 dark
+00:40 +282: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.0 light
+00:40 +283: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.3 light
+00:40 +284: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x2.0 light
+00:40 +285: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.0 light
+00:40 +286: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.3 light
+00:40 +287: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x2.0 light
+00:40 +288: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.0 light
+00:40 +289: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.3 light
+00:40 +290: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x2.0 light
+00:40 +291: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.0 dark
+00:40 +292: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x1.3 dark
+00:41 +293: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 320.0 x2.0 dark
+00:41 +294: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.0 dark
+00:41 +295: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x1.3 dark
+00:41 +296: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 393.0 x2.0 dark
+00:41 +297: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.0 dark
+00:41 +298: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x1.3 dark
+00:41 +299: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: detail-tournament 1440.0 x2.0 dark
+00:41 +300: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.0 light
+00:41 +301: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.3 light
+00:41 +302: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x2.0 light
+00:41 +303: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.0 light
+00:41 +304: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.3 light
+00:41 +305: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x2.0 light
+00:41 +306: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.0 light
+00:41 +307: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.3 light
+00:41 +308: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x2.0 light
+00:41 +309: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.0 dark
+00:41 +310: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x1.3 dark
+00:41 +311: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 320.0 x2.0 dark
+00:41 +312: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.0 dark
+00:41 +313: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x1.3 dark
+00:42 +314: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 393.0 x2.0 dark
+00:42 +315: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.0 dark
+00:42 +316: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x1.3 dark
+00:42 +317: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: live 1440.0 x2.0 dark
+00:42 +318: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: GT01 cinq résultats restent des pastilles compactes
+00:42 +319: /tmp/statoo-podium-isolated/mobile/test/accessibility/v2_large_text_test.dart: (tearDownAll)
+00:42 +319: All tests passed!

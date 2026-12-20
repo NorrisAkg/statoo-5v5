@@ -4,9 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:remixicon/remixicon.dart';
 import 'package:statoo/core/theme/app_theme.dart';
-import 'package:statoo/core/widgets/initial_avatar.dart';
+import 'package:statoo/core/widgets/player_avatar.dart';
 import 'package:statoo/features/finance/application/finance_providers.dart';
 import 'package:statoo/features/finance/domain/financial_report.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
@@ -225,15 +224,37 @@ void main() {
               );
             }
             if (entry.key == 'ranking' && width == 393 && scale == 1) {
-              expect(
-                (tester.getCenter(find.byType(InitialAvatar).first).dy -
-                        tester
-                            .getCenter(find.byIcon(Remix.medal_fill).first)
-                            .dy)
-                    .abs(),
-                lessThan(25),
-                reason: 'GT08 rang et avatar restent groupés au format normal',
-              );
+              for (final player in standings.take(3)) {
+                final card = find.byKey(
+                  Key('ranking_podium_${player.playerId}'),
+                );
+                final avatar = find.descendant(
+                  of: card,
+                  matching: find.byType(PlayerAvatar),
+                );
+                final rank = find.descendant(
+                  of: card,
+                  matching: find.text('#${player.rank}'),
+                );
+                expect(avatar, findsOneWidget);
+                expect(rank, findsOneWidget);
+                expect(
+                  find.descendant(of: card, matching: find.text(player.name)),
+                  findsOneWidget,
+                );
+                expect(
+                  (tester.getCenter(avatar).dx - tester.getCenter(rank).dx)
+                      .abs(),
+                  lessThan(1),
+                  reason: 'GT08 rang et avatar restent associés dans la même colonne du podium',
+                );
+                expect(
+                  tester.getTopLeft(rank).dy,
+                  greaterThanOrEqualTo(tester.getBottomLeft(avatar).dy),
+                  reason:
+                      'GT08 le rang ne recouvre pas le portrait dans le podium',
+                );
+              }
             }
             if (entry.key == 'history') {
               expect(

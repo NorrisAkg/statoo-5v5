@@ -5,6 +5,7 @@ import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_row.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../application/ranking_providers.dart';
 import '../domain/assist_entry.dart';
@@ -16,6 +17,7 @@ import '../domain/standing_entry.dart';
 import '../domain/standing_per_match_entry.dart';
 import 'form_pills_row.dart';
 import 'mvp_rules_bottom_sheet.dart';
+import 'ranking_podium.dart';
 
 class StandingsScreen extends ConsumerWidget {
   const StandingsScreen({super.key});
@@ -196,37 +198,97 @@ class _PointsTab extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final standingsAsync = ref.watch(standingsProvider);
 
+    final formsAsync = ref.watch(playerFormsProvider);
+    final forms = !formsAsync.isLoading && !formsAsync.hasError
+        ? formsAsync.value ?? const <String, PlayerFormInfo>{}
+        : const <String, PlayerFormInfo>{};
+    final standings = <StandingEntry>[
+      if (!standingsAsync.isLoading && !standingsAsync.hasError)
+        ...?standingsAsync.value,
+    ]..sort((a, b) => a.rank.compareTo(b.rank));
+    final leaders = standings.where((e) => e.rank >= 1 && e.rank <= 3).toList();
+    final remaining = standings.where((e) => e.rank < 1 || e.rank > 3).toList();
+    final header = <Widget>[
+      if (standingsAsync.isLoading)
+        const Padding(
+          padding: EdgeInsets.all(48),
+          child: Center(child: CircularProgressIndicator()),
+        )
+      else if (standingsAsync.hasError)
+        AppErrorState(
+          message: 'Impossible de charger le classement.',
+          onRetry: () => ref.invalidate(standingsProvider),
+        )
+      else if (standings.isEmpty)
+        const Padding(
+          padding: EdgeInsets.all(24),
+          child: Text(
+            'Aucun match classé enregistré',
+            textAlign: TextAlign.center,
+          ),
+        )
+      else ...[
+        if (leaders.isNotEmpty) RankingPodium(entries: leaders, forms: forms),
+        const SizedBox(height: 12),
+        if (formsAsync.isLoading)
+          const Text('Chargement de la forme…')
+        else if (formsAsync.hasError)
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text('Forme indisponible'),
+              TextButton(
+                key: const Key('ranking_form_retry'),
+                style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+                onPressed: () => ref.invalidate(playerFormsProvider),
+                child: const Text('Réessayer la forme'),
+              ),
+            ],
+          )
+        else if (forms.isEmpty)
+          const Text('Aucun historique récent')
+        else
+          Text(
+            'Forme : cinq derniers matchs classés du groupe',
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+        if (remaining.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          Text(
+            'Suite du classement',
+            style: Theme.of(context).textTheme.titleSmall,
+          ),
+          const SizedBox(height: 8),
+        ],
+      ],
+    ];
     return RefreshIndicator(
       onRefresh: () async {
-        ref.invalidate(standingsProvider);
+        ref
+          ..invalidate(standingsProvider)
+          ..invalidate(playerFormsProvider);
+        try {
+          await ref.read(standingsProvider.future);
+        } on Object {
+          // The provider's error state offers the same explicit retry action.
+        }
       },
       color: context.colors.primary500,
       backgroundColor: context.colors.background900,
-      child: standingsAsync.when(
-        data: (standings) {
-          if (standings.isEmpty) {
-            return _buildEmptyState(context, 'Aucun match classé enregistré');
-          }
-          final forms = ref.watch(playerFormsProvider).value ?? const {};
-          return ListView.builder(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-            itemCount: standings.length,
-            itemBuilder: (context, index) {
-              final entry = standings[index];
-              return _buildStandingCard(
-                context,
-                entry,
-                form: forms[entry.playerId],
-              );
-            },
+      child: ListView.builder(
+        key: const Key('ranking_points_list'),
+        physics: const AlwaysScrollableScrollPhysics(),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        itemCount: header.length + remaining.length,
+        itemBuilder: (context, index) {
+          if (index < header.length) return header[index];
+          final entry = remaining[index - header.length];
+          return _buildStandingCard(
+            context,
+            entry,
+            form: forms[entry.playerId],
           );
         },
-        loading: () => Center(
-          child: CircularProgressIndicator(color: context.colors.primary500),
-        ),
-        error: (err, stack) => _buildErrorState(context, err.toString(), () {
-          ref.invalidate(standingsProvider);
-        }),
       ),
     );
   }
@@ -255,6 +317,7 @@ class _PointsTab extends ConsumerWidget {
       ],
     );
     return Padding(
+      key: Key('ranking_row_${entry.playerId}'),
       padding: const EdgeInsets.only(bottom: 8),
       child: InkWell(
         onTap: () => context.push('/joueurs/${entry.playerId}'),

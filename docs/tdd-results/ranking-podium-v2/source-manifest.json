@@ -1,0 +1,9 @@
+{
+  "base": "8c030d04d78dd52c8830a06731d4744d8ce4840e",
+  "files": {
+    "mobile/lib/features/ranking/presentation/ranking_podium.dart": "0da882bae9ea1e114299e0e702427d6e83aac316ed3e2c3c1c3c7c8a212df242",
+    "mobile/lib/features/ranking/presentation/standings_screen.dart": "d294a34bb5de78c6225637d3ff2ee2089837983a6e2320d3de52f3450c65cd66",
+    "mobile/test/features/ranking/podium_v2_test.dart": "69f79f8a95438d81e2b3b1b3259fe8c120a991a2f9783a9b12c3bb92cfc4aff4",
+    "mobile/test/accessibility/v2_large_text_test.dart": "82de6a184f6c2400c7f00bc7f1e40e09667bd24a10bfdd07feeb3e95c3edea7b"
+  }
+}
