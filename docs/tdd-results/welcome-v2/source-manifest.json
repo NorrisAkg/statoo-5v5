@@ -1,0 +1,9 @@
+{
+  "base": "432434127bf392348ebfb4c8f62c77890aa198d2",
+  "files": {
+    "mobile/lib/features/onboarding/presentation/group_entry_screen.dart": "21adae5c6f67eefe6b41304b1044351fcb0d81a03034e4cc2ed2a1df70f51b14",
+    "mobile/test/features/onboarding/group_entry_screen_test.dart": "ebbee19f27214092836db4d44e7f28a13aae79a88f14ac0f439a8a282bb32bb6",
+    "mobile/test/features/onboarding/welcome_v2_test.dart": "57e1e30aed9bd45dee1624464b6d25db2fb52098596fea0315ab04866ce34ef5",
+    "mobile/test/features/shared/group_entry_test.dart": "bee5fe0816fcc9bba93724492482bef8c866a0f0d35f267cf0a1359aa5fe1c4f"
+  }
+}

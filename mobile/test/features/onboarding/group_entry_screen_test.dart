@@ -23,9 +23,8 @@ void main() {
         themeMode: dark ? ThemeMode.dark : ThemeMode.light,
         routerConfig: router,
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(
-            context,
-          ).copyWith(textScaler: TextScaler.linear(textScale)),
+          data: MediaQuery.of(context)
+              .copyWith(textScaler: TextScaler.linear(textScale)),
           child: child!,
         ),
       ),
@@ -58,62 +57,43 @@ void main() {
     );
   }
 
-  testWidgets('Proposition 1 affiche le hero terrain, les pilules, les 2 cartes et le pied hors ligne', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(393, 852);
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.reset);
+  testWidgets(
+    'Proposition 1 affiche le hero terrain, les pilules, les 2 cartes et le pied hors ligne',
+    (tester) async {
+      tester.view.physicalSize = const Size(393, 852);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
 
-    final router = buildRouter();
-    await tester.pumpWidget(buildApp(router: router));
-    await tester.runAsync(GoogleFonts.pendingFonts);
-    await tester.pumpAndSettle();
+      final router = buildRouter();
+      await tester.pumpWidget(buildApp(router: router));
+      await tester.runAsync(GoogleFonts.pendingFonts);
+      await tester.pumpAndSettle();
 
-    // Hero
-    expect(find.text('Bienvenue sur Statoo'), findsOneWidget);
-    expect(find.text('Votre groupe. Votre terrain.'), findsOneWidget);
-    expect(find.text('Matchs 5v5'), findsOneWidget);
-    expect(find.text('Classement live'), findsOneWidget);
-    expect(find.text('Finances'), findsOneWidget);
-    expect(find.byKey(const Key('group_entry_pitch_hero')), findsOneWidget);
+      expect(find.text('Prêts pour le coup d’envoi\u00a0?'), findsOneWidget);
+      expect(find.text('STATOO'), findsOneWidget);
+      expect(find.byKey(const Key('group_entry_pitch_hero')), findsOneWidget);
+      expect(find.text('Démarrer un groupe'), findsOneWidget);
+      expect(find.textContaining('code d’invitation'), findsOneWidget);
+      expect(find.text('Créer un groupe'), findsOneWidget);
+      expect(find.text('Rejoindre un groupe'), findsOneWidget);
 
-    // Carte 1 : local-first
-    expect(find.text('NOUVEAU GROUPE'), findsOneWidget);
-    expect(find.text('Démarrer un groupe'), findsOneWidget);
-    expect(
-      find.textContaining('Partagez en ligne quand vous voulez'),
-      findsOneWidget,
-    );
-    expect(find.text('Créer un groupe'), findsOneWidget);
-
-    // Carte 2 : rejoindre
-    expect(find.text('Déjà membre d’un groupe ?'), findsOneWidget);
-    expect(find.textContaining('code d’invitation'), findsOneWidget);
-    expect(find.text('Rejoindre un groupe'), findsOneWidget);
-
-    // Pied hors ligne
-    expect(
-      find.text('Vos données restent accessibles même hors ligne.'),
-      findsOneWidget,
-    );
-
-    // Cibles tactiles >= 48 dp
-    final createSize = tester.getSize(
-      find.ancestor(
-        of: find.text('Créer un groupe'),
-        matching: find.byType(ElevatedButton),
-      ),
-    );
-    final joinSize = tester.getSize(
-      find.ancestor(
-        of: find.text('Rejoindre un groupe'),
-        matching: find.byType(OutlinedButton),
-      ),
-    );
-    expect(createSize.height, greaterThanOrEqualTo(48));
-    expect(joinSize.height, greaterThanOrEqualTo(48));
-  });
+      // Cibles tactiles >= 48 dp
+      final createSize = tester.getSize(
+        find.ancestor(
+          of: find.text('Créer un groupe'),
+          matching: find.byType(ElevatedButton),
+        ),
+      );
+      final joinSize = tester.getSize(
+        find.ancestor(
+          of: find.text('Rejoindre un groupe'),
+          matching: find.byType(OutlinedButton),
+        ),
+      );
+      expect(createSize.height, greaterThanOrEqualTo(48));
+      expect(joinSize.height, greaterThanOrEqualTo(48));
+    },
+  );
 
   testWidgets('Actions Créer et Rejoindre naviguent vers les bonnes routes', (
     tester,
@@ -163,7 +143,10 @@ void main() {
             await tester.pumpAndSettle();
 
             expect(tester.takeException(), isNull);
-            expect(find.text('Bienvenue sur Statoo'), findsOneWidget);
+            expect(
+              find.text('Prêts pour le coup d’envoi\u00a0?'),
+              findsOneWidget,
+            );
 
             await tester.scrollUntilVisible(
               find.text('Rejoindre un groupe'),

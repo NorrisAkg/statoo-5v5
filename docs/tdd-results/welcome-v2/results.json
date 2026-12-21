@@ -1,0 +1,47 @@
+{
+  "lot": "Bienvenue V2 — créer ou rejoindre sans ambiguïté",
+  "base": "432434127bf392348ebfb4c8f62c77890aa198d2",
+  "focused": {
+    "passed": 86,
+    "failed": 0,
+    "newScenarios": 44,
+    "historicalScenarios": 42
+  },
+  "regression": {
+    "scope": [
+      "features",
+      "accessibility",
+      "core"
+    ],
+    "passed": 2602,
+    "failed": 0
+  },
+  "startupNavigation": {
+    "passed": 20,
+    "failed": 0
+  },
+  "pwaShell": {
+    "passed": 19,
+    "failed": 0
+  },
+  "webBuild": "PASS",
+  "package": {
+    "assets": 40,
+    "version": "8b48f79f2f1d4541"
+  },
+  "reviews": {
+    "design": "PASS",
+    "code": "PASS"
+  },
+  "captures": 72,
+  "excludedWorkUnchanged": true,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "limits": [
+    "Local pitch illustration intentionally replaces remote prototype photo.",
+    "Installed Flutter3.50.1/Dart3.14.0 differs from pin.",
+    "No physical-device or installed-PWA acceptance run.",
+    "Historical design/smoke failures outside suites rerun here."
+  ]
+}

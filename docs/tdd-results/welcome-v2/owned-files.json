@@ -1,0 +1,6 @@
+[
+  "mobile/lib/features/onboarding/presentation/group_entry_screen.dart",
+  "mobile/test/features/onboarding/group_entry_screen_test.dart",
+  "mobile/test/features/onboarding/welcome_v2_test.dart",
+  "mobile/test/features/shared/group_entry_test.dart"
+]

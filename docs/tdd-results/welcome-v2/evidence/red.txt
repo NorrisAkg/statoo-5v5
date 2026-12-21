@@ -1,0 +1,1114 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: WV01 message local et connexion honnêtes sans délai inventé
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "STATOO": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:26:18)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 26
+The test description was:
+  WV01 message local et connexion honnêtes sans délai inventé
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: WV01 message local et connexion honnêtes sans délai inventé [E]
+  Test failed. See exception logs above.
+  The test description was: WV01 message local et connexion honnêtes sans délai inventé
+
+00:01 +0 -1: WV02 double action et retour create=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "GroupEntryScreen": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:35:36)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 35
+The test description was:
+  WV02 double action et retour create=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: WV02 double action et retour create=true [E]
+  Test failed. See exception logs above.
+  The test description was: WV02 double action et retour create=true
+
+00:01 +0 -2: WV03 ancien callback ignoré sur route suivante create=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "GroupEntryScreen": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:39:94)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 39
+The test description was:
+  WV03 ancien callback ignoré sur route suivante create=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -3: WV03 ancien callback ignoré sur route suivante create=true [E]
+  Test failed. See exception logs above.
+  The test description was: WV03 ancien callback ignoré sur route suivante create=true
+
+00:01 +0 -3: WV02 double action et retour create=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "GroupEntryScreen": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:35:36)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 35
+The test description was:
+  WV02 double action et retour create=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -4: WV02 double action et retour create=false [E]
+  Test failed. See exception logs above.
+  The test description was: WV02 double action et retour create=false
+
+00:01 +0 -4: WV03 ancien callback ignoré sur route suivante create=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "GroupEntryScreen": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:39:94)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 39
+The test description was:
+  WV03 ancien callback ignoré sur route suivante create=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -5: WV03 ancien callback ignoré sur route suivante create=false [E]
+  Test failed. See exception logs above.
+  The test description was: WV03 ancien callback ignoré sur route suivante create=false
+
+00:02 +0 -5: WV04 clavier focus et activation natifs
+00:02 +1 -5: WV05 cadrage 320.0 568.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -6: WV05 cadrage 320.0 568.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 1.0 false
+
+00:02 +1 -6: WV05 cadrage 320.0 568.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -7: WV05 cadrage 320.0 568.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 1.0 true
+
+00:02 +1 -7: WV05 cadrage 320.0 568.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -8: WV05 cadrage 320.0 568.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 1.3 false
+
+00:02 +1 -8: WV05 cadrage 320.0 568.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -9: WV05 cadrage 320.0 568.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 1.3 true
+
+00:02 +1 -9: WV05 cadrage 320.0 568.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -10: WV05 cadrage 320.0 568.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 2.0 false
+
+00:02 +1 -10: WV05 cadrage 320.0 568.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 568.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -11: WV05 cadrage 320.0 568.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 568.0 2.0 true
+
+00:03 +1 -11: WV05 cadrage 320.0 900.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -12: WV05 cadrage 320.0 900.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 1.0 false
+
+00:03 +1 -12: WV05 cadrage 320.0 900.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -13: WV05 cadrage 320.0 900.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 1.0 true
+
+00:03 +1 -13: WV05 cadrage 320.0 900.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -14: WV05 cadrage 320.0 900.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 1.3 false
+
+00:03 +1 -14: WV05 cadrage 320.0 900.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -15: WV05 cadrage 320.0 900.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 1.3 true
+
+00:03 +1 -15: WV05 cadrage 320.0 900.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -16: WV05 cadrage 320.0 900.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 2.0 false
+
+00:03 +1 -16: WV05 cadrage 320.0 900.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 320.0 900.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -17: WV05 cadrage 320.0 900.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 320.0 900.0 2.0 true
+
+00:04 +1 -17: WV05 cadrage 393.0 568.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -18: WV05 cadrage 393.0 568.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 1.0 false
+
+00:04 +1 -18: WV05 cadrage 393.0 568.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -19: WV05 cadrage 393.0 568.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 1.0 true
+
+00:04 +1 -19: WV05 cadrage 393.0 568.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -20: WV05 cadrage 393.0 568.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 1.3 false
+
+00:04 +1 -20: WV05 cadrage 393.0 568.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -21: WV05 cadrage 393.0 568.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 1.3 true
+
+00:04 +1 -21: WV05 cadrage 393.0 568.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -22: WV05 cadrage 393.0 568.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 2.0 false
+
+00:04 +1 -22: WV05 cadrage 393.0 568.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 568.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -23: WV05 cadrage 393.0 568.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 568.0 2.0 true
+
+00:04 +1 -23: WV05 cadrage 393.0 900.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -24: WV05 cadrage 393.0 900.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 1.0 false
+
+00:04 +1 -24: WV05 cadrage 393.0 900.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -25: WV05 cadrage 393.0 900.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 1.0 true
+
+00:05 +1 -25: WV05 cadrage 393.0 900.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -26: WV05 cadrage 393.0 900.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 1.3 false
+
+00:05 +1 -26: WV05 cadrage 393.0 900.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -27: WV05 cadrage 393.0 900.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 1.3 true
+
+00:05 +1 -27: WV05 cadrage 393.0 900.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -28: WV05 cadrage 393.0 900.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 2.0 false
+
+00:05 +1 -28: WV05 cadrage 393.0 900.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 393.0 900.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -29: WV05 cadrage 393.0 900.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 393.0 900.0 2.0 true
+
+00:05 +1 -29: WV05 cadrage 1440.0 568.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -30: WV05 cadrage 1440.0 568.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 1.0 false
+
+00:05 +1 -30: WV05 cadrage 1440.0 568.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -31: WV05 cadrage 1440.0 568.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 1.0 true
+
+00:05 +1 -31: WV05 cadrage 1440.0 568.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -32: WV05 cadrage 1440.0 568.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 1.3 false
+
+00:05 +1 -32: WV05 cadrage 1440.0 568.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +1 -33: WV05 cadrage 1440.0 568.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 1.3 true
+
+00:05 +1 -33: WV05 cadrage 1440.0 568.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -34: WV05 cadrage 1440.0 568.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 2.0 false
+
+00:06 +1 -34: WV05 cadrage 1440.0 568.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 568.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -35: WV05 cadrage 1440.0 568.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 568.0 2.0 true
+
+00:06 +1 -35: WV05 cadrage 1440.0 900.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -36: WV05 cadrage 1440.0 900.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 1.0 false
+
+00:06 +1 -36: WV05 cadrage 1440.0 900.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -37: WV05 cadrage 1440.0 900.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 1.0 true
+
+00:06 +1 -37: WV05 cadrage 1440.0 900.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -38: WV05 cadrage 1440.0 900.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 1.3 false
+
+00:06 +1 -38: WV05 cadrage 1440.0 900.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -39: WV05 cadrage 1440.0 900.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 1.3 true
+
+00:06 +1 -39: WV05 cadrage 1440.0 900.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -40: WV05 cadrage 1440.0 900.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 2.0 false
+
+00:06 +1 -40: WV05 cadrage 1440.0 900.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Prêts pour le coup d’envoi ?": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:22:76)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart:47:67)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart line 22
+The test description was:
+  WV05 cadrage 1440.0 900.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +1 -41: WV05 cadrage 1440.0 900.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: WV05 cadrage 1440.0 900.0 2.0 true
+
+00:06 +1 -41: (tearDownAll)
+00:06 +1 -41: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV01 message local et connexion honnêtes sans délai inventé
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV02 double action et retour create=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV02 double action et retour create=true
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV03 ancien callback ignoré sur route suivante create=false
+  ... and 37 more

@@ -122,6 +122,8 @@ void main() {
       }
       expect(find.text('Créer un groupe'), findsOneWidget);
       expect(find.text('Rejoindre un groupe'), findsOneWidget);
+      await tester.ensureVisible(find.text('Rejoindre un groupe'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Rejoindre un groupe'));
       await tester.pumpAndSettle();
       expect(find.text('Identifiant du groupe'), findsOneWidget);

@@ -1,0 +1,9 @@
+{
+  "mobile/lib/core/data/app_database.dart": true,
+  "mobile/lib/features/settings/data/backup_service.dart": true,
+  "mobile/lib/features/settings/domain/backup_payload.dart": true,
+  "mobile/pubspec.lock": true,
+  "docs/web-audit-corrections-results/browser-results.json": true,
+  "mobile/lib/features/schedule/data/schedule_repository.dart": true,
+  "mobile/test/features/schedule/data/schedule_repository_and_migration_test.dart": true
+}

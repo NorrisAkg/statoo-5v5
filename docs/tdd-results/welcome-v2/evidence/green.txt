@@ -1,0 +1,89 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: (setUpAll)
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV01 message local et connexion honnêtes sans délai inventé
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/group_entry_screen_test.dart: Proposition 1 affiche le hero terrain, les pilules, les 2 cartes et le pied hors ligne
+00:01 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV02 double action et retour create=true
+00:01 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/group_entry_screen_test.dart: Actions Créer et Rejoindre naviguent vers les bonnes routes
+00:01 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/group_entry_screen_test.dart: Actions Créer et Rejoindre naviguent vers les bonnes routes
+00:01 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/group_entry_screen_test.dart: Actions Créer et Rejoindre naviguent vers les bonnes routes
+00:02 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/group_entry_screen_test.dart: Actions Créer et Rejoindre naviguent vers les bonnes routes
+00:02 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:02 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:03 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:04 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:04 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=false
+00:04 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 393.0 568.0 1.0 true
+00:04 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=true
+00:04 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=true
+00:04 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=true
+00:04 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD01/02 onboarding then welcome finish=true
+00:04 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 393.0 568.0 2.0 true
+00:04 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD03 first visit guards /bienvenue
+00:05 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 393.0 900.0 1.0 false
+00:05 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD03 first visit guards /groupe-partage?installation=1
+00:05 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 393.0 900.0 1.0 true
+00:05 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ORD03 first visit guards /creer-equipe?partage=1
+00:05 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 393.0 900.0 1.3 false
+00:05 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=false
+00:05 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=false
+00:06 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=false
+00:06 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=false
+00:06 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 568.0 1.0 false
+00:06 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=false
+00:06 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=false
+00:06 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=false
+00:07 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 568.0 1.3 true
+00:07 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT01/03 entry and direct join seen=true
+00:07 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 568.0 2.0 false
+00:07 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT02 create preserves setup intent seen=true
+00:07 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 568.0 2.0 true
+00:07 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT04 direct setup explains Admin and later responsibilities
+00:07 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 900.0 1.0 false
+00:07 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT03 direct join can return to entry after reload
+00:08 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 900.0 1.0 true
+00:08 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=false
+00:08 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=false
+00:08 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/onboarding/welcome_v2_test.dart: WV05 cadrage 1440.0 900.0 1.3 true
+00:08 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=true
+00:09 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=true
+00:09 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=true
+00:09 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=true
+00:09 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05/09 responsibilities Admin only admin=true
+00:10 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=1.0 dark=false
+00:10 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=1.0 dark=true
+00:10 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=1.3 dark=false
+00:10 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=1.3 dark=true
+00:10 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=2.0 dark=false
+00:10 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 320.0 scale=2.0 dark=true
+00:10 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=1.0 dark=false
+00:10 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=1.0 dark=true
+00:10 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=1.3 dark=false
+00:10 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=1.3 dark=true
+00:11 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=2.0 dark=false
+00:11 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 entry 393.0 scale=2.0 dark=true
+00:11 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT05 first responsibilities screen loads members without home
+00:11 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 shared password has a distinct accessible label
+00:11 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/shared/group_entry_test.dart: ENT10 effectif setup button fits 320 at 200 percent
+00:12 +86: All tests passed!
