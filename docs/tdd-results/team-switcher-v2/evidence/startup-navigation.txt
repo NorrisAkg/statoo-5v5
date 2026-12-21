@@ -1,0 +1,24 @@
+00:00 +0: loading /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart
+00:00 +0: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:02 +1: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:02 +2: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:02 +3: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:02 +4: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:04 +5: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=320.0 scale=1.0
+00:05 +6: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:05 +7: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=320.0 scale=1.3
+00:06 +8: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:06 +9: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=320.0 scale=2.0
+00:07 +10: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:07 +11: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=393.0 scale=1.0
+00:07 +12: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: startup resolves missing selection without crossing groups
+00:08 +13: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=393.0 scale=1.3
+00:08 +14: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: empty installation stays empty and redirects to welcome
+00:08 +15: /tmp/statoo-team-switcher-v2-startup/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=393.0 scale=2.0
+00:09 +16: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: legacy team preferences initialize the migrated group
+00:09 +17: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: onboarding remains required while the group is initialized
+00:09 +18: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: selection after startup persists into the next boot
+00:11 +19: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: database read failure does not boot a false empty application
+00:11 +20: /tmp/statoo-team-switcher-v2-startup/mobile/test/startup/active_group_test.dart: (tearDownAll)
+00:11 +20: All tests passed!

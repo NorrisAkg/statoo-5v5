@@ -1,0 +1,72 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart
+00:00 +0: SWP07 sélection directe plus récente pendant persistance : dernier choix conservé
+00:00 +0 -1: SWP07 sélection directe plus récente pendant persistance : dernier choix conservé [E]
+  Expected: '87654321'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 87654321
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 133:5  main.<fn>
+
+00:00 +0 -1: SWP08 échec sélection en file : dernier succès conservé et file réutilisable
+00:00 +1 -1: SWP09 sélection directe publiée uniquement après persistance
+00:00 +1 -2: SWP09 sélection directe publiée uniquement après persistance [E]
+  Expected: '12345678'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 12345678
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 157:5  main.<fn>
+
+00:00 +1 -2: SWP10 disposal abandonne les sélections encore en file
+00:00 +1 -3: SWP10 disposal abandonne les sélections encore en file [E]
+  Expected: ['local-b']
+    Actual: ['local-b', '87654321']
+     Which: at location [1] is ['local-b', '87654321'] which longer than expected
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 169:5  main.<fn>
+
+00:00 +1 -3: SWP11 retour au groupe initial demandé pendant attente est respecté
+00:00 +1 -4: SWP11 retour au groupe initial demandé pendant attente est respecté [E]
+  Expected: '12345678'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 12345678
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 178:5  main.<fn>
+
+00:00 +1 -4: SWP12 sélection identique en file ne double pas la persistance
+00:00 +1 -5: SWP12 sélection identique en file ne double pas la persistance [E]
+  Expected: ['local-b']
+    Actual: ['local-b', 'local-b']
+     Which: at location [1] is ['local-b', 'local-b'] which longer than expected
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 187:5  main.<fn>
+
+00:00 +1 -5: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP07 sélection directe plus récente pendant persistance : dernier choix conservé
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP09 sélection directe publiée uniquement après persistance
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP10 disposal abandonne les sélections encore en file
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP11 retour au groupe initial demandé pendant attente est respecté
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP12 sélection identique en file ne double pas la persistance

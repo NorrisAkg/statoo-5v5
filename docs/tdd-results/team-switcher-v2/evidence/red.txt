@@ -1,0 +1,1870 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection [E]
+  Expected: '12345678'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 12345678
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 20:5  main.<fn>
+
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible
+00:00 +0 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP03 double demande : une seule écriture et premier choix
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP03 double demande : une seule écriture et premier choix [E]
+  Expected: ['local-b']
+    Actual: ['local-b', '87654321']
+     Which: at location [1] is ['local-b', '87654321'] which longer than expected
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 52:5  main.<fn>
+
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP04 groupe déjà actif : aucune écriture
+00:00 +0 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP04 groupe déjà actif : aucune écriture [E]
+  Expected: empty
+    Actual: ['12345678']
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 59:5  main.<fn>
+
+00:00 +0 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP05 fermeture du conteneur pendant lecture : aucune écriture tardive
+00:00 +0 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP05 fermeture du conteneur pendant lecture : aucune écriture tardive [E]
+  Cannot use the Ref of AsyncNotifierProvider<TeamInfoNotifier, TeamInfo?>#464b7 after it has been disposed. This typically happens if:
+  - A provider rebuilt, but the previous "build" was still pending and is still performing operations.
+    You should therefore either use `ref.onDispose` to cancel pending work, or
+    check `ref.mounted` after async gaps or anything that could invalidate the provider.
+  - You tried to use Ref inside `onDispose` or other life-cycles.
+    This is not supported, as the provider is already being disposed.
+
+  package:riverpod/src/core/ref.dart 240:7                          Ref._throwIfInvalidUsage
+  package:riverpod/src/core/provider/notifier_provider.dart 92:9    AnyNotifier.state=
+  package:statoo/features/team/application/team_provider.dart 92:5  TeamInfoNotifier.switchTeam
+
+00:00 +0 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=false
+00:00 +0 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=false [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 75:25  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 73:54  main.<fn>
+
+00:00 +0 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=true
+00:00 +0 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=true [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 75:25  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 73:54  main.<fn>
+
+00:01 +0 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: (setUpAll)
+00:01 +0 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW01 identité réelle et compteurs isolés
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "2 groupes": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:66:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 66
+The test description was:
+  SWW01 identité réelle et compteurs isolés
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW01 identité réelle et compteurs isolés [E]
+  Test failed. See exception logs above.
+  The test description was: SWW01 identité réelle et compteurs isolés
+
+00:05 +0 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état unverified du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "À actualiser": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état unverified du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état unverified du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état unverified du bon groupe
+
+00:05 +0 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état syncing du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Synchronisation…": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état syncing du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état syncing du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état syncing du bon groupe
+
+00:06 +0 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état pending du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "En attente": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état pending du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état pending du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état pending du bon groupe
+
+00:06 +0 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état review du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "À vérifier": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état review du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état review du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état review du bon groupe
+
+00:07 +0 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état retry du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "À réessayer": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état retry du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état retry du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état retry du bon groupe
+
+00:07 +0 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état upToDate du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "À jour": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état upToDate du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état upToDate du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état upToDate du bon groupe
+
+00:08 +0 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état reconnect du bon groupe
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "À reconnecter": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:78:42)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 78
+The test description was:
+  SWW02 état reconnect du bon groupe
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état reconnect du bon groupe [E]
+  Test failed. See exception logs above.
+  The test description was: SWW02 état reconnect du bon groupe
+
+00:08 +0 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé other
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Rôle à vérifier": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:87:198)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 87
+The test description was:
+  SWW03 aucun rôle inventé other
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé other [E]
+  Test failed. See exception logs above.
+  The test description was: SWW03 aucun rôle inventé other
+
+00:08 +0 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé collective
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Accès collectif · Lecture seule": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:87:34)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 87
+The test description was:
+  SWW03 aucun rôle inventé collective
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé collective [E]
+  Test failed. See exception logs above.
+  The test description was: SWW03 aucun rôle inventé collective
+
+00:09 +0 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé expired
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Rôle à vérifier": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:87:198)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 87
+The test description was:
+  SWW03 aucun rôle inventé expired
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé expired [E]
+  Test failed. See exception logs above.
+  The test description was: SWW03 aucun rôle inventé expired
+
+00:09 +0 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé unknown
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Rôle non renseigné": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:87:134)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 87
+The test description was:
+  SWW03 aucun rôle inventé unknown
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé unknown [E]
+  Test failed. See exception logs above.
+  The test description was: SWW03 aucun rôle inventé unknown
+
+00:09 +0 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW04 actif ferme sans écriture ni navigation parasite
+00:10 +1 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW05 double bascule verrouillée, progression et succès unique
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: ['local-b']
+  Actual: ['local-b', 'local-b']
+   Which: at location [1] is ['local-b', 'local-b'] which longer than expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:101:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 101
+The test description was:
+  SWW05 double bascule verrouillée, progression et succès unique
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +1 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW05 double bascule verrouillée, progression et succès unique [E]
+  Test failed. See exception logs above.
+  The test description was: SWW05 double bascule verrouillée, progression et succès unique
+
+00:10 +1 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur read récupérable sans faux succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "TeamSwitcherBottomSheet": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:114:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 114
+The test description was:
+  SWW06 bascule erreur read récupérable sans faux succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +1 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur read récupérable sans faux succès [E]
+  Test failed. See exception logs above.
+  The test description was: SWW06 bascule erreur read récupérable sans faux succès
+
+00:10 +1 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur write récupérable sans faux succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "TeamSwitcherBottomSheet": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:114:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 114
+The test description was:
+  SWW06 bascule erreur write récupérable sans faux succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +1 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur write récupérable sans faux succès [E]
+  Test failed. See exception logs above.
+  The test description was: SWW06 bascule erreur write récupérable sans faux succès
+
+00:11 +1 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur missing récupérable sans faux succès
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "TeamSwitcherBottomSheet": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:114:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 114
+The test description was:
+  SWW06 bascule erreur missing récupérable sans faux succès
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +1 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur missing récupérable sans faux succès [E]
+  Test failed. See exception logs above.
+  The test description was: SWW06 bascule erreur missing récupérable sans faux succès
+
+00:11 +1 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW07 feuille fermée pendant bascule : aucune route dépilée ensuite
+00:11 +2 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste empty et actions disponibles
+00:11 +3 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste loading et actions disponibles
+00:11 +4 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste error et actions disponibles
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Réessayer": []" (used in a call to "tap()") could not find
+any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:136:17)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  SWW08 liste error et actions disponibles
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +4 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste error et actions disponibles [E]
+  Test failed. See exception logs above.
+  The test description was: SWW08 liste error et actions disponibles
+
+00:12 +4 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW09 compteurs en erreur ne sont pas zéro
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Effectif indisponible": []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:142:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 142
+The test description was:
+  SWW09 compteurs en erreur ne sont pas zéro
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +4 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW09 compteurs en erreur ne sont pas zéro [E]
+  Test failed. See exception logs above.
+  The test description was: SWW09 compteurs en erreur ne sont pas zéro
+
+00:12 +4 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+You have popped the last page off of the stack, there are no pages left to show
+'package:go_router/src/delegate.dart':
+Failed assertion: line 178 pos 7: 'currentConfiguration.isNotEmpty'
+
+When the exception was thrown, this was the stack:
+#2      GoRouterDelegate._debugAssertMatchListNotEmpty (package:go_router/src/delegate.dart:178:7)
+#3      GoRouterDelegate._completeRouteMatch (package:go_router/src/delegate.dart:199:5)
+#4      GoRouterDelegate._handlePopPageWithRouteMatch (package:go_router/src/delegate.dart:153:7)
+#5      _CustomNavigatorState._handlePopPage (package:go_router/src/builder.dart:437:42)
+#6      NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5644:28)
+#7      TeamSwitcherBottomSheet.build.<anonymous closure> (package:statoo/features/team/presentation/team_switcher_bottom_sheet.dart:194:43)
+#8      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:148:23)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _AssertionError and package:stack_trace)
+
+The test description was:
+  SWW10 navigation unique create=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +4 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW10 navigation unique create=true
+
+00:12 +4 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=false
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown while finalizing the widget tree:
+'package:flutter/src/widgets/navigator.dart': Failed assertion: line 4115 pos 12: '!_debugLocked':
+is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      NavigatorState.dispose (package:flutter/src/widgets/navigator.dart:4115:12)
+#3      StatefulElement.unmount (package:flutter/src/widgets/framework.dart:6048:11)
+#4      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2124:13)
+#5      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#6      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#7      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#8      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#9      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#10     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#11     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#12     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#13     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#14     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#15     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#16     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#17     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#18     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#19     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#20     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#21     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#22     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#23     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#24     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#25     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#26     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#27     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#28     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#29     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#30     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#31     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#32     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#33     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#34     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#35     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#36     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#37     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#38     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#39     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#40     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#41     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#42     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#43     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#44     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#45     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#46     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#47     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#48     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#49     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#50     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#51     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#52     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#53     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#54     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#55     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#56     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#57     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#58     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#59     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#60     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#61     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#62     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#63     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#64     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#65     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#66     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#67     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#68     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#69     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#70     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#71     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#72     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#73     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#74     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#75     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#76     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#77     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#78     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#79     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#80     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#81     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#82     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#83     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#84     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#85     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#86     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#87     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#88     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#89     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#90     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#91     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#92     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#93     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#94     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#95     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#96     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#97     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#98     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#99     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#100    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#101    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#102    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#103    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#104    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#105    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#106    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#107    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#108    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#109    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#110    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#111    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#112    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#113    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#114    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#115    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#116    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#117    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#118    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#119    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#120    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#121    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#122    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#123    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#124    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#125    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#126    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#127    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#128    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#129    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#130    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#131    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#132    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#133    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#134    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#135    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#136    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#137    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#138    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#139    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#140    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#141    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#142    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#143    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#144    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#145    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#146    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#147    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#148    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#149    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#150    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#151    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#152    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#153    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#154    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#155    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#156    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#157    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#158    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#159    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#160    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#161    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#162    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#163    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#164    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#165    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#166    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#167    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#168    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#169    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#170    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#171    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#172    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#173    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#174    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#175    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#176    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#177    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#178    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#179    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#180    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#181    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#182    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#183    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#184    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#185    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#186    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#187    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#188    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#189    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#190    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#191    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#192    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#193    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#194    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#195    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#196    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#197    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#198    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#199    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#200    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#201    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#202    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#203    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#204    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#205    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#206    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#207    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#208    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#209    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#210    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#211    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#212    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#213    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#214    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#215    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#216    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#217    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#218    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#219    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#220    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#221    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#222    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#223    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#224    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#225    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#226    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#227    ListIterable.forEach (dart:_internal/iterable.dart:49:13)
+#228    _InactiveElements._unmountAll (package:flutter/src/widgets/framework.dart:2133:25)
+#229    BuildOwner.lockState (package:flutter/src/widgets/framework.dart:3038:15)
+#230    BuildOwner.finalizeTree (package:flutter/src/widgets/framework.dart:3362:7)
+#231    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2562:19)
+#232    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#233    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#234    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#235    AutomatedTestWidgetsFlutterBinding.scheduleWarmUpFrame (package:flutter_test/src/binding.dart:2466:5)
+#236    _runWidget (package:flutter/src/widgets/binding.dart:1966:7)
+#237    runApp (package:flutter/src/widgets/binding.dart:1899:3)
+#238    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1961:5)
+#240    TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#241    AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#242    FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#245    withClock (package:clock/src/default.dart:52:10)
+#246    FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#249    FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#250    AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#251    testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#252    Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#253    Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#254    Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError and dart:async)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+'package:flutter/src/animation/animation_controller.dart': Failed assertion: line 938 pos 12:
+'elapsedInSeconds >= 0.0': is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      AnimationController._tick (package:flutter/src/animation/animation_controller.dart:938:12)
+#3      Ticker._tick (package:flutter/src/scheduler/ticker.dart:278:12)
+#4      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#5      SchedulerBinding.handleBeginFrame.<anonymous closure> (package:flutter/src/scheduler/binding.dart:1266:11)
+#6      _LinkedHashMapMixin.forEach (dart:_compact_hash:729:13)
+#7      SchedulerBinding.handleBeginFrame (package:flutter/src/scheduler/binding.dart:1264:17)
+#8      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2367:9)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1962:11)
+#14     TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#15     AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#16     FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#19     withClock (package:clock/src/default.dart:52:10)
+#20     FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#23     FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#24     AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#25     testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#26     Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#27     Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#28     Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 8 frames from class _AssertionError and dart:async)
+
+
+This exception was thrown in the context of a scheduler callback. When the scheduler callback was _registered_ (as opposed to when the exception was thrown), this was the stack:
+#2      SchedulerBinding.scheduleFrameCallback (package:flutter/src/scheduler/binding.dart:619:49)
+#3      Ticker.scheduleTick (package:flutter/src/scheduler/ticker.dart:299:46)
+#4      Ticker.start (package:flutter/src/scheduler/ticker.dart:201:7)
+#5      AnimationController._startSimulation (package:flutter/src/animation/animation_controller.dart:861:42)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:685:12)
+#7      AnimationController.reverse (package:flutter/src/animation/animation_controller.dart:526:12)
+#8      TransitionRoute.didPop (package:flutter/src/widgets/routes.dart:386:20)
+#9      LocalHistoryRoute.didPop (package:flutter/src/widgets/routes.dart:966:18)
+#10     _RouteEntry.handlePop (package:flutter/src/widgets/navigator.dart:3355:16)
+#11     NavigatorState._flushHistoryUpdates (package:flutter/src/widgets/navigator.dart:4500:22)
+#12     NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5657:7)
+#13     TeamSwitcherBottomSheet.build.<anonymous closure> (package:statoo/features/team/presentation/team_switcher_bottom_sheet.dart:194:43)
+#14     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:148:13)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _FrameCallbackEntry and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+You have popped the last page off of the stack, there are no pages left to show
+'package:go_router/src/delegate.dart':
+Failed assertion: line 178 pos 7: 'currentConfiguration.isNotEmpty'
+
+When the exception was thrown, this was the stack:
+#2      GoRouterDelegate._debugAssertMatchListNotEmpty (package:go_router/src/delegate.dart:178:7)
+#3      GoRouterDelegate._completeRouteMatch (package:go_router/src/delegate.dart:199:5)
+#4      GoRouterDelegate._handlePopPageWithRouteMatch (package:go_router/src/delegate.dart:153:7)
+#5      _CustomNavigatorState._handlePopPage (package:go_router/src/builder.dart:437:42)
+#6      NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5644:28)
+#7      TeamSwitcherBottomSheet.build.<anonymous closure> (package:statoo/features/team/presentation/team_switcher_bottom_sheet.dart:204:43)
+#8      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:148:23)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _AssertionError and package:stack_trace)
+
+The test description was:
+  SWW10 navigation unique create=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +4 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW10 navigation unique create=false
+
+00:13 +4 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 false
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown while finalizing the widget tree:
+'package:flutter/src/widgets/navigator.dart': Failed assertion: line 4115 pos 12: '!_debugLocked':
+is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      NavigatorState.dispose (package:flutter/src/widgets/navigator.dart:4115:12)
+#3      StatefulElement.unmount (package:flutter/src/widgets/framework.dart:6048:11)
+#4      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2124:13)
+#5      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#6      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#7      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#8      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#9      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#10     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#11     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#12     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#13     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#14     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#15     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#16     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#17     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#18     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#19     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#20     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#21     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#22     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#23     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#24     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#25     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#26     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#27     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#28     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#29     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#30     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#31     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#32     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#33     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#34     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#35     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#36     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#37     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#38     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#39     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#40     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#41     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#42     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#43     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#44     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#45     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#46     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#47     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#48     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#49     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#50     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#51     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#52     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#53     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#54     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#55     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#56     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#57     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#58     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#59     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#60     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#61     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#62     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#63     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#64     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#65     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#66     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#67     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#68     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#69     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#70     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#71     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#72     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#73     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#74     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#75     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#76     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#77     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#78     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#79     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#80     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#81     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#82     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#83     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#84     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#85     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#86     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#87     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#88     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#89     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#90     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#91     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#92     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#93     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#94     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#95     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#96     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#97     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#98     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#99     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#100    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#101    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#102    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#103    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#104    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#105    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#106    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#107    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#108    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#109    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#110    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#111    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#112    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#113    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#114    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#115    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#116    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#117    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#118    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#119    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#120    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#121    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#122    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#123    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#124    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#125    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#126    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#127    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#128    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#129    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#130    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#131    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#132    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#133    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#134    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#135    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#136    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#137    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#138    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#139    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#140    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#141    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#142    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#143    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#144    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#145    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#146    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#147    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#148    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#149    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#150    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#151    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#152    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#153    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#154    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#155    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#156    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#157    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#158    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#159    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#160    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#161    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#162    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#163    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#164    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#165    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#166    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#167    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#168    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#169    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#170    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#171    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#172    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#173    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#174    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#175    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#176    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#177    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#178    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#179    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#180    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#181    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#182    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#183    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#184    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#185    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#186    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#187    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#188    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#189    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#190    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#191    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#192    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#193    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#194    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#195    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#196    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#197    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#198    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#199    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#200    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#201    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#202    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#203    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#204    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#205    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#206    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#207    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#208    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#209    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#210    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#211    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#212    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#213    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#214    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#215    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#216    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#217    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#218    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#219    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#220    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#221    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#222    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#223    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#224    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#225    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#226    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#227    ListIterable.forEach (dart:_internal/iterable.dart:49:13)
+#228    _InactiveElements._unmountAll (package:flutter/src/widgets/framework.dart:2133:25)
+#229    BuildOwner.lockState (package:flutter/src/widgets/framework.dart:3038:15)
+#230    BuildOwner.finalizeTree (package:flutter/src/widgets/framework.dart:3362:7)
+#231    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2562:19)
+#232    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#233    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#234    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#235    AutomatedTestWidgetsFlutterBinding.scheduleWarmUpFrame (package:flutter_test/src/binding.dart:2466:5)
+#236    _runWidget (package:flutter/src/widgets/binding.dart:1966:7)
+#237    runApp (package:flutter/src/widgets/binding.dart:1899:3)
+#238    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1961:5)
+#240    TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#241    AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#242    FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#245    withClock (package:clock/src/default.dart:52:10)
+#246    FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#249    FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#250    AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#251    testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#252    Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#253    Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#254    Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError and dart:async)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+'package:flutter/src/animation/animation_controller.dart': Failed assertion: line 938 pos 12:
+'elapsedInSeconds >= 0.0': is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      AnimationController._tick (package:flutter/src/animation/animation_controller.dart:938:12)
+#3      Ticker._tick (package:flutter/src/scheduler/ticker.dart:278:12)
+#4      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#5      SchedulerBinding.handleBeginFrame.<anonymous closure> (package:flutter/src/scheduler/binding.dart:1266:11)
+#6      _LinkedHashMapMixin.forEach (dart:_compact_hash:729:13)
+#7      SchedulerBinding.handleBeginFrame (package:flutter/src/scheduler/binding.dart:1264:17)
+#8      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2367:9)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1962:11)
+#14     TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#15     AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#16     FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#19     withClock (package:clock/src/default.dart:52:10)
+#20     FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#23     FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#24     AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#25     testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#26     Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#27     Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#28     Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 8 frames from class _AssertionError and dart:async)
+
+
+This exception was thrown in the context of a scheduler callback. When the scheduler callback was _registered_ (as opposed to when the exception was thrown), this was the stack:
+#2      SchedulerBinding.scheduleFrameCallback (package:flutter/src/scheduler/binding.dart:619:49)
+#3      Ticker.scheduleTick (package:flutter/src/scheduler/ticker.dart:299:46)
+#4      Ticker.start (package:flutter/src/scheduler/ticker.dart:201:7)
+#5      AnimationController._startSimulation (package:flutter/src/animation/animation_controller.dart:861:42)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:685:12)
+#7      AnimationController.reverse (package:flutter/src/animation/animation_controller.dart:526:12)
+#8      TransitionRoute.didPop (package:flutter/src/widgets/routes.dart:386:20)
+#9      LocalHistoryRoute.didPop (package:flutter/src/widgets/routes.dart:966:18)
+#10     _RouteEntry.handlePop (package:flutter/src/widgets/navigator.dart:3355:16)
+#11     NavigatorState._flushHistoryUpdates (package:flutter/src/widgets/navigator.dart:4500:22)
+#12     NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5657:7)
+#13     TeamSwitcherBottomSheet.build.<anonymous closure> (package:statoo/features/team/presentation/team_switcher_bottom_sheet.dart:204:43)
+#14     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:148:13)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _FrameCallbackEntry and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +4 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 1.0 false
+
+00:13 +4 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +4 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 1.0 true
+
+00:13 +4 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +4 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 1.3 false
+
+00:14 +4 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +4 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 1.3 true
+
+00:14 +4 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +4 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 2.0 false
+
+00:14 +4 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 320.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +4 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 320.0 2.0 true
+
+00:14 +4 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +4 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 1.0 false
+
+00:15 +4 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +4 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 1.0 true
+
+00:15 +4 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +4 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 1.3 false
+
+00:15 +4 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +4 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 1.3 true
+
+00:16 +4 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +4 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 2.0 false
+
+00:16 +4 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 393.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +4 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 393.0 2.0 true
+
+00:16 +4 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +4 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 1.0 false
+
+00:16 +4 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +4 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 1.0 true
+
+00:17 +4 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 false
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 0.738 pixels on the right.
+
+The relevant error-causing widget was:
+  Row Row:file:///home/norris/my-projects/statoo-5v5/mobile/lib/core/widgets/adaptive_row.dart:20:16
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#9b2c5 relayoutBoundary=up45 OVERFLOWING:
+  creator: Row ← LayoutBuilder ← AdaptiveRow ← Column ← Expanded ← Row ← LayoutBuilder ← AdaptiveRow ←
+    Padding ← DecoratedBox ← Container ← Listener ← ⋯
+  parentData: offset=Offset(0.0, 0.0) (can use size)
+  constraints: BoxConstraints(0.0<=w<=481.0, 0.0<=h<=Infinity)
+  size: Size(481.0, 22.0)
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +4 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 1.3 false
+
+00:17 +4 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 true
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 0.738 pixels on the right.
+
+The relevant error-causing widget was:
+  Row Row:file:///home/norris/my-projects/statoo-5v5/mobile/lib/core/widgets/adaptive_row.dart:20:16
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#0e84c relayoutBoundary=up45 OVERFLOWING:
+  creator: Row ← LayoutBuilder ← AdaptiveRow ← Column ← Expanded ← Row ← LayoutBuilder ← AdaptiveRow ←
+    Padding ← DecoratedBox ← Container ← Listener ← ⋯
+  parentData: offset=Offset(0.0, 0.0) (can use size)
+  constraints: BoxConstraints(0.0<=w<=481.0, 0.0<=h<=Infinity)
+  size: Size(481.0, 22.0)
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +4 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 1.3 true
+
+00:17 +4 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +4 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 2.0 false
+
+00:17 +4 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "#12345678": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:56:36)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart:161:79)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart line 56
+The test description was:
+  SWW11 cadrage 1440.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +4 -47: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: SWW11 cadrage 1440.0 2.0 true
+
+00:18 +4 -47: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: (tearDownAll)
+00:18 +4 -47: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible
+  ... and 43 more

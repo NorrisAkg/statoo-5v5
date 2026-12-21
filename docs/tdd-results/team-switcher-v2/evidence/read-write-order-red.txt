@@ -1,0 +1,19 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart
+00:00 +0: SWP13 choix récent pendant lecture et persistance reste le dernier
+00:00 +0 -1: SWP13 choix récent pendant lecture et persistance reste le dernier [E]
+  Expected: '87654321'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 87654321
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test/features/team/team_switcher_v2_provider_test.dart 265:5  main.<fn>
+
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP13 choix récent pendant lecture et persistance reste le dernier

@@ -1,0 +1,6 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: SWW12 erreur lisible à 320/200 dark=false
+00:02 +1: SWW12 erreur lisible à 320/200 dark=true
+00:03 +2: (tearDownAll)
+00:03 +2: All tests passed!

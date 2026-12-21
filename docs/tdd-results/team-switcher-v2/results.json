@@ -1,0 +1,46 @@
+{
+  "lot": "Changer de groupe V2 — identité et bascule fiables",
+  "base": "acdc95b39496cf90ef374ecf46dba0bd05eb72af",
+  "focused": {
+    "passed": 61,
+    "failed": 0,
+    "newScenarios": 60,
+    "legacyScenarios": 1
+  },
+  "regression": {
+    "scope": [
+      "features",
+      "accessibility",
+      "core"
+    ],
+    "passed": 2475,
+    "failed": 0
+  },
+  "startupNavigation": {
+    "passed": 20,
+    "failed": 0
+  },
+  "pwaShell": {
+    "passed": 19,
+    "failed": 0
+  },
+  "webBuild": "PASS",
+  "universalPackage": {
+    "assets": 40,
+    "version": "71695c4aa4c9ea94"
+  },
+  "reviews": {
+    "design": "PASS",
+    "code": "PASS"
+  },
+  "captures": 56,
+  "excludedWorkUnchanged": true,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "limits": [
+    "Installed SDK differs from pin: Flutter3.50.1/Dart3.14.0.",
+    "No physical-device or installed-PWA acceptance run.",
+    "25 historical design/smoke failures documented in preparation-v2 are outside the suites rerun here."
+  ]
+}

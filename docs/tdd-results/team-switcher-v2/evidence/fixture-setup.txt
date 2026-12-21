@@ -1,0 +1,131 @@
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart
+test/features/team/team_switcher_v2_test.dart:36:30: Error: The method 'overrideWith' isn't defined for the type 'Provider<SyncStatus> Function(String?)'.
+ - 'Provider' is from 'package:riverpod/src/providers/provider.dart' ('../../../.pub-cache/hosted/pub.dev/riverpod-3.4.3/lib/src/providers/provider.dart').
+ - 'SyncStatus' is from 'package:statoo/features/shared/domain/sync_status.dart' ('lib/features/shared/domain/sync_status.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'overrideWith'.
+    sharedSyncStatusProvider.overrideWith((ref, id) => id == switcherShared.id ? status : id == switcherThird.id ? SyncStatus.reconnect : SyncStatus.local),
+                             ^^^^^^^^^^^^
+00:00 +0 -1: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart [E]
+  Failed to load "/home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart":
+  Compilation failed for testPath=/home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: test/features/team/team_switcher_v2_test.dart:36:30: Error: The method 'overrideWith' isn't defined for the type 'Provider<SyncStatus> Function(String?)'.
+   - 'Provider' is from 'package:riverpod/src/providers/provider.dart' ('../../../.pub-cache/hosted/pub.dev/riverpod-3.4.3/lib/src/providers/provider.dart').
+   - 'SyncStatus' is from 'package:statoo/features/shared/domain/sync_status.dart' ('lib/features/shared/domain/sync_status.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'overrideWith'.
+      sharedSyncStatusProvider.overrideWith((ref, id) => id == switcherShared.id ? status : id == switcherThird.id ? SyncStatus.reconnect : SyncStatus.local),
+                               ^^^^^^^^^^^^
+  .
+00:00 +0 -2: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 990:13               Future._propagateToListeners
+  dart:async/future_impl.dart 874:9                Future._propagateToListeners
+  dart:async/future_impl.dart 732:5                Future._completeWithValue
+  dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 474:14                      Zone.runGuarded
+  dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+
+00:00 +0 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection [E]
+  Expected: '12345678'
+    Actual: 'local-b'
+     Which: is different.
+            Expected: 12345678
+              Actual: local-b
+                      ^
+             Differ at offset 0
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 20:5  main.<fn>
+
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible
+00:00 +0 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: emitted <null>
+
+  package:matcher                                               expectLater
+  package:flutter_test/src/widget_tester.dart 507:8             expectLater
+  test/features/team/team_switcher_v2_provider_test.dart 34:13  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                    Zone.registerUnaryCallback
+  test/features/team/team_switcher_v2_provider_test.dart 30:7   main.<fn>
+
+00:00 +0 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP03 double demande : une seule écriture et premier choix
+00:00 +0 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP03 double demande : une seule écriture et premier choix [E]
+  Expected: ['local-b']
+    Actual: ['local-b', '87654321']
+     Which: at location [1] is ['local-b', '87654321'] which longer than expected
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 52:5  main.<fn>
+
+00:00 +0 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP04 groupe déjà actif : aucune écriture
+00:00 +0 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP04 groupe déjà actif : aucune écriture [E]
+  Expected: empty
+    Actual: ['12345678']
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/team/team_switcher_v2_provider_test.dart 59:5  main.<fn>
+
+00:00 +0 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP05 fermeture du conteneur pendant lecture : aucune écriture tardive
+00:00 +0 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP05 fermeture du conteneur pendant lecture : aucune écriture tardive [E]
+  Cannot use the Ref of AsyncNotifierProvider<TeamInfoNotifier, TeamInfo?>#306af after it has been disposed. This typically happens if:
+  - A provider rebuilt, but the previous "build" was still pending and is still performing operations.
+    You should therefore either use `ref.onDispose` to cancel pending work, or
+    check `ref.mounted` after async gaps or anything that could invalidate the provider.
+  - You tried to use Ref inside `onDispose` or other life-cycles.
+    This is not supported, as the provider is already being disposed.
+
+  package:riverpod/src/core/ref.dart 240:7                          Ref._throwIfInvalidUsage
+  package:riverpod/src/core/provider/notifier_provider.dart 92:9    AnyNotifier.state=
+  package:statoo/features/team/application/team_provider.dart 92:5  TeamInfoNotifier.switchTeam
+
+00:00 +0 -9: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible
+  ... and 5 more

@@ -1,0 +1,65 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP01 persister avant publication de la sélection
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur missing conservée et réessai possible
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur read conservée et réessai possible
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP02 erreur write conservée et réessai possible
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP03 double demande : une seule écriture et premier choix
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP04 groupe déjà actif : aucune écriture
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP05 fermeture du conteneur pendant lecture : aucune écriture tardive
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=false
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP06 réponse hors contexte rejetée changed=true
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP07 sélection directe plus récente pendant persistance : dernier choix conservé
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP08 échec sélection en file : dernier succès conservé et file réutilisable
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP09 sélection directe publiée uniquement après persistance
+00:00 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP10 disposal abandonne les sélections encore en file
+00:00 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP11 retour au groupe initial demandé pendant attente est respecté
+00:00 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP12 sélection identique en file ne double pas la persistance
+00:00 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_provider_test.dart: SWP13 choix récent pendant lecture et persistance reste le dernier
+00:01 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: (setUpAll)
+00:01 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW01 identité réelle et compteurs isolés
+00:03 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_test.dart: TeamSwitcherBottomSheet renders all teams and highlights active team
+00:03 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_test.dart: TeamSwitcherBottomSheet renders all teams and highlights active team
+00:03 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état syncing du bon groupe
+00:03 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état pending du bon groupe
+00:03 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état review du bon groupe
+00:03 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état retry du bon groupe
+00:03 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état upToDate du bon groupe
+00:04 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW02 état reconnect du bon groupe
+00:04 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé other
+00:04 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé collective
+00:04 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé expired
+00:04 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW03 aucun rôle inventé unknown
+00:04 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW04 actif ferme sans écriture ni navigation parasite
+00:05 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW05 double bascule verrouillée, progression et succès unique
+00:05 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur read récupérable sans faux succès
+00:05 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur write récupérable sans faux succès
+00:05 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW06 bascule erreur missing récupérable sans faux succès
+00:06 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW07 feuille fermée pendant bascule : aucune route dépilée ensuite
+00:06 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste empty et actions disponibles
+00:06 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste loading et actions disponibles
+00:06 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW08 liste error et actions disponibles
+00:06 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW09 compteurs en erreur ne sont pas zéro
+00:06 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=true
+00:07 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW10 navigation unique create=false
+00:07 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW12 erreur lisible à 320/200 dark=false
+00:07 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW12 erreur lisible à 320/200 dark=true
+00:07 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 false
+00:08 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.0 true
+00:08 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 false
+00:08 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 1.3 true
+00:08 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 false
+00:09 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 320.0 2.0 true
+00:09 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 false
+00:09 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.0 true
+00:09 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 false
+00:10 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 1.3 true
+00:10 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 false
+00:10 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 393.0 2.0 true
+00:10 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 false
+00:11 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.0 true
+00:11 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 false
+00:12 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 1.3 true
+00:12 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 false
+00:13 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: SWW11 cadrage 1440.0 2.0 true
+00:13 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/team/team_switcher_v2_test.dart: (tearDownAll)
+00:13 +61: All tests passed!

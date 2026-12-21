@@ -1,0 +1,7 @@
+[
+  "mobile/lib/features/team/application/team_provider.dart",
+  "mobile/lib/features/team/presentation/team_switcher_bottom_sheet.dart",
+  "mobile/test/features/team/support/team_switcher_fixture.dart",
+  "mobile/test/features/team/team_switcher_v2_provider_test.dart",
+  "mobile/test/features/team/team_switcher_v2_test.dart"
+]

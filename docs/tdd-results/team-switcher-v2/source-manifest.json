@@ -1,0 +1,10 @@
+{
+  "base": "acdc95b39496cf90ef374ecf46dba0bd05eb72af",
+  "files": {
+    "mobile/lib/features/team/application/team_provider.dart": "2fd5f973f3c9b55d7a1f50a478422c00a7aed824cb48dd63dd4a16e2021f0f5c",
+    "mobile/lib/features/team/presentation/team_switcher_bottom_sheet.dart": "035067782e1efa783ac45a8636b44fba86e9ba6f7d902a8a2bcd59f520683585",
+    "mobile/test/features/team/support/team_switcher_fixture.dart": "a66080b13b5e53fe82289944cf0952b2505c5e35dab515b7759b5281757292bb",
+    "mobile/test/features/team/team_switcher_v2_provider_test.dart": "a7435ec36bc9029b1035abc6e0515e1fb675430d227b2fabf80e2ec31e44a4c2",
+    "mobile/test/features/team/team_switcher_v2_test.dart": "84fd61c2135da892886d2132120ae0b0bf07afbf2611e6859c7fc3533ebfe981"
+  }
+}
