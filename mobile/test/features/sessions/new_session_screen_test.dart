@@ -9,6 +9,7 @@ import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/core/widgets/primary_button.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
 import 'package:statoo/features/players/domain/player.dart';
+import 'package:statoo/features/sessions/application/session_preparation_provider.dart';
 import 'package:statoo/features/sessions/application/sessions_provider.dart';
 import 'package:statoo/features/sessions/data/sessions_repository.dart';
 import 'package:statoo/features/sessions/domain/session_team_names.dart';
@@ -83,7 +84,10 @@ void main() {
     }
     return ProviderScope(
       overrides: [
-        if (repoOverride != null) sessionsRepositoryProvider.overrideWithValue(repoOverride),
+        // This fixture tests creation/active-draft behavior, not historical rosters.
+        previousRosterProvider.overrideWith((ref) async => null),
+        if (repoOverride != null)
+          sessionsRepositoryProvider.overrideWithValue(repoOverride),
         // L'écran observe la séance active (493d62d) : sans surcharge, une vraie
         // requête sqflite démarre sous FakeAsync et laisse un Timer en attente.
         if (repoOverride == null)
@@ -126,78 +130,82 @@ void main() {
         for (final scale in [1.0, 1.3, 2.0]) {
           for (final keyboard in [0.0, 260.0]) {
             for (final tournament in [false, true]) {
-              testWidgets(
-                'A11Y004 ajout tardif $width×$height texte $scale '
-                'clavier $keyboard tournoi $tournament',
-                (tester) async {
-                  tester.view.physicalSize = Size(width, height);
-                  tester.view.devicePixelRatio = 1;
-                  tester.platformDispatcher.textScaleFactorTestValue = scale;
-                  addTearDown(tester.view.reset);
-                  addTearDown(
-                    tester.platformDispatcher.clearTextScaleFactorTestValue,
-                  );
-                  await tester.pumpWidget(
-                    createWidget(
-                      role: 'SG',
-                      home: Builder(
-                        builder: (context) => TextButton(
-                          // Ouverture réelle : session_detail_screen.dart.
-                          onPressed: () => showModalBottomSheet<void>(
-                            context: context,
-                            isScrollControlled: true,
-                            backgroundColor: Colors.transparent,
-                            builder: (_) => AddLatePlayersBottomSheet(
-                              sessionId: 's',
-                              currentTeamACount: 1,
-                              currentTeamBCount: 1,
-                              currentTeamCCount: tournament ? 1 : null,
-                              alreadyAssignedPlayerIds: const {},
-                            ),
+              testWidgets('A11Y004 ajout tardif $width×$height texte $scale '
+                  'clavier $keyboard tournoi $tournament', (tester) async {
+                tester.view.physicalSize = Size(width, height);
+                tester.view.devicePixelRatio = 1;
+                tester.platformDispatcher.textScaleFactorTestValue = scale;
+                addTearDown(tester.view.reset);
+                addTearDown(
+                  tester.platformDispatcher.clearTextScaleFactorTestValue,
+                );
+                await tester.pumpWidget(
+                  createWidget(
+                    role: 'SG',
+                    home: Builder(
+                      builder: (context) => TextButton(
+                        // Ouverture réelle : session_detail_screen.dart.
+                        onPressed: () => showModalBottomSheet<void>(
+                          context: context,
+                          isScrollControlled: true,
+                          backgroundColor: Colors.transparent,
+                          builder: (_) => AddLatePlayersBottomSheet(
+                            sessionId: 's',
+                            currentTeamACount: 1,
+                            currentTeamBCount: 1,
+                            currentTeamCCount: tournament ? 1 : null,
+                            alreadyAssignedPlayerIds: const {},
                           ),
-                          child: const Text('Ouvrir'),
                         ),
+                        child: const Text('Ouvrir'),
                       ),
                     ),
-                  );
-                  await tester.tap(find.text('Ouvrir'));
-                  await tester.pumpAndSettle();
-                  tester.view.viewInsets = FakeViewPadding(bottom: keyboard);
-                  await tester.pumpAndSettle();
-                  expect(tester.takeException(), isNull);
-                  await expectWholeFieldLabel(
-                    tester,
-                    'Rechercher un joueur',
-                    scrollable: find.byType(Scrollable).first,
-                  );
-                  final sheet = find.byType(AddLatePlayersBottomSheet);
-                  Finder scrollable() => find
-                      .descendant(of: sheet, matching: find.byType(Scrollable))
-                      .first;
-                  // Fait défiler la feuille jusqu'à [target] (plusieurs éléments
-                  // possibles ; `.first` d'un finder vide lève une erreur).
-                  Future<void> reveal(Finder target) async {
-                    for (var i = 0; i < 40 && target.hitTestable().evaluate().isEmpty; i++) {
-                      if (target.evaluate().isNotEmpty) {
-                        await tester.ensureVisible(target.first);
-                      } else {
-                        await tester.drag(scrollable(), const Offset(0, -60));
-                      }
-                      await tester.pumpAndSettle();
+                  ),
+                );
+                await tester.tap(find.text('Ouvrir'));
+                await tester.pumpAndSettle();
+                tester.view.viewInsets = FakeViewPadding(bottom: keyboard);
+                await tester.pumpAndSettle();
+                expect(tester.takeException(), isNull);
+                await expectWholeFieldLabel(
+                  tester,
+                  'Rechercher un joueur',
+                  scrollable: find.byType(Scrollable).first,
+                );
+                final sheet = find.byType(AddLatePlayersBottomSheet);
+                Finder scrollable() => find
+                    .descendant(of: sheet, matching: find.byType(Scrollable))
+                    .first;
+                // Fait défiler la feuille jusqu'à [target] (plusieurs éléments
+                // possibles ; `.first` d'un finder vide lève une erreur).
+                Future<void> reveal(Finder target) async {
+                  for (
+                    var i = 0;
+                    i < 40 && target.hitTestable().evaluate().isEmpty;
+                    i++
+                  ) {
+                    if (target.evaluate().isNotEmpty) {
+                      await tester.ensureVisible(target.first);
+                    } else {
+                      await tester.drag(scrollable(), const Offset(0, -60));
                     }
+                    await tester.pumpAndSettle();
                   }
+                }
 
-                  final present = find.text('Présent');
-                  await reveal(present);
-                  await tester.tap(present.hitTestable().first);
-                  await tester.pumpAndSettle();
-                  expect(find.textContaining('Sélectionnez un joueur'), findsNothing);
-                  final action = find.textContaining('Attribuez une équipe');
-                  await reveal(action);
-                  expect(action.hitTestable(), findsOneWidget);
-                  expect(tester.takeException(), isNull);
-                },
-              );
+                final present = find.text('Présent');
+                await reveal(present);
+                await tester.tap(present.hitTestable().first);
+                await tester.pumpAndSettle();
+                expect(
+                  find.textContaining('Sélectionnez un joueur'),
+                  findsNothing,
+                );
+                final action = find.textContaining('Attribuez une équipe');
+                await reveal(action);
+                expect(action.hitTestable(), findsOneWidget);
+                expect(tester.takeException(), isNull);
+              });
             }
           }
         }
@@ -207,64 +215,68 @@ void main() {
     // de recherche et son focus (arbitrage du 26/10), même si la feuille change de
     // mise en page.
     for (final scale in [1.0, 2.0]) {
-      testWidgets('A11Y004 ajout tardif : le clavier garde le focus (texte $scale)', (
-        tester,
-      ) async {
-        tester.view.physicalSize = const Size(393, 852);
-        tester.view.devicePixelRatio = 1;
-        tester.platformDispatcher.textScaleFactorTestValue = scale;
-        addTearDown(tester.view.reset);
-        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-        await tester.pumpWidget(
-          createWidget(
-            role: 'SG',
-            home: Builder(
-              builder: (context) => TextButton(
-                onPressed: () => showModalBottomSheet<void>(
-                  context: context,
-                  isScrollControlled: true,
-                  backgroundColor: Colors.transparent,
-                  builder: (_) => const AddLatePlayersBottomSheet(
-                    sessionId: 's',
-                    currentTeamACount: 1,
-                    currentTeamBCount: 1,
-                    alreadyAssignedPlayerIds: {},
+      testWidgets(
+        'A11Y004 ajout tardif : le clavier garde le focus (texte $scale)',
+        (tester) async {
+          tester.view.physicalSize = const Size(393, 852);
+          tester.view.devicePixelRatio = 1;
+          tester.platformDispatcher.textScaleFactorTestValue = scale;
+          addTearDown(tester.view.reset);
+          addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+          await tester.pumpWidget(
+            createWidget(
+              role: 'SG',
+              home: Builder(
+                builder: (context) => TextButton(
+                  onPressed: () => showModalBottomSheet<void>(
+                    context: context,
+                    isScrollControlled: true,
+                    backgroundColor: Colors.transparent,
+                    builder: (_) => const AddLatePlayersBottomSheet(
+                      sessionId: 's',
+                      currentTeamACount: 1,
+                      currentTeamBCount: 1,
+                      alreadyAssignedPlayerIds: {},
+                    ),
                   ),
+                  child: const Text('Ouvrir'),
                 ),
-                child: const Text('Ouvrir'),
               ),
             ),
-          ),
-        );
-        await tester.tap(find.text('Ouvrir'));
-        await tester.pumpAndSettle();
-        Finder editor() => find.descendant(
-          of: find.byType(AddLatePlayersBottomSheet),
-          matching: find.byType(EditableText),
-        );
-        await tester.tap(editor());
-        await tester.pumpAndSettle();
-        bool focused() =>
-            tester.widget<EditableText>(editor()).focusNode.hasFocus;
-        expect(focused(), isTrue);
+          );
+          await tester.tap(find.text('Ouvrir'));
+          await tester.pumpAndSettle();
+          Finder editor() => find.descendant(
+            of: find.byType(AddLatePlayersBottomSheet),
+            matching: find.byType(EditableText),
+          );
+          await tester.tap(editor());
+          await tester.pumpAndSettle();
+          bool focused() =>
+              tester.widget<EditableText>(editor()).focusNode.hasFocus;
+          expect(focused(), isTrue);
 
-        tester.view.viewInsets = const FakeViewPadding(bottom: 300);
-        await tester.pumpAndSettle();
-        expect(focused(), isTrue, reason: 'clavier ouvert');
-        expect(tester.testTextInput.hasAnyClients, isTrue);
-        tester.testTextInput.enterText('Alice');
-        await tester.pumpAndSettle();
-        expect(
-          tester.widget<EditableText>(editor()).controller.text,
-          'Alice',
-        );
+          tester.view.viewInsets = const FakeViewPadding(bottom: 300);
+          await tester.pumpAndSettle();
+          expect(focused(), isTrue, reason: 'clavier ouvert');
+          expect(tester.testTextInput.hasAnyClients, isTrue);
+          tester.testTextInput.enterText('Alice');
+          await tester.pumpAndSettle();
+          expect(
+            tester.widget<EditableText>(editor()).controller.text,
+            'Alice',
+          );
 
-        tester.view.viewInsets = FakeViewPadding.zero;
-        await tester.pumpAndSettle();
-        expect(focused(), isTrue, reason: 'clavier fermé');
-        expect(tester.widget<EditableText>(editor()).controller.text, 'Alice');
-        expect(tester.takeException(), isNull);
-      });
+          tester.view.viewInsets = FakeViewPadding.zero;
+          await tester.pumpAndSettle();
+          expect(focused(), isTrue, reason: 'clavier fermé');
+          expect(
+            tester.widget<EditableText>(editor()).controller.text,
+            'Alice',
+          );
+          expect(tester.takeException(), isNull);
+        },
+      );
     }
     testWidgets(
       'UX06-03 late players selection does not offer member creation to SG',
@@ -306,7 +318,10 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Continuer'), findsNothing);
       expect(find.textContaining('Consultation'), findsWidgets);
-      expect(find.textContaining('Admin, Président, Vice-président, SG ou SGA'), findsOneWidget);
+      expect(
+        find.textContaining('Admin, Président, Vice-président, SG ou SGA'),
+        findsOneWidget,
+      );
     });
     testWidgets(
       'UX03-22 local creation auto-generates reference and does not expose a manual text field',

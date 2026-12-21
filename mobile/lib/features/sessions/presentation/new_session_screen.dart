@@ -1,9 +1,12 @@
 import 'dart:async';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:remixicon/remixicon.dart';
+
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/player_sort.dart';
 import '../../../core/widgets/app_card.dart';
@@ -14,25 +17,36 @@ import '../../players/domain/player.dart';
 import '../../players/presentation/new_player_bottom_sheet.dart';
 import '../../settings/application/settings_provider.dart';
 import '../../shared/application/shared_providers.dart';
+import '../../team/application/team_provider.dart';
+import '../application/session_preparation_provider.dart';
 import '../application/sessions_provider.dart';
 import '../domain/session.dart';
+import '../domain/session_preparation.dart';
 import '../domain/session_team_names.dart';
 import '../domain/team_appearance.dart';
 import 'team_appearance_editor.dart';
 
-class NewSessionScreen extends ConsumerStatefulWidget {
+class NewSessionScreen extends ConsumerWidget {
   const NewSessionScreen({super.key});
 
   @override
-  ConsumerState<NewSessionScreen> createState() => _NewSessionScreenState();
+  Widget build(BuildContext context, WidgetRef ref) =>
+      _NewSessionForm(key: ValueKey(ref.watch(activeTeamIdProvider)));
 }
 
-class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
+class _NewSessionForm extends ConsumerStatefulWidget {
+  const _NewSessionForm({super.key});
+
+  @override
+  ConsumerState<_NewSessionForm> createState() => _NewSessionScreenState();
+}
+
+class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   int _currentStep = 1;
 
   // Step 1 State: Date, Time & Options
-  DateTime _selectedDate = DateTime.now();
-  TimeOfDay _selectedTime = TimeOfDay.now();
+  late DateTime _selectedDate;
+  late TimeOfDay _selectedTime;
   SessionType _sessionType = SessionType.classic2;
   bool _isRanked = true;
   bool _allowUnevenTeams = false;
@@ -44,8 +58,20 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
   final FocusNode _searchFocusNode = FocusNode();
   String _searchQuery = '';
   bool _isSubmitting = false;
-  final Map<String, String> _teamNames = drawSessionTeamNames(SessionType.tournament3);
+  final Map<String, String> _teamNames = drawSessionTeamNames(
+    SessionType.tournament3,
+  );
   final Map<String, int> _teamColors = {};
+
+  bool _rosterDecisionOpen = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final now = ref.read(preparationClockProvider)();
+    _selectedDate = now;
+    _selectedTime = TimeOfDay.fromDateTime(now);
+  }
 
   @override
   void dispose() {
@@ -104,9 +130,14 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
 
   Future<void> _startSession() async {
     if (_isSubmitting || !ref.read(canWriteProvider('sport'))) return;
-    final appearanceError = teamAppearanceError(_sessionType, _teamNames, _teamColors);
+    final appearanceError = teamAppearanceError(
+      _sessionType,
+      _teamNames,
+      _teamColors,
+    );
     if (appearanceError != null) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(appearanceError)));
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(appearanceError)));
       return;
     }
     final minPlayers = ref.read(minPlayersPerSessionProvider);
@@ -186,22 +217,32 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
       final startImmediately = activeDraft == null;
       final drawPoints = ref.read(tournamentDrawPointsProvider);
 
-      final autoRef = ref.read(nextSessionReferenceProvider(_selectedDate)).value ??
+      final autoRef =
+          ref.read(nextSessionReferenceProvider(_selectedDate)).value ??
           await ref.read(nextSessionReferenceProvider(_selectedDate).future);
       final reference = (autoRef ?? '').trim();
 
-      final sessionId = await ref.read(sessionsControllerProvider).createDraftSession(
-        playedAt: playedAt,
-        isRanked: _isRanked,
-        sessionType: _sessionType,
-        drawPoints: drawPoints,
-        allowUnevenTeams: _allowUnevenTeams,
-        playerTeamAssignments: _playerTeamAssignments,
-        startImmediately: startImmediately,
-        teamNames: {for (final key in ['A', 'B', if (_sessionType == SessionType.tournament3) 'C']) key: _teamNames[key]!},
-        teamColors: _teamColors,
-        occurrenceId: reference.isEmpty ? null : reference,
-      );
+      final sessionId = await ref
+          .read(sessionsControllerProvider)
+          .createDraftSession(
+            playedAt: playedAt,
+            isRanked: _isRanked,
+            sessionType: _sessionType,
+            drawPoints: drawPoints,
+            allowUnevenTeams: _allowUnevenTeams,
+            playerTeamAssignments: _playerTeamAssignments,
+            startImmediately: startImmediately,
+            teamNames: {
+              for (final key in [
+                'A',
+                'B',
+                if (_sessionType == SessionType.tournament3) 'C',
+              ])
+                key: _teamNames[key]!,
+            },
+            teamColors: _teamColors,
+            occurrenceId: reference.isEmpty ? null : reference,
+          );
 
       if (mounted) {
         if (!startImmediately) {
@@ -220,7 +261,9 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
       if (mounted) {
         setState(() => _isSubmitting = false);
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Erreur lors de la création de la séance: $e')),
+          SnackBar(
+            content: Text('Erreur lors de la création de la séance: $e'),
+          ),
         );
       }
     }
@@ -231,14 +274,20 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     final date = await showDatePicker(
       context: context,
       initialDate: _selectedDate,
-      firstDate: DateTime(2020),
-      lastDate: DateTime(2030),
+      firstDate: DateTime(
+        _selectedDate.year < 2020 ? _selectedDate.year : 2020,
+      ),
+      lastDate: DateTime(
+        _selectedDate.year > 2030 ? _selectedDate.year : 2030,
+        12,
+        31,
+      ),
       builder: (ctx, child) {
         return Theme(
           data: Theme.of(ctx).copyWith(
-            colorScheme: ColorScheme.dark(
+            colorScheme: Theme.of(ctx).colorScheme.copyWith(
               primary: colors.primary500,
-              onPrimary: colors.background950,
+              onPrimary: Theme.of(ctx).colorScheme.onPrimary,
               surface: colors.background800,
               onSurface: colors.foreground50,
             ),
@@ -247,7 +296,7 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         );
       },
     );
-    if (date != null) {
+    if (date != null && mounted) {
       setState(() => _selectedDate = date);
     }
   }
@@ -260,9 +309,9 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
       builder: (ctx, child) {
         return Theme(
           data: Theme.of(ctx).copyWith(
-            colorScheme: ColorScheme.dark(
+            colorScheme: Theme.of(ctx).colorScheme.copyWith(
               primary: colors.primary500,
-              onPrimary: colors.background950,
+              onPrimary: Theme.of(ctx).colorScheme.onPrimary,
               surface: colors.background800,
               onSurface: colors.foreground50,
             ),
@@ -271,15 +320,16 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         );
       },
     );
-    if (time != null) {
+    if (time != null && mounted) {
       setState(() => _selectedTime = time);
     }
   }
 
   void _setToNow() {
     setState(() {
-      _selectedDate = DateTime.now();
-      _selectedTime = TimeOfDay.now();
+      final now = ref.read(preparationClockProvider)();
+      _selectedDate = now;
+      _selectedTime = TimeOfDay.fromDateTime(now);
     });
   }
 
@@ -289,7 +339,8 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     ref.watch(nextSessionReferenceProvider(_selectedDate));
 
     final writable = ref.watch(canWriteProvider('sport'));
-    final scrollChrome = MediaQuery.sizeOf(context).width < 360 ||
+    final scrollChrome =
+        MediaQuery.sizeOf(context).width < 360 ||
         MediaQuery.viewInsetsOf(context).bottom > 0 ||
         MediaQuery.textScalerOf(context).scale(16) > 20;
     return PopScope(
@@ -310,44 +361,59 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
           ),
           title: const Text('Nouvelle séance'),
         ),
-      body: !writable ? const Center(child: Padding(padding: EdgeInsets.all(24), child: Text('Consultation uniquement. Le rôle Admin, Président, Vice-président, SG ou SGA et une connexion valide sont requis pour gérer les séances du groupe partagé.')))
-      : Column(
-        children: [
-          if (!scrollChrome) ...[
-            const SizedBox(height: 16),
-            _buildStepper(),
-            const SizedBox(height: 24),
-          ],
-          Expanded(
-            key: const ValueKey('session-scroll-content'),
-            child: scrollChrome
-                ? ListView(
-                    key: ValueKey('session-step-$_currentStep'),
-                    padding: const EdgeInsets.symmetric(horizontal: 16),
-                    children: [
-                      // Keep the content indices stable when the keyboard opens.
-                      const SizedBox(height: 16),
-                      _buildStepper(),
-                      const SizedBox(height: 24),
-                      if (_currentStep == 1) _buildStep1(),
-                      if (_currentStep == 2) _buildStep2(),
-                      _buildBottomBar(),
-                    ],
+        body: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 760),
+            child: !writable
+                ? const Center(
+                    child: Padding(
+                      padding: EdgeInsets.all(24),
+                      child: Text(
+                        'Consultation uniquement. Le rôle Admin, Président, Vice-président, SG ou SGA et une connexion valide sont requis pour gérer les séances du groupe partagé.',
+                      ),
+                    ),
                   )
-                : _currentStep == 1
-                    ? ListView(
-                        key: const ValueKey('session-step-1'),
-                        padding: const EdgeInsets.symmetric(horizontal: 16),
-                        children: [
-                          _buildStep1(),
-                        ],
-                      )
-                    : _buildStep2Sticky(),
+                : Column(
+                    children: [
+                      if (!scrollChrome) ...[
+                        const SizedBox(height: 16),
+                        _buildStepper(),
+                        const SizedBox(height: 24),
+                      ],
+                      Expanded(
+                        key: const ValueKey('session-scroll-content'),
+                        child: scrollChrome
+                            ? ListView(
+                                key: ValueKey('session-step-$_currentStep'),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 16,
+                                ),
+                                children: [
+                                  // Keep the content indices stable when the keyboard opens.
+                                  const SizedBox(height: 16),
+                                  _buildStepper(),
+                                  const SizedBox(height: 24),
+                                  if (_currentStep == 1) _buildStep1(),
+                                  if (_currentStep == 2) _buildStep2(),
+                                  _buildBottomBar(),
+                                ],
+                              )
+                            : _currentStep == 1
+                            ? ListView(
+                                key: const ValueKey('session-step-1'),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 16,
+                                ),
+                                children: [_buildStep1()],
+                              )
+                            : _buildStep2Sticky(),
+                      ),
+                      if (!scrollChrome) _buildBottomBar(),
+                    ],
+                  ),
           ),
-          if (!scrollChrome) _buildBottomBar(),
-        ],
+        ),
       ),
-    ),
     );
   }
 
@@ -465,7 +531,8 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         );
       },
     );
-    final stackActions = MediaQuery.sizeOf(context).width < 360 ||
+    final stackActions =
+        MediaQuery.sizeOf(context).width < 360 ||
         MediaQuery.textScalerOf(context).scale(16) > 20;
     return Container(
       padding: const EdgeInsets.all(16),
@@ -505,7 +572,8 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     final formattedDate = dateFormat.format(_selectedDate);
     final formattedTime = _selectedTime.format(context);
     final summaryFormat = DateFormat('EEE d MMM yyyy', 'fr_FR');
-    final summaryText = '${summaryFormat.format(_selectedDate)} · $formattedTime';
+    final summaryText =
+        '${summaryFormat.format(_selectedDate)} · $formattedTime';
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -521,25 +589,61 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         ),
         const SizedBox(height: 20),
         AppCard(
+          key: const ValueKey('preparation-date-card'),
           child: Column(
             children: [
-              _buildInputField('Date', formattedDate, Remix.calendar_line, _pickDate),
+              _buildInputField(
+                'Date',
+                formattedDate,
+                Remix.calendar_line,
+                _pickDate,
+              ),
               const SizedBox(height: 16),
-              _buildInputField('Heure', formattedTime, Remix.time_line, _pickTime),
+              _buildInputField(
+                'Heure',
+                formattedTime,
+                Remix.time_line,
+                _pickTime,
+              ),
               const SizedBox(height: 16),
-              SizedBox(
-                width: double.infinity,
-                child: OutlinedButton(
-                  onPressed: _setToNow,
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: context.colors.foreground50,
-                    side: BorderSide(color: context.colors.background700),
-                    padding: const EdgeInsets.symmetric(vertical: 14),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                  ),
-                  child: const Text('Maintenant', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    for (final label in ['Maintenant', 'Aujourd’hui', 'Demain'])
+                      OutlinedButton(
+                        style: OutlinedButton.styleFrom(
+                          minimumSize: const Size(0, 48),
+                          foregroundColor: context.colors.foreground50,
+                          side: BorderSide(color: context.colors.background700),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 16,
+                            vertical: 12,
+                          ),
+                        ),
+                        onPressed: _isSubmitting
+                            ? null
+                            : () {
+                                if (label == 'Maintenant') {
+                                  _setToNow();
+                                  return;
+                                }
+                                setState(
+                                  () => _selectedDate = preparationDay(
+                                    ref.read(preparationClockProvider)(),
+                                    tomorrow: label == 'Demain',
+                                  ),
+                                );
+                              },
+                        child: Text(label),
+                      ),
+                  ],
                 ),
               ),
+              const SizedBox(height: 8),
+              const Text('Aujourd’hui et Demain conservent l’heure choisie.'),
             ],
           ),
         ),
@@ -550,12 +654,17 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
           decoration: BoxDecoration(
             color: context.colors.primary500.withValues(alpha: 0.12),
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: context.colors.primary500.withValues(alpha: 0.2)),
+            border: Border.all(
+              color: context.colors.primary500.withValues(alpha: 0.2),
+            ),
           ),
           child: Center(
             child: Text(
               summaryText,
-              style: TextStyle(color: context.colors.primary500, fontWeight: FontWeight.bold),
+              style: TextStyle(
+                color: context.colors.primary500,
+                fontWeight: FontWeight.bold,
+              ),
             ),
           ),
         ),
@@ -571,13 +680,25 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
             children: [
               Row(
                 children: [
-                  Icon(Remix.layout_masonry_line, color: context.colors.primary500, size: 20),
+                  Icon(
+                    Remix.layout_masonry_line,
+                    color: context.colors.primary500,
+                    size: 20,
+                  ),
                   const SizedBox(width: 8),
-                  const Text('Format de jeu', style: TextStyle(fontWeight: FontWeight.w600, fontSize: 15)),
+                  const Text(
+                    'Format de jeu',
+                    style: TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
+                  ),
                 ],
               ),
               const SizedBox(height: 12),
               SegmentedButton<SessionType>(
+                direction:
+                    MediaQuery.sizeOf(context).width < 600 ||
+                        MediaQuery.textScalerOf(context).scale(14) > 18
+                    ? Axis.vertical
+                    : Axis.horizontal,
                 segments: const [
                   ButtonSegment(
                     value: SessionType.classic2,
@@ -597,16 +718,37 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                     _playerTeamAssignments.clear();
                   });
                 },
-                style: const ButtonStyle(
-                  visualDensity: VisualDensity.compact,
+                style: SegmentedButton.styleFrom(
+                  minimumSize: const Size(0, 48),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 12,
+                  ),
+                  selectedBackgroundColor: context.colors.primary500.withValues(
+                    alpha: .15,
+                  ),
+                  selectedForegroundColor: context.colors.foreground50,
+                  backgroundColor: context.colors.background900,
+                  foregroundColor: context.colors.foreground400,
+                  textStyle: Theme.of(context).textTheme.labelLarge
+                      ?.copyWith(height: 1.5),
                 ),
               ),
               Divider(color: context.colors.background700, height: 24),
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
                 activeThumbColor: context.colors.primary500,
-                title: const Text('Match classé', style: TextStyle(fontWeight: FontWeight.w600)),
-                subtitle: Text('Compte pour le classement général et les statistiques.', style: TextStyle(color: context.colors.foreground400, fontSize: 13)),
+                title: const Text(
+                  'Match classé',
+                  style: TextStyle(fontWeight: FontWeight.w600),
+                ),
+                subtitle: Text(
+                  'Compte pour le classement général et les statistiques.',
+                  style: TextStyle(
+                    color: context.colors.foreground400,
+                    fontSize: 13,
+                  ),
+                ),
                 value: _isRanked,
                 onChanged: (val) => setState(() => _isRanked = val),
               ),
@@ -614,8 +756,17 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
                 activeThumbColor: context.colors.primary500,
-                title: const Text('Autoriser équipes inégales', style: TextStyle(fontWeight: FontWeight.w600)),
-                subtitle: Text('Autorise un écart supérieur à 1 joueur entre A et B.', style: TextStyle(color: context.colors.foreground400, fontSize: 13)),
+                title: const Text(
+                  'Autoriser équipes inégales',
+                  style: TextStyle(fontWeight: FontWeight.w600),
+                ),
+                subtitle: Text(
+                  'Autorise un écart supérieur à 1 joueur entre A et B.',
+                  style: TextStyle(
+                    color: context.colors.foreground400,
+                    fontSize: 13,
+                  ),
+                ),
                 value: _allowUnevenTeams,
                 onChanged: (val) => setState(() => _allowUnevenTeams = val),
               ),
@@ -626,35 +777,65 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     );
   }
 
-  Widget _buildInputField(String label, String value, IconData icon, [VoidCallback? onTap]) {
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(12),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 4),
-        child: Row(
-          children: [
-            Expanded(child: Text(label, style: const TextStyle(fontWeight: FontWeight.w500))),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              decoration: BoxDecoration(
-                color: context.colors.background800,
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: context.colors.background700),
-              ),
-              child: Row(
-                children: [
-                  Text(value, style: const TextStyle(fontSize: 15)),
-                  const SizedBox(width: 24),
-                  Icon(icon, color: context.colors.foreground500, size: 18),
-                ],
-              ),
+  Widget _buildInputField(
+    String label,
+    String value,
+    IconData icon, [
+    VoidCallback? onTap,
+  ]) => InkWell(
+    onTap: onTap,
+    borderRadius: BorderRadius.circular(12),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final stacked =
+              constraints.maxWidth < 400 &&
+              MediaQuery.textScalerOf(context).scale(14) > 17;
+          final name = Text(
+            label,
+            style: Theme.of(context).textTheme.bodyMedium
+                ?.copyWith(fontWeight: FontWeight.w500, height: 1.5),
+          );
+          final field = Container(
+            constraints: const BoxConstraints(minHeight: 48),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+            decoration: BoxDecoration(
+              color: context.colors.background800,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: context.colors.background700),
             ),
-          ],
-        ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    value,
+                    style: Theme.of(context).textTheme.bodyMedium
+                        ?.copyWith(fontSize: 15, height: 1.5),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Icon(icon, color: context.colors.foreground500, size: 18),
+              ],
+            ),
+          );
+          if (stacked) {
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [name, const SizedBox(height: 8), field],
+            );
+          }
+          return Row(
+            children: [
+              Expanded(child: name),
+              const SizedBox(width: 12),
+              Expanded(flex: 2, child: field),
+            ],
+          );
+        },
       ),
-    );
-  }
+    ),
+  );
 
   Widget _buildEmptyRoster() {
     return AppCard(
@@ -663,28 +844,36 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Remix.group_line, size: 64, color: context.colors.primary500.withValues(alpha: 0.5)),
+            Icon(
+              Remix.group_line,
+              size: 64,
+              color: context.colors.primary500.withValues(alpha: 0.5),
+            ),
             const SizedBox(height: 16),
             Text(
               "Il n'y a pas encore de joueurs dans l'effectif",
               textAlign: TextAlign.center,
-              style: TextStyle(color: context.colors.foreground300, fontSize: 16),
+              style: TextStyle(
+                color: context.colors.foreground300,
+                fontSize: 16,
+              ),
             ),
             const SizedBox(height: 24),
-            if (ref.watch(canWriteProvider('members'))) PrimaryButton(
-              label: 'Ajouter un joueur',
-              icon: Remix.user_add_line,
-              onPressed: () {
-                unawaited(
-                  showModalBottomSheet<void>(
-                    context: context,
-                    isScrollControlled: true,
-                    backgroundColor: Colors.transparent,
-                    builder: (context) => const NewPlayerBottomSheet(),
-                  ),
-                );
-              },
-            ),
+            if (ref.watch(canWriteProvider('members')))
+              PrimaryButton(
+                label: 'Ajouter un joueur',
+                icon: Remix.user_add_line,
+                onPressed: () {
+                  unawaited(
+                    showModalBottomSheet<void>(
+                      context: context,
+                      isScrollControlled: true,
+                      backgroundColor: Colors.transparent,
+                      builder: (context) => const NewPlayerBottomSheet(),
+                    ),
+                  );
+                },
+              ),
           ],
         ),
       ),
@@ -704,12 +893,19 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Remix.user_search_line, size: 40, color: context.colors.foreground500),
+            Icon(
+              Remix.user_search_line,
+              size: 40,
+              color: context.colors.foreground500,
+            ),
             const SizedBox(height: 12),
             Text(
               'Aucun joueur ne correspond à « $_searchQuery »',
               textAlign: TextAlign.center,
-              style: TextStyle(color: context.colors.foreground300, fontSize: 14),
+              style: TextStyle(
+                color: context.colors.foreground300,
+                fontSize: 14,
+              ),
             ),
             const SizedBox(height: 12),
             OutlinedButton.icon(
@@ -732,7 +928,188 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     );
   }
 
-  Widget _buildStep2TopSection(int minPlayers, Session? activeDraft, List<Player> activePlayers) {
+  Object get _preparationScope {
+    final service = ref.read(sharedServiceProvider);
+    return (
+      ref.read(activeTeamIdProvider),
+      service,
+      service.identity,
+      service.baseUrl,
+      service.groupId,
+      service.accountId,
+      service.token,
+    );
+  }
+
+  void _rosterNotice(String text) {
+    if (mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+    }
+  }
+
+  Future<void> _restorePrevious(PreviousRoster source) async {
+    if (_rosterDecisionOpen ||
+        _isSubmitting ||
+        !ref.read(canWriteProvider('sport'))) {
+      return;
+    }
+    final scope = _preparationScope;
+    final selected = Set<String>.of(_selectedPlayerIds);
+    if (setEquals(selected, source.playerIds)) {
+      _rosterNotice('Effectif déjà sélectionné.');
+      return;
+    }
+    setState(() => _rosterDecisionOpen = true);
+    try {
+      if (selected.isNotEmpty) {
+        var decided = false;
+        void decide(BuildContext dialog, bool accept) {
+          if (decided || !dialog.mounted) {
+            return;
+          }
+          decided = true;
+          Navigator.pop(dialog, accept);
+        }
+
+        final accepted = await showDialog<bool>(
+          context: context,
+          builder: (dialog) => AlertDialog(
+            scrollable: true,
+            insetPadding: const EdgeInsets.symmetric(
+              horizontal: 16,
+              vertical: 24,
+            ),
+            titlePadding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
+            contentPadding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+            actionsPadding: const EdgeInsets.all(16),
+            title: const Text('Remplacer les présents ?'),
+            content: Text(
+              'Reprendre ${source.playerIds.length} ${source.playerIds.length == 1 ? 'joueur' : 'joueurs'} de la dernière séance clôturée ? Les affectations des joueurs conservés restent inchangées. Les autres joueurs seront retirés.',
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => decide(dialog, false),
+                child: const Text('Annuler'),
+              ),
+              TextButton(
+                onPressed: () => decide(dialog, true),
+                child: const Text('Remplacer'),
+              ),
+            ],
+          ),
+        );
+        if (accepted != true) return;
+      }
+      if (!mounted) return;
+      final current = ref.read(previousRosterProvider);
+      final roster = current.value;
+      if (scope != _preparationScope ||
+          !ref.read(canWriteProvider('sport')) ||
+          current.isLoading ||
+          current.hasError ||
+          roster == null ||
+          roster.sessionId != source.sessionId ||
+          roster.playedAt != source.playedAt ||
+          !setEquals(roster.playerIds, source.playerIds) ||
+          !setEquals(selected, _selectedPlayerIds)) {
+        _rosterNotice('La préparation a changé. Réessayez.');
+        return;
+      }
+      setState(() {
+        _selectedPlayerIds
+          ..clear()
+          ..addAll(roster.playerIds);
+        _playerTeamAssignments.removeWhere(
+          (id, team) => !roster.playerIds.contains(id),
+        );
+      });
+    } finally {
+      if (mounted) setState(() => _rosterDecisionOpen = false);
+    }
+  }
+
+  Widget _buildPreviousRosterCard() {
+    final previous = ref.watch(previousRosterProvider);
+    return AppCard(
+      key: const ValueKey('preparation-roster-card'),
+      child: previous.when(
+        skipLoadingOnRefresh: false,
+        loading: () => const Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text('Chargement de l’effectif précédent…'),
+            SizedBox(height: 8),
+            LinearProgressIndicator(),
+          ],
+        ),
+        error: (error, stack) => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Text('Impossible de charger l’effectif précédent.'),
+            TextButton(
+              onPressed: () => ref
+                ..invalidate(allSessionsProvider)
+                ..invalidate(playersListProvider)
+                ..invalidate(previousRosterProvider),
+              child: const Text('Réessayer la reprise'),
+            ),
+          ],
+        ),
+        data: (roster) {
+          if (roster == null) {
+            return const Text('Aucune séance clôturée à reprendre.');
+          }
+          if (roster.playerIds.isEmpty) {
+            return const Text(
+              'Aucun joueur actif de cette séance à reprendre.',
+            );
+          }
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                'Dernière séance clôturée · ${DateFormat('EEE d MMM yyyy', 'fr_FR').format(roster.playedAt)}',
+                style: TextStyle(
+                  color: context.colors.foreground400,
+                  height: 1.5,
+                ),
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton(
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size(0, 48),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 12,
+                  ),
+                ),
+                onPressed: _rosterDecisionOpen || _isSubmitting
+                    ? null
+                    : () => _restorePrevious(roster),
+                child: Text(
+                  roster.playerIds.length == 1
+                      ? 'Reprendre 1 joueur'
+                      : 'Reprendre les ${roster.playerIds.length} joueurs',
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              const SizedBox(height: 8),
+              const Text(
+                'La recherche ne limite pas la reprise. Les anciennes équipes ne sont pas copiées.',
+                style: TextStyle(height: 1.5),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildStep2TopSection(
+    int minPlayers,
+    Session? activeDraft,
+    List<Player> activePlayers,
+  ) {
     final countA = _playerTeamAssignments.values.where((v) => v == 'A').length;
     final countB = _playerTeamAssignments.values.where((v) => v == 'B').length;
     final countC = _playerTeamAssignments.values.where((v) => v == 'C').length;
@@ -745,7 +1122,10 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('Composition des équipes', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
+        const Text(
+          'Composition des équipes',
+          style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+        ),
         const SizedBox(height: 6),
         Text(
           _sessionType == SessionType.tournament3
@@ -754,17 +1134,26 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
           style: TextStyle(color: context.colors.foreground400),
         ),
         const SizedBox(height: 16),
-        if (_sessionType == SessionType.classic2 && _selectedPlayerIds.length >= 15) ...[
+        _buildPreviousRosterCard(),
+        const SizedBox(height: 16),
+        if (_sessionType == SessionType.classic2 &&
+            _selectedPlayerIds.length >= 15) ...[
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
             decoration: BoxDecoration(
               color: context.colors.primary500.withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: context.colors.primary500.withValues(alpha: 0.4)),
+              border: Border.all(
+                color: context.colors.primary500.withValues(alpha: 0.4),
+              ),
             ),
             child: Row(
               children: [
-                Icon(Remix.trophy_line, color: context.colors.primary500, size: 22),
+                Icon(
+                  Remix.trophy_line,
+                  color: context.colors.primary500,
+                  size: 22,
+                ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
@@ -772,12 +1161,19 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                     children: [
                       Text(
                         '${_selectedPlayerIds.length} joueurs présents',
-                        style: TextStyle(color: context.colors.foreground50, fontWeight: FontWeight.bold, fontSize: 14),
+                        style: TextStyle(
+                          color: context.colors.foreground50,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 14,
+                        ),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         'Format tournoi à 3 équipes recommandé !',
-                        style: TextStyle(color: context.colors.foreground300, fontSize: 12),
+                        style: TextStyle(
+                          color: context.colors.foreground300,
+                          fontSize: 12,
+                        ),
                       ),
                     ],
                   ),
@@ -802,16 +1198,25 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
             decoration: BoxDecoration(
               color: context.colors.warning.withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: context.colors.warning.withValues(alpha: 0.4)),
+              border: Border.all(
+                color: context.colors.warning.withValues(alpha: 0.4),
+              ),
             ),
             child: Row(
               children: [
-                Icon(Remix.information_line, color: context.colors.warning, size: 20),
+                Icon(
+                  Remix.information_line,
+                  color: context.colors.warning,
+                  size: 20,
+                ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: Text(
                     'Une séance est déjà en cours. Cette séance sera sauvegardée en brouillon.',
-                    style: TextStyle(color: context.colors.warning, fontSize: 13),
+                    style: TextStyle(
+                      color: context.colors.warning,
+                      fontSize: 13,
+                    ),
                   ),
                 ),
               ],
@@ -854,7 +1259,9 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
               Expanded(
                 child: _buildTeamCounterBadge(
                   context: context,
-                  label: isTournament ? 'Reste: $unassignedCount' : 'À placer: $unassignedCount',
+                  label: isTournament
+                      ? 'Reste: $unassignedCount'
+                      : 'À placer: $unassignedCount',
                   color: context.colors.warning,
                   textColor: context.colors.warning,
                 ),
@@ -873,9 +1280,16 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                   style: OutlinedButton.styleFrom(
                     foregroundColor: context.colors.primary400,
                     backgroundColor: context.colors.background900,
-                    side: BorderSide(color: context.colors.primary500.withValues(alpha: 0.45)),
-                    padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                    side: BorderSide(
+                      color: context.colors.primary500.withValues(alpha: 0.45),
+                    ),
+                    padding: const EdgeInsets.symmetric(
+                      vertical: 12,
+                      horizontal: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
                   ),
                   onPressed: () {
                     setState(() {
@@ -883,9 +1297,15 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                       _playerTeamAssignments.clear();
                       for (int i = 0; i < selected.length; i++) {
                         if (_sessionType == SessionType.tournament3) {
-                          _playerTeamAssignments[selected[i]] = const ['A', 'B', 'C'][i % 3];
+                          _playerTeamAssignments[selected[i]] = const [
+                            'A',
+                            'B',
+                            'C',
+                          ][i % 3];
                         } else {
-                          _playerTeamAssignments[selected[i]] = i.isEven ? 'A' : 'B';
+                          _playerTeamAssignments[selected[i]] = i.isEven
+                              ? 'A'
+                              : 'B';
                         }
                       }
                     });
@@ -908,7 +1328,8 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                 ),
               ),
             ],
-            if (_selectedPlayerIds.isNotEmpty && ref.watch(canWriteProvider('members')))
+            if (_selectedPlayerIds.isNotEmpty &&
+                ref.watch(canWriteProvider('members')))
               const SizedBox(width: 8),
             if (ref.watch(canWriteProvider('members')))
               if (_selectedPlayerIds.isEmpty)
@@ -925,7 +1346,10 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                       side: BorderSide(
                         color: context.colors.primary500.withValues(alpha: 0.4),
                       ),
-                      padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
+                      padding: const EdgeInsets.symmetric(
+                        vertical: 12,
+                        horizontal: 16,
+                      ),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(12),
                       ),
@@ -970,7 +1394,6 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
           ],
         ),
         const SizedBox(height: 14),
-
       ],
     );
   }
@@ -980,144 +1403,173 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
     List<Player> filteredPlayers,
     bool isSearching,
   ) {
-    final allSelected = activePlayers.isNotEmpty &&
+    final allSelected =
+        activePlayers.isNotEmpty &&
         activePlayers.every((p) => _selectedPlayerIds.contains(p.id));
-    final allFilteredSelected = filteredPlayers.isNotEmpty &&
+    final allFilteredSelected =
+        filteredPlayers.isNotEmpty &&
         filteredPlayers.every((p) => _selectedPlayerIds.contains(p.id));
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
-          const SizedBox(height: 8),
-          ExcludeSemantics(
-            child: Padding(
-              padding: const EdgeInsets.only(bottom: 6),
-              child: Text(
-                'Rechercher un joueur',
-                style: TextStyle(
-                  color: context.colors.foreground300,
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                ),
+        const SizedBox(height: 8),
+        ExcludeSemantics(
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Text(
+              'Rechercher un joueur',
+              style: TextStyle(
+                color: context.colors.foreground300,
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
               ),
             ),
           ),
-          Semantics(
-            label: 'Rechercher un joueur',
-            child: TextField(
-              controller: _searchController,
-              focusNode: _searchFocusNode,
-              style: TextStyle(color: context.colors.foreground50, fontSize: 14),
-              decoration: InputDecoration(
-                hintText: 'Nom ou surnom',
-                hintStyle: TextStyle(color: context.colors.foreground500, fontSize: 14),
-                prefixIconConstraints: const BoxConstraints(minWidth: 40, minHeight: 48),
-                prefixIcon: Icon(Remix.search_line, size: 18, color: context.colors.foreground400),
-                suffixIcon: _searchQuery.isNotEmpty
-                    ? IconButton(
-                        icon: const Icon(Remix.close_circle_fill, size: 18),
-                        color: context.colors.foreground500,
-                        tooltip: 'Effacer la recherche',
-                        onPressed: () {
-                          setState(() {
-                            _searchController.clear();
-                            _searchQuery = '';
-                          });
-                        },
-                      )
-                    : null,
-                filled: true,
-                fillColor: context.colors.background900,
-                contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12),
-                  borderSide: BorderSide(color: context.colors.background700),
-                ),
-                enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12),
-                  borderSide: BorderSide(color: context.colors.background700),
-                ),
-                focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12),
-                  borderSide: BorderSide(color: context.colors.primary500, width: 1.5),
+        ),
+        Semantics(
+          label: 'Rechercher un joueur',
+          child: TextField(
+            controller: _searchController,
+            focusNode: _searchFocusNode,
+            style: TextStyle(color: context.colors.foreground50, fontSize: 14),
+            decoration: InputDecoration(
+              hintText: 'Nom ou surnom',
+              hintStyle: TextStyle(
+                color: context.colors.foreground500,
+                fontSize: 14,
+              ),
+              prefixIconConstraints: const BoxConstraints(
+                minWidth: 40,
+                minHeight: 48,
+              ),
+              prefixIcon: Icon(
+                Remix.search_line,
+                size: 18,
+                color: context.colors.foreground400,
+              ),
+              suffixIcon: _searchQuery.isNotEmpty
+                  ? IconButton(
+                      icon: const Icon(Remix.close_circle_fill, size: 18),
+                      color: context.colors.foreground500,
+                      tooltip: 'Effacer la recherche',
+                      onPressed: () {
+                        setState(() {
+                          _searchController.clear();
+                          _searchQuery = '';
+                        });
+                      },
+                    )
+                  : null,
+              filled: true,
+              fillColor: context.colors.background900,
+              contentPadding: const EdgeInsets.symmetric(
+                horizontal: 14,
+                vertical: 12,
+              ),
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: BorderSide(color: context.colors.background700),
+              ),
+              enabledBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: BorderSide(color: context.colors.background700),
+              ),
+              focusedBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: BorderSide(
+                  color: context.colors.primary500,
+                  width: 1.5,
                 ),
               ),
-              onChanged: (val) => setState(() => _searchQuery = val),
             ),
+            onChanged: (val) => setState(() => _searchQuery = val),
           ),
-          const SizedBox(height: 10),
-          Wrap(
-            alignment: WrapAlignment.spaceBetween,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            runSpacing: 4,
-            children: [
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(Remix.user_follow_line, size: 16, color: context.colors.primary400),
-                  const SizedBox(width: 6),
-                  Flexible(
-                    child: Text(
-                      isSearching
-                          ? '${filteredPlayers.where((p) => _selectedPlayerIds.contains(p.id)).length}/${filteredPlayers.length} affichés présents (${_selectedPlayerIds.length} au total)'
-                          : '${_selectedPlayerIds.length}/${activePlayers.length} présents',
-                      style: TextStyle(
-                        color: context.colors.foreground300,
-                        fontWeight: FontWeight.w600,
-                        fontSize: 13,
-                      ),
+        ),
+        const SizedBox(height: 10),
+        Wrap(
+          alignment: WrapAlignment.spaceBetween,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          runSpacing: 4,
+          children: [
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(
+                  Remix.user_follow_line,
+                  size: 16,
+                  color: context.colors.primary400,
+                ),
+                const SizedBox(width: 6),
+                Flexible(
+                  child: Text(
+                    isSearching
+                        ? '${filteredPlayers.where((p) => _selectedPlayerIds.contains(p.id)).length}/${filteredPlayers.length} affichés présents (${_selectedPlayerIds.length} au total)'
+                        : '${_selectedPlayerIds.length}/${activePlayers.length} présents',
+                    style: TextStyle(
+                      color: context.colors.foreground300,
+                      fontWeight: FontWeight.w600,
+                      fontSize: 13,
                     ),
                   ),
-                ],
+                ),
+              ],
+            ),
+            TextButton.icon(
+              icon: Icon(
+                (isSearching ? allFilteredSelected : allSelected)
+                    ? Remix.checkbox_blank_circle_line
+                    : Remix.checkbox_circle_line,
+                size: 16,
               ),
-              TextButton.icon(
-                icon: Icon(
-                  (isSearching ? allFilteredSelected : allSelected)
-                      ? Remix.checkbox_blank_circle_line
-                      : Remix.checkbox_circle_line,
-                  size: 16,
+              label: Text(
+                (isSearching ? allFilteredSelected : allSelected)
+                    ? 'Tout décocher'
+                    : 'Tout cocher',
+                style: const TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: 13,
                 ),
-                label: Text(
-                  (isSearching ? allFilteredSelected : allSelected)
-                      ? 'Tout décocher'
-                      : 'Tout cocher',
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+              ),
+              style: TextButton.styleFrom(
+                foregroundColor:
+                    (isSearching ? allFilteredSelected : allSelected)
+                    ? context.colors.foreground400
+                    : context.colors.primary400,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 6,
                 ),
-                style: TextButton.styleFrom(
-                  foregroundColor: (isSearching ? allFilteredSelected : allSelected)
-                      ? context.colors.foreground400
-                      : context.colors.primary400,
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                  visualDensity: VisualDensity.compact,
-                ),
-                onPressed: () {
-                  setState(() {
-                    if (isSearching) {
-                      if (allFilteredSelected) {
-                        for (final p in filteredPlayers) {
-                          _selectedPlayerIds.remove(p.id);
-                          _playerTeamAssignments.remove(p.id);
-                        }
-                      } else {
-                        for (final p in filteredPlayers) {
-                          _selectedPlayerIds.add(p.id);
-                        }
+                visualDensity: VisualDensity.compact,
+              ),
+              onPressed: () {
+                setState(() {
+                  if (isSearching) {
+                    if (allFilteredSelected) {
+                      for (final p in filteredPlayers) {
+                        _selectedPlayerIds.remove(p.id);
+                        _playerTeamAssignments.remove(p.id);
                       }
                     } else {
-                      if (allSelected) {
-                        _selectedPlayerIds.clear();
-                        _playerTeamAssignments.clear();
-                      } else {
-                        _selectedPlayerIds.addAll(activePlayers.map((p) => p.id));
+                      for (final p in filteredPlayers) {
+                        _selectedPlayerIds.add(p.id);
                       }
                     }
-                  });
-                },
-              ),
-            ],
-          ),
-          const SizedBox(height: 10),
+                  } else {
+                    if (allSelected) {
+                      _selectedPlayerIds.clear();
+                      _playerTeamAssignments.clear();
+                    } else {
+                      _selectedPlayerIds.addAll(activePlayers.map((p) => p.id));
+                    }
+                  }
+                });
+              },
+            ),
+          ],
+        ),
+        const SizedBox(height: 10),
       ],
     );
   }
@@ -1131,8 +1583,14 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (err, _) => Center(child: Text('Erreur: $err')),
       data: (players) {
-        final activePlayers = players.where((p) => p.isActive).toList()
-          ..sort(comparePlayersAlphabetically);
+        final activePlayers =
+            players
+                .where(
+                  (p) =>
+                      p.isActive && p.teamId == ref.read(activeTeamIdProvider),
+                )
+                .toList()
+              ..sort(comparePlayersAlphabetically);
 
         if (activePlayers.isEmpty) {
           return _buildEmptyRoster();
@@ -1144,16 +1602,24 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
             : activePlayers.where((p) {
                 final query = _searchQuery.trim().toLowerCase();
                 final matchName = p.name.toLowerCase().contains(query);
-                final matchNickname = p.nickname?.toLowerCase().contains(query) ?? false;
+                final matchNickname =
+                    p.nickname?.toLowerCase().contains(query) ?? false;
                 return matchName || matchNickname;
               }).toList();
-        sortPlayersSelectedFirst(filteredPlayers, selectedIds: _selectedPlayerIds);
+        sortPlayersSelectedFirst(
+          filteredPlayers,
+          selectedIds: _selectedPlayerIds,
+        );
 
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _buildStep2TopSection(minPlayers, activeDraft, activePlayers),
-            _buildSearchAndPresenceSection(activePlayers, filteredPlayers, isSearching),
+            _buildSearchAndPresenceSection(
+              activePlayers,
+              filteredPlayers,
+              isSearching,
+            ),
             if (filteredPlayers.isEmpty)
               _buildEmptySearchIndicator()
             else
@@ -1164,16 +1630,21 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                   _selectedPlayerIds.contains(player.id),
                   _playerTeamAssignments[player.id],
                 ),
-            if (_playerTeamAssignments.isNotEmpty && _playerTeamAssignments.length == _selectedPlayerIds.length) ...[
+            if (_playerTeamAssignments.isNotEmpty &&
+                _playerTeamAssignments.length == _selectedPlayerIds.length) ...[
               const SizedBox(height: 16),
               TeamAppearanceEditor(
                 editableNames: false,
                 type: _sessionType,
                 names: _teamNames,
                 colors: _teamColors,
-                onNameChanged: (team, name) => setState(() => _teamNames[teamKey(team)] = name),
-                onColorChanged: (team, color) => setState(() => _teamColors[teamKey(team)] = color),
-                onReset: (team) => setState(() { _teamColors.remove(teamKey(team)); }),
+                onNameChanged: (team, name) =>
+                    setState(() => _teamNames[teamKey(team)] = name),
+                onColorChanged: (team, color) =>
+                    setState(() => _teamColors[teamKey(team)] = color),
+                onReset: (team) => setState(() {
+                  _teamColors.remove(teamKey(team));
+                }),
               ),
               const SizedBox(height: 16),
             ],
@@ -1192,16 +1663,20 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (err, _) => Center(child: Text('Erreur: $err')),
       data: (players) {
-        final activePlayers = players.where((p) => p.isActive).toList()
-          ..sort(comparePlayersAlphabetically);
+        final activePlayers =
+            players
+                .where(
+                  (p) =>
+                      p.isActive && p.teamId == ref.read(activeTeamIdProvider),
+                )
+                .toList()
+              ..sort(comparePlayersAlphabetically);
 
         if (activePlayers.isEmpty) {
           return ListView(
             key: const ValueKey('session-step-2'),
             padding: const EdgeInsets.symmetric(horizontal: 16),
-            children: [
-              _buildEmptyRoster(),
-            ],
+            children: [_buildEmptyRoster()],
           );
         }
 
@@ -1211,10 +1686,14 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
             : activePlayers.where((p) {
                 final query = _searchQuery.trim().toLowerCase();
                 final matchName = p.name.toLowerCase().contains(query);
-                final matchNickname = p.nickname?.toLowerCase().contains(query) ?? false;
+                final matchNickname =
+                    p.nickname?.toLowerCase().contains(query) ?? false;
                 return matchName || matchNickname;
               }).toList();
-        sortPlayersSelectedFirst(filteredPlayers, selectedIds: _selectedPlayerIds);
+        sortPlayersSelectedFirst(
+          filteredPlayers,
+          selectedIds: _selectedPlayerIds,
+        );
 
         final textScaler = MediaQuery.textScalerOf(context);
         final isNarrow = MediaQuery.sizeOf(context).width < 360;
@@ -1224,17 +1703,24 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
         final labelHeight = textScaler.scale(13) * 1.4 + 6;
         final fieldHeight = (textScaler.scale(14) * 1.4 + 28).clamp(52.0, 80.0);
         final presenceHeight = isMultiLinePresence
-            ? (textScaler.scale(13) * 1.4 + 14) + 4 + (textScaler.scale(13) * 1.4 + 28)
+            ? (textScaler.scale(13) * 1.4 + 14) +
+                  4 +
+                  (textScaler.scale(13) * 1.4 + 28)
             : (textScaler.scale(13) * 1.4 + 28).clamp(44.0, 64.0);
-        final headerHeight = 8 + labelHeight + fieldHeight + 10 + presenceHeight + 14;
+        final headerHeight =
+            8 + labelHeight + fieldHeight + 10 + presenceHeight + 14;
 
         return CustomScrollView(
           key: const ValueKey('session-step-2'),
-                    slivers: [
+          slivers: [
             SliverToBoxAdapter(
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: _buildStep2TopSection(minPlayers, activeDraft, activePlayers),
+                child: _buildStep2TopSection(
+                  minPlayers,
+                  activeDraft,
+                  activePlayers,
+                ),
               ),
             ),
             SliverPersistentHeader(
@@ -1244,7 +1730,11 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                 child: Container(
                   color: context.colors.background950,
                   padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: _buildSearchAndPresenceSection(activePlayers, filteredPlayers, isSearching),
+                  child: _buildSearchAndPresenceSection(
+                    activePlayers,
+                    filteredPlayers,
+                    isSearching,
+                  ),
                 ),
               ),
             ),
@@ -1272,7 +1762,8 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                   ),
                 ),
               ),
-            if (_playerTeamAssignments.isNotEmpty && _playerTeamAssignments.length == _selectedPlayerIds.length)
+            if (_playerTeamAssignments.isNotEmpty &&
+                _playerTeamAssignments.length == _selectedPlayerIds.length)
               SliverToBoxAdapter(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
@@ -1281,15 +1772,17 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                     type: _sessionType,
                     names: _teamNames,
                     colors: _teamColors,
-                    onNameChanged: (team, name) => setState(() => _teamNames[teamKey(team)] = name),
-                    onColorChanged: (team, color) => setState(() => _teamColors[teamKey(team)] = color),
-                    onReset: (team) => setState(() { _teamColors.remove(teamKey(team)); }),
+                    onNameChanged: (team, name) =>
+                        setState(() => _teamNames[teamKey(team)] = name),
+                    onColorChanged: (team, color) =>
+                        setState(() => _teamColors[teamKey(team)] = color),
+                    onReset: (team) => setState(() {
+                      _teamColors.remove(teamKey(team));
+                    }),
                   ),
                 ),
               ),
-            const SliverToBoxAdapter(
-              child: SizedBox(height: 16),
-            ),
+            const SliverToBoxAdapter(child: SizedBox(height: 16)),
           ],
         );
       },
@@ -1377,18 +1870,21 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
                 selected: team != null ? {team} : <String>{},
                 emptySelectionAllowed: true,
                 style: SegmentedButton.styleFrom(
+                  minimumSize: const Size(48, 48),
+                  textStyle: Theme.of(context).textTheme.labelLarge
+                      ?.copyWith(height: 1.5),
                   backgroundColor: context.colors.background800,
                   selectedBackgroundColor: team == 'A'
                       ? context.colors.accent500.withValues(alpha: 0.3)
                       : team == 'B'
-                          ? context.colors.secondary500.withValues(alpha: 0.3)
-                          : context.colors.primary500.withValues(alpha: 0.3),
+                      ? context.colors.secondary500.withValues(alpha: 0.3)
+                      : context.colors.primary500.withValues(alpha: 0.3),
                   selectedForegroundColor: team == 'A'
                       ? context.colors.accent400
                       : team == 'B'
-                          ? context.colors.secondary400
-                          : context.colors.primary400,
-                  visualDensity: VisualDensity.compact,
+                      ? context.colors.secondary400
+                      : context.colors.primary400,
+                  visualDensity: VisualDensity.standard,
                 ),
                 onSelectionChanged: (newSelection) {
                   setState(() {
@@ -1423,42 +1919,48 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
           color: team == 'A'
               ? context.colors.accent500.withValues(alpha: 0.05)
               : team == 'B'
-                  ? context.colors.secondary500.withValues(alpha: 0.05)
-                  : team == 'C'
-                      ? context.colors.primary500.withValues(alpha: 0.05)
-                      : isSelected
-                          ? context.colors.warning.withValues(alpha: 0.05)
-                          : context.colors.background900,
+              ? context.colors.secondary500.withValues(alpha: 0.05)
+              : team == 'C'
+              ? context.colors.primary500.withValues(alpha: 0.05)
+              : isSelected
+              ? context.colors.warning.withValues(alpha: 0.05)
+              : context.colors.background900,
           borderRadius: BorderRadius.circular(16),
           border: Border.all(
             color: team == 'A'
                 ? context.colors.accent500.withValues(alpha: 0.35)
                 : team == 'B'
-                    ? context.colors.secondary500.withValues(alpha: 0.35)
-                    : team == 'C'
-                        ? context.colors.primary500.withValues(alpha: 0.35)
-                        : isSelected
-                            ? context.colors.warning.withValues(alpha: 0.35)
-                            : context.colors.background700,
+                ? context.colors.secondary500.withValues(alpha: 0.35)
+                : team == 'C'
+                ? context.colors.primary500.withValues(alpha: 0.35)
+                : isSelected
+                ? context.colors.warning.withValues(alpha: 0.35)
+                : context.colors.background700,
           ),
         ),
         child: LayoutBuilder(
           builder: (context, constraints) {
             final textScale = MediaQuery.textScalerOf(context).scale(14);
-            final hasLongName = player.name.length > 20 ||
+            final hasLongName =
+                player.name.length > 20 ||
                 (player.nickname != null && player.nickname!.length > 20);
             final stacked =
                 textScale > 17.5 ||
                 constraints.maxWidth < 250 ||
-                (isSelected &&
-                    (constraints.maxWidth < 300 || hasLongName));
+                (isSelected && (constraints.maxWidth < 300 || hasLongName));
             return Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Row(
                   children: [
-                    PlayerAvatar(source: player.avatarUrl, initial: player.name.isEmpty ? '?' : player.name[0], baseColor: avatarFg, backgroundColor: avatarBg, size: 36),
+                    PlayerAvatar(
+                      source: player.avatarUrl,
+                      initial: player.name.isEmpty ? '?' : player.name[0],
+                      baseColor: avatarFg,
+                      backgroundColor: avatarBg,
+                      size: 36,
+                    ),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(
@@ -1550,10 +2052,7 @@ class _NewSessionScreenState extends ConsumerState<NewSessionScreen> {
 }
 
 class _StickySearchHeaderDelegate extends SliverPersistentHeaderDelegate {
-  _StickySearchHeaderDelegate({
-    required this.height,
-    required this.child,
-  });
+  _StickySearchHeaderDelegate({required this.height, required this.child});
 
   final double height;
   final Widget child;
@@ -1570,10 +2069,7 @@ class _StickySearchHeaderDelegate extends SliverPersistentHeaderDelegate {
     double shrinkOffset,
     bool overlapsContent,
   ) {
-    return SizedBox(
-      height: height,
-      child: child,
-    );
+    return SizedBox(height: height, child: child);
   }
 
   @override

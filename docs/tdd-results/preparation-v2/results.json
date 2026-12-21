@@ -1,0 +1,39 @@
+{
+  "feature": "Préparation de séance V2 — créneaux rapides et reprise de l’effectif",
+  "focused": {
+    "passed": 69,
+    "failed": 0
+  },
+  "featuresAccessibilityCore": {
+    "passed": 2415,
+    "failed": 0
+  },
+  "designStartupSmoke": {
+    "passed": 273,
+    "failed": 25,
+    "allFailuresReproducedOnHead": true,
+    "newFailures": 0
+  },
+  "pwaShell": {
+    "passed": 19,
+    "failed": 0
+  },
+  "webBuild": "PASS",
+  "universalPackage": {
+    "assets": 40,
+    "version": "5bc9db5dd3a0ead9"
+  },
+  "captures": 56,
+  "reviews": {
+    "design": "PASS",
+    "code": "PASS"
+  },
+  "excludedWorkUnchanged": true,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "limits": [
+    "Installed Flutter3.50.1/Dart3.14.0 differs from pinned SDK.",
+    "No physical-device or installed-PWA acceptance test."
+  ]
+}

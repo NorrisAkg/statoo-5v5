@@ -1,0 +1,221 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 confirmation lisible à 320/200 sombre=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+Mot entier : Remplacer
+
+When the exception was thrown, this was the stack:
+#4      _whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:191:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:470:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 191
+The test description was:
+  V2 confirmation lisible à 320/200 sombre=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: V2 confirmation lisible à 320/200 sombre=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 confirmation lisible à 320/200 sombre=false
+
+00:03 +0 -1: V2 confirmation lisible à 320/200 sombre=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+Mot entier : Remplacer
+
+When the exception was thrown, this was the stack:
+#4      _whole (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:191:3)
+#5      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:470:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 191
+The test description was:
+  V2 confirmation lisible à 320/200 sombre=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -2: V2 confirmation lisible à 320/200 sombre=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 confirmation lisible à 320/200 sombre=true
+
+00:04 +0 -2: V2 préparation cadrée 1440.0 1.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 1.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -3: V2 préparation cadrée 1440.0 1.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 1.0 false
+
+00:04 +0 -3: V2 préparation cadrée 1440.0 1.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 1.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -4: V2 préparation cadrée 1440.0 1.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 1.0 true
+
+00:05 +0 -4: V2 préparation cadrée 1440.0 1.3 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 1.3 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -5: V2 préparation cadrée 1440.0 1.3 false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 1.3 false
+
+00:05 +0 -5: V2 préparation cadrée 1440.0 1.3 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 1.3 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -6: V2 préparation cadrée 1440.0 1.3 true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 1.3 true
+
+00:06 +0 -6: V2 préparation cadrée 1440.0 2.0 false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 2.0 false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -7: V2 préparation cadrée 1440.0 2.0 false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 2.0 false
+
+00:06 +0 -7: V2 préparation cadrée 1440.0 2.0 true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <760>
+  Actual: <1440.0>
+   Which: is not a value less than or equal to <760>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:481:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart line 481
+The test description was:
+  V2 préparation cadrée 1440.0 2.0 true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -8: V2 préparation cadrée 1440.0 2.0 true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 préparation cadrée 1440.0 2.0 true
+
+00:06 +0 -8: (tearDownAll)
+00:07 +0 -8: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=true
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.0 false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.0 true
+  ... and 4 more

@@ -1,0 +1,132 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-12-31 23:59:00.000
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-12-31 23:59:00.000 [E]
+  Expected: DateTime:<2027-01-01 00:00:00.000>
+    Actual: DateTime:<2026-12-31 23:59:00.000>
+
+  package:matcher                                             expect
+  package:flutter_test/src/widget_tester.dart 473:18          expect
+  test/features/sessions/preparation_v2_domain_test.dart 9:4  main.<fn>
+
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2024-02-28 17:00:00.000
+00:00 +0 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2024-02-28 17:00:00.000 [E]
+  Expected: DateTime:<2024-02-29 00:00:00.000>
+    Actual: DateTime:<2024-02-28 17:00:00.000>
+
+  package:matcher                                             expect
+  package:flutter_test/src/widget_tester.dart 473:18          expect
+  test/features/sessions/preparation_v2_domain_test.dart 9:4  main.<fn>
+
+00:00 +0 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-02-28 17:00:00.000
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-02-28 17:00:00.000 [E]
+  Expected: DateTime:<2026-03-01 00:00:00.000>
+    Actual: DateTime:<2026-02-28 17:00:00.000>
+
+  package:matcher                                             expect
+  package:flutter_test/src/widget_tester.dart 473:18          expect
+  test/features/sessions/preparation_v2_domain_test.dart 9:4  main.<fn>
+
+00:00 +0 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-03-29 08:00:00.000
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-03-29 08:00:00.000 [E]
+  Expected: DateTime:<2026-03-30 00:00:00.000>
+    Actual: DateTime:<2026-03-29 08:00:00.000>
+
+  package:matcher                                             expect
+  package:flutter_test/src/widget_tester.dart 473:18          expect
+  test/features/sessions/preparation_v2_domain_test.dart 9:4  main.<fn>
+
+00:00 +0 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2030-12-31 23:00:00.000
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2030-12-31 23:00:00.000 [E]
+  Expected: DateTime:<2031-01-01 00:00:00.000>
+    Actual: DateTime:<2030-12-31 23:00:00.000>
+
+  package:matcher                                             expect
+  package:flutter_test/src/widget_tester.dart 473:18          expect
+  test/features/sessions/preparation_v2_domain_test.dart 9:4  main.<fn>
+
+00:00 +0 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 sans historique ou seulement brouillons/futur : aucune reprise
+00:00 +1 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 dernier clôturé, ordre indépendant et égalité déterministe
+00:00 +1 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 dernier clôturé, ordre indépendant et égalité déterministe [E]
+  Expected: 'z'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/sessions/preparation_v2_domain_test.dart 20:3  main.<fn>
+
+00:00 +1 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 présence : actifs du groupe, séance exacte, IDs uniques
+00:00 +1 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 présence : actifs du groupe, séance exacte, IDs uniques [E]
+  Expected: Set:['alice', 'bob', 'chloe']
+    Actual: Set:[]
+     Which: does not contain 'alice'
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/sessions/preparation_v2_domain_test.dart 26:3  main.<fn>
+
+00:00 +1 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe a
+00:00 +1 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe a [E]
+  Expected: Set:['alice', 'bob', 'chloe']
+    Actual: Set:[]
+     Which: does not contain 'alice'
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/sessions/preparation_v2_domain_test.dart 32:4  main.<fn>
+
+00:00 +1 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe b
+00:00 +1 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe b [E]
+  Expected: Set:['foreign']
+    Actual: Set:[]
+     Which: does not contain 'foreign'
+
+  package:matcher                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18           expect
+  test/features/sessions/preparation_v2_domain_test.dart 32:4  main.<fn>
+
+00:00 +1 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe unknown
+00:00 +2 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 vide / autre séance ne réutilise rien
+00:00 +3 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 reprise provider source réelle et requêtes scopées
+00:00 +3 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 reprise provider source réelle et requêtes scopées [E]
+  Expected: 'last'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/sessions/preparation_v2_provider_test.dart 17:3  main.<fn>
+
+00:00 +3 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 sans groupe : zéro requête
+00:00 +4 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible empty bloque la reprise
+00:00 +5 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible draft bloque la reprise
+00:00 +6 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible future bloque la reprise
+00:00 +7 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible deleted bloque la reprise
+00:00 +8 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 erreur puis réessai depuis le repository
+00:00 +8 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 erreur puis réessai depuis le repository [E]
+  Expected: throws anything
+    Actual: <Instance of 'Future<({DateTime playedAt, Set<String> playerIds, String sessionId})?>'>
+     Which: emitted <null>
+
+  package:matcher                                                expectLater
+  package:flutter_test/src/widget_tester.dart 507:8              expectLater
+  test/features/sessions/preparation_v2_provider_test.dart 38:9  main.<fn>
+
+00:00 +8 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 réponse A tardive après passage à B ne remplace pas B
+00:01 +8 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 réponse A tardive après passage à B ne remplace pas B [E]
+  Expected: 'b-last'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+
+  package:matcher                                                 expect
+  package:flutter_test/src/widget_tester.dart 473:18              expect
+  test/features/sessions/preparation_v2_provider_test.dart 50:60  main.<fn>
+
+00:01 +8 -12: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe a
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe b
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 dernier clôturé, ordre indépendant et égalité déterministe
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2024-02-28 17:00:00.000
+  ... and 8 more

@@ -1,0 +1,1022 @@
+00:00 +0: loading /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart
+00:00 +0: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP button width=320.0 scale=1.0 dark=false keyboard=0.0
+00:01 +1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/navigation_responsive_test.dart: RSP06 navigation width=320.0 scale=1.0
+00:03 +2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP create width=320.0 scale=1.0 dark=false keyboard=0.0
+00:03 +3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +4: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +5: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +6: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +7: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +8: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:04 +9: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:05 +10: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:05 +11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:06 +12: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+00:06 +13: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +13 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP home-rich width=320.0 scale=1.0 dark=false keyboard=0.0
+00:06 +13 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=1.0 dark=false
+
+00:06 +14 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP home-rich width=320.0 scale=1.0 dark=false keyboard=0.0
+00:07 +15 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: defaults width=320.0 scale=1.0 dark=false
+00:07 +16 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP active width=320.0 scale=1.0 dark=false keyboard=0.0
+00:07 +17 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: onboarding width=320.0 scale=1.0 dark=false
+00:07 +18 -1: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.0 dark=false keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +18 -2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: edit width=320.0 scale=1.0 dark=false
+00:08 +18 -2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.0 dark=false keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=1.0 dark=false keyboard=0.0
+
+00:08 +19 -2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP entry width=320.0 scale=1.0 dark=false keyboard=0.0
+00:08 +20 -2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=true
+00:09 +21 -2: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +21 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP members width=320.0 scale=1.0 dark=false keyboard=300.0
+00:09 +21 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=1.0 dark=true
+
+00:09 +22 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:09 +23 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:09 +24 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:10 +25 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:10 +26 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:10 +26 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP stats width=320.0 scale=1.0 dark=false keyboard=0.0
+00:10 +27 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP stats width=320.0 scale=1.0 dark=false keyboard=0.0
+00:10 +28 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:10 +29 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:11 +29 -3: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +29 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:11 +29 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=1.3 dark=false
+
+00:11 +30 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:12 +31 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:12 +32 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:12 +33 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +34 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +34 -4: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +34 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +34 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=1.3 dark=true
+
+00:13 +35 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +36 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +37 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +38 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +39 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +40 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:13 +41 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:14 +42 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:14 +43 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:14 +43 -5: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +43 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:14 +43 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=2.0 dark=false
+
+00:15 +44 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:15 +45 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:15 +46 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:15 +47 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:15 +48 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +49 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +49 -6: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +49 -7: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +49 -7: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=320.0 scale=2.0 dark=true
+
+00:16 +50 -7: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +50 -7: /tmp/statoo-preparation-v2-baseline/mobile/test/widget_test.dart: App smoke test when onboarding and team exist
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Nouvelle séance": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/widget_test.dart:46:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-preparation-v2-baseline/mobile/test/widget_test.dart line 46
+The test description was:
+  App smoke test when onboarding and team exist
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +50 -8: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +50 -8: /tmp/statoo-preparation-v2-baseline/mobile/test/widget_test.dart: App smoke test when onboarding and team exist [E]
+  Test failed. See exception logs above.
+  The test description was: App smoke test when onboarding and team exist
+
+00:16 +51 -8: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +51 -8: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.0 dark=true keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +51 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +51 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.0 dark=true keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=1.0 dark=true keyboard=0.0
+
+00:16 +52 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:16 +53 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +54 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +55 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +56 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +57 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +58 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +58 -9: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +58 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +58 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=1.0 dark=false
+
+00:17 +59 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:17 +60 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:18 +61 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:18 +62 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:18 +63 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:19 +64 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:19 +65 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:19 +65 -10: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +65 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:19 +65 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=1.0 dark=true
+
+00:19 +66 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:19 +67 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:20 +68 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:20 +69 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:20 +70 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: edit width=393.0 scale=1.0 dark=true
+00:20 +71 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: edit width=393.0 scale=1.0 dark=true
+00:20 +72 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: edit width=393.0 scale=1.0 dark=true
+00:20 +73 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:20 +74 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +74 -11: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +74 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +74 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=1.3 dark=false
+
+00:21 +75 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +76 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +77 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +78 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +79 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:21 +80 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +81 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +81 -12: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +81 -13: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +81 -13: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=1.3 dark=true
+
+00:22 +81 -13: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.3 dark=false keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.3 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.3 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +81 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +81 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.3 dark=false keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=1.3 dark=false keyboard=0.0
+
+00:22 +82 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +83 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:22 +84 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +85 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +86 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +87 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +88 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +89 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +89 -14: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +89 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +89 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=2.0 dark=false
+
+00:23 +90 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +91 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:23 +92 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +93 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +94 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +95 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +95 -15: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart:144:28)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  finance width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +95 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +95 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: finance width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: finance width=393.0 scale=2.0 dark=true
+
+00:24 +96 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:24 +97 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:25 +98 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:25 +99 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP shared width=320.0 scale=1.3 dark=false keyboard=300.0
+00:25 +100 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/design/layout_audit_test.dart: edit width=393.0 scale=2.0 dark=true
+00:25 +101 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:25 +102 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:25 +103 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:25 +104 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:25 +105 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:26 +106 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:26 +107 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:26 +108 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +109 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +109 -16: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.3 dark=true keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.3 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=1.3 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +109 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +109 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=1.3 dark=true keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=1.3 dark=true keyboard=0.0
+
+00:27 +110 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +111 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +112 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +113 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:27 +114 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:28 +115 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:28 +116 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:28 +117 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:28 +118 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:29 +119 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:29 +120 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:29 +121 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:29 +122 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:29 +123 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:30 +124 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:30 +125 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:30 +126 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +127 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +127 -17: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=2.0 dark=false keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=2.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=2.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:31 +127 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +127 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=2.0 dark=false keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=2.0 dark=false keyboard=0.0
+
+00:31 +128 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +129 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +130 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +131 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:31 +132 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:32 +133 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:32 +134 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:32 +135 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:32 +136 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP shared width=320.0 scale=2.0 dark=false keyboard=0.0
+00:32 +137 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +138 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +139 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +140 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +141 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +142 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:33 +143 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:34 +144 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:34 +145 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:34 +146 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:34 +146 -18: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=2.0 dark=true keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=2.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=320.0 scale=2.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +146 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:34 +146 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=320.0 scale=2.0 dark=true keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=320.0 scale=2.0 dark=true keyboard=0.0
+
+00:34 +147 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +148 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +149 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +150 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +151 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +152 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +153 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:35 +154 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +155 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +156 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +157 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +158 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +159 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +160 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +161 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +162 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:36 +163 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +164 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +164 -19: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.0 dark=false keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.0 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +164 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +164 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.0 dark=false keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=393.0 scale=1.0 dark=false keyboard=0.0
+
+00:37 +165 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +166 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +167 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +168 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +169 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:37 +170 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +171 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +172 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +173 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +174 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +175 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +176 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:38 +177 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +178 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +179 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +180 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +181 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +182 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +182 -20: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.0 dark=true keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.0 dark=true keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:39 +182 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:39 +182 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.0 dark=true keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=393.0 scale=1.0 dark=true keyboard=0.0
+
+00:39 +183 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +184 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +185 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +186 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +187 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +188 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +189 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +190 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +191 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +192 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +193 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +194 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:40 +195 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +196 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +197 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +198 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +199 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +200 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +200 -21: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.3 dark=false keyboard=0.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.3 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#5      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart:360:24)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  RSP players width=393.0 scale=1.3 dark=false keyboard=0.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +200 -22: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +200 -22: /tmp/statoo-preparation-v2-baseline/mobile/test/design/small_screen_responsive_test.dart: RSP players width=393.0 scale=1.3 dark=false keyboard=0.0 [E]
+  Test failed. See exception logs above.
+  The test description was: RSP players width=393.0 scale=1.3 dark=false keyboard=0.0
+
+00:41 +201 -22: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups
+00:41 +202 -22: /tmp/statoo-preparation-v2-baseline/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups

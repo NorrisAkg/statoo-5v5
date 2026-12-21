@@ -10,6 +10,7 @@ import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/core/widgets/primary_button.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
 import 'package:statoo/features/players/domain/player.dart';
+import 'package:statoo/features/sessions/application/session_preparation_provider.dart';
 import 'package:statoo/features/sessions/application/sessions_provider.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/presentation/new_session_screen.dart';
@@ -109,6 +110,8 @@ void main() {
     );
     return ProviderScope(
       overrides: [
+        // This fixture tests creation/active-draft behavior, not historical rosters.
+        previousRosterProvider.overrideWith((ref) async => null),
         activeDraftSessionProvider.overrideWith((ref) async => active),
         sessionsControllerProvider.overrideWith(
           (ref) => controller = _RecordingController(ref),

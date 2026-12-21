@@ -1,0 +1,400 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 décision unique du dialogue accept=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+You have popped the last page off of the stack, there are no pages left to show
+'package:go_router/src/delegate.dart':
+Failed assertion: line 178 pos 7: 'currentConfiguration.isNotEmpty'
+
+When the exception was thrown, this was the stack:
+#2      GoRouterDelegate._debugAssertMatchListNotEmpty (package:go_router/src/delegate.dart:178:7)
+#3      GoRouterDelegate._completeRouteMatch (package:go_router/src/delegate.dart:199:5)
+#4      GoRouterDelegate._handlePopPageWithRouteMatch (package:go_router/src/delegate.dart:153:7)
+#5      _CustomNavigatorState._handlePopPage (package:go_router/src/builder.dart:437:42)
+#6      NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5644:28)
+#7      Navigator.pop (package:flutter/src/widgets/navigator.dart:2800:27)
+#8      _NewSessionScreenState._restorePrevious.<anonymous closure>.<anonymous closure> (package:statoo/features/sessions/presentation/new_session_screen.dart:986:44)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:412:13)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _AssertionError and package:stack_trace)
+
+The test description was:
+  V2 décision unique du dialogue accept=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -1: V2 décision unique du dialogue accept=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 décision unique du dialogue accept=false
+
+00:05 +0 -1: V2 décision unique du dialogue accept=true
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown while finalizing the widget tree:
+'package:flutter/src/widgets/navigator.dart': Failed assertion: line 4115 pos 12: '!_debugLocked':
+is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      NavigatorState.dispose (package:flutter/src/widgets/navigator.dart:4115:12)
+#3      StatefulElement.unmount (package:flutter/src/widgets/framework.dart:6048:11)
+#4      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2124:13)
+#5      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#6      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#7      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#8      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#9      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#10     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#11     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#12     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#13     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#14     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#15     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#16     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#17     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#18     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#19     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#20     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#21     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#22     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#23     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#24     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#25     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#26     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#27     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#28     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#29     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#30     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#31     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#32     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#33     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#34     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#35     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#36     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#37     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#38     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#39     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#40     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#41     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#42     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#43     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#44     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#45     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#46     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#47     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#48     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#49     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#50     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#51     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#52     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#53     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#54     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#55     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#56     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#57     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#58     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#59     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#60     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#61     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#62     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#63     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#64     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#65     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#66     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#67     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#68     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#69     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#70     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#71     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#72     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#73     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#74     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#75     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#76     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#77     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#78     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#79     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#80     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#81     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#82     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#83     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#84     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#85     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#86     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#87     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#88     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#89     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#90     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#91     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#92     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#93     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#94     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#95     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#96     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#97     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#98     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#99     SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#100    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#101    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#102    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#103    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#104    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#105    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#106    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#107    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#108    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#109    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#110    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#111    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#112    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#113    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#114    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#115    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#116    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#117    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#118    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#119    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#120    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#121    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#122    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#123    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#124    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#125    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#126    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#127    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#128    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#129    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#130    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#131    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#132    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#133    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#134    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#135    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#136    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#137    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#138    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#139    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#140    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#141    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#142    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#143    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#144    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#145    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#146    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#147    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#148    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#149    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#150    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#151    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#152    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#153    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#154    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#155    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#156    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#157    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#158    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#159    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#160    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#161    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#162    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#163    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#164    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#165    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#166    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#167    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#168    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#169    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#170    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#171    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#172    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#173    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#174    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#175    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#176    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#177    SingleChildRenderObjectElement.visitChildren (package:flutter/src/widgets/framework.dart:7125:14)
+#178    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#179    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#180    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#181    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#182    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#183    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#184    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#185    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#186    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#187    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#188    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#189    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#190    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#191    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#192    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#193    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#194    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#195    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#196    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#197    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#198    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#199    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#200    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#201    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#202    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#203    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#204    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#205    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#206    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#207    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#208    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#209    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#210    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#211    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#212    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#213    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#214    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#215    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#216    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#217    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#218    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#219    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#220    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#221    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#222    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#223    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#224    _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#225    ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#226    _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#227    ListIterable.forEach (dart:_internal/iterable.dart:49:13)
+#228    _InactiveElements._unmountAll (package:flutter/src/widgets/framework.dart:2133:25)
+#229    BuildOwner.lockState (package:flutter/src/widgets/framework.dart:3038:15)
+#230    BuildOwner.finalizeTree (package:flutter/src/widgets/framework.dart:3362:7)
+#231    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2562:19)
+#232    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#233    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#234    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#235    AutomatedTestWidgetsFlutterBinding.scheduleWarmUpFrame (package:flutter_test/src/binding.dart:2466:5)
+#236    _runWidget (package:flutter/src/widgets/binding.dart:1966:7)
+#237    runApp (package:flutter/src/widgets/binding.dart:1899:3)
+#238    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1961:5)
+#240    TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#241    AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#242    FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#245    withClock (package:clock/src/default.dart:52:10)
+#246    FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#249    FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#250    AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#251    testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#252    Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#253    Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#254    Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError and dart:async)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+'package:flutter/src/animation/animation_controller.dart': Failed assertion: line 938 pos 12:
+'elapsedInSeconds >= 0.0': is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      AnimationController._tick (package:flutter/src/animation/animation_controller.dart:938:12)
+#3      Ticker._tick (package:flutter/src/scheduler/ticker.dart:278:12)
+#4      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#5      SchedulerBinding.handleBeginFrame.<anonymous closure> (package:flutter/src/scheduler/binding.dart:1266:11)
+#6      _LinkedHashMapMixin.forEach (dart:_compact_hash:729:13)
+#7      SchedulerBinding.handleBeginFrame (package:flutter/src/scheduler/binding.dart:1264:17)
+#8      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2367:9)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1962:11)
+#14     TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1942:10)
+#15     AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:2598:24)
+#16     FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#19     withClock (package:clock/src/default.dart:52:10)
+#20     FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#23     FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#24     AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:2595:15)
+#25     testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#26     Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#27     Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#28     Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+(elided 8 frames from class _AssertionError and dart:async)
+
+
+This exception was thrown in the context of a scheduler callback. When the scheduler callback was _registered_ (as opposed to when the exception was thrown), this was the stack:
+#2      SchedulerBinding.scheduleFrameCallback (package:flutter/src/scheduler/binding.dart:619:49)
+#3      Ticker.scheduleTick (package:flutter/src/scheduler/ticker.dart:299:46)
+#4      Ticker.start (package:flutter/src/scheduler/ticker.dart:201:7)
+#5      AnimationController._startSimulation (package:flutter/src/animation/animation_controller.dart:861:42)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:685:12)
+#7      AnimationController.reverse (package:flutter/src/animation/animation_controller.dart:526:12)
+#8      TransitionRoute.didPop (package:flutter/src/widgets/routes.dart:386:20)
+#9      LocalHistoryRoute.didPop (package:flutter/src/widgets/routes.dart:966:18)
+#10     _RouteEntry.handlePop (package:flutter/src/widgets/navigator.dart:3355:16)
+#11     NavigatorState._flushHistoryUpdates (package:flutter/src/widgets/navigator.dart:4500:22)
+#12     NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5657:7)
+#13     Navigator.pop (package:flutter/src/widgets/navigator.dart:2800:27)
+#14     _NewSessionScreenState._restorePrevious.<anonymous closure>.<anonymous closure> (package:statoo/features/sessions/presentation/new_session_screen.dart:982:44)
+#15     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:410:38)
+<asynchronous suspension>
+#16     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#17     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _FrameCallbackEntry and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+You have popped the last page off of the stack, there are no pages left to show
+'package:go_router/src/delegate.dart':
+Failed assertion: line 178 pos 7: 'currentConfiguration.isNotEmpty'
+
+When the exception was thrown, this was the stack:
+#2      GoRouterDelegate._debugAssertMatchListNotEmpty (package:go_router/src/delegate.dart:178:7)
+#3      GoRouterDelegate._completeRouteMatch (package:go_router/src/delegate.dart:199:5)
+#4      GoRouterDelegate._handlePopPageWithRouteMatch (package:go_router/src/delegate.dart:153:7)
+#5      _CustomNavigatorState._handlePopPage (package:go_router/src/builder.dart:437:42)
+#6      NavigatorState.pop (package:flutter/src/widgets/navigator.dart:5644:28)
+#7      Navigator.pop (package:flutter/src/widgets/navigator.dart:2800:27)
+#8      _NewSessionScreenState._restorePrevious.<anonymous closure>.<anonymous closure> (package:statoo/features/sessions/presentation/new_session_screen.dart:986:44)
+#9      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart:412:13)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from class _AssertionError and package:stack_trace)
+
+The test description was:
+  V2 décision unique du dialogue accept=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -2: V2 décision unique du dialogue accept=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 décision unique du dialogue accept=true
+
+00:08 +0 -2: (tearDownAll)
+00:08 +0 -2: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=true

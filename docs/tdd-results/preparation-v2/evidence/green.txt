@@ -1,0 +1,73 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-12-31 23:59:00.000
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2024-02-28 17:00:00.000
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-02-28 17:00:00.000
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2026-03-29 08:00:00.000
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 jour calendaire 2030-12-31 23:00:00.000
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 sans historique ou seulement brouillons/futur : aucune reprise
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 dernier clôturé, ordre indépendant et égalité déterministe
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 présence : actifs du groupe, séance exacte, IDs uniques
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe a
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe b
+00:00 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 aucune fuite de joueurs du groupe unknown
+00:00 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_domain_test.dart: V2 vide / autre séance ne réutilise rien
+00:01 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 reprise provider source réelle et requêtes scopées
+00:01 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 sans groupe : zéro requête
+00:01 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible empty bloque la reprise
+00:01 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible draft bloque la reprise
+00:01 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible future bloque la reprise
+00:01 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 source indisponible deleted bloque la reprise
+00:01 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 erreur puis réessai depuis le repository
+00:01 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_provider_test.dart: V2 réponse A tardive après passage à B ne remplace pas B
+00:02 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_smoke_test.dart: (setUpAll)
+00:02 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_smoke_test.dart: V2 raccourcis visibles composition=false
+00:03 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 dates rapides réelles, heure conservée et fin année
+00:04 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 dates rapides réelles, heure conservée et fin année
+00:06 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 format lisible et palette du groupe à grand texte
+00:06 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 champs Date lisibles sombre=false
+00:06 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:07 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 champs Date lisibles sombre=true
+00:07 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=true
+00:08 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+00:08 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 sélecteur Date respecte le thème clair et ignore ancien groupe
+00:09 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 sélecteur Heure respecte le thème clair et ignore ancien groupe
+00:09 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise réelle sans affectation historique ni démarrage
+00:10 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+00:11 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:12 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 double clic ne crée qu’une confirmation
+00:12 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+00:13 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=true
+00:13 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée group ne remplace pas les choix
+00:14 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée role ne remplace pas les choix
+00:14 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée roster ne remplace pas les choix
+00:15 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée archived ne remplace pas les choix
+00:16 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 état de reprise empty et sélection manuelle disponible
+00:16 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 état de reprise noActive et sélection manuelle disponible
+00:16 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 état de reprise error et sélection manuelle disponible
+00:16 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 état de reprise loading et sélection manuelle disponible
+00:17 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=false brouillon=false
+00:18 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=false brouillon=true
+00:18 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=true brouillon=false
+00:19 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=true brouillon=true
+00:20 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=false
+00:20 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=true
+00:21 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.0 false
+00:21 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.0 true
+00:21 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.3 false
+00:22 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.3 true
+00:22 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 2.0 false
+00:22 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 2.0 true
+00:23 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.0 false
+00:23 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.0 true
+00:23 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.3 false
+00:24 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.3 true
+00:24 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 2.0 false
+00:24 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 2.0 true
+00:25 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.0 false
+00:25 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.0 true
+00:25 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.3 false
+00:25 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.3 true
+00:26 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 2.0 false
+00:26 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 2.0 true
+00:26 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/sessions/preparation_v2_test.dart: (tearDownAll)
+00:26 +69: All tests passed!

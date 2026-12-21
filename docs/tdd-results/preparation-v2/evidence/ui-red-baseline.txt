@@ -1,0 +1,60 @@
+00:00 +0: loading /tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: V2 raccourcis visibles composition=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Aujourd’hui": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart:56:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart line 56
+The test description was:
+  V2 raccourcis visibles composition=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: V2 raccourcis visibles composition=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 raccourcis visibles composition=false
+
+00:02 +0 -1: V2 raccourcis visibles composition=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Reprendre les 3 joueurs": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart:54:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart line 54
+The test description was:
+  V2 raccourcis visibles composition=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -2: V2 raccourcis visibles composition=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 raccourcis visibles composition=true
+
+00:03 +0 -2: (tearDownAll)
+00:03 +0 -2: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart: V2 raccourcis visibles composition=false
+  /tmp/statoo-preparation-v2-baseline/mobile/test/features/sessions/preparation_v2_smoke_test.dart: V2 raccourcis visibles composition=true

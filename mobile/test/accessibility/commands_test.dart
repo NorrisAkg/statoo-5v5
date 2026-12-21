@@ -304,9 +304,26 @@ void main() {
         tester.getSemantics(find.byType(TextField)).getSemanticsData().label,
         contains('Rechercher un joueur'),
       );
+      // The historical-roster card moves lazy rows below the first viewport.
+      await tester.scrollUntilVisible(
+        find.text('Bob'),
+        100,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.pumpAndSettle();
       expect(find.text('Bob'), findsOneWidget);
       expect(find.text('Alice'), findsNothing);
       await visibleTap(tester, find.byTooltip('Effacer la recherche'));
+      tester
+          .state<ScrollableState>(find.byType(Scrollable).first)
+          .position
+          .jumpTo(0);
+      await tester.scrollUntilVisible(
+        find.text('Alice'),
+        100,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.pumpAndSettle();
       expect(find.text('Alice'), findsOneWidget);
     },
   );

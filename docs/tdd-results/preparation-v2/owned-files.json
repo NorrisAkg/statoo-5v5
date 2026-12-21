@@ -1,0 +1,13 @@
+[
+  "mobile/lib/features/sessions/domain/session_preparation.dart",
+  "mobile/lib/features/sessions/application/session_preparation_provider.dart",
+  "mobile/lib/features/sessions/presentation/new_session_screen.dart",
+  "mobile/test/features/sessions/support/preparation_fixture.dart",
+  "mobile/test/features/sessions/preparation_v2_smoke_test.dart",
+  "mobile/test/features/sessions/preparation_v2_domain_test.dart",
+  "mobile/test/features/sessions/preparation_v2_provider_test.dart",
+  "mobile/test/features/sessions/preparation_v2_test.dart",
+  "mobile/test/features/sessions/new_session_screen_test.dart",
+  "mobile/test/features/sessions/new_session_active_draft_guard_test.dart",
+  "mobile/test/accessibility/commands_test.dart"
+]
