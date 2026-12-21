@@ -1,0 +1,14 @@
+{
+  "base": "f7842db87a3c802458b3d9c2b507f4cc3aa1a775",
+  "files": {
+    "mobile/lib/features/sessions/presentation/session_detail_screen.dart": "b68a7f94d3b1c979081deb2c8ef6af3e3abc68d7c6b5bd593a9240867b0a5fbc",
+    "mobile/lib/features/sessions/presentation/live_stats_panel.dart": "7598daa65e9a758a1d0826d034641b0174d95b1d8fa0077fa3e7bdebe3202cab",
+    "mobile/lib/features/sessions/presentation/live_terrain_scoreboard.dart": "1cbfaa16ae22e532cf1e0cd9accae6faa748d74a781c5b90759c6575df52142d",
+    "mobile/test/features/sessions/live_terrain_v2_test.dart": "d85a75f9bd0934a3d77e7d42889e118aa043ca053178d9b64a777889d264580c",
+    "mobile/test/features/sessions/session_permissions_test.dart": "41133430413c47ee24d2fab220678fbc3e4c512a2a0319627837ef8b780020ef",
+    "mobile/test/features/sessions/live_stats_screen_test.dart": "e320ea8ce69b8e2820ee8b6973dad6252fa82ef31059b55a2ebf0f40424202a0",
+    "mobile/test/features/sessions/session_detail_kebab_menu_test.dart": "7deddfc6f363f2e756c35bbe62898f9da3eab922829bc78a3157abb598e33bf3",
+    "mobile/test/features/sessions/session_detail_screen_test.dart": "b1093f5d8c816b86d53995a62e9dbea4af227c5116bab4ce9d769582c0343417",
+    "mobile/test/features/sessions/session_detail_responsive_test.dart": "a74015f6e23ea040a4ff2a59a55a2d05f99f8baabbcb006bb64a8a0f096d8c0c"
+  }
+}

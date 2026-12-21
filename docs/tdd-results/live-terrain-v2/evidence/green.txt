@@ -1,0 +1,134 @@
+00:00 +0: loading /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart
+00:00 +0: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+00:08 +1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+00:08 +2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:11 +3: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:11 +4: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:11 +5: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:12 +6: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:13 +7: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:13 +8: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:14 +9: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:15 +10: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-03: Appliquer une sanction affiche un SnackBar avec [Annuler] qui appelle l’undo
+00:15 +11: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=1.3 dark=true
+00:16 +12: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=1.3 dark=true
+00:16 +13: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:18 +14: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:18 +15: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:19 +16: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) UX001-12: carton, puis but, puis [Annuler] du SnackBar annule le carton et pas le but
+00:19 +17: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP04 explicit cancellation from assist step does not write
+00:19 +18: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+00:20 +19: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+00:20 +20: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:21 +21: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:21 +22: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:23 +23: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+00:23 +24: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+00:24 +25: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP06 write failure is visible and retry works
+00:24 +26: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:25 +27: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:26 +28: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLoading
+00:26 +29: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+00:26 +30: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+00:27 +31: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP07 group changes while modal open discard result
+00:27 +32: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP07 group changes while modal open discard result
+00:27 +33: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:28 +34: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:28 +35: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+00:28 +36: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+00:29 +37: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:31 +38: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:31 +39: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:32 +40: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:33 +41: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation cancel
+00:33 +42: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation cancel
+00:33 +43: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+00:33 +44: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+00:34 +45: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:35 +46: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:36 +47: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=true
+00:37 +48: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/false
+00:38 +49: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation stale
+00:38 +50: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+00:40 +51: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+00:40 +52: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+00:40 +53: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation groupChange
+00:42 +54: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/false
+00:43 +55: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+00:44 +56: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+00:44 +57: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:46 +58: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation double
+00:46 +59: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+00:47 +60: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/false
+00:48 +61: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation routeChange
+00:48 +62: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+00:49 +63: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+00:50 +64: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+00:51 +65: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/false
+00:51 +66: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+00:52 +67: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+00:53 +68: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:54 +69: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+00:55 +70: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+00:55 +71: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:57 +72: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.0 dark=false
+00:57 +73: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/true
+00:58 +74: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.0 dark=true
+00:59 +75: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.3 dark=false
+01:00 +76: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.3 dark=true
+01:01 +77: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=2.0 dark=false
+01:02 +78: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=2.0 dark=true
+01:04 +79: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+01:05 +80: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+01:06 +81: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.3 dark=false
+01:07 +82: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.3 dark=true
+01:09 +83: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=2.0 dark=false
+01:10 +84: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=2.0 dark=true
+01:12 +85: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.0 dark=false
+01:14 +86: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.0 dark=true
+01:16 +87: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.3 dark=false
+01:18 +88: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.3 dark=true
+01:21 +89: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=2.0 dark=false
+01:26 +90: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=2.0 dark=true
+01:28 +91: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 real counters independent tour=false
+01:28 +92: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 real counters independent tour=true
+01:29 +93: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution a
+01:30 +94: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution b
+01:32 +95: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution c
+01:33 +96: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 win payload delta=-1
+01:33 +97: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 win payload delta=1
+01:34 +98: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 shared lock win goal undo close, error and retry
+01:35 +99: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal empty does not allow unsafe undo
+01:36 +100: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal loading does not allow unsafe undo
+01:37 +101: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal error does not allow unsafe undo
+01:37 +102: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only no
+01:38 +103: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only loading
+01:39 +104: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only error
+01:39 +105: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 journal shortcut opens timeline and undo uses existing operation
+01:40 +106: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves closed flow
+01:41 +107: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves waiting flow
+01:42 +108: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state loading
+01:42 +109: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state playersLoading
+01:42 +110: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state missing
+01:42 +111: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state error
+01:43 +112: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state playersError
+01:44 +113: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 stale discipline sheet cannot mutate another group
+01:45 +114: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 late success after group change is not shown
+01:46 +115: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT09 options exclude close and delete while writing
+01:48 +116: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT10 revoked permission discards pending goal
+01:49 +117: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT11 single goal sheet and cancel without writing
+01:50 +118: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT12 covered route ignores captured win callback
+01:51 +119: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT13 card undo shares write lock until persisted
+01:52 +120: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT14 captured close callback rejects pending write
+01:53 +121: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT14 captured delete callback rejects pending write
+01:54 +122: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT15 card undo ignores another group after creation
+01:55 +123: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT16 card undo still works after leaving source route in same group
+01:57 +124: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT17 card undo offers retry instead of racing another write
+01:58 +125: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT18 stale delete confirmation blocked after group change
+02:00 +126: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT18 stale delete confirmation blocked after permission change
+02:01 +127: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT20 single tournament goal uses singular unit
+02:02 +128: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT08 victory action has a single plus icon
+02:03 +129: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 absent score and empty roster remain honest
+02:03 +130: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: (tearDownAll)
+02:04 +130: All tests passed!

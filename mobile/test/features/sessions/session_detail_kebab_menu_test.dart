@@ -208,10 +208,10 @@ void main() {
       expect(find.text('Faits de jeu'), findsOneWidget);
       expect(find.text('Suppression'), findsOneWidget);
 
-      final checkIcon = tester.widget<Icon>(find.byIcon(Remix.check_line));
-      final walletIcon = tester.widget<Icon>(find.byIcon(Remix.wallet_line));
-      final fileListIcon = tester.widget<Icon>(find.byIcon(Remix.file_list_line));
-      final deleteIcon = tester.widget<Icon>(find.byIcon(Remix.delete_bin_line));
+      final checkIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Clôture'), matching: find.byIcon(Remix.check_line)));
+      final walletIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Point financier'), matching: find.byIcon(Remix.wallet_line)));
+      final fileListIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Faits de jeu'), matching: find.byIcon(Remix.file_list_line)));
+      final deleteIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Suppression'), matching: find.byIcon(Remix.delete_bin_line)));
 
       expect(checkIcon.color, AppColors.dark.foreground50);
       expect(walletIcon.color, AppColors.dark.foreground50);
@@ -228,10 +228,10 @@ void main() {
       await tester.tap(kebabButton.evaluate().isNotEmpty ? kebabButton : find.byIcon(Remix.more_2_fill));
       await tester.pumpAndSettle();
 
-      final checkIcon = tester.widget<Icon>(find.byIcon(Remix.check_line));
-      final walletIcon = tester.widget<Icon>(find.byIcon(Remix.wallet_line));
-      final fileListIcon = tester.widget<Icon>(find.byIcon(Remix.file_list_line));
-      final deleteIcon = tester.widget<Icon>(find.byIcon(Remix.delete_bin_line));
+      final checkIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Clôture'), matching: find.byIcon(Remix.check_line)));
+      final walletIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Point financier'), matching: find.byIcon(Remix.wallet_line)));
+      final fileListIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Faits de jeu'), matching: find.byIcon(Remix.file_list_line)));
+      final deleteIcon = tester.widget<Icon>(find.descendant(of: find.widgetWithText(PopupMenuItem<String>, 'Suppression'), matching: find.byIcon(Remix.delete_bin_line)));
 
       expect(checkIcon.color, AppColors.light.foreground50);
       expect(walletIcon.color, AppColors.light.foreground50);
@@ -411,7 +411,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(tester.takeException(), isNull);
-      expect(find.text('Détail séance'), findsOneWidget);
+      expect(find.text('Séance en cours'), findsOneWidget);
     });
 
     testWidgets('5.2 : Écran 393dp, Light Theme, textScale 1.3 : Aucun overflow', (tester) async {

@@ -1,0 +1,32 @@
+{
+  "new_scenarios": 75,
+  "focused_with_sport_regressions": 130,
+  "new_and_adapted_historical": 151,
+  "adapted_historical_only": 76,
+  "unique_focused_cases": 206,
+  "regression_features_accessibility_core": 2725,
+  "startup_navigation": 20,
+  "shell_tests": 19,
+  "flutter_web_release": "PASS",
+  "package": {
+    "version": "e2d0f4e1c7b61c76",
+    "assets": 40,
+    "output": "web/universal-dist"
+  },
+  "captures": 270,
+  "full_screen_terrain_captures": 234,
+  "design_review": "PASS",
+  "code_review": "PASS",
+  "excluded_files_unchanged": true,
+  "source_checks": {
+    "workspace": true,
+    "green": true,
+    "full": true,
+    "startup": true,
+    "build": true,
+    "final-analysis": true,
+    "legacy_actual_files": true
+  },
+  "analysis": "0 errors, 0 warnings, 15 SDK Material/Cupertino deprecation infos across 9 owned files",
+  "committed": false
+}

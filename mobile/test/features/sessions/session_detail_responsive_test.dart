@@ -62,10 +62,9 @@ void main() {
               );
               await tester.pumpAndSettle();
               expect(tester.takeException(), isNull);
-              final action = find.widgetWithText(
-                TextButton,
-                'Ajouter un joueur',
-              );
+              final action = mode == 'active'
+                  ? find.widgetWithText(OutlinedButton, 'Ajouter des joueurs (retardataires)')
+                  : find.widgetWithText(TextButton, 'Ajouter un joueur');
               if (mode == 'readonly') {
                 expect(action, findsNothing);
                 return;

@@ -12,6 +12,7 @@ import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/session_detail_screen.dart';
+import 'package:statoo/features/sessions/presentation/team_tab_pill.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
 
 void main() {
@@ -78,7 +79,7 @@ void main() {
       expect(find.text('Youssef'), findsOneWidget);
 
       // Under player names, raw text labels "buts", "passes", "jaune", "rouge" must be replaced by icons
-      final rosterCard = find.byType(AppCard);
+      final rosterCard = find.ancestor(of: find.text('Karim').first, matching: find.byType(AppCard)).first;
       expect(
         find.descendant(of: rosterCard, matching: find.textContaining('buts')),
         findsNothing,
@@ -209,7 +210,7 @@ void main() {
           );
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
-          final goal = find.byKey(const Key('tournament_goal_a'));
+          final goal = find.byKey(const Key('terrain-goal-a'));
           await tester.dragUntilVisible(
             goal.hitTestable(),
             find.byType(ListView).first,
@@ -273,13 +274,13 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      final goal = find.byTooltip('Ajouter un but');
+      final goal = find.byKey(const ValueKey('terrain-goal-a'));
       if (!writable) {
         expect(goal, findsNothing);
         return;
       }
       expect(goal, findsOneWidget);
-      expect(find.byIcon(Remix.check_line), findsNothing);
+      expect(find.descendant(of: find.byType(TeamTabPill), matching: find.byIcon(Remix.check_line)), findsNothing);
       expect(find.text('Actif'), findsNothing);
       await tester.scrollUntilVisible(
         goal,
@@ -287,7 +288,7 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(
-        tester.getSize(find.byTooltip('Ajouter un but')).height,
+        tester.getSize(goal).height,
         greaterThanOrEqualTo(48),
       );
       await tester.tap(goal);
@@ -375,7 +376,7 @@ void main() {
 
       // Verify NO 'Actif' or check icons on the tabs
       expect(find.text('Actif'), findsNothing);
-      expect(find.byIcon(Remix.check_line), findsNothing);
+      expect(find.descendant(of: find.byType(TeamTabPill), matching: find.byIcon(Remix.check_line)), findsNothing);
 
       // Verify NO OutlinedButton is used for the tabs
       expect(find.widgetWithText(OutlinedButton, 'Galactiques'), findsNothing);
@@ -420,6 +421,8 @@ void main() {
       expect(find.text('Henry'), findsNothing);
 
       // Tap on Team B tab
+      await tester.ensureVisible(find.widgetWithText(AnimatedContainer, 'Invincibles'));
+      await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(AnimatedContainer, 'Invincibles'));
       await tester.pumpAndSettle();
 

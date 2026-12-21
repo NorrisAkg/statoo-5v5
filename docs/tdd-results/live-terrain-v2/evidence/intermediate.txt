@@ -1,0 +1,320 @@
+00:00 +0: loading /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart
+00:00 +0: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+00:03 +1: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:04 +2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:04 +3: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:05 +4: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:05 +5: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:06 +6: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:06 +7: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:06 +8: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:07 +9: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:07 +10: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:07 +11: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation finance
+00:07 +12: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+00:08 +13: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+00:08 +14: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-03: Appliquer une sanction affiche un SnackBar avec [Annuler] qui appelle l’undo
+00:08 +15: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:09 +16: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation sportOnly
+00:09 +17: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+00:09 +18: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+00:10 +19: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+00:10 +20: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(43.5, 0.2, 78.7, 19.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(15.8, 20.2, 66.7, 39.8, TextDirection.ltr)
+          ]
+   Which: has length of <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:249:17)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 249
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +20 -1: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:11 +20 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+
+00:11 +21 -1: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionError
+00:11 +22 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) UX001-13: [Annuler] du SnackBar fonctionne après avoir quitté le direct
+00:11 +23 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+00:12 +24 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+00:13 +25 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+00:13 +26 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+00:13 +27 -1: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(43.5, 0.2, 78.7, 19.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(15.8, 20.2, 66.7, 39.8, TextDirection.ltr)
+          ]
+   Which: has length of <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:249:17)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 249
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +27 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:13 +27 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+
+00:13 +28 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:14 +29 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation failure
+00:14 +30 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) UX001-15: échec de l’annulation affiché à l’utilisateur
+00:14 +31 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+00:14 +32 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:14 +33 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:15 +34 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:15 +35 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:16 +36 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:16 +37 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:16 +38 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-05: But avec passeur envoie l’action complète
+00:16 +39 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+00:16 +40 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+00:17 +41 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:17 +42 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:17 +43 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation dismiss
+00:17 +44 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=2.0 dark=true
+00:18 +45 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-07: Modifier un but transmet l’identifiant de l’événement
+00:18 +46 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/false
+00:18 +47 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/false
+00:18 +48 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+00:19 +49 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+00:19 +50 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/true
+00:20 +51 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/true
+00:20 +52 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+00:20 +53 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation permissionLost
+00:20 +54 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/false
+00:21 +55 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+00:21 +56 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation double
+00:21 +57 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:22 +58 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+00:22 +59 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_close_continuation_test.dart: SP10-16 closure continuation routeChange
+00:22 +60 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/false
+00:22 +61 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/false
+00:23 +62 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+00:23 +63 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/true
+00:23 +64 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+00:24 +65 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/false
+00:24 +66 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.0 dark=false
+00:24 +67 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:25 +68 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:25 +69 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.3 dark=false
+00:26 +70 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:26 +71 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=1.3 dark=true
+00:26 +72 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/true
+00:27 +73 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=2.0 dark=false
+00:27 +74 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:27 +75 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=320.0 scale=2.0 dark=true
+00:27 +76 -2: /tmp/statoo-live-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/true
+00:28 +77 -2: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(0.1, -0.2, 26.6, 20.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 20.8, 23.3, 41.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 41.8, 30.0, 62.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 62.8, 10.0, 83.8, TextDirection.ltr)
+          ]
+   Which: has length of <4>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:249:17)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 249
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +77 -3: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+
+00:29 +77 -3: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(0.1, -0.2, 26.6, 20.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 20.8, 23.3, 41.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 41.8, 30.0, 62.8, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 62.8, 10.0, 83.8, TextDirection.ltr)
+          ]
+   Which: has length of <4>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:249:17)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 249
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:30 +77 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+
+00:30 +77 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.3 dark=false
+00:31 +78 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.3 dark=true
+00:31 +79 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=2.0 dark=false
+00:32 +80 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=2.0 dark=true
+00:33 +81 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.0 dark=false
+00:33 +82 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.0 dark=true
+00:34 +83 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.3 dark=false
+00:35 +84 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=1.3 dark=true
+00:35 +85 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=2.0 dark=false
+00:36 +86 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=1280.0 scale=2.0 dark=true
+00:37 +87 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 real counters independent tour=false
+00:37 +88 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 real counters independent tour=true
+00:37 +89 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution a
+00:38 +90 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution b
+00:38 +91 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT03 team goal attribution c
+00:39 +92 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 win payload delta=-1
+00:40 +93 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 win payload delta=1
+00:41 +94 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT04 shared lock win goal undo close, error and retry
+00:42 +95 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal empty does not allow unsafe undo
+00:42 +96 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal loading does not allow unsafe undo
+00:42 +97 -4: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal error does not allow unsafe undo
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Réessayer le journal": []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      tap (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:192:11)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:353:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT05 journal error does not allow unsafe undo
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +97 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 journal error does not allow unsafe undo [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 journal error does not allow unsafe undo
+
+00:44 +97 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only no
+00:44 +98 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only loading
+00:44 +99 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT05 read only error
+00:45 +100 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 journal shortcut opens timeline and undo uses existing operation
+00:45 +101 -5: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves closed flow
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Rouvrir la séance": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:402:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 402
+The test description was:
+  LT06 preserves closed flow
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +101 -6: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves closed flow [E]
+  Test failed. See exception logs above.
+  The test description was: LT06 preserves closed flow
+
+00:46 +101 -6: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves waiting flow
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Démarrer la séance": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart:402:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart line 402
+The test description was:
+  LT06 preserves waiting flow
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +101 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT06 preserves waiting flow [E]
+  Test failed. See exception logs above.
+  The test description was: LT06 preserves waiting flow
+
+00:47 +101 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state loading
+00:47 +102 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state playersLoading
+00:47 +103 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state missing
+00:48 +104 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state error
+00:49 +105 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 data state playersError
+00:50 +106 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 stale discipline sheet cannot mutate another group
+00:51 +107 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT07 late success after group change is not shown
+00:51 +108 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT02 absent score and empty roster remain honest
+00:51 +109 -7: /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: (tearDownAll)
+00:51 +109 -7: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+  /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+  /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+  /tmp/statoo-live-green/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+  ... and 3 more

@@ -1,0 +1,9 @@
+{
+  "workspace": true,
+  "green": true,
+  "full": true,
+  "startup": true,
+  "build": true,
+  "final-analysis": true,
+  "legacy_actual_files": true
+}

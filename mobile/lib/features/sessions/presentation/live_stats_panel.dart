@@ -6,6 +6,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/initial_avatar.dart';
+import '../../../core/widgets/primary_button.dart';
 import '../../../core/widgets/soccer_shoe_icon.dart';
 import '../../team/application/team_provider.dart';
 import '../application/sessions_provider.dart';
@@ -14,6 +15,7 @@ import '../domain/session.dart';
 import '../domain/session_summary.dart';
 import '../domain/team_appearance.dart';
 import 'goal_attribution_sheet.dart';
+import 'live_terrain_scoreboard.dart';
 import 'player_discipline_sheet.dart';
 import 'session_team_colors.dart';
 import 'team_tab_pill.dart';
@@ -24,11 +26,25 @@ class LiveStatsPanel extends ConsumerStatefulWidget {
     required this.session,
     required this.players,
     required this.editable,
+    this.terrainMode = false,
+    this.dateLabel = '',
+    this.onJournal,
+    this.onClose,
+    this.onAddPlayers,
+    this.onBusyChanged,
+    this.closing = false,
     super.key,
   });
   final Session session;
   final List<SessionParticipantDetail> players;
   final bool editable;
+  final bool terrainMode;
+  final String dateLabel;
+  final VoidCallback? onJournal;
+  final VoidCallback? onClose;
+  final VoidCallback? onAddPlayers;
+  final ValueChanged<bool>? onBusyChanged;
+  final bool closing;
   @override
   ConsumerState<LiveStatsPanel> createState() => _LiveStatsPanelState();
 }
@@ -38,9 +54,17 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
   bool busy = false;
   bool pickingGoal = false;
   String? message;
-  bool get writable => widget.editable && !busy;
+  bool get writable => widget.editable && !busy && !widget.closing;
+  List<SessionParticipantDetail> get sessionPlayers => widget.players
+      .where((p) => p.participation.sessionId == widget.session.id)
+      .toList();
+  bool _current(String id, String? group) =>
+      mounted &&
+      widget.session.id == id &&
+      ref.read(activeTeamIdProvider) == group &&
+      ModalRoute.of(context)?.isCurrent != false;
   String name(String? id) =>
-      widget.players
+      sessionPlayers
           .where((p) => p.participation.id == id)
           .firstOrNull
           ?.playerName ??
@@ -56,22 +80,35 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
   Future<T?> _write<T>(
     Future<T> Function(SessionsController controller) write,
   ) async {
-    if (!writable) return null;
+    if (!writable ||
+        (widget.terrainMode && ModalRoute.of(context)?.isCurrent == false)) {
+      return null;
+    }
+    final id = widget.session.id;
+    final group = ref.read(activeTeamIdProvider);
     setState(() => busy = true);
+    widget.onBusyChanged?.call(true);
     try {
       final result = await write(ref.read(sessionsControllerProvider));
-      if (mounted) setState(() => message = 'Enregistré sur cet appareil');
+      if (mounted && (!widget.terrainMode || _current(id, group))) {
+        setState(() => message = 'Enregistré sur cet appareil');
+      }
       return result;
     } on Object catch (e) {
-      if (mounted) {
+      if (mounted && (!widget.terrainMode || _current(id, group))) {
         setState(
           () => message = e is StateError
               ? e.message
+              : widget.terrainMode
+              ? 'Enregistrement impossible. Réessayez.'
               : 'Enregistrement impossible : $e',
         );
       }
     } finally {
-      if (mounted) setState(() => busy = false);
+      if (mounted) {
+        setState(() => busy = false);
+        widget.onBusyChanged?.call(false);
+      }
     }
     return null;
   }
@@ -115,6 +152,8 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
 
   Future<void> _openDisciplineSheet(SessionParticipantDetail p) async {
     if (!writable) return;
+    final sessionId = widget.session.id;
+    final group = ref.read(activeTeamIdProvider);
     final action = await showModalBottomSheet<Map<String, dynamic>>(
       context: context,
       isScrollControlled: true,
@@ -126,7 +165,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         redCards: p.participation.redCards,
       ),
     );
-    if (action != null && mounted) {
+    if (action != null && _current(sessionId, group) && writable) {
       final entry = await mutate(action);
       if (entry != null && mounted) {
         final isYellow = action['type'] == 'yellow';
@@ -141,6 +180,16 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         final controller = ref.read(sessionsControllerProvider);
         final messenger = ScaffoldMessenger.of(context);
         final sessionId = widget.session.id;
+        final container = ProviderScope.containerOf(context, listen: false);
+        final guardUndo = widget.terrainMode;
+        bool sourceIsCurrent() {
+          try {
+            return container.read(activeTeamIdProvider) == group;
+          } on Object {
+            return false;
+          }
+        }
+
         messenger
           ..hideCurrentSnackBar()
           ..showSnackBar(
@@ -149,8 +198,13 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
               action: SnackBarAction(
                 label: 'Annuler',
                 // UX-001 : annule ce carton précis, pas la dernière action.
-                onPressed: () =>
-                    _revertCard(controller, messenger, sessionId, entry),
+                onPressed: () => _revertCard(
+                  controller,
+                  messenger,
+                  sessionId,
+                  entry,
+                  sourceIsCurrent: guardUndo ? sourceIsCurrent : null,
+                ),
               ),
             ),
           );
@@ -162,15 +216,51 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     SessionsController controller,
     ScaffoldMessengerState messenger,
     String sessionId,
-    String entry,
-  ) async {
+    String entry, {
+    bool Function()? sourceIsCurrent,
+  }) async {
+    if (sourceIsCurrent?.call() == false) return;
+    final locksTerrain = mounted && widget.terrainMode;
+    if (locksTerrain && (busy || widget.closing)) {
+      messenger
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(
+            duration: const Duration(seconds: 30),
+            content: const Text(
+              'Une modification est en cours. Réessayez après son enregistrement.',
+            ),
+            action: SnackBarAction(
+              label: 'Réessayer',
+              onPressed: () => _revertCard(
+                controller,
+                messenger,
+                sessionId,
+                entry,
+                sourceIsCurrent: sourceIsCurrent,
+              ),
+            ),
+          ),
+        );
+      return;
+    }
+    if (locksTerrain) {
+      setState(() => busy = true);
+      widget.onBusyChanged?.call(true);
+    }
     String feedback;
     try {
       await controller.revertLive(sessionId, entry);
       feedback = 'Carton annulé';
     } on Object catch (e) {
       feedback = e is StateError ? e.message : 'Annulation impossible : $e';
+    } finally {
+      if (locksTerrain && mounted) {
+        setState(() => busy = false);
+        widget.onBusyChanged?.call(false);
+      }
     }
+    if (sourceIsCurrent?.call() == false) return;
     if (mounted) setState(() => message = feedback);
     messenger
       ..hideCurrentSnackBar()
@@ -185,7 +275,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     final activeSelected = (!isTournament && selected == Team.c)
         ? Team.a
         : selected;
-    final players = widget.players
+    final players = sessionPlayers
         .where((p) => p.participation.team == activeSelected)
         .toList();
     final journal = ref.watch(liveJournalProvider(s.id));
@@ -197,14 +287,110 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (widget.terrainMode) ...[
+          LiveTerrainScoreboard(
+            session: s,
+            players: sessionPlayers,
+            dateLabel: widget.dateLabel,
+            editable: widget.editable,
+            onGoal: writable ? (team) => pickGoal(eventTeam: team) : null,
+            onWin: writable
+                ? (team, delta) => mutate({
+                    'type': 'win',
+                    'team': team.name.toUpperCase(),
+                    'delta': delta,
+                  })
+                : null,
+          ),
+          const SizedBox(height: 16),
+          if (journal.isLoading) const Text('Chargement du journal…'),
+          if (!journal.isLoading && !journal.hasError && operations.isEmpty)
+            const Text('Aucune action enregistrée sur cet appareil'),
+          AdaptiveRow(
+            minimumRowWidth: 680,
+            children: [
+              Expanded(
+                child: OutlinedButton.icon(
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size(48, 48),
+                  ),
+                  onPressed: journal.isLoading || journal.hasError
+                      ? null
+                      : widget.onJournal,
+                  icon: const Icon(Remix.file_list_line, size: 18),
+                  label: const Text(
+                    'Journal de la séance',
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ),
+              if (widget.editable) ...[
+                const SizedBox(width: 8),
+                Expanded(
+                  child: OutlinedButton(
+                    key: const ValueKey('terrain-undo'),
+                    style: OutlinedButton.styleFrom(
+                      minimumSize: const Size(48, 48),
+                    ),
+                    onPressed:
+                        writable &&
+                            !journal.isLoading &&
+                            !journal.hasError &&
+                            operations.isNotEmpty
+                        ? () => mutate(null)
+                        : null,
+                    child: const Text(
+                      'Annuler la dernière action',
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                ),
+              ],
+            ],
+          ),
+          if (widget.editable) ...[
+            const SizedBox(height: 8),
+            SizedBox(
+              width: double.infinity,
+              child: PrimaryButton(
+                key: busy ? const ValueKey('terrain-closing-locked') : null,
+                label: 'Clôturer la séance',
+                icon: Remix.check_line,
+                isLoading: widget.closing,
+                onPressed: writable ? widget.onClose : null,
+              ),
+            ),
+            const SizedBox(height: 8),
+            OutlinedButton.icon(
+              style: OutlinedButton.styleFrom(minimumSize: const Size(48, 48)),
+              onPressed: writable ? widget.onAddPlayers : null,
+              icon: const Icon(Remix.user_add_line, size: 18),
+              label: const Text(
+                'Ajouter des joueurs (retardataires)',
+                textAlign: TextAlign.center,
+              ),
+            ),
+          ],
+          const SizedBox(height: 20),
+          Text(
+            'Effectif et discipline',
+            style: Theme.of(context).textTheme.titleMedium,
+          ),
+          if (widget.editable)
+            const Text('Touchez un joueur pour gérer ses cartons.'),
+          const SizedBox(height: 12),
+        ],
         AdaptiveRow(
+          minimumRowWidth: widget.terrainMode
+              ? (isTournament ? 780 : 560)
+              : 360,
           children: [
             for (int i = 0; i < teams.length; i++) ...[
               if (i > 0) const SizedBox(width: 12),
               Expanded(
                 child: TeamTabPill(
                   title: s.teamName(teams[i]),
-                  playerCount: widget.players
+                  playerCount: sessionPlayers
                       .where((p) => p.participation.team == teams[i])
                       .length,
                   color: s.teamColor(context, teams[i]),
@@ -216,7 +402,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
           ],
         ),
         const SizedBox(height: 12),
-        if (widget.editable) ...[
+        if (widget.editable && !widget.terrainMode) ...[
           AdaptiveRow(
             children: [
               if (!isTournament)
@@ -276,7 +462,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
             ],
           ),
         ],
-        if (!isTournament && writable) ...[
+        if (!widget.terrainMode && !isTournament && writable) ...[
           const SizedBox(height: 12),
           AdaptiveRow(
             children: [
@@ -302,7 +488,14 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
           ),
         if (journal.hasError)
           Text(
-            'Journal local indisponible : ${journal.error}. Les statistiques conservées restent affichées.',
+            widget.terrainMode
+                ? 'Journal local indisponible. Les statistiques conservées restent affichées.'
+                : 'Journal local indisponible : ${journal.error}. Les statistiques conservées restent affichées.',
+          ),
+        if (journal.hasError && widget.terrainMode)
+          TextButton(
+            onPressed: () => ref.invalidate(liveJournalProvider(s.id)),
+            child: const Text('Réessayer le journal'),
           ),
         const SizedBox(height: 12),
         AppCard(

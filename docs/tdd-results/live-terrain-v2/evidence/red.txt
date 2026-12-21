@@ -1,0 +1,1528 @@
+00:00 +0: loading /tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: LT01 terrain tour=false width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=1.0 dark=false
+
+00:03 +0 -1: LT01 terrain tour=false width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -2: LT01 terrain tour=false width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=1.0 dark=true
+
+00:05 +0 -2: LT01 terrain tour=false width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -3: LT01 terrain tour=false width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=1.3 dark=false
+
+00:07 +0 -3: LT01 terrain tour=false width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -4: LT01 terrain tour=false width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=1.3 dark=true
+
+00:08 +0 -4: LT01 terrain tour=false width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -5: LT01 terrain tour=false width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=2.0 dark=false
+
+00:09 +0 -5: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -6: LT01 terrain tour=false width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=320.0 scale=2.0 dark=true
+
+00:09 +0 -6: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +0 -7: LT01 terrain tour=false width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.0 dark=false
+
+00:10 +0 -7: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +0 -8: LT01 terrain tour=false width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.0 dark=true
+
+00:11 +0 -8: LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +0 -9: LT01 terrain tour=false width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.3 dark=false
+
+00:12 +0 -9: LT01 terrain tour=false width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +0 -10: LT01 terrain tour=false width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=1.3 dark=true
+
+00:13 +0 -10: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +0 -11: LT01 terrain tour=false width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=2.0 dark=false
+
+00:14 +0 -11: LT01 terrain tour=false width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +0 -12: LT01 terrain tour=false width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=393.0 scale=2.0 dark=true
+
+00:15 +0 -12: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +0 -13: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+
+00:16 +0 -13: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +0 -14: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+
+00:17 +0 -14: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +0 -15: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+
+00:18 +0 -15: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +0 -16: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+
+00:19 +0 -16: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +0 -17: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=2.0 dark=false
+
+00:20 +0 -17: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +0 -18: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=false width=1280.0 scale=2.0 dark=true
+
+00:21 +0 -18: LT01 terrain tour=true width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +0 -19: LT01 terrain tour=true width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=1.0 dark=false
+
+00:23 +0 -19: LT01 terrain tour=true width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +0 -20: LT01 terrain tour=true width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=1.0 dark=true
+
+00:24 +0 -20: LT01 terrain tour=true width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:25 +0 -21: LT01 terrain tour=true width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=1.3 dark=false
+
+00:25 +0 -21: LT01 terrain tour=true width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:25 +0 -22: LT01 terrain tour=true width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=1.3 dark=true
+
+00:25 +0 -22: LT01 terrain tour=true width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +0 -23: LT01 terrain tour=true width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=2.0 dark=false
+
+00:26 +0 -23: LT01 terrain tour=true width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +0 -24: LT01 terrain tour=true width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=320.0 scale=2.0 dark=true
+
+00:27 +0 -24: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +0 -25: LT01 terrain tour=true width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.0 dark=false
+
+00:28 +0 -25: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +0 -26: LT01 terrain tour=true width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.0 dark=true
+
+00:29 +0 -26: LT01 terrain tour=true width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:30 +0 -27: LT01 terrain tour=true width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.3 dark=false
+
+00:30 +0 -27: LT01 terrain tour=true width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:31 +0 -28: LT01 terrain tour=true width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=1.3 dark=true
+
+00:31 +0 -28: LT01 terrain tour=true width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +0 -29: LT01 terrain tour=true width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=2.0 dark=false
+
+00:32 +0 -29: LT01 terrain tour=true width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +0 -30: LT01 terrain tour=true width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=393.0 scale=2.0 dark=true
+
+00:32 +0 -30: LT01 terrain tour=true width=1280.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +0 -31: LT01 terrain tour=true width=1280.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=1.0 dark=false
+
+00:34 +0 -31: LT01 terrain tour=true width=1280.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +0 -32: LT01 terrain tour=true width=1280.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=1.0 dark=true
+
+00:35 +0 -32: LT01 terrain tour=true width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:36 +0 -33: LT01 terrain tour=true width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=1.3 dark=false
+
+00:36 +0 -33: LT01 terrain tour=true width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +0 -34: LT01 terrain tour=true width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=1.3 dark=true
+
+00:37 +0 -34: LT01 terrain tour=true width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +0 -35: LT01 terrain tour=true width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=2.0 dark=false
+
+00:38 +0 -35: LT01 terrain tour=true width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Séance en cours": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:61:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 61
+The test description was:
+  LT01 terrain tour=true width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:40 +0 -36: LT01 terrain tour=true width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT01 terrain tour=true width=1280.0 scale=2.0 dark=true
+
+00:40 +0 -36: LT02 real counters independent tour=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'live-terrain-scoreboard'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:81:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 81
+The test description was:
+  LT02 real counters independent tour=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +0 -37: LT02 real counters independent tour=false [E]
+  Test failed. See exception logs above.
+  The test description was: LT02 real counters independent tour=false
+
+00:41 +0 -37: LT02 real counters independent tour=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'live-terrain-scoreboard'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:81:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 81
+The test description was:
+  LT02 real counters independent tour=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +0 -38: LT02 real counters independent tour=true [E]
+  Test failed. See exception logs above.
+  The test description was: LT02 real counters independent tour=true
+
+00:41 +0 -38: LT03 team goal attribution a
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:89:77)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT03 team goal attribution a
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:43 +0 -39: LT03 team goal attribution a [E]
+  Test failed. See exception logs above.
+  The test description was: LT03 team goal attribution a
+
+00:43 +0 -39: LT03 team goal attribution b
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:89:77)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT03 team goal attribution b
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +0 -40: LT03 team goal attribution b [E]
+  Test failed. See exception logs above.
+  The test description was: LT03 team goal attribution b
+
+00:44 +0 -40: LT03 team goal attribution c
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:89:77)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT03 team goal attribution c
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +0 -41: LT03 team goal attribution c [E]
+  Test failed. See exception logs above.
+  The test description was: LT03 team goal attribution c
+
+00:45 +0 -41: LT04 win payload delta=-1
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:97:77)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT04 win payload delta=-1
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +0 -42: LT04 win payload delta=-1 [E]
+  Test failed. See exception logs above.
+  The test description was: LT04 win payload delta=-1
+
+00:46 +0 -42: LT04 win payload delta=1
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:97:77)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT04 win payload delta=1
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +0 -43: LT04 win payload delta=1 [E]
+  Test failed. See exception logs above.
+  The test description was: LT04 win payload delta=1
+
+00:47 +0 -43: LT04 shared lock win goal undo close, error and retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      button (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:55:56)
+#3      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:103:16)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT04 shared lock win goal undo close, error and retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +0 -44: LT04 shared lock win goal undo close, error and retry [E]
+  Test failed. See exception logs above.
+  The test description was: LT04 shared lock win goal undo close, error and retry
+
+00:48 +0 -44: LT05 journal empty does not allow unsafe undo
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      button (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:55:56)
+#3      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:111:63)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT05 journal empty does not allow unsafe undo
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:49 +0 -45: LT05 journal empty does not allow unsafe undo [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 journal empty does not allow unsafe undo
+
+00:49 +0 -45: LT05 journal loading does not allow unsafe undo
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      button (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:55:56)
+#3      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:111:63)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT05 journal loading does not allow unsafe undo
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:50 +0 -46: LT05 journal loading does not allow unsafe undo [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 journal loading does not allow unsafe undo
+
+00:50 +0 -46: LT05 journal error does not allow unsafe undo
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      button (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:55:56)
+#3      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:111:63)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT05 journal error does not allow unsafe undo
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +0 -47: LT05 journal error does not allow unsafe undo [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 journal error does not allow unsafe undo
+
+00:51 +0 -47: LT05 read only no
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'live-terrain-scoreboard'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:120:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 120
+The test description was:
+  LT05 read only no
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +0 -48: LT05 read only no [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 read only no
+
+00:51 +0 -48: LT05 read only loading
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'live-terrain-scoreboard'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:120:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 120
+The test description was:
+  LT05 read only loading
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +0 -49: LT05 read only loading [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 read only loading
+
+00:51 +0 -49: LT05 read only error
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'live-terrain-scoreboard'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:120:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 120
+The test description was:
+  LT05 read only error
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:52 +0 -50: LT05 read only error [E]
+  Test failed. See exception logs above.
+  The test description was: LT05 read only error
+
+00:52 +0 -50: LT06 journal shortcut opens timeline and undo uses existing operation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:125:44)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT06 journal shortcut opens timeline and undo uses existing operation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:53 +0 -51: LT06 journal shortcut opens timeline and undo uses existing operation [E]
+  Test failed. See exception logs above.
+  The test description was: LT06 journal shortcut opens timeline and undo uses existing operation
+
+00:53 +0 -51: LT06 preserves closed flow
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Rouvrir la séance": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:131:79)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 131
+The test description was:
+  LT06 preserves closed flow
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:53 +0 -52: LT06 preserves closed flow [E]
+  Test failed. See exception logs above.
+  The test description was: LT06 preserves closed flow
+
+00:53 +0 -52: LT06 preserves waiting flow
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Démarrer la séance": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:131:79)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 131
+The test description was:
+  LT06 preserves waiting flow
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:54 +0 -53: LT06 preserves waiting flow [E]
+  Test failed. See exception logs above.
+  The test description was: LT06 preserves waiting flow
+
+00:54 +0 -53: LT07 data state loading
+00:54 +1 -53: LT07 data state playersLoading
+00:54 +2 -53: LT07 data state missing
+00:54 +3 -53: LT07 data state error
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing PRIVATE_: [
+            Text("Erreur: Exception: PRIVATE_SQL", dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:139:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 139
+The test description was:
+  LT07 data state error
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:56 +3 -54: LT07 data state error [E]
+  Test failed. See exception logs above.
+  The test description was: LT07 data state error
+
+00:56 +3 -54: LT07 data state playersError
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing PRIVATE_: [
+            Text("Erreur: Exception: PRIVATE_PLAYERS", dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:139:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 139
+The test description was:
+  LT07 data state playersError
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:58 +3 -55: LT07 data state playersError [E]
+  Test failed. See exception logs above.
+  The test description was: LT07 data state playersError
+
+00:58 +3 -55: LT07 stale discipline sheet cannot mutate another group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:53:59)
+#4      tap (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:54:54)
+#5      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:143:44)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT07 stale discipline sheet cannot mutate another group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:58 +3 -56: LT07 stale discipline sheet cannot mutate another group [E]
+  Test failed. See exception logs above.
+  The test description was: LT07 stale discipline sheet cannot mutate another group
+
+00:58 +3 -56: LT07 late success after group change is not shown
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      button (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:55:56)
+#3      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:147:104)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT07 late success after group change is not shown
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:59 +3 -57: LT07 late success after group change is not shown [E]
+  Test failed. See exception logs above.
+  The test description was: LT07 late success after group change is not shown
+
+00:59 +3 -57: LT02 absent score and empty roster remain honest
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      main.<anonymous closure> (file:///tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart:151:98)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  LT02 absent score and empty roster remain honest
+════════════════════════════════════════════════════════════════════════════════════════════════════
+01:00 +3 -58: LT02 absent score and empty roster remain honest [E]
+  Test failed. See exception logs above.
+  The test description was: LT02 absent score and empty roster remain honest
+
+01:00 +3 -58: (tearDownAll)
+01:00 +3 -58: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=false
+  /tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.0 dark=true
+  /tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=false
+  /tmp/statoo-live-red/mobile/test/features/sessions/live_terrain_v2_test.dart: LT01 terrain tour=false width=1280.0 scale=1.3 dark=true
+  ... and 54 more

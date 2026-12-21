@@ -8,6 +8,7 @@ import 'package:remixicon/remixicon.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../ranking/application/ranking_providers.dart';
@@ -50,6 +51,8 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
   Team _selectedTeamTab = Team.a;
   bool _closing = false;
   bool _savingClose = false;
+  bool _terrainBusy = false;
+  (String?, String)? _terrainScope;
   bool get _writable => ref.watch(canWriteSessionProvider((domain: 'sport', sessionId: widget.sessionId))).value ?? false;
 
   Future<bool> _sportMutation(Future<void> Function() operation) async {
@@ -72,6 +75,14 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     final sessionAsync = ref.watch(sessionDetailProvider(widget.sessionId));
     final participantsAsync = ref.watch(sessionParticipantsProvider(widget.sessionId));
     final activeSessionId = ref.watch(activeSessionIdProvider).value;
+    final terrainScope = (ref.watch(activeTeamIdProvider), widget.sessionId);
+    if (_terrainScope != terrainScope) {
+      _terrainScope = terrainScope;
+      _terrainBusy = false;
+    }
+    final live = sessionAsync.value?.status == SessionStatus.draft &&
+        activeSessionId == widget.sessionId;
+    final largeTitle = MediaQuery.textScalerOf(context).scale(16) > 24;
 
     return Scaffold(
       appBar: AppBar(
@@ -86,7 +97,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
             }
           },
         ),
-        title: const Text('Détail séance'),
+        title: Text(live ? (largeTitle ? 'En cours' : 'Séance en cours') : 'Détail séance'),
         actions: [
           sessionAsync.maybeWhen(
             data: (session) {
@@ -124,7 +135,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
                   }
                 },
                 itemBuilder: (context) => [
-                  if (_writable && isCurrentActive)
+                  if (_writable && isCurrentActive && !_terrainBusy && !_savingClose)
                     PopupMenuItem<String>(
                       value: 'close',
                       child: Row(
@@ -155,7 +166,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
                       ],
                     ),
                   ),
-                    if (_writable)
+                    if (_writable && !_terrainBusy && !_savingClose)
                       PopupMenuItem<String>(
                         value: 'delete',
                         child: Row(
@@ -196,11 +207,17 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
               activeSessionId: activeSessionId,
             ),
             loading: () => const Center(child: CircularProgressIndicator()),
-            error: (err, _) => Center(child: Text('Erreur: $err')),
+            error: (err, _) => SingleChildScrollView(child: AppErrorState(
+              message: 'Impossible de charger les joueurs de cette séance.',
+              onRetry: () => ref.invalidate(sessionParticipantsProvider(widget.sessionId)),
+            )),
           );
         },
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (err, _) => Center(child: Text('Erreur: $err')),
+        error: (err, _) => SingleChildScrollView(child: AppErrorState(
+          message: 'Impossible de charger cette séance.',
+          onRetry: () => ref.invalidate(sessionDetailProvider(widget.sessionId)),
+        )),
       ),
     );
   }
@@ -215,6 +232,39 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     required String? activeSessionId,
   }) {
     final isDraft = session.status == SessionStatus.draft;
+    if (isCurrentActive) {
+      final sourcePlayers = participants.where((p) => p.participation.sessionId == session.id).toList();
+      final group = ref.read(activeTeamIdProvider);
+      return Align(
+        alignment: Alignment.topCenter,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 1040),
+          child: ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              LiveStatsPanel(
+                key: ValueKey((group, session.id)),
+                session: session,
+                players: sourcePlayers,
+                editable: _writable,
+                terrainMode: true,
+                closing: _savingClose,
+                dateLabel: DateFormat("EEE d MMM yyyy · HH'h'mm", 'fr_FR').format(session.playedAt),
+                onJournal: () => _showMatchEvents(context, session, sourcePlayers),
+                onClose: () => unawaited(_confirmClose(context, ref, session, sourcePlayers)),
+                onAddPlayers: () => _openAddLatePlayers(context, session, sourcePlayers),
+                onBusyChanged: (value) {
+                  if (mounted && ref.read(activeTeamIdProvider) == group && widget.sessionId == session.id) {
+                    setState(() => _terrainBusy = value);
+                  }
+                },
+              ),
+              const SizedBox(height: 32),
+            ],
+          ),
+        ),
+      );
+    }
     final teamAPlayers = participants.where((p) => p.participation.team == Team.a).toList();
     final teamBPlayers = participants.where((p) => p.participation.team == Team.b).toList();
     final teamCPlayers = participants.where((p) => p.participation.team == Team.c).toList();
@@ -1115,7 +1165,7 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
     Session session,
     List<SessionParticipantDetail> participants,
   ) async {
-    if (_closing || !_writable) return;
+    if (_closing || _terrainBusy || _savingClose || !_writable) return;
     _closing = true;
     final group = ref.read(activeTeamIdProvider);
     try {
@@ -1657,6 +1707,14 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
   }
 
   Future<void> _confirmDelete(BuildContext context, WidgetRef ref, bool isDraft) async {
+    final sessionId = widget.sessionId;
+    final group = ref.read(activeTeamIdProvider);
+    bool isCurrent() => context.mounted && widget.sessionId == sessionId &&
+        ref.read(activeTeamIdProvider) == group &&
+        ModalRoute.of(context)?.isCurrent != false;
+    bool canDelete() => isCurrent() && !_terrainBusy && !_savingClose && !_closing &&
+        (ref.read(canWriteSessionProvider((domain: 'sport', sessionId: sessionId))).value ?? false);
+    if (!canDelete()) return;
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
@@ -1680,9 +1738,9 @@ class _SessionDetailScreenState extends ConsumerState<SessionDetailScreen> {
       ),
     );
 
-    if (confirmed == true && context.mounted) {
-      final deleted = await _sportMutation(() => ref.read(sessionsControllerProvider).deleteSession(widget.sessionId));
-      if (!deleted) return;
+    if (confirmed == true && canDelete()) {
+      final deleted = await _sportMutation(() => ref.read(sessionsControllerProvider).deleteSession(sessionId));
+      if (!deleted || !isCurrent()) return;
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(content: Text('Séance supprimée.')),

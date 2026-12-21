@@ -12,6 +12,7 @@ import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/session_detail_screen.dart';
+import 'package:statoo/features/sessions/presentation/team_tab_pill.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
 import 'package:statoo/features/team/data/team_repository.dart';
 import 'package:statoo/features/team/domain/team_info.dart';
@@ -305,6 +306,6 @@ void main() {
     expect(find.text('Rouge FC'), findsWidgets);
     expect(find.text('Bleu FC'), findsWidgets);
     expect(find.text('Actif'), findsNothing);
-    expect(find.byIcon(Remix.check_line), findsNothing);
+    expect(find.descendant(of: find.byType(TeamTabPill), matching: find.byIcon(Remix.check_line)), findsNothing);
   });
 }

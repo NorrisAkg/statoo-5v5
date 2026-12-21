@@ -1,0 +1,11 @@
+[
+  "mobile/lib/features/sessions/presentation/session_detail_screen.dart",
+  "mobile/lib/features/sessions/presentation/live_stats_panel.dart",
+  "mobile/lib/features/sessions/presentation/live_terrain_scoreboard.dart",
+  "mobile/test/features/sessions/live_terrain_v2_test.dart",
+  "mobile/test/features/sessions/session_permissions_test.dart",
+  "mobile/test/features/sessions/live_stats_screen_test.dart",
+  "mobile/test/features/sessions/session_detail_kebab_menu_test.dart",
+  "mobile/test/features/sessions/session_detail_screen_test.dart",
+  "mobile/test/features/sessions/session_detail_responsive_test.dart"
+]

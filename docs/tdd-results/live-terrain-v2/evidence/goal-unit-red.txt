@@ -1,0 +1,33 @@
+00:00 +0: loading /tmp/statoo-live-grammar-red/mobile/test/features/sessions/live_terrain_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: LT20 single tournament goal uses singular unit
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "1 but": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-live-grammar-red/mobile/test/features/sessions/live_terrain_v2_test.dart:717:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-live-grammar-red/mobile/test/features/sessions/live_terrain_v2_test.dart line 717
+The test description was:
+  LT20 single tournament goal uses singular unit
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -1: LT20 single tournament goal uses singular unit [E]
+  Test failed. See exception logs above.
+  The test description was: LT20 single tournament goal uses singular unit
+
+00:06 +0 -1: (tearDownAll)
+00:06 +0 -1: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-live-grammar-red/mobile/test/features/sessions/live_terrain_v2_test.dart: LT20 single tournament goal uses singular unit

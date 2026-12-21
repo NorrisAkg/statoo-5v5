@@ -68,7 +68,8 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('En cours'), findsOneWidget);
+      expect(find.text('Séance en cours'), findsOneWidget);
+      expect(find.textContaining('Lecture seule'), findsOneWidget);
       expect(find.byTooltip('Clôturer la séance'), findsNothing);
       expect(find.text('Ajouter un joueur'), findsNothing);
       expect(find.text('Ajouter des joueurs (retardataires)'), findsNothing);
@@ -107,7 +108,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    final goal = find.byTooltip('Ajouter un but');
+    final goal = find.byKey(const ValueKey('terrain-goal-a'));
     await tester.scrollUntilVisible(
       goal,
       200,
