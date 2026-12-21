@@ -3,6 +3,8 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:remixicon/remixicon.dart';
 
+import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/app_card.dart';
 import '../../ranking/domain/mvp_weights.dart';
 import '../domain/match_mvp.dart';
 import '../domain/participation.dart';
@@ -12,6 +14,10 @@ import '../domain/team_appearance.dart';
 import 'match_mvp_card.dart';
 
 String sessionCelebrationMessage(Session session) {
+  if (session.sessionType == SessionType.classic2 &&
+      (session.scoreA == null || session.scoreB == null)) {
+    return 'Résultat indisponible';
+  }
   final teams = session.sessionType == SessionType.tournament3
       ? Team.values
       : [Team.a, Team.b];
@@ -59,10 +65,22 @@ class _SessionCelebrationState extends State<SessionCelebration>
     duration: const Duration(milliseconds: 1800),
   );
   bool _started = false;
+  bool _decided = false;
+
+  void _choose(VoidCallback action) {
+    if (!mounted || _decided || ModalRoute.of(context)?.isCurrent == false) {
+      return;
+    }
+    _decided = true;
+    action();
+  }
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (!_started && widget.effectsEnabled && !MediaQuery.disableAnimationsOf(context)) {
+    if (!_started &&
+        widget.effectsEnabled &&
+        !MediaQuery.disableAnimationsOf(context)) {
       _started = true;
       _animation.forward();
     }
@@ -84,108 +102,187 @@ class _SessionCelebrationState extends State<SessionCelebration>
       participants,
       weights: widget.mvpWeights,
     );
-    final reduceMotion = !widget.effectsEnabled || MediaQuery.disableAnimationsOf(context);
-    final largeText = MediaQuery.textScalerOf(context).scale(16) > 22;
+    final reduceMotion =
+        !widget.effectsEnabled || MediaQuery.disableAnimationsOf(context);
+    final tournament = widget.session.sessionType == SessionType.tournament3;
+    final colors = context.colors;
+    final compactMargins =
+        MediaQuery.sizeOf(context).width < 360 &&
+        MediaQuery.textScalerOf(context).scale(16) > 24;
     final message = sessionCelebrationMessage(widget.session);
 
     return AlertDialog(
       scrollable: true,
-      insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 24),
+      constraints: const BoxConstraints(maxWidth: 560),
+      insetPadding: EdgeInsets.symmetric(
+        horizontal: compactMargins ? 8 : 16,
+        vertical: 24,
+      ),
       titlePadding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
-      contentPadding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+      contentPadding: EdgeInsets.fromLTRB(
+        compactMargins ? 12 : 16,
+        16,
+        compactMargins ? 12 : 16,
+        0,
+      ),
       actionsPadding: const EdgeInsets.all(16),
-      title: Text(largeText ? 'Séance clôturée' : message),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          if (!reduceMotion)
-            ExcludeSemantics(
-              child: SizedBox(
-                height: 80,
-                width: 260,
-                child: AnimatedBuilder(
-                  animation: _animation,
-                  builder: (context, _) => CustomPaint(
-                    key: const ValueKey('celebration-confetti'),
-                    painter: _Confetti(
-                      _animation.value,
-                      Theme.of(context).colorScheme.primary,
+      title: const Text('Coup de sifflet final'),
+      content: SizedBox(
+        width: 480,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (!reduceMotion)
+              ExcludeSemantics(
+                child: SizedBox(
+                  height: 80,
+                  width: 260,
+                  child: AnimatedBuilder(
+                    animation: _animation,
+                    builder: (context, _) => CustomPaint(
+                      key: const ValueKey('celebration-confetti'),
+                      painter: _Confetti(
+                        _animation.value,
+                        Theme.of(context).colorScheme.primary,
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
-          const Text('La séance est clôturée. Merci à tous les participants !'),
-          if (largeText) ...[const SizedBox(height: 12), Text(message)],
-          const SizedBox(height: 14),
-          for (final team
-              in widget.session.sessionType == SessionType.tournament3
-                  ? Team.values
-                  : [Team.a, Team.b]) ...[
+            Icon(Remix.trophy_line, color: colors.gold, size: 32),
+            const SizedBox(height: 12),
+            const Text('Séance clôturée'),
             Text(
-              '${widget.session.teamName(team)} · ${widget.session.sessionType == SessionType.tournament3 ? [widget.session.winsA, widget.session.winsB, widget.session.winsC][team.index] : [widget.session.scoreA ?? 0, widget.session.scoreB ?? 0][team.index]} ${widget.session.sessionType == SessionType.tournament3 ? 'victoires' : 'buts'}',
-              style: Theme.of(context).textTheme.titleSmall,
+              '${tournament ? 'Tournoi · 3 équipes' : 'Match · 2 équipes'} · ${widget.session.isRanked ? 'Classé' : 'Amical'}',
+              style: Theme.of(context).textTheme.bodySmall,
             ),
-            for (final player in participants.where(
-              (p) =>
-                  p.participation.team == team &&
-                  (p.participation.goals > 0 || p.participation.assists > 0),
-            ))
-              Text(
-                '${player.displayName} · ${player.participation.goals} but(s) · ${player.participation.assists} passe(s)',
+            const SizedBox(height: 12),
+            Text(message, style: Theme.of(context).textTheme.bodyMedium),
+            const SizedBox(height: 16),
+            AppCard(
+              padding: EdgeInsets.symmetric(
+                horizontal: compactMargins ? 8 : 12,
+                vertical: 12,
               ),
-            if ([
-                  widget.session.unassignedGoalsA,
-                  widget.session.unassignedGoalsB,
-                  widget.session.unassignedGoalsC,
-                ][team.index] >
-                0)
-              Text(
-                '${[widget.session.unassignedGoalsA, widget.session.unassignedGoalsB, widget.session.unassignedGoalsC][team.index]} but(s) non attribué(s)',
-              ),
-            const SizedBox(height: 10),
-          ],
-          if (mvps.isNotEmpty) ...[
-            const SizedBox(height: 14),
-            if (reduceMotion)
-              MatchMvpCard(mvps: mvps, session: widget.session, compact: true)
-            else
-              AnimatedBuilder(
-                animation: _animation,
-                builder: (context, child) {
-                  final t = Curves.easeOutBack.transform(
-                    (_animation.value * 2.2).clamp(0.0, 1.0),
-                  );
-                  return Opacity(
-                    opacity: t.clamp(0.0, 1.0),
-                    child: Transform.scale(
-                      scale: 0.92 + 0.08 * t,
-                      child: child,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'Résultat final',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 12),
+                  for (final team
+                      in widget.session.sessionType == SessionType.tournament3
+                          ? Team.values
+                          : [Team.a, Team.b]) ...[
+                    Text(
+                      '${widget.session.teamName(team)} · ${tournament ? 'Victoires' : 'Buts'}',
+                      style: Theme.of(context).textTheme.titleSmall,
                     ),
-                  );
-                },
-                child: MatchMvpCard(
-                  mvps: mvps,
-                  session: widget.session,
-                  compact: true,
-                ),
+                    Text(
+                      '${tournament ? [widget.session.winsA, widget.session.winsB, widget.session.winsC][team.index] : [widget.session.scoreA, widget.session.scoreB][team.index] ?? '—'}',
+                      style: Theme.of(context).textTheme.headlineMedium
+                          ?.copyWith(fontWeight: FontWeight.w700),
+                    ),
+                    for (final player in participants.where(
+                      (p) =>
+                          p.participation.team == team &&
+                          (p.participation.goals > 0 ||
+                              p.participation.assists > 0),
+                    ))
+                      Text(
+                        '${player.displayName} · ${player.participation.goals} but(s) · ${player.participation.assists} passe(s)',
+                      ),
+                    if ([
+                          widget.session.unassignedGoalsA,
+                          widget.session.unassignedGoalsB,
+                          widget.session.unassignedGoalsC,
+                        ][team.index] >
+                        0)
+                      Text(
+                        '${[widget.session.unassignedGoalsA, widget.session.unassignedGoalsB, widget.session.unassignedGoalsC][team.index]} but(s) non attribué(s)',
+                      ),
+                    const SizedBox(height: 10),
+                  ],
+                ],
               ),
+            ),
+            if (mvps.isEmpty) ...[
+              const SizedBox(height: 16),
+              const Text('MVP indisponible · aucune participation'),
+            ],
+            if (mvps.isNotEmpty) ...[
+              const SizedBox(height: 14),
+              if (reduceMotion)
+                MatchMvpCard(mvps: mvps, session: widget.session, compact: true)
+              else
+                AnimatedBuilder(
+                  animation: _animation,
+                  builder: (context, child) {
+                    final t = Curves.easeOutBack.transform(
+                      (_animation.value * 2.2).clamp(0.0, 1.0),
+                    );
+                    return Opacity(
+                      opacity: t.clamp(0.0, 1.0),
+                      child: Transform.scale(
+                        scale: 0.92 + 0.08 * t,
+                        child: child,
+                      ),
+                    );
+                  },
+                  child: MatchMvpCard(
+                    mvps: mvps,
+                    session: widget.session,
+                    compact: true,
+                  ),
+                ),
+            ],
           ],
-        ],
+        ),
       ),
       actions: [
-        if (widget.onShareSummary != null)
-          OutlinedButton.icon(
-            style: OutlinedButton.styleFrom(minimumSize: const Size(0, 48)),
-            onPressed: widget.onShareSummary,
-            icon: const Icon(Remix.share_forward_line, size: 18),
-            label: const Text('Partager le résumé'),
+        SizedBox(
+          width: double.infinity,
+          child: Column(
+            key: const ValueKey('celebration-actions'),
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (widget.onShareSummary != null) ...[
+                OutlinedButton.icon(
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size(0, 48),
+                  ),
+                  onPressed: () => _choose(widget.onShareSummary!),
+                  icon: const Icon(Remix.share_forward_line, size: 18),
+                  label: const Text(
+                    'Partager le résumé',
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+                const SizedBox(height: 8),
+              ],
+              FilledButton(
+                style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),
+                onPressed: () => _choose(
+                  widget.onContinue ?? () => Navigator.of(context).pop(),
+                ),
+                child: Text(widget.continueLabel, textAlign: TextAlign.center),
+              ),
+              const SizedBox(height: 8),
+              TextButton(
+                style: TextButton.styleFrom(minimumSize: const Size(0, 48)),
+                onPressed: () => _choose(() => Navigator.of(context).pop()),
+                child: const Text(
+                  'Fermer le résumé',
+                  textAlign: TextAlign.center,
+                ),
+              ),
+            ],
           ),
-        FilledButton(
-          style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),
-          onPressed: widget.onContinue ?? () => Navigator.of(context).pop(),
-          child: Text(widget.continueLabel),
         ),
       ],
     );

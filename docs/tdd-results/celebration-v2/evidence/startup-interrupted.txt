@@ -1,0 +1,16 @@
+00:00 +0: loading /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart
+00:00 +0: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:02 +1: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:03 +2: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:03 +3: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:03 +4: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:04 +5: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:05 +6: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:05 +7: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:06 +8: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:06 +9: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:07 +10: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: direct stats startup gets the persisted group before any home read
+00:12 +11: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: startup resolves sqlite selection without crossing groups
+00:20 +12: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: startup resolves preferences selection without crossing groups
+00:30 +13: /tmp/statoo-celebration-startup/mobile/test/startup/active_group_test.dart: startup resolves stale selection without crossing groups

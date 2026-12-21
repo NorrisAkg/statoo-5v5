@@ -1,0 +1,1159 @@
+00:00 +0: loading /tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: CF01 layout tournament=false width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: CF01 layout tournament=false width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=1.0 dark=false
+
+00:01 +0 -1: CF01 layout tournament=false width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: CF01 layout tournament=false width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=1.0 dark=true
+
+00:01 +0 -2: CF01 layout tournament=false width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -3: CF01 layout tournament=false width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=1.3 dark=false
+
+00:01 +0 -3: CF01 layout tournament=false width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -4: CF01 layout tournament=false width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=1.3 dark=true
+
+00:02 +0 -4: CF01 layout tournament=false width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -5: CF01 layout tournament=false width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=2.0 dark=false
+
+00:02 +0 -5: CF01 layout tournament=false width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -6: CF01 layout tournament=false width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=320.0 scale=2.0 dark=true
+
+00:02 +0 -6: CF01 layout tournament=false width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -7: CF01 layout tournament=false width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=1.0 dark=false
+
+00:02 +0 -7: CF01 layout tournament=false width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -8: CF01 layout tournament=false width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=1.0 dark=true
+
+00:02 +0 -8: CF01 layout tournament=false width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -9: CF01 layout tournament=false width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=1.3 dark=false
+
+00:03 +0 -9: CF01 layout tournament=false width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -10: CF01 layout tournament=false width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=1.3 dark=true
+
+00:03 +0 -10: CF01 layout tournament=false width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -11: CF01 layout tournament=false width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=2.0 dark=false
+
+00:03 +0 -11: CF01 layout tournament=false width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -12: CF01 layout tournament=false width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=393.0 scale=2.0 dark=true
+
+00:03 +0 -12: CF01 layout tournament=false width=1280.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -13: CF01 layout tournament=false width=1280.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=1.0 dark=false
+
+00:04 +0 -13: CF01 layout tournament=false width=1280.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -14: CF01 layout tournament=false width=1280.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=1.0 dark=true
+
+00:04 +0 -14: CF01 layout tournament=false width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -15: CF01 layout tournament=false width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=1.3 dark=false
+
+00:04 +0 -15: CF01 layout tournament=false width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -16: CF01 layout tournament=false width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=1.3 dark=true
+
+00:04 +0 -16: CF01 layout tournament=false width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -17: CF01 layout tournament=false width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=2.0 dark=false
+
+00:04 +0 -17: CF01 layout tournament=false width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=false width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -18: CF01 layout tournament=false width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=false width=1280.0 scale=2.0 dark=true
+
+00:04 +0 -18: CF01 layout tournament=true width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -19: CF01 layout tournament=true width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=1.0 dark=false
+
+00:04 +0 -19: CF01 layout tournament=true width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -20: CF01 layout tournament=true width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=1.0 dark=true
+
+00:05 +0 -20: CF01 layout tournament=true width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -21: CF01 layout tournament=true width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=1.3 dark=false
+
+00:05 +0 -21: CF01 layout tournament=true width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -22: CF01 layout tournament=true width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=1.3 dark=true
+
+00:05 +0 -22: CF01 layout tournament=true width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -23: CF01 layout tournament=true width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=2.0 dark=false
+
+00:05 +0 -23: CF01 layout tournament=true width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -24: CF01 layout tournament=true width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=320.0 scale=2.0 dark=true
+
+00:05 +0 -24: CF01 layout tournament=true width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -25: CF01 layout tournament=true width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=1.0 dark=false
+
+00:05 +0 -25: CF01 layout tournament=true width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -26: CF01 layout tournament=true width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=1.0 dark=true
+
+00:05 +0 -26: CF01 layout tournament=true width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -27: CF01 layout tournament=true width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=1.3 dark=false
+
+00:06 +0 -27: CF01 layout tournament=true width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -28: CF01 layout tournament=true width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=1.3 dark=true
+
+00:06 +0 -28: CF01 layout tournament=true width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -29: CF01 layout tournament=true width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=2.0 dark=false
+
+00:06 +0 -29: CF01 layout tournament=true width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -30: CF01 layout tournament=true width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=393.0 scale=2.0 dark=true
+
+00:06 +0 -30: CF01 layout tournament=true width=1280.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -31: CF01 layout tournament=true width=1280.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=1.0 dark=false
+
+00:06 +0 -31: CF01 layout tournament=true width=1280.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -32: CF01 layout tournament=true width=1280.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=1.0 dark=true
+
+00:06 +0 -32: CF01 layout tournament=true width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +0 -33: CF01 layout tournament=true width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=1.3 dark=false
+
+00:06 +0 -33: CF01 layout tournament=true width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -34: CF01 layout tournament=true width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=1.3 dark=true
+
+00:07 +0 -34: CF01 layout tournament=true width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -35: CF01 layout tournament=true width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=2.0 dark=false
+
+00:07 +0 -35: CF01 layout tournament=true width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Coup de sifflet final": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:35:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 35
+The test description was:
+  CF01 layout tournament=true width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -36: CF01 layout tournament=true width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF01 layout tournament=true width=1280.0 scale=2.0 dark=true
+
+00:07 +0 -36: CF02 empty MVP explicit, optional sharing absent, ranked type
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Match · 2 équipes · Classé": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:67:3)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 67
+The test description was:
+  CF02 empty MVP explicit, optional sharing absent, ranked type
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -37: CF02 empty MVP explicit, optional sharing absent, ranked type [E]
+  Test failed. See exception logs above.
+  The test description was: CF02 empty MVP explicit, optional sharing absent, ranked type
+
+00:07 +0 -37: CF03 co MVP and source session isolation
+00:07 +1 -37: CF04 absent score is unknown absentA=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'Résultat indisponible'
+  Actual: 'Bravo à Association sportive des Collines !'
+   Which: is different.
+          Expected: Résultat i ...
+            Actual: Bravo à As ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:80:4)
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 80
+The test description was:
+  CF04 absent score is unknown absentA=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +1 -38: CF04 absent score is unknown absentA=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF04 absent score is unknown absentA=false
+
+00:07 +1 -38: CF04 absent score is unknown absentA=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'Résultat indisponible'
+  Actual: 'Bravo à Étoile du Nord !'
+   Which: is different.
+          Expected: Résultat i ...
+            Actual: Bravo à Ét ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:80:4)
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 80
+The test description was:
+  CF04 absent score is unknown absentA=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +1 -39: CF04 absent score is unknown absentA=true [E]
+  Test failed. See exception logs above.
+  The test description was: CF04 absent score is unknown absentA=true
+
+00:07 +1 -39: CF05 one decision even when callback does not pop: share
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:93:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 93
+The test description was:
+  CF05 one decision even when callback does not pop: share
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +1 -40: CF05 one decision even when callback does not pop: share [E]
+  Test failed. See exception logs above.
+  The test description was: CF05 one decision even when callback does not pop: share
+
+00:07 +1 -40: CF05 one decision even when callback does not pop: next
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <0>
+  Actual: <1>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:93:4)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 93
+The test description was:
+  CF05 one decision even when callback does not pop: next
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +1 -41: CF05 one decision even when callback does not pop: next [E]
+  Test failed. See exception logs above.
+  The test description was: CF05 one decision even when callback does not pop: next
+
+00:07 +1 -41: CF06 covered route ignores captured Partager le résumé callback
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <0>
+  Actual: <1>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:103:39)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 103
+The test description was:
+  CF06 covered route ignores captured Partager le résumé callback
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +1 -42: CF06 covered route ignores captured Partager le résumé callback [E]
+  Test failed. See exception logs above.
+  The test description was: CF06 covered route ignores captured Partager le résumé callback
+
+00:08 +1 -42: CF06 covered route ignores captured Continuer callback
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <0>
+  Actual: <1>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:103:39)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart line 103
+The test description was:
+  CF06 covered route ignores captured Continuer callback
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +1 -43: CF06 covered route ignores captured Continuer callback [E]
+  Test failed. See exception logs above.
+  The test description was: CF06 covered route ignores captured Continuer callback
+
+00:08 +1 -43: CF07 explicit close or barrier does not continue/share barrier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      main.<anonymous closure> (file:///tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart:111:63)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CF07 explicit close or barrier does not continue/share barrier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +1 -44: CF07 explicit close or barrier does not continue/share barrier=false [E]
+  Test failed. See exception logs above.
+  The test description was: CF07 explicit close or barrier does not continue/share barrier=false
+
+00:08 +1 -44: CF07 explicit close or barrier does not continue/share barrier=true
+00:08 +2 -44: CF08 default continuation pops summary
+00:08 +3 -44: (tearDownAll)
+00:08 +3 -44: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart: CF01 layout tournament=false width=1280.0 scale=1.0 dark=false
+  /tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart: CF01 layout tournament=false width=1280.0 scale=1.0 dark=true
+  /tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart: CF01 layout tournament=false width=1280.0 scale=1.3 dark=false
+  /tmp/statoo-celebration-red/mobile/test/features/sessions/celebration_v2_test.dart: CF01 layout tournament=false width=1280.0 scale=1.3 dark=true
+  ... and 40 more

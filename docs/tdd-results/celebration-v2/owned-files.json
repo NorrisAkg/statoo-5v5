@@ -1,0 +1,5 @@
+[
+  "mobile/lib/features/sessions/presentation/session_celebration.dart",
+  "mobile/test/features/sessions/celebration_v2_test.dart",
+  "mobile/test/features/sessions/session_celebration_test.dart"
+]

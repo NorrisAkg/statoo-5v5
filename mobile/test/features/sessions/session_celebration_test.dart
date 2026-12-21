@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:statoo/core/theme/app_theme.dart';
-import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/participation.dart';
+import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
 import 'package:statoo/features/sessions/presentation/session_celebration.dart';
 
@@ -42,10 +42,11 @@ void main() {
       contains('Bravo à tous'),
     );
   });
-  for (final reduced in [false, true])
+  for (final reduced in [false, true]) {
     testWidgets('REF-09 animation reduced=$reduced', (tester) async {
       await tester.pumpWidget(
         MaterialApp(
+          theme: AppTheme.lightTheme,
           home: MediaQuery(
             data: MediaQueryData(disableAnimations: reduced),
             child: SessionCelebration(session: s),
@@ -60,6 +61,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
     });
+  }
   for (final width in [320.0, 393.0]) {
     for (final scale in [1.0, 1.3, 2.0]) {
       for (final dark in [false, true]) {
@@ -164,7 +166,7 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(
-          find.text(tournament ? 'Atlas · 3 victoires' : 'Atlas · 2 buts'),
+          find.text(tournament ? 'Atlas · Victoires' : 'Atlas · Buts'),
           findsOneWidget,
         );
         expect(
@@ -174,7 +176,7 @@ void main() {
         expect(find.text('1 but(s) non attribué(s)'), findsOneWidget);
         expect(
           find.text(
-            tournament ? 'Sporting · 1 victoires' : 'Sporting · 0 buts',
+            tournament ? 'Sporting · Victoires' : 'Sporting · Buts',
           ),
           tournament ? findsOneWidget : findsNothing,
         );

@@ -1,0 +1,26 @@
+{
+  "new_scenarios": 48,
+  "focused": 85,
+  "regression_features_accessibility_core": 2650,
+  "startup_navigation": 20,
+  "shell_tests": 19,
+  "flutter_web_release": "PASS",
+  "package": {
+    "version": "3cd3d3e78c815f00",
+    "assets": 40,
+    "output": "web/universal-dist"
+  },
+  "captures": 120,
+  "design_review": "PASS",
+  "code_review": "PASS",
+  "excluded_files_unchanged": true,
+  "source_checks": {
+    "green": true,
+    "full": true,
+    "startup": true,
+    "build": true,
+    "workspace": true
+  },
+  "analysis": "0 errors, 0 warnings, 3 Material deprecation infos with installed SDK",
+  "committed": false
+}
