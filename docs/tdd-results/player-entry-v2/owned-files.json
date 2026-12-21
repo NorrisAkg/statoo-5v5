@@ -1,0 +1,8 @@
+[
+  "mobile/lib/features/players/application/players_provider.dart",
+  "mobile/lib/features/players/presentation/new_player_bottom_sheet.dart",
+  "mobile/test/features/players/support/player_entry_fixture.dart",
+  "mobile/test/features/players/player_entry_v2_provider_test.dart",
+  "mobile/test/features/players/player_entry_v2_test.dart",
+  "mobile/test/features/players/player_permissions_test.dart"
+]

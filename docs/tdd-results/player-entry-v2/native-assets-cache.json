@@ -1,0 +1,7 @@
+{
+  "package": "sqlite3-3.5.2",
+  "asset": "libsqlite3.x64.linux.so",
+  "sha256": "b17729184e5a2818055ecbddd5ed6642521bfe6e56aafa472330e483c0e2e0d2",
+  "source": "existing local Flutter native-assets cache, matches package asset_hashes.dart",
+  "networkDownload": false
+}

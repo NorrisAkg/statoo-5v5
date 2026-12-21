@@ -1,0 +1,88 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: PEW01 actions explicites et photo compacte accessible
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _IconWidgetFinder:<Found 0 widgets with icon "IconData(U+0EB31)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:197:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 197
+The test description was:
+  PEW01 actions explicites et photo compacte accessible
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: PEW01 actions explicites et photo compacte accessible [E]
+  Test failed. See exception logs above.
+  The test description was: PEW01 actions explicites et photo compacte accessible
+
+00:02 +0 -1: PEW21 fermeture pendant contrôle ne commence pas une création
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            ({String group, String name, String nickname, Null photo}):(group: a, name: Alice
+Martin, nickname: Ali, photo: null)
+          ]
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:664:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 664
+The test description was:
+  PEW21 fermeture pendant contrôle ne commence pas une création
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -2: PEW21 fermeture pendant contrôle ne commence pas une création [E]
+  Test failed. See exception logs above.
+  The test description was: PEW21 fermeture pendant contrôle ne commence pas une création
+
+00:04 +0 -2: PEW22 photo pendant fermeture ne change pas le portrait
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: MemoryImage:<MemoryImage(Uint8List#ed858, scale: 1.0)>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:671:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 671
+The test description was:
+  PEW22 photo pendant fermeture ne change pas le portrait
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -3: PEW22 photo pendant fermeture ne change pas le portrait [E]
+  Test failed. See exception logs above.
+  The test description was: PEW22 photo pendant fermeture ne change pas le portrait
+
+00:05 +0 -3: (tearDownAll)
+00:06 +0 -3: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW01 actions explicites et photo compacte accessible
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW21 fermeture pendant contrôle ne commence pas une création
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW22 photo pendant fermeture ne change pas le portrait

@@ -1,0 +1,11 @@
+{
+  "base": "e30de97b1775be84b8df6f85278262b23012dc6e",
+  "files": {
+    "mobile/lib/features/players/application/players_provider.dart": "1ecb4fdc4521dbd2f622f5be6feff315a826c87cb3a1ccfee9c10cbbb0892e44",
+    "mobile/lib/features/players/presentation/new_player_bottom_sheet.dart": "3ef74c12eeb213fcee4ec0bf4a0207ce375366f1d0747f91a5cf8223849f69c1",
+    "mobile/test/features/players/support/player_entry_fixture.dart": "bfdf25001824496d97e9d9e4087b8392168bed948f8fe90893ddc245281b8833",
+    "mobile/test/features/players/player_entry_v2_provider_test.dart": "3599bcc6b0aeb42d32f992d98ab226d512e59cdabf4c392f508e424f53c2d6b7",
+    "mobile/test/features/players/player_entry_v2_test.dart": "986a3cd1fe5f73264e747f9288e846e21060014556e5264ccde270dc2d7e2bc2",
+    "mobile/test/features/players/player_permissions_test.dart": "6ae34f518c14af6ed8260cacdee01f528e346cb8977d91250456e9cd797a77ea"
+  }
+}

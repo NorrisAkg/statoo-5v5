@@ -1,0 +1,1572 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP01 création scopée et compteurs réellement invalidés
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP01 création scopée et compteurs réellement invalidés [E]
+  Expected: <1>
+    Actual: <0>
+
+  package:matcher                                                expect
+  package:flutter_test/src/widget_tester.dart 473:18             expect
+  test/features/players/player_entry_v2_provider_test.dart 55:5  main.<fn>
+
+00:00 +0 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP02 groupe absent : aucune permission ni écriture
+00:00 +1 -1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte group perdu pendant permission : aucune écriture
+00:00 +1 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte group perdu pendant permission : aucune écriture [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<Player>'>
+     Which: emitted _Player:<Player(id: created-1, teamId: a, name: Alice, createdAt: 2026-12-22 00:00:00.000, updatedAt: 2026-12-22 00:00:00.000, nickname: null, avatarUrl: null, isActive: true)>
+
+  package:matcher                                                 expectLater
+  package:flutter_test/src/widget_tester.dart 507:8               expectLater
+  test/features/players/player_entry_v2_provider_test.dart 95:23  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                      Zone.registerUnaryCallback
+  test/features/players/player_entry_v2_provider_test.dart 91:9   main.<fn>
+
+00:00 +1 -2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte account perdu pendant permission : aucune écriture
+00:00 +1 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte account perdu pendant permission : aucune écriture [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<Player>'>
+     Which: emitted _Player:<Player(id: created-1, teamId: a, name: Alice, createdAt: 2026-12-22 00:00:00.000, updatedAt: 2026-12-22 00:00:00.000, nickname: null, avatarUrl: null, isActive: true)>
+
+  package:matcher                                                 expectLater
+  package:flutter_test/src/widget_tester.dart 507:8               expectLater
+  test/features/players/player_entry_v2_provider_test.dart 95:23  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                      Zone.registerUnaryCallback
+  test/features/players/player_entry_v2_provider_test.dart 91:9   main.<fn>
+
+00:00 +1 -3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte token perdu pendant permission : aucune écriture
+00:00 +1 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte token perdu pendant permission : aucune écriture [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<Player>'>
+     Which: emitted _Player:<Player(id: created-1, teamId: a, name: Alice, createdAt: 2026-12-22 00:00:00.000, updatedAt: 2026-12-22 00:00:00.000, nickname: null, avatarUrl: null, isActive: true)>
+
+  package:matcher                                                 expectLater
+  package:flutter_test/src/widget_tester.dart 507:8               expectLater
+  test/features/players/player_entry_v2_provider_test.dart 95:23  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                      Zone.registerUnaryCallback
+  test/features/players/player_entry_v2_provider_test.dart 91:9   main.<fn>
+
+00:00 +1 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte role perdu pendant permission : aucune écriture
+00:00 +2 -4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP04 écriture déjà engagée ne contamine pas le groupe suivant
+00:00 +2 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP04 écriture déjà engagée ne contamine pas le groupe suivant [E]
+  Expected: true
+    Actual: <false>
+
+  package:matcher                                                 expect
+  package:flutter_test/src/widget_tester.dart 473:18              expect
+  test/features/players/player_entry_v2_provider_test.dart 142:7  main.<fn>
+
+00:00 +2 -5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant permission sans mutation Riverpod tardive
+00:00 +2 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant permission sans mutation Riverpod tardive [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<Player>'>
+     Which: threw UnmountedRefException:<Cannot use the Ref of AsyncNotifierProvider<PlayersNotifier, List<Player>>#f64af after it has been disposed. This typically happens if:
+                  - A provider rebuilt, but the previous "build" was still pending and is still performing operations.
+                    You should therefore either use `ref.onDispose` to cancel pending work, or
+                    check `ref.mounted` after async gaps or anything that could invalidate the provider.
+                  - You tried to use Ref inside `onDispose` or other life-cycles.
+                    This is not supported, as the provider is already being disposed.
+                  >
+            stack package:riverpod/src/core/ref.dart 240:7                                 Ref._throwIfInvalidUsage
+                  package:riverpod/src/core/ref.dart 607:5                                 Ref.read
+                  package:statoo/features/players/application/players_provider.dart 38:30  PlayersNotifier.addPlayer
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                          expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                        expectLater
+                  test/features/players/player_entry_v2_provider_test.dart 165:27          main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                               Zone.registerUnaryCallback
+                  test/features/players/player_entry_v2_provider_test.dart 161:9           main.<fn>
+
+            which is not an instance of 'StateError'
+
+  package:matcher                                                  expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                expectLater
+  test/features/players/player_entry_v2_provider_test.dart 165:27  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                       Zone.registerUnaryCallback
+  test/features/players/player_entry_v2_provider_test.dart 161:9   main.<fn>
+
+00:00 +2 -6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant create sans mutation Riverpod tardive
+00:00 +2 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant create sans mutation Riverpod tardive [E]
+  Cannot use the Ref of AsyncNotifierProvider<PlayersNotifier, List<Player>>#f64af after it has been disposed. This typically happens if:
+  - A provider rebuilt, but the previous "build" was still pending and is still performing operations.
+    You should therefore either use `ref.onDispose` to cancel pending work, or
+    check `ref.mounted` after async gaps or anything that could invalidate the provider.
+  - You tried to use Ref inside `onDispose` or other life-cycles.
+    This is not supported, as the provider is already being disposed.
+
+  package:riverpod/src/core/ref.dart 240:7                                 Ref._throwIfInvalidUsage
+  package:riverpod/src/core/provider/notifier_provider.dart 83:9           AnyNotifier.state
+  package:statoo/features/players/application/players_provider.dart 44:25  PlayersNotifier.addPlayer
+
+00:00 +2 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP06 erreur de persistance puis réessai sans ajout optimiste fictif
+00:01 +3 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: (setUpAll)
+00:01 +3 -7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW01 actions explicites et photo compacte accessible
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajouter à l’effectif": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:195:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 195
+The test description was:
+  PEW01 actions explicites et photo compacte accessible
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +3 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW01 actions explicites et photo compacte accessible [E]
+  Test failed. See exception logs above.
+  The test description was: PEW01 actions explicites et photo compacte accessible
+
+00:05 +3 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW02 nom vide ne soumet pas []
+00:06 +4 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW02 nom vide ne soumet pas [   ]
+00:07 +5 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW03 succès normal serial=false
+00:08 +6 -8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW03 succès normal serial=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "1 joueur ajouté": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:241:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 241
+The test description was:
+  PEW03 succès normal serial=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +6 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW03 succès normal serial=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW03 succès normal serial=true
+
+00:11 +6 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW04 surnom blanc reste absent et nom autre groupe autorisé
+00:12 +7 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW05 doublon même groupe garde saisie active=false
+00:12 +8 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW05 doublon même groupe garde saisie active=true
+00:13 +9 -9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur check générique récupérable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout impossible. Réessayez.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:296:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 296
+The test description was:
+  PEW06 erreur check générique récupérable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +9 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur check générique récupérable [E]
+  Test failed. See exception logs above.
+  The test description was: PEW06 erreur check générique récupérable
+
+00:14 +9 -10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur create générique récupérable
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout impossible. Réessayez.": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:296:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 296
+The test description was:
+  PEW06 erreur create générique récupérable
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +9 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur create générique récupérable [E]
+  Test failed. See exception logs above.
+  The test description was: PEW06 erreur create générique récupérable
+
+00:15 +9 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW07 double clic et clavier pendant attente ne doublent pas
+00:16 +10 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte group perdu pendant contrôle ne crée pas
+00:17 +11 -11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte account perdu pendant contrôle ne crée pas
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            ({String group, String name, String nickname, Null photo}):(group: a, name: Alice
+Martin, nickname: Ali, photo: null)
+          ]
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:352:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 352
+The test description was:
+  PEW08 contexte account perdu pendant contrôle ne crée pas
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +11 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte account perdu pendant contrôle ne crée pas [E]
+  Test failed. See exception logs above.
+  The test description was: PEW08 contexte account perdu pendant contrôle ne crée pas
+
+00:17 +11 -12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte role perdu pendant contrôle ne crée pas
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: empty
+  Actual: [
+            ({String group, String name, String nickname, Null photo}):(group: a, name: Alice
+Martin, nickname: Ali, photo: null)
+          ]
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:352:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 352
+The test description was:
+  PEW08 contexte role perdu pendant contrôle ne crée pas
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +11 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte role perdu pendant contrôle ne crée pas [E]
+  Test failed. See exception logs above.
+  The test description was: PEW08 contexte role perdu pendant contrôle ne crée pas
+
+00:18 +11 -13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW09 création indisponible none
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: <Closure: () => void>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:368:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 368
+The test description was:
+  PEW09 création indisponible none
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +11 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW09 création indisponible none [E]
+  Test failed. See exception logs above.
+  The test description was: PEW09 création indisponible none
+
+00:19 +11 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW09 création indisponible readonly
+00:19 +12 -14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "NewPlayerBottomSheet": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:385:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 385
+The test description was:
+  PEW10 réponse création après changement groupe ne ferme ni vide serial=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +12 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW10 réponse création après changement groupe ne ferme ni vide serial=false
+
+00:20 +12 -15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: ' Alice Martin '
+  Actual: ''
+   Which: is different. Both strings start the same, but the actual value is missing the following
+trailing characters:  Alice Mar ...
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:386:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 386
+The test description was:
+  PEW10 réponse création après changement groupe ne ferme ni vide serial=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +12 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW10 réponse création après changement groupe ne ferme ni vide serial=true
+
+00:20 +12 -16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW11 fermeture pendant création ne dépile pas le parent
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown while finalizing the widget tree:
+'package:flutter/src/widgets/navigator.dart': Failed assertion: line 4115 pos 12: '!_debugLocked':
+is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      NavigatorState.dispose (package:flutter/src/widgets/navigator.dart:4115:12)
+#3      StatefulElement.unmount (package:flutter/src/widgets/framework.dart:6048:11)
+#4      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2124:13)
+#5      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#6      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#7      _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#8      _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#9      ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#10     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#11     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#12     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#13     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#14     _InactiveElements._unmount.<anonymous closure> (package:flutter/src/widgets/framework.dart:2122:7)
+#15     ComponentElement.visitChildren (package:flutter/src/widgets/framework.dart:5889:14)
+#16     _InactiveElements._unmount (package:flutter/src/widgets/framework.dart:2120:13)
+#17     ListIterable.forEach (dart:_internal/iterable.dart:49:13)
+#18     _InactiveElements._unmountAll (package:flutter/src/widgets/framework.dart:2133:25)
+#19     BuildOwner.lockState (package:flutter/src/widgets/framework.dart:3038:15)
+#20     BuildOwner.finalizeTree (package:flutter/src/widgets/framework.dart:3362:7)
+#21     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2562:19)
+#22     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#23     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1433:15)
+#24     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1348:9)
+#25     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2369:9)
+#27     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#28     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2358:27)
+#29     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#31     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#32     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#33     main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:406:13)
+<asynchronous suspension>
+#34     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#35     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ouvrir": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:407:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 407
+The test description was:
+  PEW11 fermeture pendant création ne dépile pas le parent
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +12 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW11 fermeture pendant création ne dépile pas le parent [E]
+  Test failed. See exception logs above.
+  The test description was: PEW11 fermeture pendant création ne dépile pas le parent
+
+00:21 +12 -17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW12 annulation à décision unique sans écriture
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:414:10)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  PEW12 annulation à décision unique sans écriture
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +12 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW12 annulation à décision unique sans écriture [E]
+  Test failed. See exception logs above.
+  The test description was: PEW12 annulation à décision unique sans écriture
+
+00:21 +12 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo valid sans perte de saisie
+00:22 +13 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo cancel sans perte de saisie
+00:23 +14 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo invalid sans perte de saisie
+00:24 +15 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo oversize sans perte de saisie
+00:25 +16 -18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo error sans perte de saisie
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing PRIVATE: [
+            Text("Photo non ajoutée : Bad state: PRIVATE gallery path", inherit: true, color:
+Color(alpha: 1.0000, red: 0.7451, green: 0.0706, blue: 0.2353, colorSpace: ColorSpace.sRGB), size:
+12.0, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:446:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 446
+The test description was:
+  PEW13 photo error sans perte de saisie
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +16 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo error sans perte de saisie [E]
+  Test failed. See exception logs above.
+  The test description was: PEW13 photo error sans perte de saisie
+
+00:26 +16 -19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW14 retirer la photo conserve le texte
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      reveal (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:141:11)
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:467:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  PEW14 retirer la photo conserve le texte
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +16 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW14 retirer la photo conserve le texte [E]
+  Test failed. See exception logs above.
+  The test description was: PEW14 retirer la photo conserve le texte
+
+00:26 +16 -20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:491:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 491
+The test description was:
+  PEW15 photo en attente verrouillée et contexte changed=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +16 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW15 photo en attente verrouillée et contexte changed=false
+
+00:27 +16 -21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <1>
+  Actual: <2>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:491:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 491
+The test description was:
+  PEW15 photo en attente verrouillée et contexte changed=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +16 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW15 photo en attente verrouillée et contexte changed=true
+
+00:27 +16 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW16 photo après fermeture ignorée
+00:27 +17 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo cancel garde portrait et texte
+00:29 +18 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo invalid garde portrait et texte
+00:30 +19 -22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo error garde portrait et texte
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextContainingWidgetFinder:<Found 1 widget with text containing PRIVATE: [
+            Text("Photo non ajoutée : Bad state: PRIVATE replacement path", inherit: true, color:
+Color(alpha: 1.0000, red: 0.7451, green: 0.0706, blue: 0.2353, colorSpace: ColorSpace.sRGB), size:
+12.0, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:540:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 540
+The test description was:
+  PEW20 remplacement photo error garde portrait et texte
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +19 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo error garde portrait et texte [E]
+  Test failed. See exception logs above.
+  The test description was: PEW20 remplacement photo error garde portrait et texte
+
+00:32 +19 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW17 clavier suivant puis done ajoute sans fermer
+00:33 +20 -23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW18 noms sémantiques stables et action série explicite
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Créer et suivant": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:581:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 581
+The test description was:
+  PEW18 noms sémantiques stables et action série explicite
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +20 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW18 noms sémantiques stables et action série explicite [E]
+  Test failed. See exception logs above.
+  The test description was: PEW18 noms sémantiques stables et action série explicite
+
+00:33 +20 -24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +20 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.0 false clavier=false
+
+00:34 +20 -25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +20 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.0 false clavier=true
+
+00:34 +20 -26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +20 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.0 true clavier=false
+
+00:35 +20 -27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +20 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.0 true clavier=true
+
+00:35 +20 -28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.3 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:36 +20 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.3 false clavier=false
+
+00:36 +20 -29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.3 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:36 +20 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.3 false clavier=true
+
+00:36 +20 -30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.3 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +20 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.3 true clavier=false
+
+00:37 +20 -31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 1.3 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +20 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 1.3 true clavier=true
+
+00:37 +20 -32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 2.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +20 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 2.0 false clavier=false
+
+00:37 +20 -33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 2.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +20 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 2.0 false clavier=true
+
+00:38 +20 -34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 2.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:39 +20 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 2.0 true clavier=false
+
+00:39 +20 -35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 320.0 2.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:39 +20 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 320.0 2.0 true clavier=true
+
+00:39 +20 -36: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:40 +20 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.0 false clavier=false
+
+00:40 +20 -37: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +20 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.0 false clavier=true
+
+00:41 +20 -38: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +20 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.0 true clavier=false
+
+00:41 +20 -39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:42 +20 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.0 true clavier=true
+
+00:42 +20 -40: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.3 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:42 +20 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.3 false clavier=false
+
+00:42 +20 -41: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.3 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:43 +20 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.3 false clavier=true
+
+00:43 +20 -42: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.3 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:43 +20 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.3 true clavier=false
+
+00:43 +20 -43: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 1.3 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +20 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 1.3 true clavier=true
+
+00:44 +20 -44: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 2.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +20 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 2.0 false clavier=false
+
+00:44 +20 -45: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 2.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +20 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 2.0 false clavier=true
+
+00:45 +20 -46: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 2.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +20 -47: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 2.0 true clavier=false
+
+00:45 +20 -47: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 393.0 2.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +20 -48: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 393.0 2.0 true clavier=true
+
+00:46 +20 -48: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +20 -49: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.0 false clavier=false
+
+00:46 +20 -49: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +20 -50: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.0 false clavier=true
+
+00:47 +20 -50: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +20 -51: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.0 true clavier=false
+
+00:47 +20 -51: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +20 -52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.0 true clavier=true
+
+00:47 +20 -52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.3 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +20 -53: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.3 false clavier=false
+
+00:48 +20 -53: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.3 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +20 -54: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.3 false clavier=true
+
+00:48 +20 -54: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.3 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +20 -55: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.3 true clavier=false
+
+00:48 +20 -55: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 1.3 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:49 +20 -56: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 1.3 true clavier=true
+
+00:49 +20 -56: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 2.0 false clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:49 +20 -57: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 2.0 false clavier=false
+
+00:49 +20 -57: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 2.0 false clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:50 +20 -58: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 2.0 false clavier=true
+
+00:50 +20 -58: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 2.0 true clavier=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:50 +20 -59: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=false [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 2.0 true clavier=false
+
+00:50 +20 -59: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Ajout rapide en série": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart:597:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart line 597
+The test description was:
+  PEW19 cadrage 1440.0 2.0 true clavier=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +20 -60: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=true [E]
+  Test failed. See exception logs above.
+  The test description was: PEW19 cadrage 1440.0 2.0 true clavier=true
+
+00:51 +20 -60: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: (tearDownAll)
+00:51 +20 -60: Some tests failed.
+
+Failing tests:
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP01 création scopée et compteurs réellement invalidés
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte account perdu pendant permission : aucune écriture
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte group perdu pendant permission : aucune écriture
+  /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte token perdu pendant permission : aucune écriture
+  ... and 56 more

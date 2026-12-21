@@ -1,0 +1,112 @@
+00:00 +0: loading /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart
+00:00 +0: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP01 création scopée et compteurs réellement invalidés
+00:00 +1: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP02 groupe absent : aucune permission ni écriture
+00:00 +2: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte group perdu pendant permission : aucune écriture
+00:00 +3: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte account perdu pendant permission : aucune écriture
+00:00 +4: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte token perdu pendant permission : aucune écriture
+00:00 +5: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP03 contexte role perdu pendant permission : aucune écriture
+00:00 +6: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP04 écriture déjà engagée ne contamine pas le groupe suivant
+00:00 +7: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant permission sans mutation Riverpod tardive
+00:00 +8: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP05 disposal pendant create sans mutation Riverpod tardive
+00:00 +9: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_provider_test.dart: PEP06 erreur de persistance puis réessai sans ajout optimiste fictif
+00:01 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: (setUpAll)
+00:01 +10: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW01 actions explicites et photo compacte accessible
+00:04 +11: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:04 +12: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:05 +13: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:05 +14: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:05 +15: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:05 +16: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: valid
+00:06 +17: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW03 succès normal serial=false
+00:06 +18: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW03 succès normal serial=false
+00:06 +19: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: cancel
+00:06 +20: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: cancel
+00:07 +21: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: cancel
+00:07 +22: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: cancel
+00:07 +23: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW04 surnom blanc reste absent et nom autre groupe autorisé
+00:08 +24: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: invalid
+00:08 +25: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: invalid
+00:09 +26: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: photo picker preserves input and stores portable data: invalid
+00:09 +27: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur check générique récupérable
+00:09 +28: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.0 dark false
+00:09 +29: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur create générique récupérable
+00:10 +30: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur create générique récupérable
+00:10 +31: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW06 erreur create générique récupérable
+00:10 +32: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 320.0 text 1.3 dark true
+00:10 +33: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW07 double clic et clavier pendant attente ne doublent pas
+00:10 +34: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW07 double clic et clavier pendant attente ne doublent pas
+00:10 +35: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW07 double clic et clavier pendant attente ne doublent pas
+00:11 +36: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW07 double clic et clavier pendant attente ne doublent pas
+00:11 +37: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 1.0 dark true
+00:11 +38: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte group perdu pendant contrôle ne crée pas
+00:11 +39: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte group perdu pendant contrôle ne crée pas
+00:11 +40: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte group perdu pendant contrôle ne crée pas
+00:11 +41: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard actions reachable 393.0 text 2.0 dark false
+00:12 +42: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte account perdu pendant contrôle ne crée pas
+00:12 +43: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte account perdu pendant contrôle ne crée pas
+00:12 +44: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet keyboard keeps creation controls visible and can be dismissed without losing input
+00:12 +45: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW08 contexte role perdu pendant contrôle ne crée pas
+00:13 +46: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet refocuses name field after creating player with createAnother button
+00:13 +47: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW09 création indisponible none
+00:13 +48: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet shows inline error message when attempting to add duplicate player name
+00:13 +49: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/new_player_bottom_sheet_test.dart: NewPlayerBottomSheet shows inline error message when attempting to add duplicate player name
+00:13 +50: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=false
+00:13 +51: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=false
+00:14 +52: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW10 réponse création après changement groupe ne ferme ni vide serial=true
+00:14 +53: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW11 fermeture pendant création ne dépile pas le parent
+00:14 +54: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW12 annulation à décision unique sans écriture
+00:15 +55: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo valid sans perte de saisie
+00:16 +56: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo cancel sans perte de saisie
+00:17 +57: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo invalid sans perte de saisie
+00:18 +58: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo oversize sans perte de saisie
+00:19 +59: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW13 photo error sans perte de saisie
+00:20 +60: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW14 retirer la photo conserve le texte
+00:21 +61: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=false
+00:21 +62: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW15 photo en attente verrouillée et contexte changed=true
+00:22 +63: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW16 photo après fermeture ignorée
+00:22 +64: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo cancel garde portrait et texte
+00:24 +65: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo invalid garde portrait et texte
+00:26 +66: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW20 remplacement photo error garde portrait et texte
+00:27 +67: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW17 clavier suivant puis done ajoute sans fermer
+00:27 +68: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW18 noms sémantiques stables et action série explicite
+00:28 +69: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=false
+00:28 +70: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 false clavier=true
+00:29 +71: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=false
+00:29 +72: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.0 true clavier=true
+00:29 +73: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=false
+00:29 +74: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 false clavier=true
+00:30 +75: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=false
+00:30 +76: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 1.3 true clavier=true
+00:30 +77: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=false
+00:31 +78: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 false clavier=true
+00:31 +79: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=false
+00:31 +80: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 320.0 2.0 true clavier=true
+00:32 +81: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=false
+00:32 +82: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 false clavier=true
+00:32 +83: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=false
+00:33 +84: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.0 true clavier=true
+00:33 +85: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=false
+00:33 +86: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 false clavier=true
+00:34 +87: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=false
+00:34 +88: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 1.3 true clavier=true
+00:34 +89: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=false
+00:35 +90: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 false clavier=true
+00:35 +91: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=false
+00:35 +92: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 393.0 2.0 true clavier=true
+00:36 +93: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=false
+00:36 +94: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 false clavier=true
+00:36 +95: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=false
+00:37 +96: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.0 true clavier=true
+00:37 +97: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=false
+00:38 +98: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 false clavier=true
+00:38 +99: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=false
+00:39 +100: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 1.3 true clavier=true
+00:39 +101: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=false
+00:40 +102: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 false clavier=true
+00:40 +103: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=false
+00:41 +104: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW19 cadrage 1440.0 2.0 true clavier=true
+00:41 +105: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW21 fermeture pendant contrôle ne commence pas une création
+00:41 +106: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW22 photo pendant fermeture ne change pas le portrait
+00:42 +107: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: PEW23 annuler tardif après retour ne dépile pas le parent
+00:42 +108: /home/norris/my-projects/statoo-5v5/mobile/test/features/players/player_entry_v2_test.dart: (tearDownAll)
+00:42 +108: All tests passed!

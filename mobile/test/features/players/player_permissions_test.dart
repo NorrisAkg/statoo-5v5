@@ -6,8 +6,8 @@ import 'package:statoo/core/data/app_database.dart';
 import 'package:statoo/core/theme/app_theme.dart';
 import 'package:statoo/features/players/application/players_provider.dart';
 import 'package:statoo/features/players/domain/player.dart';
-import 'package:statoo/features/players/presentation/players_screen.dart';
 import 'package:statoo/features/players/presentation/new_player_bottom_sheet.dart';
+import 'package:statoo/features/players/presentation/players_screen.dart';
 import 'package:statoo/features/ranking/application/ranking_providers.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
 import 'package:statoo/features/shared/data/shared_service.dart';
@@ -123,7 +123,8 @@ void main() {
       await tester.ensureVisible(save);
       await tester.tap(save);
       await tester.pumpAndSettle();
-      expect(find.textContaining('ADMIN a été retiré'), findsWidgets);
+      expect(find.text('Ajout impossible. Réessayez.'), findsOneWidget);
+      expect(find.textContaining('ADMIN a été retiré'), findsNothing);
       expect(
         tester.widget<TextField>(find.byType(TextField).first).controller!.text,
         'Test conservé',

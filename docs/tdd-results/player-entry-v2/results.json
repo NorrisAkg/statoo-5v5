@@ -1,0 +1,42 @@
+{
+  "lot": "Ajout de joueurs V2 — saisie rapide et ajout en série",
+  "focused": {
+    "passed": 108,
+    "failed": 0,
+    "newScenarios": 83
+  },
+  "regression": {
+    "scope": [
+      "features",
+      "accessibility",
+      "core"
+    ],
+    "passed": 2558,
+    "failed": 0
+  },
+  "startupNavigation": {
+    "passed": 20,
+    "failed": 0
+  },
+  "pwaShell": {
+    "passed": 19,
+    "failed": 0
+  },
+  "webBuild": "PASS",
+  "package": {
+    "assets": 40,
+    "version": "cb52d13f01f53c24"
+  },
+  "reviews": {
+    "design": "PASS",
+    "code": "PASS"
+  },
+  "captures": 76,
+  "excludedWorkUnchanged": true,
+  "committed": false,
+  "limits": [
+    "SDK installed3.50.1 differs from pin3.47.5",
+    "No physical device or installed PWA acceptance run",
+    "25 historical design/smoke failures outside executed suites"
+  ]
+}

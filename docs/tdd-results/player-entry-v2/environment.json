@@ -1,0 +1,18 @@
+{
+  "flutter": "3.50.1",
+  "dart": "3.14.0",
+  "cachedPackages": {
+    "flutter_riverpod": "flutter_riverpod-3.4.3",
+    "go_router": "go_router-18.0.1",
+    "meta": "meta-1.19.0",
+    "riverpod": "riverpod-3.4.3",
+    "test_api": "test_api-0.7.14",
+    "vector_math": "vector_math-2.4.4",
+    "sqlite3": "sqlite3-3.5.2",
+    "image_picker": "image_picker-1.2.3",
+    "image_picker_platform_interface": "image_picker_platform_interface-2.11.1",
+    "image": "image-4.10.1"
+  },
+  "pubGet": false,
+  "nativeAssets": "Locally cached sqlite3 release library, checksum verified (native-assets-cache.json). No network dependency update."
+}

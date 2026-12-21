@@ -1,0 +1,5 @@
+{
+  "version": "cb52d13f01f53c24",
+  "assets": 40,
+  "output": "web/universal-dist"
+}
