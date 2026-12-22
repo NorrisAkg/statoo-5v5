@@ -1,0 +1,23 @@
+Computing fixes in mobile...
+Applying fixes...
+
+lib/features/sessions/presentation/new_session_screen.dart
+  curly_braces_in_flow_control_structures - 4 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/composition_v2_test.dart
+  curly_braces_in_flow_control_structures - 16 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/new_session_active_draft_guard_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/new_session_screen_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/preparation_v2_test.dart
+  directives_ordering - 1 fix
+
+25 fixes made in 5 files.
+Computing fixes in mobile...
+Nothing to fix!

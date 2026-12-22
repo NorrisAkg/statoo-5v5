@@ -20,6 +20,7 @@ import 'package:statoo/features/settings/application/settings_provider.dart';
 import 'package:statoo/features/shared/application/shared_providers.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
 
+import '../../support/composition_test_actions.dart';
 import '../../support/sport_capture.dart';
 import '../../support/v2_layout_fixtures.dart';
 import 'support/preparation_fixture.dart';
@@ -330,7 +331,7 @@ void main() {
     await t.pumpAndSettle();
     expect(h.controller.calls, 0);
     expect(find.text('3/4 présents'), findsOneWidget);
-    await _reveal(t, find.text('Tirer au sort'));
+    await _reveal(t, find.byKey(const ValueKey('composition-draw')));
     expect(find.byType(AlertDialog), findsNothing);
     await _reveal(t, _assigned('Alice'));
     expect(
@@ -546,8 +547,8 @@ void main() {
           await t.tap(find.text('Reprendre les 3 joueurs'));
           await t.pumpAndSettle();
           expect(h.controller.calls, 0);
-          await _reveal(t, find.text('Tirer au sort'));
-          await t.tap(find.text('Tirer au sort'));
+          await _reveal(t, find.byKey(const ValueKey('composition-draw')));
+          await drawComposition(t);
           await t.pumpAndSettle();
           final start = find.text(
             draft ? 'Enregistrer en brouillon' : 'Débuter la séance',
@@ -626,7 +627,7 @@ void main() {
           expect(t.takeException(), isNull);
           await t.tap(restore);
           await t.pumpAndSettle();
-          await _reveal(t, find.text('Tirer au sort'));
+          await _reveal(t, find.byKey(const ValueKey('composition-draw')));
           await captureSport(
             t,
             'repris-${width.toInt()}-$scale-${dark ? 'sombre' : 'clair'}',

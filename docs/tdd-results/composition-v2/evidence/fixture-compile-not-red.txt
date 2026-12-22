@@ -1,0 +1,28 @@
+00:00 +0: loading /tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart
+test/features/sessions/composition_v2_test.dart:40:728: Error: A value of type 'String?' can't be returned from an async function with return type 'Future<String>'.
+ - 'Future' is from 'dart:async'.
+ container=ProviderContainer(retry:(_,_)=>null,overrides:[activeTeamIdProvider.overrideWith(Group.new),canWriteProvider('sport').overrideWith((r)=>r.watch(permissionProvider)),canWriteProvider('members').overrideWithValue(false),playersListProvider.overrideWith(()=>Players(this)),previousRosterProvider.overrideWith((r)async=>null),sessionsControllerProvider.overrideWith((r)=>recorder=Recorder(r)),activeDraftSessionProvider.overrideWith((r)async{if(activeState=='loading')return await activeGate.future;if(activeState=='error')throw Exception('PRIVATE_ACTIVE');return active;}),nextSessionReferenceProvider.overrideWith((r,date)async{if(referenceState=='error')throw Exception('PRIVATE_REFERENCE');return referenceGate!=null?await referenceGate!.future:'qa-ref';}),minPlayersPerSessionProvider.overrideWith(()=>MinPlayersNotifier(initialValue:minimum)),tournamentDrawPointsProvider.overrideWith(()=>TournamentDrawPointsNotifier(initialValue:1)),preparationClockProvider.overrideWithValue(()=>DateTime(2026,12,31,18,42))]);
+                                                                                          ^
+test/features/sessions/composition_v2_test.dart:56:26: Error: No named parameter with the name 'alignment'.
+ await t.ensureVisible(f,alignment:.5);
+                         ^^^^^^^^^
+test/support/composition_test_actions.dart:6:36: Error: No named parameter with the name 'alignment'.
+  await tester.ensureVisible(draw, alignment: 0.5);
+                                   ^^^^^^^^^
+00:00 +0 -1: loading /tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Failed to load "/tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart: test/features/sessions/composition_v2_test.dart:40:728: Error: A value of type 'String?' can't be returned from an async function with return type 'Future<String>'.
+   - 'Future' is from 'dart:async'.
+   container=ProviderContainer(retry:(_,_)=>null,overrides:[activeTeamIdProvider.overrideWith(Group.new),canWriteProvider('sport').overrideWith((r)=>r.watch(permissionProvider)),canWriteProvider('members').overrideWithValue(false),playersListProvider.overrideWith(()=>Players(this)),previousRosterProvider.overrideWith((r)async=>null),sessionsControllerProvider.overrideWith((r)=>recorder=Recorder(r)),activeDraftSessionProvider.overrideWith((r)async{if(activeState=='loading')return await activeGate.future;if(activeState=='error')throw Exception('PRIVATE_ACTIVE');return active;}),nextSessionReferenceProvider.overrideWith((r,date)async{if(referenceState=='error')throw Exception('PRIVATE_REFERENCE');return referenceGate!=null?await referenceGate!.future:'qa-ref';}),minPlayersPerSessionProvider.overrideWith(()=>MinPlayersNotifier(initialValue:minimum)),tournamentDrawPointsProvider.overrideWith(()=>TournamentDrawPointsNotifier(initialValue:1)),preparationClockProvider.overrideWithValue(()=>DateTime(2026,12,31,18,42))]);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^
+  test/features/sessions/composition_v2_test.dart:56:26: Error: No named parameter with the name 'alignment'.
+   await t.ensureVisible(f,alignment:.5);
+                           ^^^^^^^^^
+  test/support/composition_test_actions.dart:6:36: Error: No named parameter with the name 'alignment'.
+    await tester.ensureVisible(draw, alignment: 0.5);
+                                     ^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart: loading /tmp/statoo-composition-red/mobile/test/features/sessions/composition_v2_test.dart

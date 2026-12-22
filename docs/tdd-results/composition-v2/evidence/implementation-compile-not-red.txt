@@ -1,0 +1,189 @@
+00:00 +0: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+Try calling using ?. instead.
+      final reference = autoRef.trim();
+                                ^^^^
+00:00 +0 -1: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+  Try calling using ?. instead.
+        final reference = autoRef.trim();
+                                  ^^^^
+  .
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 990:13               Future._propagateToListeners
+  dart:async/future_impl.dart 874:9                Future._propagateToListeners
+  dart:async/future_impl.dart 732:5                Future._completeWithValue
+  dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 474:14                      Zone.runGuarded
+  dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+Try calling using ?. instead.
+      final reference = autoRef.trim();
+                                ^^^^
+00:00 +0 -2: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+  Try calling using ?. instead.
+        final reference = autoRef.trim();
+                                  ^^^^
+  .
+00:00 +0 -3: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_reference_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_reference_test.dart": Does not exist.
+00:00 +0 -3: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 990:13               Future._propagateToListeners
+  dart:async/future_impl.dart 874:9                Future._propagateToListeners
+  dart:async/future_impl.dart 732:5                Future._completeWithValue
+  dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 474:14                      Zone.runGuarded
+  dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+Try calling using ?. instead.
+      final reference = autoRef.trim();
+                                ^^^^
+00:00 +0 -4: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+  Try calling using ?. instead.
+        final reference = autoRef.trim();
+                                  ^^^^
+  .
+00:00 +0 -4: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 990:13               Future._propagateToListeners
+  dart:async/future_impl.dart 874:9                Future._propagateToListeners
+  dart:async/future_impl.dart 732:5                Future._completeWithValue
+  dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 474:14                      Zone.runGuarded
+  dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+Try calling using ?. instead.
+      final reference = autoRef.trim();
+                                ^^^^
+00:00 +0 -5: loading /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+  Try calling using ?. instead.
+        final reference = autoRef.trim();
+                                  ^^^^
+  .
+00:00 +0 -5: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 36:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1029:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/future_impl.dart 961:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 990:13               Future._propagateToListeners
+  dart:async/future_impl.dart 874:9                Future._propagateToListeners
+  dart:async/future_impl.dart 732:5                Future._completeWithValue
+  dart:async/future_impl.dart 816:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 474:14                      Zone.runGuarded
+  dart:async/zone.dart 604:18                      Zone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+  void _changeColor(Team team, int? color) {
+                    ^^^^
+lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+Try calling using ?. instead.
+      final reference = autoRef.trim();
+                                ^^^^
+00:00 +0 -6: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart [E]
+  Failed to load "/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: Type 'Team' not found.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:232:21: Error: 'Team' isn't a type.
+    void _changeColor(Team team, int? color) {
+                      ^^^^
+  lib/features/sessions/presentation/new_session_screen.dart:367:33: Error: Method 'trim' cannot be called on 'String?' because it is potentially null.
+  Try calling using ?. instead.
+        final reference = autoRef.trim();
+                                  ^^^^
+  .
+00:00 +0 -6: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart
+  /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart
+  /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart
+  /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_reference_test.dart: loading /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_reference_test.dart
+  ... and 2 more

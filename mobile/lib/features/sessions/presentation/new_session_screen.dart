@@ -9,7 +9,9 @@ import 'package:remixicon/remixicon.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/player_sort.dart';
+import '../../../core/widgets/adaptive_row.dart';
 import '../../../core/widgets/app_card.dart';
+import '../../../core/widgets/app_error_state.dart';
 import '../../../core/widgets/player_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../players/application/players_provider.dart';
@@ -20,10 +22,13 @@ import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../application/session_preparation_provider.dart';
 import '../application/sessions_provider.dart';
+import '../domain/participation.dart';
 import '../domain/session.dart';
+import '../domain/session_close_rules.dart';
 import '../domain/session_preparation.dart';
 import '../domain/session_team_names.dart';
 import '../domain/team_appearance.dart';
+import 'composition_overview.dart';
 import 'team_appearance_editor.dart';
 
 class NewSessionScreen extends ConsumerWidget {
@@ -58,12 +63,202 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   final FocusNode _searchFocusNode = FocusNode();
   String _searchQuery = '';
   bool _isSubmitting = false;
+  String? _submitError;
   final Map<String, String> _teamNames = drawSessionTeamNames(
     SessionType.tournament3,
   );
   final Map<String, int> _teamColors = {};
 
   bool _rosterDecisionOpen = false;
+  bool _compositionDecisionOpen = false;
+  bool get _editingLocked =>
+      _isSubmitting || _compositionDecisionOpen || _rosterDecisionOpen;
+  bool get _canEdit =>
+      mounted &&
+      !_editingLocked &&
+      ref.read(canWriteProvider('sport')) &&
+      ModalRoute.of(context)?.isCurrent != false;
+
+  Set<String>? _eligibleIds() {
+    final players = ref.read(playersListProvider);
+    if (players.isLoading || players.hasError || !players.hasValue) return null;
+    final group = ref.read(activeTeamIdProvider);
+    return players.requireValue
+        .where((p) => p.isActive && p.teamId == group)
+        .map((p) => p.id)
+        .toSet();
+  }
+
+  String? _compositionIssue() {
+    final players = ref.read(playersListProvider);
+    if (players.hasError) return 'Effectif indisponible. Réessayez.';
+    final eligible = _eligibleIds();
+    if (eligible == null) return 'Chargement de l’effectif…';
+    if (_selectedPlayerIds.difference(eligible).isNotEmpty) {
+      return 'Des joueurs sont devenus indisponibles. Vérifiez votre sélection.';
+    }
+    final appearance = teamAppearanceError(
+      _sessionType,
+      _teamNames,
+      _teamColors,
+    );
+    if (appearance != null) return appearance;
+    final minimum = ref.read(minPlayersPerSessionProvider);
+    if (_selectedPlayerIds.length < minimum) {
+      return 'Sélectionnez au moins $minimum joueurs pour débuter la séance (défini dans les réglages).';
+    }
+    final teams = ['A', 'B', if (_sessionType == SessionType.tournament3) 'C'];
+    if (_playerTeamAssignments.length != _selectedPlayerIds.length ||
+        _playerTeamAssignments.entries.any(
+          (e) =>
+              !_selectedPlayerIds.contains(e.key) || !teams.contains(e.value),
+        )) {
+      return _sessionType == SessionType.tournament3
+          ? "Tous les joueurs présents doivent être assignés à l'équipe A, B ou C."
+          : "Tous les joueurs présents doivent être assignés à l'équipe A ou B.";
+    }
+    final blockers = startBlockers(
+      session: Session(
+        id: 'composition',
+        playedAt: _selectedDate,
+        sessionType: _sessionType,
+        allowUnevenTeams: _allowUnevenTeams,
+      ),
+      teamACount: _playerTeamAssignments.values.where((v) => v == 'A').length,
+      teamBCount: _playerTeamAssignments.values.where((v) => v == 'B').length,
+      teamCCount: _sessionType == SessionType.tournament3
+          ? _playerTeamAssignments.values.where((v) => v == 'C').length
+          : null,
+      minimumPlayers: minimum,
+    );
+    if (blockers.contains(CloseBlocker.unevenTeams)) {
+      return _sessionType == SessionType.tournament3
+          ? "L'écart d'effectif entre les 3 équipes ne peut dépasser 1 (activez l'option sinon)."
+          : "L'écart d'effectif entre les équipes ne peut dépasser 1 (activez l'option sinon).";
+    }
+    return null;
+  }
+
+  Future<bool> _confirmCompositionChange({required bool clear}) async {
+    if (!_canEdit) return false;
+    final scope = _preparationScope;
+    final selected = Set<String>.of(_selectedPlayerIds);
+    final assignments = Map<String, String>.of(_playerTeamAssignments);
+    final eligible = _eligibleIds();
+    var decided = false;
+    void decide(BuildContext dialog, bool accept) {
+      if (decided || !dialog.mounted) return;
+      decided = true;
+      Navigator.of(dialog).pop(accept);
+    }
+
+    setState(() => _compositionDecisionOpen = true);
+    try {
+      final accepted = await showDialog<bool>(
+        context: context,
+        builder: (dialog) => AlertDialog(
+          scrollable: true,
+          title: Text(
+            clear ? 'Effacer les affectations ?' : 'Relancer le tirage ?',
+          ),
+          content: Text(
+            clear
+                ? 'Les équipes seront vidées. Les joueurs restent présents, leurs noms, couleurs et la recherche sont conservés.'
+                : 'Les affectations actuelles seront remplacées. Les présents, noms, couleurs et la recherche sont conservés.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => decide(dialog, false),
+              child: const Text('Conserver les équipes'),
+            ),
+            FilledButton(
+              onPressed: () => decide(dialog, true),
+              child: Text(clear ? 'Effacer les affectations' : 'Relancer'),
+            ),
+          ],
+        ),
+      );
+      if (!mounted ||
+          accepted != true ||
+          _preparationScope != scope ||
+          !ref.read(canWriteProvider('sport')) ||
+          ModalRoute.of(context)?.isCurrent == false) {
+        return false;
+      }
+      if (!setEquals(eligible, _eligibleIds()) ||
+          !setEquals(selected, _selectedPlayerIds) ||
+          !mapEquals(assignments, _playerTeamAssignments)) {
+        _rosterNotice('Effectif modifié. Vérifiez votre sélection.');
+        return false;
+      }
+      return true;
+    } finally {
+      if (mounted) setState(() => _compositionDecisionOpen = false);
+    }
+  }
+
+  Future<void> _drawTeams() async {
+    if (!_canEdit || _selectedPlayerIds.isEmpty) return;
+    if (_playerTeamAssignments.isNotEmpty &&
+        !await _confirmCompositionChange(clear: false)) {
+      return;
+    }
+    if (!_canEdit) return;
+    setState(() {
+      final selected = _selectedPlayerIds.toList()..shuffle();
+      final teams = [
+        'A',
+        'B',
+        if (_sessionType == SessionType.tournament3) 'C',
+      ];
+      _playerTeamAssignments.clear();
+      for (var i = 0; i < selected.length; i++) {
+        _playerTeamAssignments[selected[i]] = teams[i % teams.length];
+      }
+    });
+  }
+
+  Future<void> _clearAssignments() async {
+    if (!_canEdit || _playerTeamAssignments.isEmpty) return;
+    if (!await _confirmCompositionChange(clear: true) || !_canEdit) return;
+    setState(_playerTeamAssignments.clear);
+  }
+
+  void _clearUnavailablePlayers() {
+    if (!_canEdit) return;
+    final eligible = _eligibleIds();
+    if (eligible == null) return;
+    setState(() {
+      _selectedPlayerIds.removeWhere((id) => !eligible.contains(id));
+      _playerTeamAssignments.removeWhere((id, _) => !eligible.contains(id));
+    });
+  }
+
+  void _changeColor(Team team, int? color) {
+    if (!_canEdit) return;
+    setState(() {
+      if (color == null) {
+        _teamColors.remove(teamKey(team));
+      } else {
+        _teamColors[teamKey(team)] = color;
+      }
+    });
+  }
+
+  Widget _buildCompositionColors() => ExpansionTile(
+    title: const Text('Couleurs des équipes'),
+    children: [
+      TeamAppearanceEditor(
+        editableNames: false,
+        type: _sessionType,
+        names: _teamNames,
+        colors: _teamColors,
+        onNameChanged: (_, _) {},
+        onColorChanged: _changeColor,
+        onReset: (team) => _changeColor(team, null),
+      ),
+    ],
+  );
 
   @override
   void initState() {
@@ -81,6 +276,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   void _nextStep() {
+    if (!_canEdit) return;
     if (_currentStep == 1) {
       setState(() => _currentStep = 2);
     } else {
@@ -89,6 +285,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   Future<bool> _onWillPop() async {
+    if (_editingLocked) return false;
     if (_currentStep > 1) {
       setState(() => _currentStep--);
       return false;
@@ -129,147 +326,99 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   Future<void> _startSession() async {
-    if (_isSubmitting || !ref.read(canWriteProvider('sport'))) return;
-    final appearanceError = teamAppearanceError(
-      _sessionType,
-      _teamNames,
-      _teamColors,
+    if (!_canEdit) return;
+    final issue = _compositionIssue();
+    if (issue != null) {
+      _rosterNotice(issue);
+      return;
+    }
+    final initialActive = ref.read(activeDraftSessionProvider);
+    if (initialActive.isLoading ||
+        initialActive.hasError ||
+        !initialActive.hasValue) {
+      return;
+    }
+    final requestedDraft = initialActive.value != null;
+    final scope = _preparationScope;
+    final controller = ref.read(sessionsControllerProvider);
+    final assignments = Map<String, String>.of(_playerTeamAssignments);
+    final names = Map<String, String>.of(_teamNames);
+    final colors = Map<String, int>.of(_teamColors);
+    final playedAt = DateTime(
+      _selectedDate.year,
+      _selectedDate.month,
+      _selectedDate.day,
+      _selectedTime.hour,
+      _selectedTime.minute,
     );
-    if (appearanceError != null) {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(appearanceError)));
-      return;
-    }
-    final minPlayers = ref.read(minPlayersPerSessionProvider);
-    if (_selectedPlayerIds.length < minPlayers) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text(
-            'Sélectionnez au moins $minPlayers joueurs pour débuter la séance (défini dans les réglages).',
-          ),
-        ),
-      );
-      return;
-    }
-
-    final countA = _playerTeamAssignments.values.where((v) => v == 'A').length;
-    final countB = _playerTeamAssignments.values.where((v) => v == 'B').length;
-    final countC = _playerTeamAssignments.values.where((v) => v == 'C').length;
-
-    final totalAssigned = _sessionType == SessionType.tournament3
-        ? countA + countB + countC
-        : countA + countB;
-
-    if (totalAssigned != _selectedPlayerIds.length) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text(
-            _sessionType == SessionType.tournament3
-                ? "Tous les joueurs présents doivent être assignés à l'équipe A, B ou C."
-                : "Tous les joueurs présents doivent être assignés à l'équipe A ou B.",
-          ),
-        ),
-      );
-      return;
-    }
-
-    if (!_allowUnevenTeams) {
-      if (_sessionType == SessionType.tournament3) {
-        final counts = [countA, countB, countC];
-        final maxCount = counts.reduce((a, b) => a > b ? a : b);
-        final minCount = counts.reduce((a, b) => a < b ? a : b);
-        if (maxCount - minCount > 1) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(
-              content: Text(
-                "L'écart d'effectif entre les 3 équipes ne peut dépasser 1 (activez l'option sinon).",
-              ),
-            ),
-          );
-          return;
-        }
-      } else {
-        if ((countA - countB).abs() > 1) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(
-              content: Text(
-                "L'écart d'effectif entre les équipes ne peut dépasser 1 (activez l'option sinon).",
-              ),
-            ),
-          );
-          return;
-        }
-      }
-    }
-
-    setState(() => _isSubmitting = true);
-
+    bool current() =>
+        mounted &&
+        _preparationScope == scope &&
+        ModalRoute.of(context)?.isCurrent != false;
+    setState(() {
+      _isSubmitting = true;
+      _submitError = null;
+    });
     try {
-      final playedAt = DateTime(
-        _selectedDate.year,
-        _selectedDate.month,
-        _selectedDate.day,
-        _selectedTime.hour,
-        _selectedTime.minute,
-      );
-
-      final activeDraft = ref.read(activeDraftSessionProvider).value;
-      final startImmediately = activeDraft == null;
-      final drawPoints = ref.read(tournamentDrawPointsProvider);
-
-      final autoRef =
-          ref.read(nextSessionReferenceProvider(_selectedDate)).value ??
-          await ref.read(nextSessionReferenceProvider(_selectedDate).future);
-      final reference = (autoRef ?? '').trim();
-
-      final sessionId = await ref
-          .read(sessionsControllerProvider)
-          .createDraftSession(
-            playedAt: playedAt,
-            isRanked: _isRanked,
-            sessionType: _sessionType,
-            drawPoints: drawPoints,
-            allowUnevenTeams: _allowUnevenTeams,
-            playerTeamAssignments: _playerTeamAssignments,
-            startImmediately: startImmediately,
-            teamNames: {
-              for (final key in [
-                'A',
-                'B',
-                if (_sessionType == SessionType.tournament3) 'C',
-              ])
-                key: _teamNames[key]!,
-            },
-            teamColors: _teamColors,
-            occurrenceId: reference.isEmpty ? null : reference,
-          );
-
-      if (mounted) {
-        if (!startImmediately) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(
-              content: Text(
-                'Séance enregistrée en brouillon. Clôturez ou supprimez la séance en cours pour débuter celle-ci.',
-              ),
-            ),
-          );
-        }
-        context.go('/seances');
-        unawaited(context.push('/seances/$sessionId'));
+      final referenceProvider = nextSessionReferenceProvider(_selectedDate);
+      final autoRef = ref.read(referenceProvider).hasError
+          ? await ref.refresh(referenceProvider.future)
+          : await ref.read(referenceProvider.future);
+      if (!current() || !ref.read(canWriteProvider('sport'))) return;
+      final freshIssue = _compositionIssue();
+      if (freshIssue != null) {
+        _rosterNotice(freshIssue);
+        return;
       }
-    } on Object catch (e) {
-      if (mounted) {
-        setState(() => _isSubmitting = false);
+      if (!mapEquals(assignments, _playerTeamAssignments)) return;
+      final active = ref.read(activeDraftSessionProvider);
+      if (active.isLoading || active.hasError || !active.hasValue) return;
+      final startImmediately = !requestedDraft && active.value == null;
+      final reference = autoRef.trim();
+      final sessionId = await controller.createDraftSession(
+        playedAt: playedAt,
+        isRanked: _isRanked,
+        sessionType: _sessionType,
+        drawPoints: ref.read(tournamentDrawPointsProvider),
+        allowUnevenTeams: _allowUnevenTeams,
+        playerTeamAssignments: assignments,
+        teamNames: {
+          for (final key in [
+            'A',
+            'B',
+            if (_sessionType == SessionType.tournament3) 'C',
+          ])
+            key: names[key]!,
+        },
+        teamColors: colors,
+        occurrenceId: reference.isEmpty ? null : reference,
+        startImmediately: startImmediately,
+      );
+      if (!mounted || !current()) return;
+      if (!startImmediately) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Erreur lors de la création de la séance: $e'),
+          const SnackBar(
+            content: Text(
+              'Séance enregistrée en brouillon. Clôturez ou supprimez la séance en cours pour débuter celle-ci.',
+            ),
           ),
         );
       }
+      context.go('/seances');
+      unawaited(context.push('/seances/$sessionId'));
+    } on Object {
+      if (current()) {
+        setState(
+          () => _submitError = 'Création impossible. Réessayez ; votre composition est conservée.',
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _isSubmitting = false);
     }
   }
 
   Future<void> _pickDate() async {
+    if (!_canEdit) return;
     final colors = context.colors;
     final date = await showDatePicker(
       context: context,
@@ -302,6 +451,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   Future<void> _pickTime() async {
+    if (!_canEdit) return;
     final colors = context.colors;
     final time = await showTimePicker(
       context: context,
@@ -326,6 +476,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   void _setToNow() {
+    if (!_canEdit) return;
     setState(() {
       final now = ref.read(preparationClockProvider)();
       _selectedDate = now;
@@ -359,7 +510,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
             tooltip: 'Retour',
             onPressed: () => unawaited(_prevStep()),
           ),
-          title: const Text('Nouvelle séance'),
+          title: Text(_currentStep == 2 ? 'Composition' : 'Nouvelle séance'),
         ),
         body: Center(
           child: ConstrainedBox(
@@ -373,43 +524,46 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                       ),
                     ),
                   )
-                : Column(
-                    children: [
-                      if (!scrollChrome) ...[
-                        const SizedBox(height: 16),
-                        _buildStepper(),
-                        const SizedBox(height: 24),
+                : AbsorbPointer(
+                    absorbing: _editingLocked,
+                    child: Column(
+                      children: [
+                        if (!scrollChrome) ...[
+                          const SizedBox(height: 16),
+                          _buildStepper(),
+                          const SizedBox(height: 24),
+                        ],
+                        Expanded(
+                          key: const ValueKey('session-scroll-content'),
+                          child: scrollChrome
+                              ? ListView(
+                                  key: ValueKey('session-step-$_currentStep'),
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 16,
+                                  ),
+                                  children: [
+                                    // Keep the content indices stable when the keyboard opens.
+                                    const SizedBox(height: 16),
+                                    _buildStepper(),
+                                    const SizedBox(height: 24),
+                                    if (_currentStep == 1) _buildStep1(),
+                                    if (_currentStep == 2) _buildStep2(),
+                                    _buildBottomBar(),
+                                  ],
+                                )
+                              : _currentStep == 1
+                              ? ListView(
+                                  key: const ValueKey('session-step-1'),
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 16,
+                                  ),
+                                  children: [_buildStep1()],
+                                )
+                              : _buildStep2Sticky(),
+                        ),
+                        if (!scrollChrome) _buildBottomBar(),
                       ],
-                      Expanded(
-                        key: const ValueKey('session-scroll-content'),
-                        child: scrollChrome
-                            ? ListView(
-                                key: ValueKey('session-step-$_currentStep'),
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 16,
-                                ),
-                                children: [
-                                  // Keep the content indices stable when the keyboard opens.
-                                  const SizedBox(height: 16),
-                                  _buildStepper(),
-                                  const SizedBox(height: 24),
-                                  if (_currentStep == 1) _buildStep1(),
-                                  if (_currentStep == 2) _buildStep2(),
-                                  _buildBottomBar(),
-                                ],
-                              )
-                            : _currentStep == 1
-                            ? ListView(
-                                key: const ValueKey('session-step-1'),
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 16,
-                                ),
-                                children: [_buildStep1()],
-                              )
-                            : _buildStep2Sticky(),
-                      ),
-                      if (!scrollChrome) _buildBottomBar(),
-                    ],
+                    ),
                   ),
           ),
         ),
@@ -489,47 +643,49 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   Widget _buildBottomBar() {
+    ref
+      ..watch(playersListProvider)
+      ..watch(minPlayersPerSessionProvider);
+    final active = ref.watch(activeDraftSessionProvider);
+    final unknownActive =
+        active.isLoading || active.hasError || !active.hasValue;
+    final issue = _currentStep == 2 ? _compositionIssue() : null;
+    final eligible = _eligibleIds();
+    final unavailable =
+        eligible != null && _selectedPlayerIds.difference(eligible).isNotEmpty;
     final previous = OutlinedButton.icon(
       icon: const Icon(Remix.arrow_left_line, size: 18),
       label: const Text('Précédent'),
-      onPressed: _isSubmitting ? null : _prevStep,
+      onPressed: _editingLocked ? null : _prevStep,
       style: OutlinedButton.styleFrom(
-        foregroundColor: context.colors.foreground300,
-        side: BorderSide(color: context.colors.background700),
+        minimumSize: const Size(48, 48),
         padding: const EdgeInsets.symmetric(vertical: 16),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       ),
     );
-    final primary = Builder(
-      builder: (context) {
-        final activeDraft = ref.watch(activeDraftSessionProvider).value;
-        String label = 'Continuer';
-        IconData icon = Remix.arrow_right_line;
-        if (_currentStep == 2) {
-          if (activeDraft != null) {
-            label = 'Enregistrer en brouillon';
-            icon = Remix.file_list_line;
-          } else {
-            label = 'Débuter la séance';
-            icon = Remix.play_fill;
-          }
-        }
-        return PrimaryButton(
-          label: label,
-          icon: icon,
-          onPressed:
-              _isSubmitting ||
-                  (_currentStep == 2 &&
-                      teamAppearanceError(
-                            _sessionType,
-                            _teamNames,
-                            _teamColors,
-                          ) !=
-                          null)
-              ? null
-              : _nextStep,
-        );
-      },
+    final String label;
+    if (_currentStep == 1) {
+      label = 'Continuer';
+    } else if (unknownActive) {
+      label = 'Vérifier la séance en cours';
+    } else {
+      label = active.value != null
+          ? 'Enregistrer en brouillon'
+          : 'Débuter la séance';
+    }
+    final primary = PrimaryButton(
+      key: _currentStep == 2 ? const ValueKey('composition-submit') : null,
+      label: label,
+      icon: _currentStep == 1
+          ? Remix.arrow_right_line
+          : active.value != null
+          ? Remix.file_list_line
+          : Remix.play_fill,
+      isLoading: _isSubmitting,
+      onPressed:
+          _editingLocked ||
+              (_currentStep == 2 && (issue != null || unknownActive))
+          ? null
+          : _nextStep,
     );
     final stackActions =
         MediaQuery.sizeOf(context).width < 360 ||
@@ -542,8 +698,45 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
       ),
       child: SafeArea(
         top: false,
-        child: stackActions
-            ? Column(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (_currentStep == 2) ...[
+              Semantics(
+                liveRegion: true,
+                child: Text(
+                  _isSubmitting
+                      ? 'Enregistrement de la séance…'
+                      : issue ??
+                            _submitError ??
+                            (unknownActive
+                                ? (active.hasError
+                                      ? 'Impossible de vérifier la séance en cours.'
+                                      : 'Vérification de la séance en cours…')
+                                : active.value != null
+                                ? 'Composition prête · la séance sera enregistrée en brouillon.'
+                                : 'Composition prête · la séance démarrera immédiatement.'),
+                  key: const ValueKey('composition-readiness'),
+                  style: Theme.of(context).textTheme.bodyMedium,
+                ),
+              ),
+              if (active.hasError)
+                TextButton(
+                  onPressed: _editingLocked
+                      ? null
+                      : () => ref.invalidate(activeDraftSessionProvider),
+                  child: const Text('Réessayer la séance en cours'),
+                ),
+              if (unavailable)
+                TextButton(
+                  onPressed: _editingLocked ? null : _clearUnavailablePlayers,
+                  child: const Text('Retirer les joueurs indisponibles'),
+                ),
+              const SizedBox(height: 12),
+            ],
+            if (stackActions)
+              Column(
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
@@ -554,7 +747,8 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   primary,
                 ],
               )
-            : Row(
+            else
+              Row(
                 children: [
                   if (_currentStep > 1) ...[
                     Expanded(child: previous),
@@ -563,6 +757,8 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   Expanded(flex: 2, child: primary),
                 ],
               ),
+          ],
+        ),
       ),
     );
   }
@@ -713,6 +909,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 ],
                 selected: {_sessionType},
                 onSelectionChanged: (newSelection) {
+                  if (!_canEdit) return;
                   setState(() {
                     _sessionType = newSelection.first;
                     _playerTeamAssignments.clear();
@@ -750,7 +947,9 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   ),
                 ),
                 value: _isRanked,
-                onChanged: (val) => setState(() => _isRanked = val),
+                onChanged: (val) {
+                  if (_canEdit) setState(() => _isRanked = val);
+                },
               ),
               Divider(color: context.colors.background700, height: 24),
               SwitchListTile(
@@ -768,7 +967,9 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   ),
                 ),
                 value: _allowUnevenTeams,
-                onChanged: (val) => setState(() => _allowUnevenTeams = val),
+                onChanged: (val) {
+                  if (_canEdit) setState(() => _allowUnevenTeams = val);
+                },
               ),
             ],
           ),
@@ -948,9 +1149,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   }
 
   Future<void> _restorePrevious(PreviousRoster source) async {
-    if (_rosterDecisionOpen ||
-        _isSubmitting ||
-        !ref.read(canWriteProvider('sport'))) {
+    if (!_canEdit) {
       return;
     }
     final scope = _preparationScope;
@@ -1110,15 +1309,6 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
     Session? activeDraft,
     List<Player> activePlayers,
   ) {
-    final countA = _playerTeamAssignments.values.where((v) => v == 'A').length;
-    final countB = _playerTeamAssignments.values.where((v) => v == 'B').length;
-    final countC = _playerTeamAssignments.values.where((v) => v == 'C').length;
-    final totalAssignedCount = _sessionType == SessionType.tournament3
-        ? (countA + countB + countC)
-        : (countA + countB);
-    final unassignedCount = _selectedPlayerIds.length - totalAssignedCount;
-    final isTournament = _sessionType == SessionType.tournament3;
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1147,7 +1337,8 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 color: context.colors.primary500.withValues(alpha: 0.4),
               ),
             ),
-            child: Row(
+            child: AdaptiveRow(
+              minimumRowWidth: 600,
               children: [
                 Icon(
                   Remix.trophy_line,
@@ -1180,6 +1371,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 ),
                 FilledButton.tonal(
                   onPressed: () {
+                    if (!_canEdit) return;
                     setState(() {
                       _sessionType = SessionType.tournament3;
                       _playerTeamAssignments.clear();
@@ -1224,175 +1416,60 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
           ),
           const SizedBox(height: 16),
         ],
-        Row(
-          children: [
-            Expanded(
-              child: _buildTeamCounterBadge(
-                context: context,
-                label: isTournament ? 'Éq. A: $countA' : 'Équipe A: $countA',
-                color: context.colors.accent500,
-                textColor: context.colors.accent400,
-              ),
-            ),
-            const SizedBox(width: 6),
-            Expanded(
-              child: _buildTeamCounterBadge(
-                context: context,
-                label: isTournament ? 'Éq. B: $countB' : 'Équipe B: $countB',
-                color: context.colors.secondary500,
-                textColor: context.colors.secondary400,
-              ),
-            ),
-            if (isTournament) ...[
-              const SizedBox(width: 6),
-              Expanded(
-                child: _buildTeamCounterBadge(
-                  context: context,
-                  label: 'Éq. C: $countC',
-                  color: context.colors.primary500,
-                  textColor: context.colors.primary400,
-                ),
-              ),
-            ],
-            if (unassignedCount > 0) ...[
-              const SizedBox(width: 6),
-              Expanded(
-                child: _buildTeamCounterBadge(
-                  context: context,
-                  label: isTournament
-                      ? 'Reste: $unassignedCount'
-                      : 'À placer: $unassignedCount',
-                  color: context.colors.warning,
-                  textColor: context.colors.warning,
-                ),
-              ),
-            ],
-          ],
+      ],
+    );
+  }
+
+  Widget _buildCompositionControls() {
+    final isTournament = _sessionType == SessionType.tournament3;
+    final countA = _playerTeamAssignments.values.where((v) => v == 'A').length;
+    final countB = _playerTeamAssignments.values.where((v) => v == 'B').length;
+    final countC = _playerTeamAssignments.values.where((v) => v == 'C').length;
+    final unassignedCount =
+        _selectedPlayerIds.length -
+        countA -
+        countB -
+        (isTournament ? countC : 0);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        CompositionOverview(
+          type: _sessionType,
+          names: _teamNames,
+          colors: _teamColors,
+          counts: {'A': countA, 'B': countB, if (isTournament) 'C': countC},
+          unassigned: unassignedCount,
+          hasAssignments: _playerTeamAssignments.isNotEmpty,
+          onDraw: _canEdit && _selectedPlayerIds.isNotEmpty
+              ? () => unawaited(_drawTeams())
+              : null,
+          onClear: _canEdit && _playerTeamAssignments.isNotEmpty
+              ? () => unawaited(_clearAssignments())
+              : null,
         ),
-        const SizedBox(height: 16),
-        Row(
-          children: [
-            if (_selectedPlayerIds.isNotEmpty)
-              Expanded(
-                child: OutlinedButton.icon(
-                  icon: const Icon(Remix.shuffle_line, size: 16),
-                  label: const Text('Tirer au sort'),
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: context.colors.primary400,
-                    backgroundColor: context.colors.background900,
-                    side: BorderSide(
-                      color: context.colors.primary500.withValues(alpha: 0.45),
-                    ),
-                    padding: const EdgeInsets.symmetric(
-                      vertical: 12,
-                      horizontal: 12,
-                    ),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      final selected = _selectedPlayerIds.toList()..shuffle();
-                      _playerTeamAssignments.clear();
-                      for (int i = 0; i < selected.length; i++) {
-                        if (_sessionType == SessionType.tournament3) {
-                          _playerTeamAssignments[selected[i]] = const [
-                            'A',
-                            'B',
-                            'C',
-                          ][i % 3];
-                        } else {
-                          _playerTeamAssignments[selected[i]] = i.isEven
-                              ? 'A'
-                              : 'B';
-                        }
-                      }
-                    });
-                  },
-                ),
-              ),
-            if (_playerTeamAssignments.isNotEmpty) ...[
-              const SizedBox(width: 8),
-              Container(
-                decoration: BoxDecoration(
-                  color: context.colors.background900,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: context.colors.background700),
-                ),
-                child: IconButton(
-                  icon: const Icon(Remix.refresh_line, size: 20),
-                  tooltip: 'Réinitialiser les équipes',
-                  color: context.colors.foreground400,
-                  onPressed: () => setState(_playerTeamAssignments.clear),
-                ),
-              ),
-            ],
-            if (_selectedPlayerIds.isNotEmpty &&
-                ref.watch(canWriteProvider('members')))
-              const SizedBox(width: 8),
-            if (ref.watch(canWriteProvider('members')))
-              if (_selectedPlayerIds.isEmpty)
-                Expanded(
-                  child: OutlinedButton.icon(
-                    icon: const Icon(Remix.user_add_line, size: 18),
-                    label: const Text(
-                      'Nouveau joueur',
-                      style: TextStyle(fontWeight: FontWeight.w600),
-                    ),
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: context.colors.primary400,
-                      backgroundColor: context.colors.background900,
-                      side: BorderSide(
-                        color: context.colors.primary500.withValues(alpha: 0.4),
-                      ),
-                      padding: const EdgeInsets.symmetric(
-                        vertical: 12,
-                        horizontal: 16,
-                      ),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(12),
+        const SizedBox(height: 12),
+        _buildCompositionColors(),
+        if (ref.watch(canWriteProvider('members'))) ...[
+          const SizedBox(height: 8),
+          SizedBox(
+            width: double.infinity,
+            child: OutlinedButton.icon(
+              style: OutlinedButton.styleFrom(minimumSize: const Size(48, 48)),
+              icon: const Icon(Remix.user_add_line, size: 18),
+              label: const Text('Nouveau joueur'),
+              onPressed: !_canEdit
+                  ? null
+                  : () => unawaited(
+                      showModalBottomSheet<void>(
+                        context: context,
+                        isScrollControlled: true,
+                        backgroundColor: Colors.transparent,
+                        builder: (_) => const NewPlayerBottomSheet(),
                       ),
                     ),
-                    onPressed: () {
-                      unawaited(
-                        showModalBottomSheet<void>(
-                          context: context,
-                          isScrollControlled: true,
-                          backgroundColor: Colors.transparent,
-                          builder: (context) => const NewPlayerBottomSheet(),
-                        ),
-                      );
-                    },
-                  ),
-                )
-              else
-                Container(
-                  decoration: BoxDecoration(
-                    color: context.colors.background900,
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(
-                      color: context.colors.primary500.withValues(alpha: 0.4),
-                    ),
-                  ),
-                  child: IconButton(
-                    icon: const Icon(Remix.user_add_line, size: 20),
-                    tooltip: 'Nouveau joueur',
-                    color: context.colors.primary500,
-                    onPressed: () {
-                      unawaited(
-                        showModalBottomSheet<void>(
-                          context: context,
-                          isScrollControlled: true,
-                          backgroundColor: Colors.transparent,
-                          builder: (context) => const NewPlayerBottomSheet(),
-                        ),
-                      );
-                    },
-                  ),
-                ),
-          ],
-        ),
+            ),
+          ),
+        ],
         const SizedBox(height: 14),
       ],
     );
@@ -1431,6 +1508,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
         Semantics(
           label: 'Rechercher un joueur',
           child: TextField(
+            enabled: !_editingLocked,
             controller: _searchController,
             focusNode: _searchFocusNode,
             style: TextStyle(color: context.colors.foreground50, fontSize: 14),
@@ -1455,6 +1533,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                       color: context.colors.foreground500,
                       tooltip: 'Effacer la recherche',
                       onPressed: () {
+                        if (!_canEdit) return;
                         setState(() {
                           _searchController.clear();
                           _searchQuery = '';
@@ -1484,7 +1563,9 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 ),
               ),
             ),
-            onChanged: (val) => setState(() => _searchQuery = val),
+            onChanged: (val) {
+              if (_canEdit) setState(() => _searchQuery = val);
+            },
           ),
         ),
         const SizedBox(height: 10),
@@ -1541,7 +1622,8 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   horizontal: 10,
                   vertical: 6,
                 ),
-                visualDensity: VisualDensity.compact,
+                minimumSize: const Size(48, 48),
+                visualDensity: VisualDensity.standard,
               ),
               onPressed: () {
                 setState(() {
@@ -1577,11 +1659,20 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   Widget _buildStep2() {
     final playersAsync = ref.watch(playersListProvider);
     final minPlayers = ref.watch(minPlayersPerSessionProvider);
-    final activeDraft = ref.watch(activeDraftSessionProvider).value;
+    final activeSnapshot = ref.watch(activeDraftSessionProvider);
+    final activeDraft = activeSnapshot.isLoading || activeSnapshot.hasError
+        ? null
+        : activeSnapshot.value;
 
     return playersAsync.when(
       loading: () => const Center(child: CircularProgressIndicator()),
-      error: (err, _) => Center(child: Text('Erreur: $err')),
+      error: (err, _) => SingleChildScrollView(
+        child: AppErrorState(
+          message: 'Impossible de charger l’effectif.',
+          retryLabel: 'Réessayer l’effectif',
+          onRetry: () => ref.invalidate(playersListProvider),
+        ),
+      ),
       data: (players) {
         final activePlayers =
             players
@@ -1620,6 +1711,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
               filteredPlayers,
               isSearching,
             ),
+            _buildCompositionControls(),
             if (filteredPlayers.isEmpty)
               _buildEmptySearchIndicator()
             else
@@ -1630,24 +1722,6 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   _selectedPlayerIds.contains(player.id),
                   _playerTeamAssignments[player.id],
                 ),
-            if (_playerTeamAssignments.isNotEmpty &&
-                _playerTeamAssignments.length == _selectedPlayerIds.length) ...[
-              const SizedBox(height: 16),
-              TeamAppearanceEditor(
-                editableNames: false,
-                type: _sessionType,
-                names: _teamNames,
-                colors: _teamColors,
-                onNameChanged: (team, name) =>
-                    setState(() => _teamNames[teamKey(team)] = name),
-                onColorChanged: (team, color) =>
-                    setState(() => _teamColors[teamKey(team)] = color),
-                onReset: (team) => setState(() {
-                  _teamColors.remove(teamKey(team));
-                }),
-              ),
-              const SizedBox(height: 16),
-            ],
           ],
         );
       },
@@ -1657,11 +1731,20 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
   Widget _buildStep2Sticky() {
     final playersAsync = ref.watch(playersListProvider);
     final minPlayers = ref.watch(minPlayersPerSessionProvider);
-    final activeDraft = ref.watch(activeDraftSessionProvider).value;
+    final activeSnapshot = ref.watch(activeDraftSessionProvider);
+    final activeDraft = activeSnapshot.isLoading || activeSnapshot.hasError
+        ? null
+        : activeSnapshot.value;
 
     return playersAsync.when(
       loading: () => const Center(child: CircularProgressIndicator()),
-      error: (err, _) => Center(child: Text('Erreur: $err')),
+      error: (err, _) => SingleChildScrollView(
+        child: AppErrorState(
+          message: 'Impossible de charger l’effectif.',
+          retryLabel: 'Réessayer l’effectif',
+          onRetry: () => ref.invalidate(playersListProvider),
+        ),
+      ),
       data: (players) {
         final activePlayers =
             players
@@ -1706,7 +1789,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
             ? (textScaler.scale(13) * 1.4 + 14) +
                   4 +
                   (textScaler.scale(13) * 1.4 + 28)
-            : (textScaler.scale(13) * 1.4 + 28).clamp(44.0, 64.0);
+            : (textScaler.scale(13) * 1.4 + 28).clamp(48.0, 72.0);
         final headerHeight =
             8 + labelHeight + fieldHeight + 10 + presenceHeight + 14;
 
@@ -1738,6 +1821,12 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 ),
               ),
             ),
+            SliverToBoxAdapter(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 16),
+                child: _buildCompositionControls(),
+              ),
+            ),
             if (filteredPlayers.isEmpty)
               SliverToBoxAdapter(
                 child: Padding(
@@ -1759,26 +1848,6 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                           _playerTeamAssignments[player.id],
                         ),
                     ],
-                  ),
-                ),
-              ),
-            if (_playerTeamAssignments.isNotEmpty &&
-                _playerTeamAssignments.length == _selectedPlayerIds.length)
-              SliverToBoxAdapter(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-                  child: TeamAppearanceEditor(
-                    editableNames: false,
-                    type: _sessionType,
-                    names: _teamNames,
-                    colors: _teamColors,
-                    onNameChanged: (team, name) =>
-                        setState(() => _teamNames[teamKey(team)] = name),
-                    onColorChanged: (team, color) =>
-                        setState(() => _teamColors[teamKey(team)] = color),
-                    onReset: (team) => setState(() {
-                      _teamColors.remove(teamKey(team));
-                    }),
                   ),
                 ),
               ),
@@ -1822,6 +1891,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
               semanticsLabel: 'Marquer ${player.name} présent',
             ),
             style: TextButton.styleFrom(
+              minimumSize: const Size(48, 48),
               foregroundColor: context.colors.primary400,
               backgroundColor: context.colors.primary500.withValues(alpha: 0.1),
               shape: RoundedRectangleBorder(
@@ -1829,6 +1899,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
               ),
             ),
             onPressed: () {
+              if (!_canEdit) return;
               setState(() {
                 _selectedPlayerIds.add(player.id);
               });
@@ -1887,6 +1958,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                   visualDensity: VisualDensity.standard,
                 ),
                 onSelectionChanged: (newSelection) {
+                  if (!_canEdit) return;
                   setState(() {
                     if (newSelection.isEmpty) {
                       _playerTeamAssignments.remove(player.id);
@@ -1902,6 +1974,7 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
                 iconSize: 20,
                 tooltip: 'Retirer ${player.name} de la séance',
                 onPressed: () {
+                  if (!_canEdit) return;
                   setState(() {
                     _selectedPlayerIds.remove(player.id);
                     _playerTeamAssignments.remove(player.id);
@@ -1914,7 +1987,14 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+        padding: EdgeInsets.symmetric(
+          horizontal:
+              MediaQuery.sizeOf(context).width < 360 &&
+                  MediaQuery.textScalerOf(context).scale(15) > 22
+              ? 12
+              : 14,
+          vertical: 10,
+        ),
         decoration: BoxDecoration(
           color: team == 'A'
               ? context.colors.accent500.withValues(alpha: 0.05)
@@ -1952,52 +2032,87 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Row(
-                  children: [
-                    PlayerAvatar(
-                      source: player.avatarUrl,
-                      initial: player.name.isEmpty ? '?' : player.name[0],
-                      baseColor: avatarFg,
-                      backgroundColor: avatarBg,
-                      size: 36,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            player.name,
-                            style: const TextStyle(
-                              fontWeight: FontWeight.bold,
-                              fontSize: 15,
-                            ),
-                          ),
-                          if (player.nickname != null)
-                            Text(
-                              '« ${player.nickname} »',
-                              style: TextStyle(
-                                color: context.colors.foreground500,
-                                fontSize: 12,
-                              ),
-                            )
-                          else if (isSelected && team == null)
-                            Text(
-                              _sessionType == SessionType.tournament3
-                                  ? 'Choisir A, B ou C'
-                                  : 'Choisir A ou B',
-                              style: TextStyle(
-                                color: context.colors.warning,
-                                fontSize: 11,
-                                fontWeight: FontWeight.w500,
-                              ),
-                            ),
-                        ],
+                if (textScale > 22 && constraints.maxWidth < 340)
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      PlayerAvatar(
+                        source: player.avatarUrl,
+                        initial: player.name.isEmpty ? '?' : player.name[0],
+                        baseColor: avatarFg,
+                        backgroundColor: avatarBg,
+                        size: 36,
                       ),
-                    ),
-                    if (!stacked) controls,
-                  ],
-                ),
+                      const SizedBox(height: 8),
+                      Text(
+                        player.name,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                      if (player.nickname != null)
+                        Text(
+                          '« ${player.nickname} »',
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                      if (isSelected && team == null)
+                        Text(
+                          _sessionType == SessionType.tournament3
+                              ? 'Choisir A, B ou C'
+                              : 'Choisir A ou B',
+                          style: Theme.of(context).textTheme.bodySmall
+                              ?.copyWith(color: context.colors.warning),
+                        ),
+                    ],
+                  )
+                else
+                  Row(
+                    children: [
+                      PlayerAvatar(
+                        source: player.avatarUrl,
+                        initial: player.name.isEmpty ? '?' : player.name[0],
+                        baseColor: avatarFg,
+                        backgroundColor: avatarBg,
+                        size: 36,
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              player.name,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 15,
+                              ),
+                            ),
+                            if (player.nickname != null)
+                              Text(
+                                '« ${player.nickname} »',
+                                style: TextStyle(
+                                  color: context.colors.foreground500,
+                                  fontSize: 12,
+                                ),
+                              ),
+                            if (isSelected && team == null)
+                              Text(
+                                _sessionType == SessionType.tournament3
+                                    ? 'Choisir A, B ou C'
+                                    : 'Choisir A ou B',
+                                style: TextStyle(
+                                  color: context.colors.warning,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w500,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                      if (!stacked) controls,
+                    ],
+                  ),
                 if (stacked) ...[
                   const SizedBox(height: 8),
                   Align(alignment: Alignment.centerRight, child: controls),
@@ -2006,46 +2121,6 @@ class _NewSessionScreenState extends ConsumerState<_NewSessionForm> {
             );
           },
         ),
-      ),
-    );
-  }
-
-  Widget _buildTeamCounterBadge({
-    required BuildContext context,
-    required String label,
-    required Color color,
-    required Color textColor,
-  }) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 4),
-      decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.15),
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withValues(alpha: 0.4)),
-      ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Container(
-            width: 7,
-            height: 7,
-            decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-          ),
-          const SizedBox(width: 4),
-          Flexible(
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                label,
-                style: TextStyle(
-                  color: textColor,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 12.5,
-                ),
-              ),
-            ),
-          ),
-        ],
       ),
     );
   }

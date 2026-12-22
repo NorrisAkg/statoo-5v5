@@ -63,10 +63,7 @@ class _StubTeamNotifier extends TeamInfoNotifier {
   Future<TeamInfo?> build() async => const TeamInfo(id: 'g', name: 'FC Test');
 }
 
-Widget _buildTestApp({
-  bool dark = false,
-  double scale = 1.0,
-}) {
+Widget _buildTestApp({bool dark = false, double scale = 1.0}) {
   final service = SharedService(AppDatabase.instance);
   return ProviderScope(
     overrides: [
@@ -89,14 +86,25 @@ Widget _buildTestApp({
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       supportedLocales: const [Locale('fr', 'FR')],
       builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(scale),
-        ),
+        data: MediaQuery.of(context)
+            .copyWith(textScaler: TextScaler.linear(scale)),
         child: child!,
       ),
       home: const NewSessionScreen(),
     ),
   );
+}
+
+Future<void> _revealComposition(WidgetTester tester, Finder target) async {
+  if (target.evaluate().isEmpty) {
+    await tester.scrollUntilVisible(
+      target,
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+  }
+  await Scrollable.ensureVisible(tester.element(target), alignment: .5);
+  await tester.pumpAndSettle();
 }
 
 void main() {
@@ -118,6 +126,7 @@ void main() {
       await tester.tap(find.text('Continuer'));
       await tester.pumpAndSettle();
 
+      await _revealComposition(tester, find.text('Asffhb'));
       final nameRect = tester.getRect(find.text('Asffhb'));
       final presentBtnRect = tester.getRect(
         find.widgetWithText(TextButton, 'Présent').first,
@@ -127,8 +136,7 @@ void main() {
       expect(
         (nameRect.center.dy - presentBtnRect.center.dy).abs(),
         lessThan(14.0),
-        reason:
-            'Le bouton + Présent doit être sur la même ligne horizontale que le nom du joueur sur un écran 393dp',
+        reason: 'Le bouton + Présent doit être sur la même ligne horizontale que le nom du joueur sur un écran 393dp',
       );
     },
   );
@@ -146,9 +154,11 @@ void main() {
       await tester.tap(find.text('Continuer'));
       await tester.pumpAndSettle();
 
+      await _revealComposition(tester, find.text('Asffhb'));
       await tester.tap(find.widgetWithText(TextButton, 'Présent').first);
       await tester.pumpAndSettle();
 
+      await _revealComposition(tester, find.text('Asffhb'));
       final nameRect = tester.getRect(find.text('Asffhb'));
       final segmentedRect = tester.getRect(
         find.byType(SegmentedButton<String>).first,
@@ -157,8 +167,7 @@ void main() {
       expect(
         (nameRect.center.dy - segmentedRect.center.dy).abs(),
         lessThan(18.0),
-        reason:
-            'Le sélecteur A/B doit rester sur la même ligne que le nom court sur un écran 393dp',
+        reason: 'Le sélecteur A/B doit rester sur la même ligne que le nom court sur un écran 393dp',
       );
     },
   );
@@ -176,14 +185,14 @@ void main() {
       await tester.tap(find.text('Continuer'));
       await tester.pumpAndSettle();
 
+      await _revealComposition(tester, find.text('Rechercher un joueur'));
       final labelRect = tester.getRect(find.text('Rechercher un joueur'));
       final textFieldRect = tester.getRect(find.byType(TextField));
 
       expect(
         labelRect.bottom,
         lessThanOrEqualTo(textFieldRect.top + 2.0),
-        reason:
-            'Le label "Rechercher un joueur" doit être au-dessus du champ et non à cheval sur la bordure supérieure',
+        reason: 'Le label "Rechercher un joueur" doit être au-dessus du champ et non à cheval sur la bordure supérieure',
       );
     },
   );
@@ -204,8 +213,7 @@ void main() {
       expect(
         find.text('Nouveau joueur'),
         findsOneWidget,
-        reason:
-            "Le bouton Nouveau joueur doit afficher un libellé visible plutôt qu'une icône isolée dans le vide",
+        reason: "Le bouton Nouveau joueur doit afficher un libellé visible plutôt qu'une icône isolée dans le vide",
       );
     },
   );
@@ -225,8 +233,13 @@ void main() {
       await tester.tap(find.text('Continuer'));
       await tester.pumpAndSettle();
 
-      final initialTitleRect = tester.getRect(find.text('Composition des équipes'));
-      final initialLabelRect = tester.getRect(find.text('Rechercher un joueur'));
+      await _revealComposition(tester, find.text('Rechercher un joueur'));
+      final initialTitleRect = tester.getRect(
+        find.text('Composition des équipes'),
+      );
+      final initialLabelRect = tester.getRect(
+        find.text('Rechercher un joueur'),
+      );
 
       // Scroller vers le bas de 350 pixels
       await tester.drag(find.byType(Scrollable).first, const Offset(0, -350));

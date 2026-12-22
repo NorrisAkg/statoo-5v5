@@ -117,7 +117,7 @@ Widget fixture(
   );
 }
 
-Future<void> visibleTap(WidgetTester tester, Finder finder) async {
+Future<void> reveal(WidgetTester tester, Finder finder) async {
   if (finder.evaluate().isEmpty) {
     await tester.scrollUntilVisible(
       finder,
@@ -127,6 +127,10 @@ Future<void> visibleTap(WidgetTester tester, Finder finder) async {
   }
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
+}
+
+Future<void> visibleTap(WidgetTester tester, Finder finder) async {
+  await reveal(tester, finder);
   await tester.tap(finder);
   await tester.pumpAndSettle();
 }
@@ -432,7 +436,7 @@ void main() {
                 await visibleTap(tester, find.text('Tournoi (3 équipes)'));
               }
               await visibleTap(tester, find.text('Continuer'));
-              await tester.ensureVisible(find.text(longName));
+              await reveal(tester, find.text(longName));
               await tester.ensureVisible(
                 find.widgetWithText(TextButton, 'Présent').last,
               );

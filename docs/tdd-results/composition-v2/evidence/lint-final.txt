@@ -1,0 +1,700 @@
+Computing fixes in mobile...
+Applying fixes...
+
+lib/core/router/app_scaffold.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/core/theme/app_colors.dart
+  deprecated_member_use - 1 fix
+
+lib/core/theme/app_theme.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/core/theme/theme_provider.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/adaptive_bottom_navigation.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/adaptive_row.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_bar_subtitle.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_card.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_error_state.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_form_dialog.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_step_title.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/app_toast.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/browser_app_frame.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/focus_ring.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/core/widgets/initial_avatar.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/labeled_field.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/player_avatar.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/primary_button.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/responsive_grid.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/soccer_shoe_icon.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/status_badge.dart
+  deprecated_member_use - 1 fix
+
+lib/core/widgets/stepper3.dart
+  deprecated_member_use - 1 fix
+
+lib/features/finance/presentation/finances_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/finance/presentation/financial_member_card.dart
+  deprecated_member_use - 1 fix
+
+lib/features/finance/presentation/financial_point_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/home/presentation/home_bento.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/home/presentation/home_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/home/presentation/home_session_result.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/onboarding/presentation/group_entry_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/onboarding/presentation/onboarding_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/onboarding/presentation/splash_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/players/presentation/edit_player_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/players/presentation/new_player_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/players/presentation/player_badges_section.dart
+  deprecated_member_use - 1 fix
+
+lib/features/players/presentation/player_chemistry_card.dart
+  deprecated_member_use - 1 fix
+
+lib/features/players/presentation/player_detail_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/players/presentation/players_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/ranking/presentation/form_pills_row.dart
+  deprecated_member_use - 1 fix
+
+lib/features/ranking/presentation/mvp_rules_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/ranking/presentation/ranking_podium.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/ranking/presentation/standings_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/sessions/presentation/add_late_players_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  empty_statements - 1 fix
+  unnecessary_unawaited - 1 fix
+
+lib/features/sessions/presentation/composition_overview.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/goal_attribution_sheet.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/live_stats_panel.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/sessions/presentation/live_terrain_scoreboard.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/match_events_timeline.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/match_mvp_card.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/match_summary_poster.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/sessions/presentation/new_session_screen.dart
+  curly_braces_in_flow_control_structures - 4 fixes
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  empty_statements - 1 fix
+  unnecessary_lambdas - 1 fix
+  unnecessary_unawaited - 2 fixes
+
+lib/features/sessions/presentation/player_discipline_sheet.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/session_celebration.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/session_detail_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  empty_statements - 2 fixes
+  unnecessary_unawaited - 3 fixes
+
+lib/features/sessions/presentation/session_header.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/sessions/presentation/session_team_colors.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/sessions_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/sessions/presentation/team_appearance_editor.dart
+  deprecated_member_use - 1 fix
+
+lib/features/sessions/presentation/team_tab_pill.dart
+  deprecated_member_use - 1 fix
+
+lib/features/settings/presentation/collective_access_section.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/settings/presentation/confirm_replacement.dart
+  deprecated_member_use - 1 fix
+
+lib/features/settings/presentation/financial_defaults_section.dart
+  curly_braces_in_flow_control_structures - 1 fix
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/settings/presentation/mvp_weights_section.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/settings/presentation/preferences_section.dart
+  unused_element_parameter - 1 fix
+
+lib/features/settings/presentation/settings_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/application/shared_providers.dart
+  implicit_call_tearoffs - 3 fixes
+
+lib/features/shared/domain/registration_members.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/shared/presentation/add_manager_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/decision_details.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/readonly_invite_section.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/recovery_confirmation_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/recovery_request_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/shared_group_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/shared/presentation/widgets/password_complexity_indicator.dart
+  deprecated_member_use - 1 fix
+
+lib/features/stats/presentation/group_records_section.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/stats/presentation/stats_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/team/presentation/add_team_players_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/team/presentation/create_team_screen.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/features/team/presentation/team_switcher_bottom_sheet.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+lib/main.dart
+  deprecated_member_use - 3 fixes
+  directives_ordering - 1 fix
+
+pubspec.yaml
+  missing_dependency - 1 fix
+
+test/accessibility/commands_test.dart
+  deprecated_member_use - 2 fixes
+  directives_ordering - 1 fix
+
+test/accessibility/focus_ring_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/accessibility/v2_avatar_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  prefer_const_constructors - 1 fix
+
+test/accessibility/v2_home_sync_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/accessibility/v2_large_text_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/core/data/database_audit_fixes_test.dart
+  cast_nullable_to_non_nullable - 1 fix
+
+test/core/media/player_photo_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/core/shared_network_error_test.dart
+  avoid_types_on_closure_parameters - 2 fixes
+
+test/core/theme/contrast_test.dart
+  avoid_multiple_declarations_per_line - 1 fix
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/core/theme/design_system_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/core/widgets/app_form_dialog_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/core/widgets/app_toast_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  empty_statements - 1 fix
+  unnecessary_unawaited - 1 fix
+
+test/design/browser_app_frame_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/design/layout_audit_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/design/navigation_responsive_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/design/small_screen_responsive_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/finance/finance_group_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/finance/finance_test.dart
+  directives_ordering - 1 fix
+
+test/features/finance/finances_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/finance/financial_point_compact_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/finance/financial_point_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/finance/opening_calendar_date_test.dart
+  avoid_redundant_argument_values - 1 fix
+
+test/features/home/home_bento_data_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/home_result_layout_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/home_scorers_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/home_tiles_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/home_v2_lot1_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/latest_session_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/mvp_badge_layout_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/home/player_of_the_month_card_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/onboarding/group_entry_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/onboarding/onboarding_direct_home_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/onboarding/onboarding_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/players/new_player_bottom_sheet_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/players/player_badges_test.dart
+  avoid_redundant_argument_values - 13 fixes
+
+test/features/players/player_detail_screen_test.dart
+  deprecated_member_use - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/players/player_fun_widgets_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  prefer_const_constructors - 1 fix
+  prefer_int_literals - 1 fix
+
+test/features/players/player_permissions_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/players/players_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/players/players_v2_lot4_test.dart
+  avoid_redundant_argument_values - 2 fixes
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/ranking/mvp_tab_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/ranking/player_form_test.dart
+  avoid_redundant_argument_values - 2 fixes
+
+test/features/ranking/podium_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/ranking/ranking_stats_v2_lot5_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/ranking/standings_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/celebration_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/composition_v2_test.dart
+  curly_braces_in_flow_control_structures - 16 fixes
+  deprecated_member_use - 2 fixes
+  directives_ordering - 1 fix
+  prefer_if_elements_to_conditional_expressions - 1 fix
+
+test/features/sessions/goal_attribution_sheet_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/live_header_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  unnecessary_underscores - 1 fix
+
+test/features/sessions/live_picker_dialog_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/live_stats_action_row_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/live_stats_panel_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/live_stats_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/live_terrain_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/match_events_timeline_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/match_mvp_test.dart
+  avoid_redundant_argument_values - 4 fixes
+
+test/features/sessions/match_summary_poster_test.dart
+  avoid_redundant_argument_values - 1 fix
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+  prefer_int_literals - 1 fix
+
+test/features/sessions/new_session_active_draft_guard_test.dart
+  deprecated_member_use - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/new_session_design_test.dart
+  deprecated_member_use - 2 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/new_session_screen_test.dart
+  deprecated_member_use - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/player_discipline_sheet_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/preparation_v2_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/session_celebration_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/session_detail_kebab_menu_test.dart
+  deprecated_member_use - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/session_detail_responsive_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/session_detail_screen_test.dart
+  deprecated_member_use - 5 fixes
+  directives_ordering - 1 fix
+
+test/features/sessions/session_header_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/session_permissions_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/sessions_v2_lot3_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/sport_close_continuation_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/sport_flow_v2_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/sessions/team_appearance_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/settings/collective_access_section_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/settings/home_preferences_test.dart
+  directives_ordering - 1 fix
+
+test/features/settings/settings_shared_group_tile_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/collective_access_test.dart
+  cast_nullable_to_non_nullable - 1 fix
+  curly_braces_in_flow_control_structures - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/decision_details_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/group_entry_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/lifecycle_sync_test.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/shared/manager_access_test.dart
+  directives_ordering - 1 fix
+
+test/features/shared/manager_validation_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/presentation/join_mode_selector_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/presentation/password_complexity_indicator_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/presentation/recovery_sheets_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/presentation/shared_group_recovery_link_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/readonly_invite_section_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/readonly_join_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/recovery_and_manager_validation_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/shared_decisions_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/shared_group_screen_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/shared_group_validation_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/stats/group_records_test.dart
+  avoid_redundant_argument_values - 1 fix
+
+test/features/stats/pack_c_widgets_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/add_team_players_scroll_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/create_team_restore_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/create_team_short_name_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/short_name_test.dart
+  curly_braces_in_flow_control_structures - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/team_switcher_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/team_test.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/support/composition_test_actions.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+test/support/field_labels.dart
+  deprecated_member_use - 1 fix
+  directives_ordering - 1 fix
+
+395 fixes made in 181 files.

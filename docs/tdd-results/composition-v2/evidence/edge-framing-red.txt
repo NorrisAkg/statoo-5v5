@@ -1,0 +1,112 @@
+00:00 +0: loading /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: CO08 empty composition and touch targets are explicit
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Tous les présents sont affectés": [
+            Text("Tous les présents sont affectés", debugLabel: (englishLike bodyMedium
+2021).merge(unknown), inherit: false, color: Color(alpha: 1.0000, red: 0.0588, green: 0.0902, blue:
+0.1647, colorSpace: ColorSpace.sRGB), family: Poppins_regular, familyFallback: [Poppins], size:
+14.0, weight: 400, letterSpacing: 0.3, baseline: alphabetic, height: 1.4x, leadingDistribution:
+even, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart:755:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart line 755
+The test description was:
+  CO08 empty composition and touch targets are explicit
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: CO08 empty composition and touch targets are explicit [E]
+  Test failed. See exception logs above.
+  The test description was: CO08 empty composition and touch targets are explicit
+
+00:02 +0 -1: CO08 fifteen players recommendation keeps whole words at large text
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 85 pixels on the right.
+
+The relevant error-causing widget was:
+  Row
+  Row:file:///tmp/statoo-composition-framing-red/mobile/lib/features/sessions/presentation/new_session_screen.dart:1328:20
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#d96a0 relayoutBoundary=up9 OVERFLOWING:
+  creator: Row ← Padding ← DecoratedBox ← Container ← Column ← Column ← RepaintBoundary ←
+    IndexedSemantics ← _SelectionKeepAlive ← NotificationListener<KeepAliveNotification> ← KeepAlive ←
+    AutomaticKeepAlive ← ⋯
+  parentData: offset=Offset(15.0, 13.0) (can use size)
+  constraints: BoxConstraints(0.0<=w<=258.0, 0.0<=h<=Infinity)
+  size: Size(258.0, 1804.0)
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(0.1, 80.4, 7.3, 119.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 120.4, 18.3, 159.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 160.4, 18.3, 199.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 200.4, 17.7, 239.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 240.4, 18.3, 279.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 280.4, 10.8, 319.6, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.1, 320.4, 15.0, 359.6, TextDirection.ltr)
+          ]
+   Which: has length of <7>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart:768:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart line 768
+The test description was:
+  CO08 fifteen players recommendation keeps whole words at large text
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -2: CO08 fifteen players recommendation keeps whole words at large text [E]
+  Test failed. See exception logs above.
+  The test description was: CO08 fifteen players recommendation keeps whole words at large text
+
+00:04 +0 -2: (tearDownAll)
+00:04 +0 -2: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart: CO08 empty composition and touch targets are explicit
+  /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart: CO08 fifteen players recommendation keeps whole words at large text

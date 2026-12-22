@@ -20,6 +20,7 @@ import 'package:statoo/features/shared/application/shared_providers.dart';
 import 'package:statoo/features/shared/data/shared_service.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
 
+import '../../support/composition_test_actions.dart';
 import '../../support/field_labels.dart';
 
 class _MockPlayersNotifier extends PlayersNotifier {
@@ -389,7 +390,7 @@ void main() {
         expect(find.text('À placer: 1'), findsOneWidget);
 
         // Now test "Tirer au sort"
-        await tester.tap(find.text('Tirer au sort'));
+        await drawComposition(tester);
         await tester.pumpAndSettle();
 
         // Both players should now be assigned (one to A, one to B)
@@ -475,7 +476,7 @@ void main() {
       expect(find.text('À placer: 3'), findsOneWidget);
 
       // Random draw assigns them to A and B
-      await tester.tap(find.text('Tirer au sort'));
+      await drawComposition(tester);
       await tester.pumpAndSettle();
       expect(find.text('À placer: 3'), findsNothing);
 
@@ -501,7 +502,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Tout cocher'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Tirer au sort'));
+    await drawComposition(tester);
     await tester.pumpAndSettle();
     final names = sessionTeamNames
         .where((name) => find.text(name).evaluate().isNotEmpty)
@@ -530,7 +531,7 @@ void main() {
       expect(find.byKey(const ValueKey('team-name-A')), findsNothing);
       await tester.tap(find.text('Tout cocher'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Tirer au sort'));
+      await drawComposition(tester);
       await tester.pumpAndSettle();
       final submit = find.widgetWithText(PrimaryButton, 'Débuter la séance');
       expect(tester.widget<PrimaryButton>(submit).onPressed, isNotNull);
@@ -539,6 +540,12 @@ void main() {
           .where((name) => find.text(name).evaluate().isNotEmpty)
           .toList();
       expect(drawnNames, hasLength(2));
+      await tester.ensureVisible(find.text('Couleurs des équipes'));
+      await tester.tap(find.text('Couleurs des équipes'));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(
+        find.byKey(const ValueKey('team-color-A-Orange')),
+      );
       await tester.tap(find.byKey(const ValueKey('team-color-A-Orange')));
       await tester.pump();
       expect(tester.widget<PrimaryButton>(submit).onPressed, isNull);
@@ -546,7 +553,13 @@ void main() {
       await tester.pump();
       expect(tester.widget<PrimaryButton>(submit).onPressed, isNotNull);
       for (final name in drawnNames) {
-        expect(find.text(name), findsOneWidget);
+        expect(
+          find.descendant(
+            of: find.byKey(const ValueKey('composition-overview')),
+            matching: find.text(name),
+          ),
+          findsOneWidget,
+        );
       }
     },
   );

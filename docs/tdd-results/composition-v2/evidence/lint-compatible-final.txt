@@ -1,0 +1,53 @@
+Computing fixes in mobile...
+Applying fixes...
+
+lib/features/settings/presentation/financial_defaults_section.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/shared/domain/registration_members.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+test/features/finance/finance_test.dart
+  directives_ordering - 1 fix
+
+test/features/home/latest_session_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/composition_v2_test.dart
+  curly_braces_in_flow_control_structures - 1 fix
+  prefer_if_elements_to_conditional_expressions - 1 fix
+
+test/features/sessions/live_header_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/live_picker_dialog_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/live_stats_action_row_test.dart
+  directives_ordering - 1 fix
+
+test/features/sessions/live_stats_panel_test.dart
+  directives_ordering - 1 fix
+
+test/features/settings/home_preferences_test.dart
+  directives_ordering - 1 fix
+
+test/features/shared/collective_access_test.dart
+  curly_braces_in_flow_control_structures - 1 fix
+  directives_ordering - 1 fix
+
+test/features/shared/lifecycle_sync_test.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+  directives_ordering - 1 fix
+
+test/features/shared/manager_access_test.dart
+  directives_ordering - 1 fix
+
+test/features/team/short_name_test.dart
+  curly_braces_in_flow_control_structures - 1 fix
+  directives_ordering - 1 fix
+
+test/features/team/team_test.dart
+  directives_ordering - 1 fix
+
+21 fixes made in 15 files.

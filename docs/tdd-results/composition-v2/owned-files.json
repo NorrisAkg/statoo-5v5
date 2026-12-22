@@ -1,0 +1,12 @@
+[
+  "mobile/lib/features/sessions/presentation/new_session_screen.dart",
+  "mobile/lib/features/sessions/presentation/composition_overview.dart",
+  "mobile/test/features/sessions/composition_v2_test.dart",
+  "mobile/test/features/sessions/new_session_screen_test.dart",
+  "mobile/test/features/sessions/preparation_v2_test.dart",
+  "mobile/test/features/sessions/new_session_active_draft_guard_test.dart",
+  "mobile/test/support/composition_test_actions.dart",
+  "mobile/test/features/sessions/new_session_design_test.dart",
+  "mobile/test/support/v2_layout_fixtures.dart",
+  "mobile/test/accessibility/commands_test.dart"
+]

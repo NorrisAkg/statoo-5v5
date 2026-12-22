@@ -1,0 +1,1631 @@
+00:00 +0: loading /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart
+00:00 +0: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen A11Y004 ajout tardif 320.0×568.0 texte 1.0 clavier 0.0 tournoi false
+00:03 +0 -1: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=1.0 dark=false
+
+00:03 +1 -1: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:04 +1 -1: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -2: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:04 +1 -2: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=1.0 dark=true
+
+00:04 +2 -2: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:05 +3 -2: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:05 +3 -2: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +3 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:05 +3 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=1.3 dark=false
+
+00:05 +4 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:06 +5 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD01 sans séance active la séance démarre immédiatement
+00:06 +6 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 dates rapides réelles, heure conservée et fin année
+00:06 +7 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 dates rapides réelles, heure conservée et fin année
+00:07 +7 -3: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +7 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 dates rapides réelles, heure conservée et fin année
+00:07 +7 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=1.3 dark=true
+
+00:07 +8 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD02 avec séance active : bandeau et bouton « Enregistrer en brouillon »
+00:07 +9 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD02 avec séance active : bandeau et bouton « Enregistrer en brouillon »
+00:07 +10 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD02 avec séance active : bandeau et bouton « Enregistrer en brouillon »
+00:07 +11 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD02 avec séance active : bandeau et bouton « Enregistrer en brouillon »
+00:07 +12 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_active_draft_guard_test.dart: GRD02 avec séance active : bandeau et bouton « Enregistrer en brouillon »
+00:07 +13 -4: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +13 -5: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:08 +13 -5: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=2.0 dark=false
+
+00:08 +14 -5: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:08 +15 -5: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:09 +15 -5: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +15 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:09 +15 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=320.0 scale=2.0 dark=true
+
+00:09 +16 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:09 +17 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 commandes composition 48dp et Poppins sombre=false
+00:09 +18 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:09 +19 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:09 +20 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:09 +21 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:10 +22 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:10 +23 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:10 +24 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:11 +25 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=false
+00:11 +26 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+00:11 +27 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+00:11 +28 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+00:12 +29 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+00:12 +30 -6: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "1/4 présents": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:297:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart line 297
+The test description was:
+  V2 reprise d’un seul joueur : libellé singulier réel
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +30 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=true
+00:12 +30 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise d’un seul joueur : libellé singulier réel [E]
+  Test failed. See exception logs above.
+  The test description was: V2 reprise d’un seul joueur : libellé singulier réel
+
+00:12 +31 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.0 dark=true
+00:12 +32 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:13 +33 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:13 +34 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:13 +35 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:13 +36 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:14 +36 -7: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +36 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:14 +36 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=393.0 scale=1.3 dark=false
+
+00:14 +37 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:14 +38 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:14 +39 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:15 +40 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:15 +40 -8: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +40 -9: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:15 +40 -9: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=393.0 scale=1.3 dark=true
+
+00:15 +41 -9: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:15 +41 -9: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise réelle sans affectation historique ni démarrage
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "3/4 présents": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:333:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart line 333
+The test description was:
+  V2 reprise réelle sans affectation historique ni démarrage
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +41 -10: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:15 +41 -10: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise réelle sans affectation historique ni démarrage [E]
+  Test failed. See exception logs above.
+  The test description was: V2 reprise réelle sans affectation historique ni démarrage
+
+00:15 +42 -10: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:16 +42 -10: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +42 -11: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:16 +42 -11: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=393.0 scale=2.0 dark=false
+
+00:16 +43 -11: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:16 +44 -11: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+00:17 +45 -11: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Asffhb": []" (used in a call to "getTopLeft()") could not
+find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getTopLeft (package:flutter_test/src/controller.dart:1962:12)
+#2      WidgetController.getRect (package:flutter_test/src/controller.dart:2346:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart:121:31)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present
+  sur une seule ligne horizontale
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +45 -12: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+00:17 +45 -12: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale [E]
+  Test failed. See exception logs above.
+  The test description was: Etape 2 Composition (393dp, scale 1.0) : les cartes joueurs affichent le nom et le bouton Present sur une seule ligne horizontale
+
+00:17 +45 -12: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +45 -13: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+00:17 +45 -13: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=393.0 scale=2.0 dark=true
+
+00:17 +46 -13: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+00:17 +47 -13: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+00:18 +48 -13: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.isEmpty (dart:core/iterable.dart:560:33)
+#4      Iterable.isNotEmpty (dart:core/iterable.dart:572:27)
+#5      _reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:145:25)
+#6      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:369:15)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  V2 confirmation conserve recherche et affectations communes accept=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +48 -14: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=false
+00:18 +48 -14: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 confirmation conserve recherche et affectations communes accept=false
+
+00:18 +49 -14: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=false
+00:18 +49 -14: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : un joueur selectionne au nom court garde les boutons A/B sur la meme ligne
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1855:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:847:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:794:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1077:31)
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart:149:20)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  Etape 2 Composition (393dp, scale 1.0) : un joueur selectionne au nom court garde les boutons A/B
+  sur la meme ligne
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +49 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=false
+00:18 +49 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition (393dp, scale 1.0) : un joueur selectionne au nom court garde les boutons A/B sur la meme ligne [E]
+  Test failed. See exception logs above.
+  The test description was: Etape 2 Composition (393dp, scale 1.0) : un joueur selectionne au nom court garde les boutons A/B sur la meme ligne
+
+00:19 +50 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=false
+00:19 +51 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:19 +52 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:19 +53 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:20 +54 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:20 +54 -15: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : le label Rechercher un joueur est place au-dessus du TextField sans chevaucher sa bordure
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Rechercher un joueur": []" (used in a call to "getTopLeft()")
+could not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getTopLeft (package:flutter_test/src/controller.dart:1962:12)
+#2      WidgetController.getRect (package:flutter_test/src/controller.dart:2346:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart:179:32)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Etape 2 Composition : le label Rechercher un joueur est place au-dessus du TextField sans
+  chevaucher sa bordure
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +54 -16: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:20 +54 -16: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : le label Rechercher un joueur est place au-dessus du TextField sans chevaucher sa bordure [E]
+  Test failed. See exception logs above.
+  The test description was: Etape 2 Composition : le label Rechercher un joueur est place au-dessus du TextField sans chevaucher sa bordure
+
+00:20 +55 -16: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:20 +56 -16: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+00:20 +57 -16: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.isEmpty (dart:core/iterable.dart:560:33)
+#4      Iterable.isNotEmpty (dart:core/iterable.dart:572:27)
+#5      _reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:145:25)
+#6      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:369:15)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  V2 confirmation conserve recherche et affectations communes accept=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +57 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=true
+00:20 +57 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation conserve recherche et affectations communes accept=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 confirmation conserve recherche et affectations communes accept=true
+
+00:21 +58 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.0 dark=true
+00:21 +59 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:21 +60 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:21 +61 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:21 +62 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:22 +63 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:22 +63 -17: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +63 -18: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:22 +63 -18: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=1280.0 scale=1.3 dark=false
+
+00:22 +64 -18: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:22 +65 -18: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+00:23 +66 -18: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Rechercher un joueur": []" (used in a call to "getTopLeft()")
+could not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getTopLeft (package:flutter_test/src/controller.dart:1962:12)
+#2      WidgetController.getRect (package:flutter_test/src/controller.dart:2346:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart:229:39)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles
+  en haut
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +66 -19: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+00:23 +66 -19: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_design_test.dart: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut [E]
+  Test failed. See exception logs above.
+  The test description was: Etape 2 Composition : lors du scroll, le champ de recherche et son label restent bloques/epingles en haut
+
+00:23 +66 -19: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+00:23 +66 -19: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +66 -20: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+00:23 +66 -20: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=1280.0 scale=1.3 dark=true
+
+00:23 +66 -20: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "1/4 présents": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:421:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart line 421
+The test description was:
+  V2 décision unique du dialogue accept=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +66 -21: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen A11Y004 ajout tardif : le clavier garde le focus (texte 1.0)
+00:23 +66 -21: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=false [E]
+  Test failed. See exception logs above.
+  The test description was: V2 décision unique du dialogue accept=false
+
+00:23 +67 -21: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+00:23 +68 -21: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+00:23 +69 -21: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +69 -22: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=true
+00:23 +69 -22: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+
+00:24 +69 -22: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "3/4 présents": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart:421:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart line 421
+The test description was:
+  V2 décision unique du dialogue accept=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +69 -23: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen UX06-03 SG can compose teams without creating members
+00:24 +69 -23: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 décision unique du dialogue accept=true [E]
+  Test failed. See exception logs above.
+  The test description was: V2 décision unique du dialogue accept=true
+
+00:24 +70 -23: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=false width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +70 -24: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée group ne remplace pas les choix
+00:24 +70 -24: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=false width=1280.0 scale=2.0 dark=true
+
+00:24 +71 -24: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée group ne remplace pas les choix
+00:24 +72 -24: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée group ne remplace pas les choix
+00:25 +73 -24: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:25 +73 -25: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen Checking player as present does not automatically assign team
+00:25 +73 -25: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=1.0 dark=false
+
+00:26 +74 -25: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen Checking player as present does not automatically assign team
+00:26 +74 -25: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +74 -26: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen Checking player as present does not automatically assign team
+00:26 +74 -26: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=1.0 dark=true
+
+00:26 +75 -26: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée roster ne remplace pas les choix
+00:27 +75 -26: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +75 -27: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée roster ne remplace pas les choix
+00:27 +75 -27: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=1.3 dark=false
+
+00:27 +76 -27: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen Search filters player list by name or nickname
+00:27 +77 -27: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +77 -28: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation périmée archived ne remplace pas les choix
+00:27 +77 -28: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=1.3 dark=true
+
+00:27 +78 -28: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: NewSessionScreen Toggle all presence checks and unchecks all players
+00:27 +79 -28: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=false
+00:28 +80 -28: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +80 -29: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: tournament displays three stable club names
+00:28 +80 -29: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=2.0 dark=false
+
+00:28 +81 -29: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: tournament displays three stable club names
+00:29 +82 -29: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=true
+00:29 +83 -29: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +83 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: creation assigns club names without inputs and keeps color validation
+00:29 +83 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=320.0 scale=2.0 dark=true
+
+00:29 +84 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/new_session_screen_test.dart: creation assigns club names without inputs and keeps color validation
+00:30 +85 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.0 dark=false
+00:30 +86 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=false brouillon=false
+00:30 +87 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.0 dark=true
+00:31 +88 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.0 dark=true
+00:31 +89 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=true brouillon=false
+00:31 +90 -30: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +90 -31: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 reprise puis tirage et validation conservés tournoi=true brouillon=true
+00:32 +90 -31: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=393.0 scale=1.3 dark=false
+
+00:32 +91 -31: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +91 -32: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=false
+00:32 +91 -32: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=393.0 scale=1.3 dark=true
+
+00:33 +91 -32: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +91 -33: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=false
+00:33 +91 -33: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=393.0 scale=2.0 dark=false
+
+00:33 +92 -33: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 confirmation lisible à 320/200 sombre=true
+00:33 +93 -33: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +93 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.0 false
+00:33 +93 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=393.0 scale=2.0 dark=true
+
+00:34 +94 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.0 dark=false
+00:34 +95 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.0 dark=false
+00:35 +96 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 1.3 false
+00:35 +97 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.0 dark=true
+00:35 +98 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.0 dark=true
+00:36 +99 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 2.0 false
+00:36 +100 -34: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:36 +100 -35: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 320.0 2.0 true
+00:36 +100 -35: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=1280.0 scale=1.3 dark=false
+
+00:36 +101 -35: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.3 dark=true
+00:37 +102 -35: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +102 -36: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.0 true
+00:37 +102 -36: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=1280.0 scale=1.3 dark=true
+
+00:37 +103 -36: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +103 -37: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.3 false
+00:37 +103 -37: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=1280.0 scale=2.0 dark=false
+
+00:38 +104 -37: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:323:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO01 full composition tour=true width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +104 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 1.3 true
+00:38 +104 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=true width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO01 full composition tour=true width=1280.0 scale=2.0 dark=true
+
+00:38 +105 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO02 draw includes selected outside search tour=false
+00:38 +106 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO02 draw includes selected outside search tour=false
+00:39 +107 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 393.0 2.0 true
+00:39 +108 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO02 draw includes selected outside search tour=true
+00:39 +109 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO02 draw includes selected outside search tour=true
+00:39 +110 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.0 true
+00:40 +111 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision cancel
+00:41 +112 -38: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision cancel
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 draw decision cancel
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +112 -39: /tmp/statoo-composition-green/mobile/test/features/sessions/preparation_v2_test.dart: V2 préparation cadrée 1440.0 1.3 true
+00:41 +112 -39: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision cancel [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 draw decision cancel
+
+00:41 +113 -39: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision confirm
+00:42 +114 -39: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision confirm
+00:42 +115 -39: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision confirm
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 draw decision confirm
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:42 +115 -40: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision confirm [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 draw decision confirm
+
+00:42 +115 -40: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision barrier
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 draw decision barrier
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +115 -41: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 draw decision barrier [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 draw decision barrier
+
+00:44 +115 -41: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision cancel
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 clear decision cancel
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +115 -42: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision cancel [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 clear decision cancel
+
+00:45 +115 -42: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision confirm
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 clear decision confirm
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +115 -43: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision confirm [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 clear decision confirm
+
+00:46 +115 -43: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision barrier
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:413:9)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 clear decision barrier
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +115 -44: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 clear decision barrier [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 clear decision barrier
+
+00:47 +115 -44: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 first decision wins cancel=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:457:7)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 first decision wins cancel=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +115 -45: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 first decision wins cancel=false [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 first decision wins cancel=false
+
+00:48 +115 -45: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 first decision wins cancel=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:457:7)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 first decision wins cancel=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:49 +115 -46: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 first decision wins cancel=true [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 first decision wins cancel=true
+
+00:49 +115 -46: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed group
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:487:7)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 pending decision discards changed group
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +115 -47: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed group [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 pending decision discards changed group
+
+00:51 +115 -47: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed permission
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:487:7)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 pending decision discards changed permission
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:52 +115 -48: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed permission [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 pending decision discards changed permission
+
+00:52 +115 -48: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed players
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.dragUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2488:38)
+<asynchronous suspension>
+#3      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#4      WidgetController.scrollUntilVisible.<anonymous closure> (package:flutter_test/src/controller.dart:2438:7)
+<asynchronous suspension>
+#5      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#6      reveal (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:235:5)
+<asynchronous suspension>
+#7      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:250:3)
+<asynchronous suspension>
+#8      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:487:7)
+<asynchronous suspension>
+#9      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#10     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO03 pending decision discards changed players
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:53 +115 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO03 pending decision discards changed players [E]
+  Test failed. See exception logs above.
+  The test description was: CO03 pending decision discards changed players
+
+00:53 +115 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 minimum and unassigned explain disabled action
+00:53 +116 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 balance tour=false allow=false
+00:54 +117 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 balance tour=false allow=true
+00:54 +118 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 balance tour=true allow=false
+00:55 +119 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 balance tour=true allow=true
+00:56 +120 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO04 unavailable players explicit cleanup
+00:56 +121 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO05 active session loading is never assumed absent
+00:57 +122 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO05 active session error is never assumed absent
+00:57 +123 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO05 fresh active status and sticky draft wasActive=false
+00:57 +124 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO05 fresh active status and sticky draft wasActive=true
+00:58 +125 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 context changes before reference group
+00:59 +126 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 context changes before reference permission
+00:59 +127 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 context changes before reference players
+00:59 +128 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 one call immutable snapshot while saving
+01:00 +129 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 write completion does not navigate after group change
+01:00 +130 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 write completion does not navigate after page change
+01:01 +131 -49: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 reference error recoverable without technical details
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      submit (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:275:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:680:14)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  CO06 reference error recoverable without technical details
+════════════════════════════════════════════════════════════════════════════════════════════════════
+01:01 +131 -50: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 reference error recoverable without technical details [E]
+  Test failed. See exception logs above.
+  The test description was: CO06 reference error recoverable without technical details
+
+01:01 +131 -50: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 store error recoverable without technical details
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'composition-submit'>]: [
+  PrimaryButton-[<'composition-submit'>](dependencies: [InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b607c]]),
+]" derived an Offset (Offset(260.7, 856.5)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderSemanticsAnnotations#d6fbb relayoutBoundary=up10
+The hit test result at that offset is: HitTestResult(HitTestEntry<HitTestTarget>#3b1ba(TextSpan(debugLabel: ((englishLike bodyMedium 2021).merge(unknown)).copyWith, inherit: false, color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), family: Poppins_regular, familyFallback: [Poppins], size: 14.0, weight: 400, letterSpacing: 0.3, baseline: alphabetic, height: 1.4x, leadingDistribution: even, "Création impossible. Réessayez ; votre composition est conservée.")), RenderParagraph#33791@Offset(236.7, 10.5), RenderPadding#cb030@Offset(236.7, 24.5), RenderFlex#00701@Offset(236.7, 24.5), RenderWrap#22263@Offset(236.7, 24.5), RenderPadding#bb5ce@Offset(260.7, 24.5), RenderPadding#ef164@Offset(260.7, 24.5), _RenderInkFeatures#735ed@Offset(260.7, 24.5), RenderPhysicalModel#6a03b@Offset(260.7, 24.5), RenderPointerListener#068a7@Offset(260.7, 24.5), RenderSemanticsGestureHandler#bd285@Offset(260.7, 24.5), RenderSemanticsAnnotations#ec7f0@Offset(260.7, 24.5), RenderPositionedBox#d6a48@Offset(260.7, 24.5), RenderClipRect#048ee@Offset(260.7, 24.5), RenderOffstage#07167@Offset(260.7, 24.5), RenderConstrainedBox#43ff9@Offset(260.7, 24.5), RenderCustomMultiChildLayoutBox#abb67@Offset(260.7, 856.5), _RenderInkFeatures#e73c6@Offset(260.7, 856.5), RenderPhysicalModel#85503@Offset(260.7, 856.5), RenderSemanticsAnnotations#6de0a@Offset(260.7, 856.5), RenderRepaintBoundary#dd2a7@Offset(260.7, 856.5), RenderIgnorePointer#a711b@Offset(260.7, 856.5), RenderRepaintBoundary#c8c55@Offset(260.7, 856.5), RenderSemanticsAnnotations#2433d@Offset(260.7, 856.5), RenderOffstage#60507@Offset(260.7, 856.5), RenderSemanticsAnnotations#c23ed@Offset(260.7, 856.5), _RenderTheater#81d57@Offset(260.7, 856.5), RenderAbsorbPointer#c4793@Offset(260.7, 856.5), RenderPointerListener#0fb3f@Offset(260.7, 856.5), RenderSemanticsAnnotations#28b08@Offset(260.7, 856.5), RenderCustomPaint#a1414@Offset(260.7, 856.5), RenderSemanticsAnnotations#d297e@Offset(260.7, 856.5), RenderSemanticsAnnotations#14086@Offset(260.7, 856.5), RenderSemanticsAnnotations#40553@Offset(260.7, 856.5), RenderTapRegionSurface#fb7f6@Offset(260.7, 856.5), RenderSemanticsAnnotations#4b59a@Offset(260.7, 856.5), RenderSemanticsAnnotations#ac6ab@Offset(260.7, 856.5), RenderRepaintBoundary#7a998@Offset(260.7, 856.5), HitTestEntry<HitTestTarget>#bbf0a(_ReusableRenderView#1eed7), HitTestEntry<HitTestTarget>#b7609(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      tap (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:251:11)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:686:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#7      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Créée": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:687:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart line 687
+The test description was:
+  CO06 store error recoverable without technical details
+════════════════════════════════════════════════════════════════════════════════════════════════════
+01:02 +131 -51: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO06 store error recoverable without technical details [E]
+  Test failed. See exception logs above.
+  The test description was: CO06 store error recoverable without technical details
+
+01:02 +131 -51: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 roster state loading
+01:02 +132 -51: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 roster state error
+01:03 +133 -51: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 roster state empty
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing Aucun joueur: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart:712:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart line 712
+The test description was:
+  CO07 roster state empty
+════════════════════════════════════════════════════════════════════════════════════════════════════
+01:03 +133 -52: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 roster state empty [E]
+  Test failed. See exception logs above.
+  The test description was: CO07 roster state empty
+
+01:03 +133 -52: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 previous step preserves composition and search
+01:03 +134 -52: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 nickname does not hide unassigned status
+01:04 +135 -52: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO07 colors and names survive redraw and clear
+01:05 +136 -52: /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: (tearDownAll)
+01:05 +136 -52: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=false
+  /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=1.3 dark=true
+  /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=false
+  /tmp/statoo-composition-green/mobile/test/features/sessions/composition_v2_test.dart: CO01 full composition tour=false width=1280.0 scale=2.0 dark=true
+  ... and 48 more

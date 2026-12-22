@@ -1,0 +1,7 @@
+{
+  "workspace": true,
+  "full-final": true,
+  "build-final": true,
+  "startup-final": true,
+  "final-analysis": true
+}

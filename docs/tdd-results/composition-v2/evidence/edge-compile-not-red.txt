@@ -1,0 +1,26 @@
+00:00 +0: loading /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart
+lib/features/sessions/presentation/composition_overview.dart:106:26: Error: Not a constant expression.
+          style:Theme.of(context).textTheme.bodySmall,
+                         ^^^^^^^
+lib/features/sessions/presentation/composition_overview.dart:106:23: Error: Method invocation is not a constant expression.
+          style:Theme.of(context).textTheme.bodySmall,
+                      ^^
+lib/features/sessions/presentation/composition_overview.dart:106:35: Error: Not a constant expression.
+          style:Theme.of(context).textTheme.bodySmall,
+                                  ^^^^^^^^^
+00:00 +0 -1: loading /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart [E]
+  Failed to load "/tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart":
+  Compilation failed for testPath=/tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart: lib/features/sessions/presentation/composition_overview.dart:106:26: Error: Not a constant expression.
+            style:Theme.of(context).textTheme.bodySmall,
+                           ^^^^^^^
+  lib/features/sessions/presentation/composition_overview.dart:106:23: Error: Method invocation is not a constant expression.
+            style:Theme.of(context).textTheme.bodySmall,
+                        ^^
+  lib/features/sessions/presentation/composition_overview.dart:106:35: Error: Not a constant expression.
+            style:Theme.of(context).textTheme.bodySmall,
+                                    ^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart: loading /tmp/statoo-composition-framing-red/mobile/test/features/sessions/composition_v2_test.dart

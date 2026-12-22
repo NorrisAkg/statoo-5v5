@@ -87,14 +87,20 @@ Future<void> initializeV2Fonts() async {
     final bytes = await rootBundle.load(
       'assets/google_fonts/Poppins-${entry.value}.ttf',
     );
-    final loader = FontLoader('Poppins_${entry.key}');
-    loader.addFont(Future.value(bytes));
+    final loader = FontLoader('Poppins_${entry.key}')
+      ..addFont(Future.value(bytes));
     await loader.load();
   }
-  final remix = FontLoader('packages/remixicon/remix');
-  remix.addFont(rootBundle.load('packages/remixicon/fonts/remix.ttf'));
+  final remix = FontLoader('packages/remixicon/remix')
+    ..addFont(rootBundle.load('packages/remixicon/fonts/remix.ttf'));
   await remix.load();
+  // Native Material controls also need their shipped icon font under flutter_test.
+  final material = FontLoader('MaterialIcons')
+    ..addFont(rootBundle.load('fonts/MaterialIcons-Regular.otf'));
+  await material.load();
   AppTheme.darkTheme;
+  // Separate static getters register both themes; AppTheme has no receiver.
+  // ignore: cascade_invocations
   AppTheme.lightTheme;
   await GoogleFonts.pendingFonts();
 }

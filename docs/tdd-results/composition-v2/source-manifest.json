@@ -1,0 +1,15 @@
+{
+  "base": "5577815981695fb5dd6d6735585be92e14b5a43f",
+  "files": {
+    "mobile/lib/features/sessions/presentation/new_session_screen.dart": "83e2de70b6598a70423ce08d7f6ea5556ed0e5628d9609753846a97000e59ac5",
+    "mobile/lib/features/sessions/presentation/composition_overview.dart": "e5783a59c17896e3fb8bb7ff274a47aa9ad150ce2d817daf6e89308ae839d0de",
+    "mobile/test/features/sessions/composition_v2_test.dart": "eb433e6a3c9be8a0412685f615ac979e27c5891f4d43743d649c3d6c273fa3fd",
+    "mobile/test/features/sessions/new_session_screen_test.dart": "83e737fcfb467d75ff0ed938c2d6e12466af483b8be93faeb8cb86a659fc9dbb",
+    "mobile/test/features/sessions/preparation_v2_test.dart": "a8e8027cd200e0b50686a4760480b8cd85af88de3597c1a45035072418836fd2",
+    "mobile/test/features/sessions/new_session_active_draft_guard_test.dart": "64d29901cab574f0f541308356ae6166af14767961f0ec494acce31d69d2cc86",
+    "mobile/test/support/composition_test_actions.dart": "0587fec71d041e6d38dece57b2d69ee072ff83ebe0005b897c55fea1ec94a1db",
+    "mobile/test/features/sessions/new_session_design_test.dart": "eff677c75cba8edd7f3704140717016f250f99f6ec448a5dbbcb852206c44640",
+    "mobile/test/support/v2_layout_fixtures.dart": "d19f08b318eff59bea9540a00463ec3f71e2a8e8b911c0dc1b36261abf330177",
+    "mobile/test/accessibility/commands_test.dart": "cc15e16d0d58bc3e00d8350c2757722767953d80bd05381062912966299ef29a"
+  }
+}

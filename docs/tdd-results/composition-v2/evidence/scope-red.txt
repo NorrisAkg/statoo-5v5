@@ -1,0 +1,659 @@
+00:00 +0: loading /tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: CO09 connection service changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'A', 'b': 'B', 'c': 'A', 'd': 'B', 'e': 'B', 'f': 'A'}
+   Which: at location ['b'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection service changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -1: CO09 connection service changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection service changes during draw
+
+00:08 +0 -1: CO09 connection service changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection service changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +0 -2: CO09 connection service changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection service changes during clear
+
+00:13 +0 -2: CO09 connection service changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection service changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +0 -3: CO09 connection service changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection service changes during reference
+
+00:14 +0 -3: CO09 connection service changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection service changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +0 -4: CO09 connection service changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection service changes during write
+
+00:15 +0 -4: CO09 connection identity changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'B', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'B', 'f': 'B'}
+   Which: at location ['a'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection identity changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +0 -5: CO09 connection identity changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection identity changes during draw
+
+00:18 +0 -5: CO09 connection identity changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection identity changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +0 -6: CO09 connection identity changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection identity changes during clear
+
+00:20 +0 -6: CO09 connection identity changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection identity changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +0 -7: CO09 connection identity changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection identity changes during reference
+
+00:20 +0 -7: CO09 connection identity changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection identity changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +0 -8: CO09 connection identity changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection identity changes during write
+
+00:21 +0 -8: CO09 connection account changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'B', 'b': 'B', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'B'}
+   Which: at location ['a'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection account changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +0 -9: CO09 connection account changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection account changes during draw
+
+00:23 +0 -9: CO09 connection account changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection account changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:25 +0 -10: CO09 connection account changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection account changes during clear
+
+00:25 +0 -10: CO09 connection account changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection account changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +0 -11: CO09 connection account changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection account changes during reference
+
+00:26 +0 -11: CO09 connection account changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection account changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +0 -12: CO09 connection account changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection account changes during write
+
+00:26 +0 -12: CO09 connection token changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'B', 'b': 'B', 'c': 'A', 'd': 'A', 'e': 'B', 'f': 'A'}
+   Which: at location ['a'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection token changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +0 -13: CO09 connection token changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection token changes during draw
+
+00:29 +0 -13: CO09 connection token changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection token changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:31 +0 -14: CO09 connection token changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection token changes during clear
+
+00:31 +0 -14: CO09 connection token changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection token changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:31 +0 -15: CO09 connection token changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection token changes during reference
+
+00:31 +0 -15: CO09 connection token changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection token changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +0 -16: CO09 connection token changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection token changes during write
+
+00:32 +0 -16: CO09 connection url changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'B', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'B', 'f': 'B'}
+   Which: at location ['a'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection url changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +0 -17: CO09 connection url changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection url changes during draw
+
+00:34 +0 -17: CO09 connection url changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection url changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:36 +0 -18: CO09 connection url changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection url changes during clear
+
+00:36 +0 -18: CO09 connection url changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection url changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +0 -19: CO09 connection url changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection url changes during reference
+
+00:37 +0 -19: CO09 connection url changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection url changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +0 -20: CO09 connection url changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection url changes during write
+
+00:38 +0 -20: CO09 connection remote-group changes during draw
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {'a': 'A', 'b': 'A', 'c': 'B', 'd': 'B', 'e': 'B', 'f': 'A'}
+   Which: at location ['c'] is 'B' instead of 'A'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection remote-group changes during draw
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:40 +0 -21: CO09 connection remote-group changes during draw [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection remote-group changes during draw
+
+00:40 +0 -21: CO09 connection remote-group changes during clear
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: {'a': 'A', 'b': 'A', 'c': 'A', 'd': 'A', 'e': 'A', 'f': 'A'}
+  Actual: {}
+   Which: has different length and is missing map key 'a'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:360:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 360
+The test description was:
+  CO09 connection remote-group changes during clear
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:43 +0 -22: CO09 connection remote-group changes during clear [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection remote-group changes during clear
+
+00:43 +0 -22: CO09 connection remote-group changes during reference
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection remote-group changes during reference
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +0 -23: CO09 connection remote-group changes during reference [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection remote-group changes during reference
+
+00:44 +0 -23: CO09 connection remote-group changes during write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _TextWidgetFinder:<Found 1 widget with text "Créée": [
+            Text("Créée", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart:373:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart line 373
+The test description was:
+  CO09 connection remote-group changes during write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +0 -24: CO09 connection remote-group changes during write [E]
+  Test failed. See exception logs above.
+  The test description was: CO09 connection remote-group changes during write
+
+00:45 +0 -24: (tearDownAll)
+00:45 +0 -24: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart: CO09 connection account changes during clear
+  /tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart: CO09 connection account changes during draw
+  /tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart: CO09 connection account changes during reference
+  /tmp/statoo-composition-scope-red/mobile/test/features/sessions/composition_v2_test.dart: CO09 connection account changes during write
+  ... and 20 more

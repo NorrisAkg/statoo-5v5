@@ -19,6 +19,8 @@ import 'package:statoo/features/shared/application/shared_providers.dart';
 import 'package:statoo/features/shared/data/shared_service.dart';
 import 'package:statoo/features/team/application/team_provider.dart';
 
+import '../../support/composition_test_actions.dart';
+
 /// Garde « séance déjà active » de NewSessionScreen
 /// (new_session_screen.dart : libellé du bouton, bandeau, `startImmediately`).
 ///
@@ -155,7 +157,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Tout cocher'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Tirer au sort'));
+    await drawComposition(tester);
     await tester.pumpAndSettle();
   }
 

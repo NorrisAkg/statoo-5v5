@@ -1,0 +1,31 @@
+{
+  "new_scenarios": 99,
+  "focused_new_and_historical": 214,
+  "historical_in_focused": 115,
+  "accessible_commands": 41,
+  "regression_features_accessibility_core": 2824,
+  "startup_navigation": 20,
+  "shell_tests": 19,
+  "flutter_web_release": "PASS",
+  "package": {
+    "version": "d616cc4aab75c1c3",
+    "assets": 40,
+    "output": "web/universal-dist"
+  },
+  "captures": 207,
+  "composition_captures": 151,
+  "layout_configurations": 36,
+  "design_review": "PASS",
+  "code_review": "PASS",
+  "excluded_files_unchanged": true,
+  "source_checks": {
+    "workspace": true,
+    "full-final": true,
+    "build-final": true,
+    "startup-final": true,
+    "final-analysis": true
+  },
+  "analysis": "0 errors, 0 warnings, 15 SDK Material/Cupertino deprecation infos; no other diagnostics",
+  "committed": true,
+  "manual_device_or_installed_pwa": false
+}
