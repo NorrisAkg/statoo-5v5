@@ -1,0 +1,39 @@
+{
+  "new_scenarios": 109,
+  "initial_red": {
+    "pass": 31,
+    "fail": 77
+  },
+  "review_red": {
+    "pass": 0,
+    "fail": 2
+  },
+  "focused_new_and_historical": 200,
+  "historical_in_focused": 91,
+  "regression_features_accessibility_core": 2933,
+  "startup_navigation": 20,
+  "shell_tests": 19,
+  "flutter_web_release": "PASS",
+  "package": {
+    "version": "3b261446492cd027",
+    "assets": 40,
+    "output": "web/universal-dist"
+  },
+  "captures": 261,
+  "attribution_captures": 225,
+  "layout_configurations": 36,
+  "design_review": "PASS",
+  "code_review": "PASS",
+  "excluded_files_unchanged": true,
+  "source_checks": {
+    "workspace": true,
+    "full": true,
+    "reviewed": true,
+    "build": true,
+    "startup": true,
+    "analysis": true
+  },
+  "analysis": "0 errors, 0 warnings, 8 SDK Material deprecation infos; no other diagnostics",
+  "committed": true,
+  "manual_device_or_installed_pwa": false
+}

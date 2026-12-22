@@ -1,0 +1,203 @@
+00:00 +0: loading /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart
+00:00 +0: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+00:01 +1: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context service board=false
+00:02 +2: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context service board=false
+00:03 +3: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+00:03 +4: /tmp/statoo-attribution-green/mobile/test/features/sessions/goal_attribution_sheet_test.dart: Lot 2 — GoalAttributionSheet (Team-First 2-Step Flow) Step 1 -> Step 2: selecting scorer slides to Assist step excluding scorer and returns atomic goal+assist
+00:03 +5: /tmp/statoo-attribution-green/mobile/test/features/sessions/goal_attribution_sheet_test.dart: Lot 2 — GoalAttributionSheet (Team-First 2-Step Flow) Step 1 -> Step 2: selecting scorer slides to Assist step excluding scorer and returns atomic goal+assist
+00:04 +6: /tmp/statoo-attribution-green/mobile/test/features/sessions/goal_attribution_sheet_test.dart: Lot 2 — GoalAttributionSheet (Team-First 2-Step Flow) Step 1 -> Step 2: selecting scorer slides to Assist step excluding scorer and returns atomic goal+assist
+00:04 +7: /tmp/statoo-attribution-green/mobile/test/features/sessions/goal_attribution_sheet_test.dart: Lot 2 — GoalAttributionSheet (Team-First 2-Step Flow) Step 1 -> Step 2: selecting scorer slides to Assist step excluding scorer and returns atomic goal+assist
+00:04 +8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context token board=false
+00:04 +9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:04 +10: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:04 +11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context url board=false
+00:05 +12: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context url board=false
+00:05 +13: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+00:05 +14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+00:05 +15: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context remote-group board=false
+00:05 +16: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:06 +17: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:06 +18: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:06 +19: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:07 +20: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:07 +21: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+00:07 +22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context scorer board=false
+00:07 +23: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon
+00:08 +24: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=false
+00:08 +25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context assist board=false
+00:08 +26: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Dialog responsive 320.0 dp / scale 1.0 / dark=false without overflow
+00:08 +27: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:08 +28: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:08 +29: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:09 +30: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:09 +31: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:09 +32: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:09 +33: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context account board=true
+00:09 +34: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context account board=true
+00:09 +35: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+00:09 +36: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+00:09 +37: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+00:09 +38: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+00:10 +39: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context url board=true
+00:10 +40: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Dialog responsive 393.0 dp / scale 1.0 / dark=true without overflow
+00:10 +41: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:10 +42: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:10 +43: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:10 +44: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:10 +45: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:10 +46: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:11 +47: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:11 +48: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context session board=true
+00:11 +49: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:11 +50: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:11 +51: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:11 +52: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:12 +53: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:12 +54: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late success after token change board=false
+00:12 +55: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+00:12 +56: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+00:13 +57: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late success after page change board=false
+00:13 +58: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+00:13 +59: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+00:13 +60: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:14 +61: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:14 +62: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:14 +63: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:14 +64: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:15 +65: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:15 +66: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:15 +67: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:15 +68: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=false
+00:15 +69: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=false
+00:15 +70: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.0/false
+00:15 +71: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.0/false
+00:16 +72: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.0/false
+00:16 +73: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +74: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +75: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +76: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +77: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +78: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:16 +79: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:17 +80: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/false
+00:17 +81: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/false
+00:17 +82: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/false
+00:17 +83: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/false
+00:17 +84: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:17 +85: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:17 +86: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:17 +87: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:17 +88: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:17 +89: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:18 +90: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:18 +91: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:18 +92: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:18 +93: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:18 +94: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/2.0/true
+00:18 +95: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/2.0/true
+00:18 +96: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/2.0/true
+00:18 +97: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=false
+00:19 +98: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=false
+00:19 +99: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.0/false
+00:19 +100: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP07 session permission changes while modal open discard result
+00:19 +101: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=true
+00:19 +102: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=true
+00:19 +103: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=true
+00:19 +104: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.3/false
+00:19 +105: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.3/false
+00:20 +106: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=false
+00:20 +107: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:20 +108: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:20 +109: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+00:20 +110: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+00:20 +111: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+00:21 +112: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +113: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +114: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +115: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +116: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +117: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:21 +118: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:22 +119: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-01: Barre supérieure contient [Ajouter un but] et [Annuler la dernière action] et ne contient PLUS les cartons d’équipe
+00:22 +120: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.0 dark=true
+00:22 +121: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/true
+00:22 +122: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-02: Taper sur la ligne d’un joueur ouvre PlayerDisciplineSheet
+00:22 +123: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:23 +124: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:23 +125: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:23 +126: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:23 +127: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:24 +128: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:24 +129: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:24 +130: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:24 +131: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:24 +132: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:25 +133: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:25 +134: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:25 +135: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.3/true
+00:25 +136: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=true
+00:27 +137: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=true
+00:28 +138: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-01: Nom de l'équipe active sous les onglets est supprimé (aucun doublon)
+00:28 +139: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/true
+00:29 +140: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/true
+00:29 +141: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+00:29 +142: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-03: Alignement des 2 actions sur une seule ligne (Row)
+00:29 +143: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/false
+00:29 +144: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+00:29 +145: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-04: Clic sur le bouton But ouvre le dialogue "Qui a marqué ?"
+00:30 +146: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:30 +147: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:30 +148: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:30 +149: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:30 +150: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:30 +151: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:30 +152: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:31 +153: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-08: Responsive & Theme 320.0 dp / scale 1.3 / dark=true sans overflow
+00:31 +154: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:31 +155: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:31 +156: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:31 +157: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:31 +158: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:31 +159: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:32 +160: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:32 +161: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:32 +162: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:32 +163: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=false
+00:32 +164: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=false
+00:32 +165: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=false
+00:32 +166: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=false
+00:33 +167: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=true
+00:33 +168: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=false
+00:34 +169: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=true
+00:34 +170: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_csc_button team=Team.a
+00:35 +171: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_csc_button team=Team.b
+00:35 +172: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_csc_button team=Team.c
+00:35 +173: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.a
+00:35 +174: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.b
+00:35 +175: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.c
+00:35 +176: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02/03 assist payload and transition
+00:36 +177: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02/03 solo payload and transition
+00:36 +178: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02/03 change payload and transition
+00:36 +179: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 cancel discards step 1
+00:36 +180: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 back discards step 1
+00:36 +181: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 barrier discards step 1
+00:36 +182: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 cancel discards step 2
+00:36 +183: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 back discards step 2
+00:36 +184: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 barrier discards step 2
+00:37 +185: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 native keyboard and semantic choices
+00:37 +186: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 first callback wins cancel=false
+00:37 +187: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 first callback wins cancel=true
+00:37 +188: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale assist callback does not validate another step
+00:37 +189: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale solo callback does not validate another step
+00:37 +190: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale special callback does not validate another step
+00:37 +191: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 explicit roster 0
+00:37 +192: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 explicit roster 1
+00:37 +193: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 missing initial scorer is explicit
+00:38 +194: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 absent context is not a zero score
+00:38 +195: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 missing score stays unknown
+00:38 +196: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=320.0
+00:38 +197: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=393.0
+00:38 +198: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 safe areas and keyboard leave actions reachable
+00:38 +199: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: (tearDownAll)
+00:38 +199: All tests passed!

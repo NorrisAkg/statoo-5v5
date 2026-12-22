@@ -1,0 +1,8 @@
+{
+  "workspace": true,
+  "full": true,
+  "reviewed": true,
+  "build": true,
+  "startup": true,
+  "analysis": true
+}

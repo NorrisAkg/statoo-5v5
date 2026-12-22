@@ -1,0 +1,9 @@
+Compiling lib/main_web.dart for the Web...
+lib/features/sessions/presentation/live_stats_panel.dart:332:17:
+Error: Cannot invoke a non-'const' constructor where a const expression is expected.
+          const Semantics(
+                ^^^^^^^^^
+Error: Compilation failed.
+Target dart2js failed: Error: Failed to compile application for the Web.
+Compiling lib/main_web.dart for the Web...                         20.9s
+Error: Failed to compile application for the Web.

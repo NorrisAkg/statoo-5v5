@@ -298,8 +298,8 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('But de Karim !'), findsOneWidget);
       expect(find.text('But solo (sans passeur)'), findsOneWidget);
-      expect(find.text('← Changer'), findsOneWidget);
-      await tester.tap(find.text('← Changer'));
+      expect(find.text('Changer de buteur'), findsOneWidget);
+      await tester.tap(find.text('Changer de buteur'));
       await tester.pumpAndSettle();
       expect(find.text('1. Buteur'), findsOneWidget);
       await tester.binding.handlePopRoute();

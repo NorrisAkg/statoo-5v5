@@ -1,0 +1,4 @@
+Formatted mobile/lib/features/sessions/presentation/goal_attribution_sheet.dart
+Formatted mobile/lib/features/sessions/presentation/live_stats_panel.dart
+Formatted mobile/test/features/sessions/attribution_v2_context_test.dart
+Formatted 4 files (3 changed) in 0.12 seconds.

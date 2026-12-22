@@ -8,6 +8,7 @@ import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/initial_avatar.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../../core/widgets/soccer_shoe_icon.dart';
+import '../../shared/application/shared_providers.dart';
 import '../../team/application/team_provider.dart';
 import '../application/sessions_provider.dart';
 import '../domain/participation.dart';
@@ -19,6 +20,40 @@ import 'live_terrain_scoreboard.dart';
 import 'player_discipline_sheet.dart';
 import 'session_team_colors.dart';
 import 'team_tab_pill.dart';
+
+Object _liveScope(WidgetRef ref) {
+  final service = ref.read(sharedServiceProvider);
+  return (
+    ref.read(activeTeamIdProvider),
+    service,
+    service.identity,
+    service.baseUrl,
+    service.groupId,
+    service.accountId,
+    service.token,
+  );
+}
+
+bool _goalPlayersCurrent(
+  Map<String, dynamic> action,
+  List<SessionParticipantDetail> players,
+  String sessionId,
+  Team team,
+) {
+  if (action['team'] != team.name.toUpperCase()) return false;
+  return [action['player'], action['assist']].whereType<String>().every(
+    (id) =>
+        players
+            .where(
+              (p) =>
+                  p.participation.id == id &&
+                  p.participation.sessionId == sessionId &&
+                  p.participation.team == team,
+            )
+            .length ==
+        1,
+  );
+}
 
 /// Live entry shares the persisted aggregates used by home, finance and ranking.
 class LiveStatsPanel extends ConsumerStatefulWidget {
@@ -86,22 +121,21 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     }
     final id = widget.session.id;
     final group = ref.read(activeTeamIdProvider);
+    final scope = _liveScope(ref);
     setState(() => busy = true);
     widget.onBusyChanged?.call(true);
     try {
       final result = await write(ref.read(sessionsControllerProvider));
-      if (mounted && (!widget.terrainMode || _current(id, group))) {
+      if (mounted && _current(id, group) && _liveScope(ref) == scope) {
         setState(() => message = 'Enregistré sur cet appareil');
       }
       return result;
     } on Object catch (e) {
-      if (mounted && (!widget.terrainMode || _current(id, group))) {
+      if (mounted && _current(id, group) && _liveScope(ref) == scope) {
         setState(
           () => message = e is StateError
               ? e.message
-              : widget.terrainMode
-              ? 'Enregistrement impossible. Réessayez.'
-              : 'Enregistrement impossible : $e',
+              : 'Enregistrement impossible. Réessayez.',
         );
       }
     } finally {
@@ -119,7 +153,7 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     if (!writable || pickingGoal) return;
     pickingGoal = true;
     final sessionId = widget.session.id;
-    final group = ref.read(activeTeamIdProvider);
+    final scope = _liveScope(ref);
     final team = eventTeam ?? selected;
     final players = widget.players
         .where(
@@ -135,16 +169,23 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
         teamName: widget.session.teamName(team),
         teamColor: widget.session.teamColor(context, team),
         players: players,
+        session: widget.session,
         initialScorer: player,
         editing: edit != null,
       );
-      if (action != null &&
-          mounted &&
-          writable &&
-          widget.session.id == sessionId &&
-          ref.read(activeTeamIdProvider) == group) {
-        await mutate(action, edit: edit);
+      if (action == null ||
+          !mounted ||
+          !writable ||
+          widget.session.id != sessionId ||
+          _liveScope(ref) != scope ||
+          ModalRoute.of(context)?.isCurrent == false) {
+        return;
       }
+      if (!_goalPlayersCurrent(action, widget.players, sessionId, team)) {
+        setState(() => message = 'Effectif modifié. Rouvrez l’attribution.');
+        return;
+      }
+      await mutate(action, edit: edit);
     } finally {
       pickingGoal = false;
     }
@@ -287,6 +328,15 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (busy) ...[
+          Semantics(
+            liveRegion: true,
+            child: const Text('Enregistrement en cours…'),
+          ),
+          const SizedBox(height: 8),
+          const LinearProgressIndicator(),
+          const SizedBox(height: 12),
+        ],
         if (widget.terrainMode) ...[
           LiveTerrainScoreboard(
             session: s,
@@ -480,7 +530,6 @@ class _LiveStatsPanelState extends ConsumerState<LiveStatsPanel> {
             ],
           ),
         ],
-        if (busy) const LinearProgressIndicator(),
         if (message != null)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),
@@ -776,11 +825,17 @@ class _LiveWinsBoardState extends ConsumerState<LiveWinsBoard> {
     if (busy || !widget.editable) return;
     setState(() => busy = true);
     final sessionId = widget.session.id;
-    final group = ref.read(activeTeamIdProvider);
+    final scope = _liveScope(ref);
+    bool current() =>
+        mounted &&
+        widget.session.id == sessionId &&
+        _liveScope(ref) == scope &&
+        ModalRoute.of(context)?.isCurrent != false;
     try {
       final action = await showGoalAttributionSheet(
         context: context,
         team: team,
+        session: widget.session,
         teamName: widget.session.teamName(team),
         teamColor: widget.session.teamColor(context, team),
         players: widget.players
@@ -791,20 +846,24 @@ class _LiveWinsBoardState extends ConsumerState<LiveWinsBoard> {
             )
             .toList(),
       );
-      if (!mounted ||
-          !widget.editable ||
-          widget.session.id != sessionId ||
-          ref.read(activeTeamIdProvider) != group ||
-          action == null) {
+      if (!mounted || !current() || !widget.editable || action == null) return;
+      if (!_goalPlayersCurrent(action, widget.players, sessionId, team)) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Effectif modifié. Rouvrez l’attribution.'),
+          ),
+        );
         return;
       }
       await ref.read(sessionsControllerProvider).recordLive(sessionId, action);
     } on Object catch (e) {
-      if (mounted) {
+      if (mounted && current()) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(
-              e is StateError ? e.message : 'Enregistrement impossible : $e',
+              e is StateError
+                  ? e.message
+                  : 'Enregistrement impossible. Réessayez.',
             ),
           ),
         );

@@ -1,0 +1,10 @@
+[
+  "mobile/lib/features/sessions/presentation/goal_attribution_sheet.dart",
+  "mobile/lib/features/sessions/presentation/live_stats_panel.dart",
+  "mobile/test/features/sessions/attribution_v2_test.dart",
+  "mobile/test/features/sessions/attribution_v2_context_test.dart",
+  "mobile/test/features/sessions/live_picker_dialog_test.dart",
+  "mobile/test/features/sessions/live_stats_screen_test.dart",
+  "mobile/test/features/sessions/sport_flow_v2_test.dart",
+  "mobile/test/support/attribution_test_harness.dart"
+]

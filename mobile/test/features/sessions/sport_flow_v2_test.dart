@@ -172,7 +172,7 @@ void main() {
       await tap(tester, find.byTooltip('Ajouter un but pour Alice'));
       expect(find.byType(GoalAttributionSheet), findsOneWidget);
       expect(find.text('But de Alice !'), findsOneWidget);
-      await tap(tester, find.text('← Changer'));
+      await tap(tester, find.text('Changer de buteur'));
       await tap(tester, find.byKey(const Key('scorer_tile_Amir')));
       await tap(tester, find.text('But solo (sans passeur)'));
       expect(recorder.actions.single?['player'], 'Amir');
@@ -187,7 +187,7 @@ void main() {
     await tap(tester, find.text('Modifier ce but'));
     expect(find.byType(GoalAttributionSheet), findsOneWidget);
     expect(find.text('But de Bob !'), findsOneWidget);
-    await tap(tester, find.text('← Changer'));
+    await tap(tester, find.text('Changer de buteur'));
     expect(find.byKey(const Key('scorer_tile_Alice')), findsNothing);
     await tap(tester, find.byKey(const Key('scorer_tile_Boris')));
     await tap(tester, find.byKey(const Key('assist_tile_Bob')));

@@ -11,8 +11,8 @@ import 'package:statoo/features/sessions/application/sessions_provider.dart';
 import 'package:statoo/features/sessions/domain/participation.dart';
 import 'package:statoo/features/sessions/domain/session.dart';
 import 'package:statoo/features/sessions/domain/session_summary.dart';
-import 'package:statoo/features/sessions/presentation/live_stats_panel.dart';
 import 'package:statoo/features/sessions/presentation/goal_attribution_sheet.dart';
+import 'package:statoo/features/sessions/presentation/live_stats_panel.dart';
 
 Widget _buildTestWidget({
   required Session session,
@@ -198,7 +198,7 @@ void main() {
 
         // "Retour au buteur" must have arrow_left_line icon
         expect(
-          find.descendant(of: dialog, matching: find.text('← Changer')),
+          find.descendant(of: dialog, matching: find.text('Changer de buteur')),
           findsOneWidget,
         );
         expect(
@@ -210,7 +210,7 @@ void main() {
         );
 
         // Tapping back returns to scorer step
-        await tester.tap(find.text('← Changer'));
+        await tester.tap(find.text('Changer de buteur'));
         await tester.pumpAndSettle();
         expect(find.text('1. Buteur'), findsOneWidget);
       },

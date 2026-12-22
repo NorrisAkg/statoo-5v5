@@ -1,0 +1,13 @@
+{
+  "base": "4f420576b168d32043e13f9bce12fa1d2c621eee",
+  "files": {
+    "mobile/lib/features/sessions/presentation/goal_attribution_sheet.dart": "bae8bb9d633c5c085fce365ed4f01d8675394b873ab0615ddc4ddb3574b4e33b",
+    "mobile/lib/features/sessions/presentation/live_stats_panel.dart": "39662668689e0b4c737056c730a7558a5aef7b3f5be5bb0d7b0ba32e3a0e82c8",
+    "mobile/test/features/sessions/attribution_v2_test.dart": "373d868ea90b7d88c8a3a3b1a12417c8475c67cbe528b262ef4785908881f78b",
+    "mobile/test/features/sessions/attribution_v2_context_test.dart": "7a218ef783ad1f7fd72f072af0549794da21537af25402159ff3072b05b6c914",
+    "mobile/test/features/sessions/live_picker_dialog_test.dart": "b91853b9dd21c5e0f90be2b7934b9020e4b1de5a023d7cad45567dd72431f987",
+    "mobile/test/features/sessions/live_stats_screen_test.dart": "8ef0b636469341a5f52c1e8959aa38b4093575373fd34d0cd6dece0a36209055",
+    "mobile/test/features/sessions/sport_flow_v2_test.dart": "f6e40ece63166e8bbd8b928980e6017b793e27c72fac0ff76e2dd1049a38f978",
+    "mobile/test/support/attribution_test_harness.dart": "9b567995ebdef4b7b3cdaebb05db4445ade17d2dc014e4639513b7303c876169"
+  }
+}

@@ -1,0 +1,916 @@
+00:00 +0: loading /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart
+00:00 +0: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+00:02 +1: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+00:03 +2: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+00:03 +3: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+00:03 +4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +4 -1: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:03 +4 -1: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=1.0 dark=false
+
+00:03 +5 -1: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+00:04 +6 -1: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly 2 matching candidates
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with type "InitialAvatar" descending from widgets
+with type "GoalAttributionSheet": []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart:119:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart line 119
+The test description was:
+  Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for
+  unknown scorer
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +6 -2: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=true
+00:04 +6 -2: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer [E]
+  Test failed. See exception logs above.
+  The test description was: Scorer modal displays football icon, team badge, player InitialAvatars, and question icon for unknown scorer
+
+00:04 +7 -2: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +7 -3: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon
+00:05 +7 -3: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=1.0 dark=true
+
+00:05 +8 -3: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Qui fait la passe décisive ? (1 tap pour
+valider)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart:162:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart line 162
+The test description was:
+  Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button
+  with arrow icon
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +8 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+00:05 +8 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon [E]
+  Test failed. See exception logs above.
+  The test description was: Assist modal displays SoccerShoeIcon, assist prompt, "Aucun passeur" with icon, and back button with arrow icon
+
+00:06 +9 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+00:06 +10 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+00:07 +11 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+00:07 +12 -4: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +12 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Dialog responsive 320.0 dp / scale 1.3 / dark=false without overflow
+00:07 +12 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=1.3 dark=false
+
+00:07 +13 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context group board=false
+00:07 +14 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context group board=false
+00:07 +15 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+00:08 +16 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+00:08 +17 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+00:08 +18 -5: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +18 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_picker_dialog_test.dart: LivePicker Modal Style & Design System Tests Dialog responsive 393.0 dp / scale 1.0 / dark=false without overflow
+00:08 +18 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=1.3 dark=true
+
+00:09 +19 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context permission board=false
+00:09 +20 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context permission board=false
+00:09 +21 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:09 +22 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:10 +23 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:10 +24 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+00:10 +25 -6: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +25 -7: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context assist board=false
+00:10 +25 -7: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=2.0 dark=false
+
+00:10 +26 -7: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context assist board=false
+00:11 +27 -7: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+00:11 +28 -7: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +28 -8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context identity board=true
+00:11 +28 -8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=320.0 scale=2.0 dark=true
+
+00:12 +29 -8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=false
+00:12 +30 -8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=false
+00:12 +31 -8: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +31 -9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context url board=true
+00:12 +31 -9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=1.0 dark=false
+
+00:13 +32 -9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+00:13 +33 -9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+00:13 +34 -9: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +34 -10: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context session board=true
+00:14 +34 -10: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=1.0 dark=true
+
+00:14 +35 -10: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=false
+00:14 +36 -10: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +36 -11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 picker context scorer board=true
+00:14 +36 -11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=1.3 dark=false
+
+00:14 +37 -11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:15 +38 -11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+00:15 +39 -11: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +39 -12: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late success after token change board=false
+00:15 +39 -12: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=1.3 dark=true
+
+00:16 +40 -12: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +40 -13: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late success after group change board=false
+00:16 +40 -13: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=2.0 dark=false
+
+00:16 +41 -13: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+00:17 +42 -13: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +42 -14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late error after account change board=false
+00:17 +42 -14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=393.0 scale=2.0 dark=true
+
+00:17 +43 -14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:18 +44 -14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+00:18 +45 -14: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +45 -15: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late error after page change board=false
+00:18 +45 -15: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+
+00:19 +46 -15: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+00:19 +47 -15: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +47 -16: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late success after token change board=true
+00:19 +47 -16: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+
+00:19 +48 -16: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+00:20 +49 -16: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+00:20 +50 -16: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +50 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT06 late error after account change board=true
+00:20 +50 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+
+00:20 +51 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+00:21 +52 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+00:21 +53 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+00:21 +54 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+00:21 +55 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+00:21 +56 -17: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +56 -18: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 correction has current context and unchanged edit target
+00:21 +56 -18: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+
+00:22 +57 -18: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +57 -19: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_context_test.dart: AT05 pending single write and recoverable error
+00:22 +57 -19: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=2.0 dark=false
+
+00:22 +58 -19: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+00:23 +59 -19: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:90:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +59 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=false width=1280.0 scale=2.0 dark=true
+
+00:23 +59 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=false
+00:24 +60 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.0 dark=true
+00:24 +61 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=false
+00:25 +62 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=1.3 dark=true
+00:25 +63 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:26 +63 -20: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(194.3, 165.3, 272.9, 226.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 221.3, 259.8, 282.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 277.3, 47.5, 338.9, TextDirection.ltr)
+          ]
+   Which: has length of <3>
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:22:3)
+#5      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:128:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart line 22
+The test description was:
+  AT01 two steps tour=true width=320.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +63 -21: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: LIVE-ICONS: player stats in active session display icons for goals, assists, yellow and red cards instead of text
+00:26 +63 -21: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=true width=320.0 scale=2.0 dark=false
+
+00:27 +64 -21: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:28 +64 -21: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(194.3, 165.3, 272.9, 226.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 221.3, 259.8, 282.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 277.3, 47.5, 338.9, TextDirection.ltr)
+          ]
+   Which: has length of <3>
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:22:3)
+#5      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:128:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart line 22
+The test description was:
+  AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +64 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:28 +64 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=320.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=true width=320.0 scale=2.0 dark=true
+
+00:28 +65 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP02/05 team entry filters both team and session
+00:28 +66 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.0/false
+00:28 +67 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.0 dark=false
+00:28 +68 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-02: Taper sur la ligne d’un joueur ouvre PlayerDisciplineSheet
+00:28 +69 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP03 player shortcut uses shared assist step and can change scorer
+00:29 +70 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.0/true
+00:29 +71 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.0 dark=true
+00:29 +72 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-03: Appliquer une sanction affiche un SnackBar avec [Annuler] qui appelle l’undo
+00:29 +73 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP03 edit uses event team and scorer, preserves edit target
+00:29 +74 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/false
+00:30 +75 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:30 +76 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=false
+00:30 +77 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) UX001-12: carton, puis but, puis [Annuler] du SnackBar annule le carton et pas le but
+00:30 +78 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/true
+00:30 +79 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/1.3/true
+00:31 +80 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=1.3 dark=true
+00:31 +81 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) UX001-13: [Annuler] du SnackBar fonctionne après avoir quitté le direct
+00:31 +82 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP04 cancellation and back discard partial scorer
+00:31 +83 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 320.0/2.0/false
+00:31 +84 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+00:32 +85 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+00:32 +86 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+00:32 +87 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+00:32 +88 -22: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(194.3, 109.3, 330.4, 170.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 165.3, 249.9, 226.9, TextDirection.ltr)
+          ]
+   Which: has length of <2>
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:22:3)
+#5      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:128:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart line 22
+The test description was:
+  AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +88 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.0/false
+00:32 +88 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=false [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=true width=393.0 scale=2.0 dark=false
+
+00:32 +89 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.0/false
+00:32 +90 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/1.0/false
+00:32 +91 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+00:33 +92 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+00:33 +93 -23: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: an object with length of <1>
+  Actual: [
+            TextBox:TextBox.fromLTRBD(194.3, 109.3, 330.4, 170.9, TextDirection.ltr),
+            TextBox:TextBox.fromLTRBD(0.0, 165.3, 249.9, 226.9, TextDirection.ltr)
+          ]
+   Which: has length of <2>
+
+When the exception was thrown, this was the stack:
+#4      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:22:3)
+#5      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:128:15)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart line 22
+The test description was:
+  AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +93 -24: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+00:34 +93 -24: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=393.0 scale=2.0 dark=true [E]
+  Test failed. See exception logs above.
+  The test description was: AT01 two steps tour=true width=393.0 scale=2.0 dark=true
+
+00:34 +94 -24: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+00:34 +95 -24: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Qui fait la passe décisive ? (1 tap pour
+valider)": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart:430:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart line 430
+The test description was:
+  PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:34 +95 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:34 +95 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_panel_test.dart: LiveStatsPanel Tests (Player Cards & Discipline Evolution) PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet [E]
+  Test failed. See exception logs above.
+  The test description was: PANEL-04: Bouton [+] en bout de ligne ajoute un but sans ouvrir la discipline sheet
+
+00:34 +96 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:34 +97 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:34 +98 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:34 +99 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:34 +100 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:35 +101 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=false
+00:35 +102 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:35 +103 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP08 tournament team goal commands editable=true
+00:35 +104 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_screen_test.dart: INT-15 populated tournament 393.0/2.0/true
+00:35 +105 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:35 +106 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:36 +107 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:36 +108 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:36 +109 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:36 +110 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.0 dark=true
+00:36 +111 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/false
+00:36 +112 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/false
+00:37 +113 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=false
+00:37 +114 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/1.0/true
+00:37 +115 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=true
+00:38 +116 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=1.3 dark=true
+00:38 +117 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-01: Nom de l'équipe active sous les onglets est supprimé (aucun doublon)
+00:38 +118 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/live_stats_action_row_test.dart: LiveStatsPanel - Evolution Action Row & Suppression doublon RED-01: Nom de l'équipe active sous les onglets est supprimé (aucun doublon)
+00:38 +119 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=false
+00:39 +120 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=false
+00:39 +121 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=false
+00:39 +122 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/true
+00:39 +123 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 320.0/2.0/true
+00:39 +124 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=true
+00:40 +125 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=true
+00:40 +126 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=true
+00:40 +127 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=true width=1280.0 scale=2.0 dark=true
+00:40 +128 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:40 +129 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:40 +130 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:40 +131 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.0/true
+00:40 +132 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_csc_button team=Team.b
+00:40 +133 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_csc_button team=Team.b
+00:40 +134 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:41 +135 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:41 +136 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:41 +137 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/false
+00:41 +138 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.a
+00:41 +139 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.a
+00:41 +140 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/true
+00:41 +141 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/true
+00:41 +142 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/true
+00:41 +143 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/1.3/true
+00:42 +144 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.c
+00:42 +145 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 special goal_unattributed_button team=Team.c
+00:42 +146 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:42 +147 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:42 +148 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:42 +149 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:42 +150 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/false
+00:42 +151 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02/03 solo payload and transition
+00:43 +152 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/sport_flow_v2_test.dart: SP17 shared shortcut 393.0/2.0/true
+00:43 +153 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02/03 change payload and transition
+00:43 +154 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 cancel discards step 1
+00:43 +155 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 back discards step 1
+00:43 +156 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 barrier discards step 1
+00:43 +157 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 cancel discards step 2
+00:43 +158 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 back discards step 2
+00:43 +159 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 barrier discards step 2
+00:43 +160 -25: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 native keyboard and semantic choices
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "But de Jean-Baptiste du quartier
+particulièrement célèbre !": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:257:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart line 257
+The test description was:
+  AT03 native keyboard and semantic choices
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:44 +160 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 native keyboard and semantic choices [E]
+  Test failed. See exception logs above.
+  The test description was: AT03 native keyboard and semantic choices
+
+00:44 +160 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 first callback wins cancel=false
+00:44 +161 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 first callback wins cancel=true
+00:44 +162 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale assist callback does not validate another step
+00:44 +163 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale solo callback does not validate another step
+00:44 +164 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT03 stale special callback does not validate another step
+00:44 +165 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 explicit roster 0
+00:44 +166 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 explicit roster 1
+00:45 +167 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT04 missing initial scorer is explicit
+00:45 +168 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 absent context is not a zero score
+00:45 +169 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 missing score stays unknown
+00:45 +170 -26: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=320.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:406:7)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT02 long stats remain readable width=320.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +170 -27: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=320.0 [E]
+  Test failed. See exception logs above.
+  The test description was: AT02 long stats remain readable width=320.0
+
+00:45 +170 -27: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=393.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.renderObject (package:flutter_test/src/controller.dart:989:30)
+#2      expectWholeWord (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:16:23)
+#3      main.<anonymous closure> (file:///tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart:406:7)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  AT02 long stats remain readable width=393.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +170 -28: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT02 long stats remain readable width=393.0 [E]
+  Test failed. See exception logs above.
+  The test description was: AT02 long stats remain readable width=393.0
+
+00:46 +170 -28: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 safe areas and keyboard leave actions reachable
+00:46 +171 -28: /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: (tearDownAll)
+00:46 +171 -28: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=false
+  /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.0 dark=true
+  /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=false
+  /tmp/statoo-attribution-green/mobile/test/features/sessions/attribution_v2_test.dart: AT01 two steps tour=false width=1280.0 scale=1.3 dark=true
+  ... and 24 more
