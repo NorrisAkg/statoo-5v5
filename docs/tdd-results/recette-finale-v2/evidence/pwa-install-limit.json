@@ -1,0 +1,3 @@
+{
+  "error": "Error: cdpSession.send: Protocol error (PWA.getOsAppState): Unknown web-app manifest id http://127.0.0.1:34651/"
+}

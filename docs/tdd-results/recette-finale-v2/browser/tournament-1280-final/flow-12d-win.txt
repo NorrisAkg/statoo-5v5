@@ -1,0 +1,26 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - button "+ But" [disabled]
+  - button "+ But" [disabled]
+  - button "+ But" [disabled]
+  - button "Victoire" [disabled]
+  - button "Victoire" [disabled]
+  - button "Victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Journal de la séance"
+  - button "Annuler la dernière action" [disabled]
+  - button "Clôturer la séance" [disabled]
+  - button "Ajouter des joueurs (retardataires)" [disabled]
+  - button "AC de la Medina, 2 joueurs AC de la Medina 2"
+  - button "AC de la Plaine, 2 joueurs AC de la Plaine 2"
+  - button "Union du Port, 2 joueurs Union du Port 2"
+  - button "Ajouter un but pour IdrisQA" [disabled]
+  - button "Ajouter un but pour SalimQA" [disabled]
+  - button "Modifier ce but" [disabled]
+  - button "Modifier ce but" [disabled]
+  - text: Ajouter un but pour AC de la Medina

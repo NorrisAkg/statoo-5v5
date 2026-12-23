@@ -13,6 +13,7 @@ import '../../../core/widgets/labeled_field.dart';
 import '../../../core/widgets/primary_button.dart';
 import '../../players/application/players_provider.dart';
 import '../../players/presentation/new_player_bottom_sheet.dart';
+import '../../shared/application/shared_providers.dart';
 import '../application/team_provider.dart';
 
 class AddTeamPlayersScreen extends ConsumerStatefulWidget {
@@ -41,38 +42,87 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
     super.dispose();
   }
 
+  String? _entryError;
+
+  Object get _scope {
+    final service = ref.read(sharedServiceProvider);
+    return (
+      ref.read(activeTeamIdProvider),
+      ref.read(playersRepositoryProvider),
+      service,
+      service.identity,
+      service.groupId,
+      service.accountId,
+      service.token,
+      service.baseUrl,
+    );
+  }
+
+  bool get _usable =>
+      mounted &&
+      ModalRoute.of(context)?.isCurrent == true &&
+      ref.read(activeTeamIdProvider) != null &&
+      ref.read(canWriteProvider('members'));
+
   Future<void> _addPlayer() async {
-    if (!_formKey.currentState!.validate()) return;
-
-    setState(() => _isAdding = true);
+    if (_isAdding || !_usable || !_formKey.currentState!.validate()) return;
+    final scope = _scope;
+    bool current() => _usable && _scope == scope;
+    final name = _nameController.text.trim();
+    final nickname = _nicknameController.text.trim();
+    final players = ref.read(playersListProvider.notifier);
+    setState(() {
+      _isAdding = true;
+      _entryError = null;
+    });
     try {
-      await ref
-          .read(playersListProvider.notifier)
-          .addPlayer(
-            name: _nameController.text.trim(),
-            nickname: _nicknameController.text.trim().isNotEmpty
-                ? _nicknameController.text.trim()
-                : null,
-          );
-
+      final taken = await players.isNameTaken(name);
+      if (!current()) return;
+      if (taken) {
+        setState(
+          () => _entryError =
+              'Un joueur nommé « $name » existe déjà. Modifiez légèrement le nom.',
+        );
+        return;
+      }
+      await players.addPlayer(
+        name: name,
+        nickname: nickname.isEmpty ? null : nickname,
+      );
+      if (!current()) return;
       _nameController.clear();
       _nicknameController.clear();
-      _nameFocusNode.requestFocus();
-    } finally {
-      if (mounted) {
-        setState(() => _isAdding = false);
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (current() && !_isAdding) _nameFocusNode.requestFocus();
+      });
+    } on Object {
+      if (current()) {
+        setState(() => _entryError = 'Ajout impossible. Réessayez.');
       }
+    } finally {
+      if (mounted) setState(() => _isAdding = false);
     }
   }
 
   void _finish() {
+    if (_isAdding) return;
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: const Row(
+        content: Row(
           children: [
-            Icon(Remix.checkbox_circle_line, color: Colors.white),
-            SizedBox(width: 10),
-            Text('Bienvenue sur Statoo ! Votre effectif est prêt.'),
+            Icon(
+              Remix.checkbox_circle_line,
+              color: Theme.of(context).colorScheme.onPrimary,
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(
+                'Bienvenue sur Statoo ! Votre effectif est prêt.',
+                style: TextStyle(
+                  color: Theme.of(context).colorScheme.onPrimary,
+                ),
+              ),
+            ),
           ],
         ),
         backgroundColor: context.colors.primary500,
@@ -87,6 +137,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final canAdd = ref.watch(canWriteProvider('members')) && !_isAdding;
     final teamAsync = ref.watch(teamInfoProvider);
     final playersAsync = ref.watch(playersListProvider);
     final teamName = teamAsync.value?.name ?? 'Mon Équipe';
@@ -123,7 +174,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
         toolbarHeight: stepTitle.preferredSize.height,
         actions: [
           TextButton(
-            onPressed: _finish,
+            onPressed: _isAdding ? null : _finish,
             child: Text(
               'Passer',
               style: TextStyle(
@@ -239,6 +290,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                               semanticLabel: 'Nom ou prénom (obligatoire)',
                               child: TextFormField(
                                 controller: _nameController,
+                                enabled: canAdd,
                                 focusNode: _nameFocusNode,
                                 textCapitalization: TextCapitalization.words,
                                 textInputAction: TextInputAction.next,
@@ -294,6 +346,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                               label: 'Surnom (facultatif)',
                               child: TextFormField(
                                 controller: _nicknameController,
+                                enabled: canAdd,
                                 textCapitalization: TextCapitalization.words,
                                 textInputAction: TextInputAction.done,
                                 onFieldSubmitted: (_) {
@@ -347,7 +400,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                               children: [
                                 Expanded(
                                   child: ElevatedButton.icon(
-                                    onPressed: _isAdding ? null : _addPlayer,
+                                    onPressed: canAdd ? _addPlayer : null,
                                     icon: const Icon(Remix.add_line, size: 18),
                                     label: const Text('Ajouter ce joueur'),
                                     style: ElevatedButton.styleFrom(
@@ -367,22 +420,41 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                                 ),
                               ],
                             ),
+                            if (_entryError != null)
+                              Padding(
+                                padding: const EdgeInsets.only(top: 12),
+                                child: Semantics(
+                                  liveRegion: true,
+                                  child: Text(
+                                    _entryError!,
+                                    style: TextStyle(
+                                      color: context.colors.danger,
+                                    ),
+                                  ),
+                                ),
+                              ),
                             const SizedBox(height: 12),
                             Center(
                               child: TextButton.icon(
-                                onPressed: () {
-                                  unawaited(
-                                    showModalBottomSheet<void>(
-                                      context: context,
-                                      isScrollControlled: true,
-                                      backgroundColor: Colors.transparent,
-                                      builder: (context) =>
-                                          const NewPlayerBottomSheet(),
-                                    ).then((_) {
-                                      ref.invalidate(playersListProvider);
-                                    }),
-                                  );
-                                },
+                                onPressed: !canAdd
+                                    ? null
+                                    : () {
+                                        unawaited(
+                                          showModalBottomSheet<void>(
+                                            context: context,
+                                            isScrollControlled: true,
+                                            backgroundColor: Colors.transparent,
+                                            builder: (context) =>
+                                                const NewPlayerBottomSheet(),
+                                          ).then((_) {
+                                            if (mounted) {
+                                              ref.invalidate(
+                                                playersListProvider,
+                                              );
+                                            }
+                                          }),
+                                        );
+                                      },
                                 icon: Icon(
                                   Remix.camera_line,
                                   size: 16,
@@ -488,7 +560,9 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                             else
                               ConstrainedBox(
                                 key: const ValueKey('team_players_roster_box'),
-                                constraints: const BoxConstraints(maxHeight: 280),
+                                constraints: const BoxConstraints(
+                                  maxHeight: 280,
+                                ),
                                 child: Scrollbar(
                                   controller: _rosterScrollController,
                                   thumbVisibility: players.length > 3,
@@ -496,86 +570,95 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
                                     controller: _rosterScrollController,
                                     shrinkWrap: true,
                                     physics: const ClampingScrollPhysics(),
-                                itemCount: players.length,
-                                separatorBuilder: (_, _) =>
-                                    const SizedBox(height: 8),
-                                itemBuilder: (context, index) {
-                                  final player = players[index];
-                                  final initial = player.name.isNotEmpty
-                                      ? player.name[0].toUpperCase()
-                                      : '?';
+                                    itemCount: players.length,
+                                    separatorBuilder: (_, _) =>
+                                        const SizedBox(height: 8),
+                                    itemBuilder: (context, index) {
+                                      final player = players[index];
+                                      final initial = player.name.isNotEmpty
+                                          ? player.name[0].toUpperCase()
+                                          : '?';
 
-                                  return Container(
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 14,
-                                      vertical: 10,
-                                    ),
-                                    decoration: BoxDecoration(
-                                      color: context.colors.background900,
-                                      borderRadius: BorderRadius.circular(14),
-                                      border: Border.all(
-                                        color: context.colors.background700,
-                                      ),
-                                    ),
-                                    child: Row(
-                                      children: [
-                                        InitialAvatar(
-                                          initial: initial,
-                                          baseColor: context.colors.primary500,
-                                          size: 38,
+                                      return Container(
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: 14,
+                                          vertical: 10,
                                         ),
-                                        const SizedBox(width: 12),
-                                        Expanded(
-                                          child: Column(
-                                            crossAxisAlignment:
-                                                CrossAxisAlignment.start,
-                                            children: [
-                                              Text(
-                                                player.name,
-                                                style: const TextStyle(
-                                                  fontWeight: FontWeight.bold,
-                                                  fontSize: 15,
-                                                ),
-                                              ),
-                                              if (player.nickname != null &&
-                                                  player.nickname!.isNotEmpty)
-                                                Text(
-                                                  '« ${player.nickname} »',
-                                                  style: TextStyle(
-                                                    color: context
-                                                        .colors
-                                                        .foreground500,
-                                                    fontSize: 12,
+                                        decoration: BoxDecoration(
+                                          color: context.colors.background900,
+                                          borderRadius: BorderRadius.circular(
+                                            14,
+                                          ),
+                                          border: Border.all(
+                                            color: context.colors.background700,
+                                          ),
+                                        ),
+                                        child: Row(
+                                          children: [
+                                            InitialAvatar(
+                                              initial: initial,
+                                              baseColor:
+                                                  context.colors.primary500,
+                                              size: 38,
+                                            ),
+                                            const SizedBox(width: 12),
+                                            Expanded(
+                                              child: Column(
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.start,
+                                                children: [
+                                                  Text(
+                                                    player.name,
+                                                    style: const TextStyle(
+                                                      fontWeight:
+                                                          FontWeight.bold,
+                                                      fontSize: 15,
+                                                    ),
                                                   ),
-                                                ),
-                                            ],
-                                          ),
+                                                  if (player.nickname != null &&
+                                                      player
+                                                          .nickname!
+                                                          .isNotEmpty)
+                                                    Text(
+                                                      '« ${player.nickname} »',
+                                                      style: TextStyle(
+                                                        color: context
+                                                            .colors
+                                                            .foreground500,
+                                                        fontSize: 12,
+                                                      ),
+                                                    ),
+                                                ],
+                                              ),
+                                            ),
+                                            IconButton(
+                                              tooltip:
+                                                  'Retirer ${player.name} du groupe',
+                                              icon: Icon(
+                                                Remix.delete_bin_line,
+                                                size: 18,
+                                                color: context
+                                                    .colors
+                                                    .foreground500,
+                                              ),
+                                              onPressed: () {
+                                                unawaited(
+                                                  ref
+                                                      .read(
+                                                        playersListProvider
+                                                            .notifier,
+                                                      )
+                                                      .removePlayer(player.id),
+                                                );
+                                              },
+                                            ),
+                                          ],
                                         ),
-                                        IconButton(
-                                          tooltip: 'Retirer ${player.name} du groupe',
-                                          icon: Icon(
-                                            Remix.delete_bin_line,
-                                            size: 18,
-                                            color: context.colors.foreground500,
-                                          ),
-                                          onPressed: () {
-                                            unawaited(
-                                              ref
-                                                  .read(
-                                                    playersListProvider
-                                                        .notifier,
-                                                  )
-                                                  .removePlayer(player.id),
-                                            );
-                                          },
-                                        ),
-                                      ],
-                                    ),
-                                  );
-                                },
+                                      );
+                                    },
+                                  ),
+                                ),
                               ),
-                            ),
-                          ),
                           ],
                         );
                       },
@@ -617,7 +700,7 @@ class _AddTeamPlayersScreenState extends ConsumerState<AddTeamPlayersScreen> {
           child: PrimaryButton(
             label: "Terminer et aller à l'Accueil",
             icon: Remix.arrow_right_line,
-            onPressed: _finish,
+            onPressed: _isAdding ? null : _finish,
           ),
         ),
       );

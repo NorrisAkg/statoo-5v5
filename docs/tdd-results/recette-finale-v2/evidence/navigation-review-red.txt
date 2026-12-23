@@ -1,0 +1,90 @@
+00:00 +0: loading /tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: RF_NAV stale or double back callback double cannot redirect another page
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Précédent QA": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart:125:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart line 125
+The test description was:
+  RF_NAV stale or double back callback double cannot redirect another page
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: RF_NAV stale or double back callback double cannot redirect another page [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV stale or double back callback double cannot redirect another page
+
+00:02 +0 -1: RF_NAV stale or double back callback disposed cannot redirect another page
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+This widget has been unmounted, so the State no longer has a context (and should be considered
+defunct).
+Consider canceling any active work during "dispose" or using the "mounted" getter to determine if
+the State is still active.
+
+When the exception was thrown, this was the stack:
+#0      State.context.<anonymous closure> (package:flutter/src/widgets/framework.dart:954:9)
+#1      State.context (package:flutter/src/widgets/framework.dart:960:6)
+#2      _FinancialPointScreenState._exit (package:statoo/features/finance/presentation/financial_point_screen.dart:175:22)
+#3      _FinancialPointScreenState._back (package:statoo/features/finance/presentation/financial_point_screen.dart:187:7)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart:118:19)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_NAV stale or double back callback disposed cannot redirect another page
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -2: RF_NAV stale or double back callback disposed cannot redirect another page [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV stale or double back callback disposed cannot redirect another page
+
+00:02 +0 -2: RF_NAV stale or double back callback covered cannot redirect another page
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Historique QA": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart:125:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart line 125
+The test description was:
+  RF_NAV stale or double back callback covered cannot redirect another page
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -3: RF_NAV stale or double back callback covered cannot redirect another page [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV stale or double back callback covered cannot redirect another page
+
+00:03 +0 -3: (tearDownAll)
+00:04 +0 -3: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV stale or double back callback covered cannot redirect another page
+  /tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV stale or double back callback disposed cannot redirect another page
+  /tmp/statoo-final-regression/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV stale or double back callback double cannot redirect another page

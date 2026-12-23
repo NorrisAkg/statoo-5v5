@@ -1,0 +1,17 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - 'group "Ajouter un but pour Union des Dunes Tableau de score mar. 22 déc. 2026 · 21h12 Match · 2 équipes · Classé Union des Dunes 1 Buts Racing Bellevue 0 Buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil I IdrisQA IdrisQA: 1 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges N NoraQA NoraQA: 0 buts, 1 passes, 0 cartons jaunes, 0 cartons rouges S Samir du quartier particulièrement célèbre Samir du quartier particulièrement célèbre: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges Dernières actions Historique de cet appareil But · Union des Dunes · IdrisQA Passe de NoraQA"':
+    - button "+ But" [disabled]
+    - button "+ But" [disabled]
+    - button "Journal de la séance"
+    - button "Annuler la dernière action" [disabled]
+    - button "Ajouter des joueurs (retardataires)" [disabled]
+    - button "Union des Dunes, 3 joueurs Union des Dunes 3"
+    - button "Racing Bellevue, 3 joueurs Racing Bellevue 3"
+    - button "Ajouter un but pour IdrisQA" [disabled]
+    - button "Ajouter un but pour NoraQA" [disabled]
+    - button "Ajouter un but pour Samir du quartier particulièrement célèbre" [disabled]
+    - button "Modifier ce but" [disabled]

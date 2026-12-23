@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: RF_ENTRY real landing Commencer sur le Web opens Flutter
+ok 1 - RF_ENTRY real landing Commencer sur le Web opens Flutter
+  ---
+  duration_ms: 10586.532128
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+ok 2 - RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+  ---
+  duration_ms: 7933.863007
+  type: 'test'
+  ...
+# Subtest: RF_PWA actual packaged manifest starts the application online and offline
+ok 3 - RF_PWA actual packaged manifest starts the application online and offline
+  ---
+  duration_ms: 9980.145227
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 29863.148459

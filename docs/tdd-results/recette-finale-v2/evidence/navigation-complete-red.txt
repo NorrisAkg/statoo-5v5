@@ -1,0 +1,246 @@
+00:00 +0: loading /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: RF_NAV clean nested=false returns to expected destination
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _WidgetPredicateWidgetFinder:<Found 0 widgets with widget matching predicate: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:92:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart line 92
+The test description was:
+  RF_NAV clean nested=false returns to expected destination
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: RF_NAV clean nested=false returns to expected destination [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV clean nested=false returns to expected destination
+
+00:01 +0 -1: RF_NAV clean nested=true returns to expected destination
+00:02 +1 -1: RF_NAV cold dirty discard=false preserves confirmation
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'fp_details_a'>]: [
+  TextButton-[<'fp_details_a'>](style: ButtonStyle#bda96(minimumSize: WidgetStatePropertyAll(Size(48.0, 48.0)), mouseCursor: WidgetStateMapper<MouseCursor?>({WidgetState.disabled: null, WidgetState.any: null})), dependencies: [IconTheme, InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#295d5], _ScrollableScope], state: _ButtonStyleState#4bf09),
+]" derived an Offset (Offset(143.9, 581.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderSemanticsAnnotations#d5365 relayoutBoundary=up12
+The hit test result at that offset is: HitTestResult(RenderPointerListener#04a15@Offset(127.9, 52.0), RenderSemanticsAnnotations#248b5@Offset(127.9, 52.0), RenderMouseRegion#4d30d@Offset(127.9, 52.0), RenderSemanticsAnnotations#83a58@Offset(127.9, 52.0), _RenderInkFeatures#3cbc2@Offset(127.9, 52.0), RenderCustomPaint#cae73@Offset(127.9, 52.0), RenderPhysicalShape#d21d4@Offset(127.9, 52.0), RenderConstrainedBox#0a45e@Offset(127.9, 52.0), _RenderInputPadding#58f2f@Offset(127.9, 52.0), RenderSemanticsAnnotations#a465e@Offset(127.9, 52.0), RenderConstrainedBox#2f912@Offset(127.9, 52.0), RenderFlex#fa17f@Offset(127.9, 110.0), RenderPadding#d5640@Offset(143.9, 126.0), RenderPadding#f8671@Offset(143.9, 126.0), RenderFlex#d45c0@Offset(143.9, 477.0), RenderCustomMultiChildLayoutBox#b252e@Offset(143.9, 581.0), _RenderInkFeatures#cff3d@Offset(143.9, 581.0), RenderPhysicalModel#09904@Offset(143.9, 581.0), RenderSemanticsAnnotations#ac80e@Offset(143.9, 581.0), RenderRepaintBoundary#e666c@Offset(143.9, 581.0), RenderIgnorePointer#ecd69@Offset(143.9, 581.0), RenderRepaintBoundary#fce21@Offset(143.9, 581.0), RenderSemanticsAnnotations#5440f@Offset(143.9, 581.0), RenderOffstage#5dd8b@Offset(143.9, 581.0), RenderSemanticsAnnotations#68762@Offset(143.9, 581.0), _RenderTheater#af4a6@Offset(143.9, 581.0), RenderAbsorbPointer#6dc00@Offset(143.9, 581.0), RenderPointerListener#45497@Offset(143.9, 581.0), RenderSemanticsAnnotations#594dd@Offset(143.9, 581.0), RenderCustomPaint#cccfc@Offset(143.9, 581.0), RenderSemanticsAnnotations#ddf35@Offset(143.9, 581.0), RenderSemanticsAnnotations#97f45@Offset(143.9, 581.0), RenderSemanticsAnnotations#8513e@Offset(143.9, 581.0), RenderTapRegionSurface#b24f0@Offset(143.9, 581.0), RenderSemanticsAnnotations#72e9f@Offset(143.9, 581.0), RenderSemanticsAnnotations#933c8@Offset(143.9, 581.0), HitTestEntry<HitTestTarget>#b391d(_ReusableRenderView#db43a), HitTestEntry<HitTestTarget>#b1070(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:118:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:124:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=false preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -2: RF_NAV cold dirty discard=false preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=false preserves confirmation
+
+00:02 +1 -2: RF_NAV cold dirty discard=true preserves confirmation
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'fp_details_a'>]: [
+  TextButton-[<'fp_details_a'>](style: ButtonStyle#bda96(minimumSize: WidgetStatePropertyAll(Size(48.0, 48.0)), mouseCursor: WidgetStateMapper<MouseCursor?>({WidgetState.disabled: null, WidgetState.any: null})), dependencies: [IconTheme, InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#fcded], _ScrollableScope], state: _ButtonStyleState#ed5d2),
+]" derived an Offset (Offset(143.9, 581.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderSemanticsAnnotations#c5008 relayoutBoundary=up12
+The hit test result at that offset is: HitTestResult(RenderPointerListener#3fd37@Offset(127.9, 52.0), RenderSemanticsAnnotations#c6f54@Offset(127.9, 52.0), RenderMouseRegion#7c0a2@Offset(127.9, 52.0), RenderSemanticsAnnotations#6581d@Offset(127.9, 52.0), _RenderInkFeatures#c7413@Offset(127.9, 52.0), RenderCustomPaint#88334@Offset(127.9, 52.0), RenderPhysicalShape#6fc3c@Offset(127.9, 52.0), RenderConstrainedBox#3f1c2@Offset(127.9, 52.0), _RenderInputPadding#835d2@Offset(127.9, 52.0), RenderSemanticsAnnotations#d59b7@Offset(127.9, 52.0), RenderConstrainedBox#a6fe8@Offset(127.9, 52.0), RenderFlex#d9f0a@Offset(127.9, 110.0), RenderPadding#44951@Offset(143.9, 126.0), RenderPadding#ffdb9@Offset(143.9, 126.0), RenderFlex#b2bd3@Offset(143.9, 477.0), RenderCustomMultiChildLayoutBox#ead3a@Offset(143.9, 581.0), _RenderInkFeatures#31ea1@Offset(143.9, 581.0), RenderPhysicalModel#5d4da@Offset(143.9, 581.0), RenderSemanticsAnnotations#eddc1@Offset(143.9, 581.0), RenderRepaintBoundary#f331a@Offset(143.9, 581.0), RenderIgnorePointer#2df3f@Offset(143.9, 581.0), RenderRepaintBoundary#a87d7@Offset(143.9, 581.0), RenderSemanticsAnnotations#dd5e2@Offset(143.9, 581.0), RenderOffstage#27e7a@Offset(143.9, 581.0), RenderSemanticsAnnotations#a69b3@Offset(143.9, 581.0), _RenderTheater#6eb24@Offset(143.9, 581.0), RenderAbsorbPointer#67653@Offset(143.9, 581.0), RenderPointerListener#ba8ff@Offset(143.9, 581.0), RenderSemanticsAnnotations#5c799@Offset(143.9, 581.0), RenderCustomPaint#40013@Offset(143.9, 581.0), RenderSemanticsAnnotations#17a6e@Offset(143.9, 581.0), RenderSemanticsAnnotations#a03ad@Offset(143.9, 581.0), RenderSemanticsAnnotations#6a73f@Offset(143.9, 581.0), RenderTapRegionSurface#de5c4@Offset(143.9, 581.0), RenderSemanticsAnnotations#b9fa3@Offset(143.9, 581.0), RenderSemanticsAnnotations#2382b@Offset(143.9, 581.0), HitTestEntry<HitTestTarget>#d775f(_ReusableRenderView#db43a), HitTestEntry<HitTestTarget>#0d85c(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:118:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:124:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=true preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -3: RF_NAV cold dirty discard=true preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=true preserves confirmation
+
+00:03 +1 -3: RF_NAV cold search is not an unsaved financial mutation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with widget matching predicate: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.back (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:83:13)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:149:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_NAV cold search is not an unsaved financial mutation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -4: RF_NAV cold search is not an unsaved financial mutation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold search is not an unsaved financial mutation
+
+00:03 +1 -4: RF_NAV cold pending save cannot be left by the new back action
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with widget matching predicate: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:165:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_NAV cold pending save cannot be left by the new back action
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -5: RF_NAV cold pending save cannot be left by the new back action [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold pending save cannot be left by the new back action
+
+00:04 +1 -5: RF_NAV cold loading has an exit without writes
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _WidgetPredicateWidgetFinder:<Found 0 widgets with widget matching predicate: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:180:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart line 180
+The test description was:
+  RF_NAV cold loading has an exit without writes
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -6: RF_NAV cold loading has an exit without writes [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold loading has an exit without writes
+
+00:04 +1 -6: RF_NAV cold failed load has an exit without writes
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with widget matching predicate: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2094:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.back (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:83:13)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:191:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_NAV cold failed load has an exit without writes
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +1 -7: RF_NAV cold failed load has an exit without writes [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold failed load has an exit without writes
+
+00:04 +1 -7: (tearDownAll)
+00:04 +1 -7: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV clean nested=false returns to expected destination
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=true preserves confirmation
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold failed load has an exit without writes
+  ... and 3 more

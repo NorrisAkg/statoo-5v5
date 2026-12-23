@@ -1,0 +1,21 @@
+- group: Application
+- button "Retour"
+- heading "Composition" [level=2]
+- text: 1 Date & Options 2 Composition
+- group:
+  - text: "Composition des équipes Sélectionnez les joueurs présents (minimum 6) et assignez-les à l'équipe A ou B. Aucune séance clôturée à reprendre. Équipes et effectifs Équipe A: 0 Équipe B: 0 Union des Dunes Racing Bellevue Sélectionnez les joueurs présents."
+  - button "Tirer au sort" [disabled]
+  - button "Effacer les affectations" [disabled]
+  - text: Les présents et identités restent inchangés.
+  - button "Couleurs des équipes"
+  - button "Nouveau joueur"
+  - text: IdrisQA
+  - button "Marquer IdrisQA présent"
+  - text: LeoQA
+  - button "Marquer LeoQA présent"
+- textbox "Rechercher un joueur Nom ou surnom"
+- text: 0/6 présents
+- button "Tout cocher"
+- text: Sélectionnez au moins 6 joueurs pour débuter la séance (défini dans les réglages).
+- button "Précédent"
+- button "Débuter la séance" [disabled]

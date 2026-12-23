@@ -1,0 +1,6 @@
+- group: Application
+- group:
+  - text: STATOO Prêts pour le coup d’envoi ? Créez votre groupe hors ligne. Connectez-vous pour rejoindre ou synchroniser un groupe partagé. Démarrer un groupe Ajoutez vos joueurs, tirez les équipes au sort et suivez vos matchs, statistiques et cotisations.
+  - button "Créer un groupe"
+  - text: Déjà membre d’un groupe ? Rejoignez le groupe avec vos identifiants personnels, collectifs ou un code d’invitation.
+  - button "Rejoindre un groupe"

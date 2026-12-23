@@ -1,0 +1,6 @@
+- group: Application
+- text: Statoo
+- button "Passer"
+- 'group "SÉANCE · MATCH #12 A Équipe A 5 - 3 B Équipe B 5 buts ✓ 3 buts"':
+  - group: Suivez vos matchs 5v5 Enregistrez facilement vos séances, scores et statistiques individuelles au bord du terrain.
+- button "Suivant"

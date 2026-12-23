@@ -588,7 +588,7 @@
               <div class="feature-icon">⏱️</div>
               <h3>Matchs & Tournois en direct</h3>
               <p>
-                Saisie chronométrée des scores, buteurs, passeurs et cartons.
+                Saisie des scores, buteurs, passeurs et cartons.
                 Gestion fluide des tournois à 3 équipes.
               </p>
             </div>
@@ -596,8 +596,8 @@
               <div class="feature-icon">⚖️</div>
               <h3>Tirage équilibré</h3>
               <p>
-                Équilibrez les effectifs en 1 clic grâce à un algorithme qui
-                respecte le niveau individuel de chacun.
+                Répartissez les joueurs au hasard en conservant des
+                effectifs équilibrés.
               </p>
             </div>
             <div class="feature-card">
@@ -775,20 +775,5 @@
       </div>
     </footer>
 
-    <script>
-      // En environnement de développement local (ex: localhost:8085) où les rewrites Vercel ne s'appliquent pas,
-      // on redirige les liens /app vers index.html et le téléchargement vers le fichier statique local statoo.apk.
-      if (
-        window.location.protocol === 'file:' ||
-        (window.location.port && !window.location.hostname.endsWith('vercel.app'))
-      ) {
-        document.querySelectorAll('a[href="/app"]').forEach((link) => {
-          link.href = 'index.html';
-        });
-        document.querySelectorAll('a[download]').forEach((link) => {
-          link.href = 'statoo.apk';
-        });
-      }
-    </script>
   </body>
 </html>

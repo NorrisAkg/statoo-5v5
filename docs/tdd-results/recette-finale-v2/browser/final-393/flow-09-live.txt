@@ -1,0 +1,20 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - group "Ajouter un but pour AC des Oliviers Tableau de score mar. 22 déc. 2026 · 21h41 Match · 2 équipes · Classé AC des Oliviers 0 Buts Racing Valmont 0 Buts Aucune action enregistrée sur cet appareil Effectif et discipline Touchez un joueur pour gérer ses cartons.":
+    - button "+ But"
+    - button "+ But"
+    - button "Journal de la séance"
+    - button "Annuler la dernière action" [disabled]
+    - button "Clôturer la séance"
+    - button "Ajouter des joueurs (retardataires)"
+    - button "AC des Oliviers, 3 joueurs AC des Oliviers 3"
+    - button "Racing Valmont, 3 joueurs Racing Valmont 3"
+    - 'button "I IdrisQA IdrisQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour IdrisQA"
+    - 'button "N NoraQA NoraQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour NoraQA"
+    - 'button "S Samir du quartier particulièrement célèbre Samir du quartier particulièrement célèbre: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour Samir du quartier particulièrement célèbre"

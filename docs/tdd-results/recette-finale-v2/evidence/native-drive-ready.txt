@@ -1,0 +1,48 @@
+Running Gradle task 'assembleDebug'...                            129.7s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...        1,809ms
+D/FlutterRenderer( 3903): Width is zero. 0,0
+D/FlutterRenderer( 3903): Width is zero. 0,0
+D/FlutterRenderer( 3903): Width is zero. 0,0
+D/FlutterJNI( 3903): Sending viewport metrics to the engine.
+D/FlutterJNI( 3903): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:35621/JxuuYjTc6mw=/
+VMServiceFlutterDriver: Isolate found with number: 1794697285688739
+VMServiceFlutterDriver: Isolate 1794697285688739 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 3903): 00:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController( 3903): hide(ime())
+I/ImeTracker( 3903): com.kysolutions.statoo:356496c1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+V/Configuration( 3903): Updating configuration, locales updated from [en_US] to [en]
+V/Configuration( 3903): Updating configuration, locales updated from [en] to [en_US]
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/ImeTracker( 3903): com.kysolutions.statoo:73c5eeea: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 3903): hide(ime())
+I/ImeTracker( 3903): com.kysolutions.statoo:73c5eeea: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/CompatChangeReporter( 3903): Compat change id reported: 395521150; UID 10218; state: ENABLED
+Unhandled exception:
+DriverError: Failed to fulfill RequestData due to remote error
+Original error: ext.flutter.driver: (112) Service has disappeared
+Original stack trace:
+#0      new _OutstandingRequest (package:vm_service/src/vm_service.dart:278:34)
+#1      VmService._call.<anonymous closure> (package:vm_service/src/vm_service.dart:1960:25)
+#2      VmService._call (package:vm_service/src/vm_service.dart:1972:8)
+#3      VmService.callServiceExtension (package:vm_service/src/vm_service.dart:1911:14)
+#4      VMServiceFlutterDriver.sendCommand (package:flutter_driver/src/driver/vmservice_driver.dart:325:12)
+#5      FlutterDriver.requestData (package:flutter_driver/src/driver/driver.dart:584:45)
+#6      integrationDriver (package:integration_test/integration_test_driver_extended.dart:87:38)
+<asynchronous suspension>
+#7      main (file:///tmp/statoo-recette-finale-v2/mobile/test_driver/final_v2.dart:6:3)
+<asynchronous suspension>
+
+
+#0      VMServiceFlutterDriver.sendCommand (package:flutter_driver/src/driver/vmservice_driver.dart:338:7)
+<asynchronous suspension>
+#1      FlutterDriver.requestData (package:flutter_driver/src/driver/driver.dart:584:39)
+<asynchronous suspension>
+#2      integrationDriver (package:integration_test/integration_test_driver_extended.dart:87:25)
+<asynchronous suspension>
+#3      main (file:///tmp/statoo-recette-finale-v2/mobile/test_driver/final_v2.dart:6:3)
+<asynchronous suspension>

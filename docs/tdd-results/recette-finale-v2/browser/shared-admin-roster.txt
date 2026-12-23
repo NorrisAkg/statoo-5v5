@@ -1,0 +1,27 @@
+- group: Application
+- heading "Effectif" [level=2]
+- button "Changer de groupe"
+- text: 4 actifs · Recette partagée V2
+- group:
+  - button "Actifs (4)"
+  - button "Archivés (0)"
+  - textbox "Rechercher un joueur Nom ou surnom"
+  - group "IdrisQA Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer IdrisQA"
+  - group "LeoQA Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer LeoQA"
+  - group "MayaQA Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer MayaQA"
+  - group "NoraQA Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer NoraQA"
+- button "Ajouter un joueur"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

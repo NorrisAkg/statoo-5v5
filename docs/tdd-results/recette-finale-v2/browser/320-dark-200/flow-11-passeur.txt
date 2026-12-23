@@ -1,0 +1,9 @@
+- group: Application
+- region "Boîte de dialogue":
+  - group:
+    - text: "Étape 2 sur 2 : Passeur Score actuel FC de la Corniche 0 Olympique du Parc 0 But de MayaQA ! Qui fait la passe décisive ? (1 tap pour valider)"
+    - button "Choisir NoraQA comme passeur"
+    - button "Choisir SalimQA comme passeur"
+    - button "But solo (sans passeur)"
+    - button "Changer de buteur"
+    - button "Annuler"

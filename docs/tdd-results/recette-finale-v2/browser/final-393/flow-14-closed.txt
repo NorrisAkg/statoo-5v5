@@ -1,0 +1,11 @@
+- group: Application
+- button "Retour"
+- heading "Détail séance" [level=2]
+- button "Partager le résumé"
+- button "Options de la séance"
+- group:
+  - text: Football · 3v3 · Classée AC des Oliviers 1 - 0 Terminée Racing Valmont mar. 22 déc. 2026 · 21h41 IdrisQA, 1 but, AC des Oliviers Homme du match 12 pts I IdrisQA AC des Oliviers 1 but Composition & Équipes
+  - group "AC des Oliviers 3 joueurs I IdrisQA 1 N NoraQA 1 S Samir du quartier particulièrement célèbre":
+    - button "AC des Oliviers, 3 joueurs AC des Oliviers 3"
+    - button "Racing Valmont, 3 joueurs Racing Valmont 3"
+  - button "Rouvrir la séance"

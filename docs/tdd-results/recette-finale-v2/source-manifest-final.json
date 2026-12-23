@@ -1,0 +1,23 @@
+{
+  "head": "b227be0b7579b04e5cbe65e70e906c0dfd6a00e7",
+  "owned": {
+    "scripts/package-universal-web.mjs": "1bc6c12d541d9db07303d38c8902e7fb4fc3ffb9202a24b6768bf83a092f4ada",
+    "web/landing.html": "e871290806c507984187839b8b61a5fed9b866804ed0014ba0efd60945db0de0",
+    "web/tests/final-entry-v2.test.mjs": "3857594fa76b33c37cbabbcf269567c6d0114ecdb59ffba5483674cdf6452a5e",
+    "web/tests/final-v2-helpers.mjs": "daa6c10b286c7441c3e27f26501d0b6ca3080351ca69e1225bd29c3c8d807591",
+    "web/tests/final-v2.e2e.mjs": "f66970726c5ab24c7dbdf4c1f88d81bfccc45e8d9a302476e754f2f7e993392d",
+    "web/tests/universal-precache.test.mjs": "52f227b225fe92ea532742bc01d21afbfe847b40c0a42067a87765b5c508f47f",
+    "mobile/lib/features/team/presentation/add_team_players_screen.dart": "596f78da446e5c47559809768218b4039bf674f0101b77bbde7dbf5c7df693db",
+    "mobile/test/features/team/final_v2_serial_entry_test.dart": "234cb4c671be6564fe7dcd6eee47abd58226722dcaf2a0b1ac669802ad075563",
+    "mobile/lib/features/finance/presentation/financial_point_screen.dart": "00509793c467931b0ce4bda525194caf77bfad06295a72314a13058c555208f3",
+    "mobile/test/features/finance/final_v2_navigation_test.dart": "9e4c8862c4418fda17bbb8a1957534aef61100b23263eb0e22ebb27aea4422d1",
+    "mobile/test/features/finance/finance_group_v2_test.dart": "c634704038167fd62c9f4045719b17a18865506f07128e51264bfe6a8f374308",
+    "mobile/test/features/shared/shared_group_v2_test.dart": "a068cc3d7ede336df6e3ddccdc8b906e9fe55057727dea13da0e4a8bac43d459",
+    "mobile/test/features/sessions/history_v2_test.dart": "a4db62f964bbd29c7dcb83c05c2074a664e2c42f0c0a3194e8577cdeb5b548e5",
+    "mobile/test/features/home/home_bento_data_test.dart": "6a5131b521f96e252f7dc56431e401843677f5ba7ba3198db351d0d835971073"
+  },
+  "mobile_application_matches_web_build": {
+    "mobile/lib/features/team/presentation/add_team_players_screen.dart": true,
+    "mobile/lib/features/finance/presentation/financial_point_screen.dart": true
+  }
+}

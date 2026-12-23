@@ -1,0 +1,37 @@
+- group: Application
+- button "Retour"
+- heading "Composition" [level=2]
+- text: 1 Date & Options 2 Composition
+- group:
+  - text: "Composition des équipes Sélectionnez les joueurs présents et assignez-les à l'équipe A, B ou C. Aucune séance clôturée à reprendre. Équipes et effectifs Éq. A: 2 Éq. B: 2 Éq. C: 2 Olympique Atlas Racing du Parc Union de la Plaine Tous les présents sont affectés"
+  - button "Relancer le tirage"
+  - button "Effacer les affectations"
+  - text: Les présents et identités restent inchangés.
+  - button "Couleurs des équipes"
+  - button "Nouveau joueur"
+  - text: IdrisQA
+  - button "Équipe A pour IdrisQA"
+  - button "Équipe B pour IdrisQA"
+  - button "Équipe C pour IdrisQA"
+  - button "Retirer IdrisQA de la séance"
+  - text: LeoQA
+  - button "Équipe A pour LeoQA"
+  - button "Équipe B pour LeoQA"
+  - button "Équipe C pour LeoQA"
+  - button "Retirer LeoQA de la séance"
+  - text: MayaQA
+  - button "Équipe A pour MayaQA"
+  - button "Équipe B pour MayaQA"
+  - button "Équipe C pour MayaQA"
+  - button "Retirer MayaQA de la séance"
+  - text: NoraQA
+  - button "Équipe A pour NoraQA"
+  - button "Équipe B pour NoraQA"
+  - button "Équipe C pour NoraQA"
+  - button "Retirer NoraQA de la séance"
+- textbox "Rechercher un joueur Nom ou surnom"
+- text: 6/6 présents
+- button "Tout décocher"
+- text: Composition prête · la séance démarrera immédiatement.
+- button "Précédent"
+- button "Débuter la séance"

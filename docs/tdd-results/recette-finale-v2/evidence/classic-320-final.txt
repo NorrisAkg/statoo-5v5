@@ -1,0 +1,46 @@
+RF_PHASE flow-01-app
+RF_PHASE flow-02-create
+RF_PHASE flow-03-team
+RF_PHASE flow-04-player-0
+RF_PHASE flow-04-player-1
+RF_PHASE flow-04-player-2
+RF_PHASE flow-04-player-3
+RF_PHASE flow-04-player-4
+RF_PHASE flow-04-player-5
+RF_PHASE flow-05-home
+RF_PHASE flow-06-preparation
+RF_PHASE flow-07-composition
+RF_PHASE flow-08-draw
+RF_PHASE flow-09-live
+RF_PHASE flow-10-buteur
+RF_PHASE flow-11-passeur
+RF_PHASE flow-12-goal
+RF_PHASE flow-12b-correct
+RF_PHASE flow-12c-undo
+FAILED_PHASE flow-12c-undo
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - group "Ajouter un but pour FC du Sud Séance en cours mar. 22 déc. 2026 · 22h13 Match · 2 équipes · Classé FC du Sud 1 Buts Sporting des Rives 0 Buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil Dernières actions Historique de cet appareil But · FC du Sud · IdrisQA":
+    - button "Sporting des Rives, 3 joueurs Sporting des Rives 3"
+    - 'button "I IdrisQA IdrisQA: 1 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour IdrisQA"
+    - 'button "M MayaQA MayaQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour MayaQA"
+    - 'button "N NoraQA NoraQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour NoraQA"
+    - button "Modifier ce but"
+file:///home/norris/my-projects/statoo-5v5/web/tests/final-v2-helpers.mjs:147
+  throw Error("Action unreachable " + locator);
+        ^
+
+Error: Action unreachable getByRole('button', { name: 'Annuler la dernière action', exact: true })
+    at reveal (file:///home/norris/my-projects/statoo-5v5/web/tests/final-v2-helpers.mjs:147:9)
+    at async click (file:///home/norris/my-projects/statoo-5v5/web/tests/final-v2-helpers.mjs:150:3)
+    at async file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:29:39
+    at async step (file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:7:70)
+    at async file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:29:2
+
+Node.js v22.17.1

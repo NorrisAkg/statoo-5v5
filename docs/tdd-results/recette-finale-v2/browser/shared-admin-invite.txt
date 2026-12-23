@@ -1,0 +1,10 @@
+- group: Application
+- alertdialog:
+  - group:
+    - text: Code d'invitation lecture seule Actif Les membres peuvent consulter le groupe avec son identifiant et ce code d'invitation. Régénérer ou révoquer déconnecte les accès précédents.
+    - textbox [disabled]
+    - text: "Copiez ce code maintenant : il ne sera plus affiché après fermeture."
+    - button "Copier le code"
+    - button "Régénérer un code"
+    - button "Révoquer l'accès"
+  - button "Fermer"

@@ -1,0 +1,138 @@
+00:00 +0: loading /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart
+00:00 +0: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG02 real counters, foreign excluded, overlapping balances
+00:02 +1: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter toSettle
+00:03 +2: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter upToDate
+00:03 +3: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter inAdvance
+00:04 +4: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 search intersects filter without changing counters or cash
+00:05 +5: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 nickname, empty state and reset
+00:05 +6: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 filter selection is accessible and keyboard usable
+00:06 +7: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 0
+00:06 +8: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash -500
+00:06 +9: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG04 exact cash 999999999999
+00:06 +10: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG04 detail exposes unnetted accounts and opening balance
+00:07 +11: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG04 penalty credit never hides contribution debt
+00:07 +12: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 finance title remains whole at 320/200
+00:07 +13: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG05 incomplete never calls a member up to date
+00:08 +14: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG05 data refresh recomputes counters and preserves selected filter
+00:08 +15: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 report loading=false
+00:08 +16: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 report loading=true
+00:08 +17: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 players loading=false
+00:08 +18: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 players loading=true
+00:08 +19: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known report error is actionable while other source loads
+00:08 +20: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 known players error is actionable while other source loads
+00:08 +21: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 modal known error remains actionable while roster reloads
+00:09 +22: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG08 open detail reads fresh balances
+00:09 +23: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 removed member disappears from open detail
+00:09 +24: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 period error actionable while report loads
+00:09 +25: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 cached report hidden during reload
+00:10 +26: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 retry real points source
+00:10 +27: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG06 retry real pending source
+00:10 +28: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 group switch resets search and filter, ignores late report
+00:11 +29: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 open detail never mixes groups
+00:11 +30: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 open periods never mixes groups
+00:11 +31: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 late roster never leaks foreign data
+00:11 +32: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG07 no group no finance or roster read
+00:11 +33: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG08 saved point refreshes cash and counters
+00:12 +34: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG08 old refresh cannot invalidate a new group
+00:12 +35: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [MEMBER]
+00:12 +36: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [TR]
+00:12 +37: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 current financial permission [ADMIN]
+00:12 +38: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after group change is ignored
+00:12 +39: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 stale create callback after permission change is ignored
+00:12 +40: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG09 existing period opens common financial route
+00:13 +41: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG03 empty group remains explicit
+00:13 +42: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.0/false
+00:13 +43: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.0/true
+00:13 +44: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.3/false
+00:13 +45: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/1.3/true
+00:13 +46: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/2.0/false
+00:13 +47: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 320.0/2.0/true
+00:14 +48: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.0/false
+00:14 +49: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.0/true
+00:14 +50: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.3/false
+00:14 +51: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/1.3/true
+00:14 +52: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/2.0/false
+00:14 +53: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 393.0/2.0/true
+00:14 +54: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.0/false
+00:15 +55: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.0/true
+00:15 +56: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.3/false
+00:15 +57: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/1.3/true
+00:15 +58: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/2.0/false
+00:15 +59: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: FG10 1440.0/2.0/true
+00:15 +60: /tmp/statoo-final-pinned-build/mobile/test/features/finance/finance_group_v2_test.dart: (tearDownAll)
+00:40 +60: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: (setUpAll)
+00:40 +60: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 statut réactif à expiration sans changer le groupe affiché
+00:41 +61: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation expirée désactivée et explicite
+00:41 +62: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 dialogue ouvert : retrait du rôle masque immédiatement les commandes
+00:41 +63: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 boutons principaux conservent Poppins à grand texte
+00:41 +64: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel local
+00:41 +65: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel reconnect
+00:42 +66: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel unverified
+00:42 +67: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel syncing
+00:42 +68: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel pending
+00:42 +69: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel review
+00:42 +70: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel retry
+00:42 +71: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 état réel upToDate
+00:42 +72: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie uniquement ID avec confirmation après le presse-papiers
+00:42 +73: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 refus presse-papiers affiché sans faux succès
+00:42 +74: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte group invalide le succès
+00:42 +75: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte account invalide le succès
+00:42 +76: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte server invalide le succès
+00:42 +77: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte logout invalide le succès
+00:43 +78: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte unmount invalide le succès
+00:43 +79: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte group-inplace invalide le succès
+00:43 +80: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte account-inplace invalide le succès
+00:43 +81: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 copie différée : contexte token invalide le succès
+00:43 +82: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [ADMIN] collectif=false
+00:43 +83: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [ADMIN] collectif=true
+00:43 +84: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [TR] collectif=false
+00:43 +85: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [TR] collectif=true
+00:43 +86: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [PDT] collectif=false
+00:43 +87: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [PDT] collectif=true
+00:44 +88: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [MEMBER] collectif=false
+00:44 +89: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [MEMBER] collectif=true
+00:44 +90: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [] collectif=false
+00:44 +91: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 invitation visible uniquement admin individuel [] collectif=true
+00:44 +92: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 1.0 sombre=false
+00:44 +93: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 1.0 sombre=true
+00:44 +94: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 1.3 sombre=false
+00:44 +95: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 1.3 sombre=true
+00:45 +96: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 2.0 sombre=false
+00:45 +97: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 320.0 2.0 sombre=true
+00:45 +98: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.0 sombre=false
+00:45 +99: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.0 sombre=true
+00:45 +100: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.3 sombre=false
+00:45 +101: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 1.3 sombre=true
+00:45 +102: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 2.0 sombre=false
+00:45 +103: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 393.0 2.0 sombre=true
+00:45 +104: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=false
+00:46 +105: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.0 sombre=true
+00:46 +106: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=false
+00:46 +107: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 1.3 sombre=true
+00:46 +108: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=false
+00:46 +109: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 identité cadrée 1440.0 2.0 sombre=true
+00:46 +110: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.0 sombre=false
+00:46 +111: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.0 sombre=true
+00:46 +112: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.3 sombre=false
+00:47 +113: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 1.3 sombre=true
+00:47 +114: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 2.0 sombre=false
+00:47 +115: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 320.0 2.0 sombre=true
+00:47 +116: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.0 sombre=false
+00:47 +117: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.0 sombre=true
+00:47 +118: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.3 sombre=false
+00:47 +119: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 1.3 sombre=true
+00:48 +120: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 2.0 sombre=false
+00:48 +121: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 393.0 2.0 sombre=true
+00:48 +122: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.0 sombre=false
+00:48 +123: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.0 sombre=true
+00:48 +124: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.3 sombre=false
+00:48 +125: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 1.3 sombre=true
+00:48 +126: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 2.0 sombre=false
+00:48 +127: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles data 1440.0 2.0 sombre=true
+00:48 +128: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles empty 320.0 2.0 sombre=false
+00:48 +129: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles loading 320.0 2.0 sombre=false
+00:49 +130: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 sélecteur rejoindre et créer accessibles error 320.0 2.0 sombre=false
+00:49 +131: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: V2 URL rejoindre affiche le formulaire sans déconnecter le groupe existant
+00:49 +132: /tmp/statoo-final-pinned-build/mobile/test/features/shared/shared_group_v2_test.dart: (tearDownAll)
+00:49 +132: All tests passed!

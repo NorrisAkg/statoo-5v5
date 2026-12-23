@@ -1,0 +1,6 @@
+- group: Application
+- button "Retour"
+- heading "Point financier" [level=2]
+- tablist:
+  - tab "Encaissements" [selected]
+  - tab "Dépenses"

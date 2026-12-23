@@ -297,6 +297,9 @@ void main() {
       await t.pumpAndSettle();
       expect(find.text('Identifiant copié'), findsNothing);
       expect(t.takeException(), isNull);
+      await t.pumpWidget(const SizedBox.shrink());
+      c.dispose();
+      await t.pump();
     });
   }
   for (final roles in [
@@ -533,6 +536,9 @@ void main() {
       await t.pumpAndSettle();
       expect(find.text('Votre groupe, ensemble'), findsOneWidget);
       expect(s.groupId, '#13120987');
+      await t.pumpWidget(const SizedBox.shrink());
+      c.dispose();
+      await t.pump();
     },
   );
 }

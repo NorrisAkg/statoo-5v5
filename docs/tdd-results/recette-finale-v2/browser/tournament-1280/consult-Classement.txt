@@ -1,0 +1,27 @@
+- group: Application
+- heading "Classement" [level=2]
+- button "Championnat Championnat"
+- button "MVP du mois MVP du mois"
+- group:
+  - tablist:
+    - tab "Points" [selected]
+    - tab "Pts / Match"
+    - tab "Buteurs"
+    - tab "Passeurs"
+    - tab "Cartons"
+- tabpanel:
+  - group:
+    - 'group "Podium du championnat Départage : points, victoires, matchs joués, nom."':
+      - 'button "LeoQA #1 Or 3 pts 1 matchs 1V · 0N · 0D 2 buts · 0 passes Forme récente : Victoire"'
+      - 'button "SalimQA #2 Argent 3 pts 1 matchs 1V · 0N · 0D 0 buts · 1 passes Forme récente : Victoire"'
+      - 'button "IdrisQA #3 Bronze 0 pts 1 matchs 0V · 0N · 1D 0 buts · 0 passes Forme récente : Défaite"'
+    - text: "Forme : cinq derniers matchs classés du groupe Suite du classement"
+    - 'button "4 M MayaQA 0 pts 0B · 0P J 1 0V · 0N · 1D Forme récente : Défaite"'
+    - 'button "5 N NoraQA 0 pts 0B · 0P J 1 0V · 0N · 1D Forme récente : Défaite"'
+    - 'button "6 S Samir du quartier particulièrement célèbre 0 pts 0B · 0P J 1 0V · 0N · 1D Forme récente : Défaite"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

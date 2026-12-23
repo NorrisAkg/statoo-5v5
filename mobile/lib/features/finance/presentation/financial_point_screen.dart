@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:remixicon/remixicon.dart';
 
@@ -170,8 +171,48 @@ class _FinancialPointScreenState extends ConsumerState<_FinancialPointForm> {
   });
   bool get _dirty => _loaded && _baseline != _fingerprint();
 
+  bool _exitRequested = false;
+
+  void _exit() {
+    if (!mounted) return;
+    if (ModalRoute.of(context)?.isCurrent != true) {
+      setState(() {
+        _exitRequested = false;
+        _allowExit = false;
+      });
+      return;
+    }
+    _exitRequested = true;
+    if (Navigator.of(context).canPop()) {
+      Navigator.of(context).pop();
+    } else {
+      context.go('/seances');
+    }
+  }
+
+  void _back() {
+    if (!mounted ||
+        _exitRequested ||
+        _saving ||
+        _exitDialog ||
+        ModalRoute.of(context)?.isCurrent != true) {
+      return;
+    }
+    if (_dirty) {
+      unawaited(_confirmExit());
+    } else {
+      _exit();
+    }
+  }
+
   Future<void> _confirmExit() async {
-    if (_saving || _exitDialog) return;
+    if (!mounted ||
+        _exitRequested ||
+        _saving ||
+        _exitDialog ||
+        ModalRoute.of(context)?.isCurrent != true) {
+      return;
+    }
     _exitDialog = true;
     final discard = await showDialog<bool>(
       context: context,
@@ -194,10 +235,13 @@ class _FinancialPointScreenState extends ConsumerState<_FinancialPointForm> {
     );
     _exitDialog = false;
     if (discard != true || !mounted) return;
-    setState(() => _allowExit = true);
+    setState(() {
+      _allowExit = true;
+      _exitRequested = true;
+    });
     // Laisser PopScope publier la nouvelle autorisation avant le pop.
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) Navigator.of(context).pop();
+      if (mounted) _exit();
     });
   }
 
@@ -548,6 +592,7 @@ class _FinancialPointScreenState extends ConsumerState<_FinancialPointForm> {
         child: Scaffold(
           resizeToAvoidBottomInset: true,
           appBar: AppBar(
+            leading: BackButton(onPressed: _back),
             title: const Text('Point financier'),
             bottom: TabBar(
               isScrollable: _largeText,

@@ -1,0 +1,15 @@
+- group: Application
+- button "Retour"
+- heading "Point financier" [level=2]
+- group:
+  - tablist:
+    - tab "Encaissements" [selected]
+    - tab "Dépenses"
+- tabpanel:
+  - group:
+    - text: Saisissez les montants effectivement reçus. Cotisations préremplies au tarif. Effacez les montants des impayés avant de valider. Participants
+    - switch "I IdrisQA Marquer IdrisQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "L LeoQA Marquer LeoQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+- button "Valider le point"

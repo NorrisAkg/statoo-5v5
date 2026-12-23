@@ -1,0 +1,176 @@
+Running Gradle task 'assembleDebug'...                             79.2s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...        1,324ms
+I/flutter ( 4618): The Dart VM service is listening on http://127.0.0.1:33091/PonPW0hzC4M=/
+D/FlutterRenderer( 4618): Width is zero. 0,0
+D/FlutterRenderer( 4618): Width is zero. 0,0
+D/FlutterRenderer( 4618): Width is zero. 0,0
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/ProfileInstaller( 4618): Installing profile for com.kysolutions.statoo
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:33885/0ds5YtH_a0Q=/
+VMServiceFlutterDriver: Isolate found with number: 1453972519756679
+VMServiceFlutterDriver: Isolate 1453972519756679 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 4618): 00:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController( 4618): hide(ime())
+I/ImeTracker( 4618): com.kysolutions.statoo:9cd5765e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+V/Configuration( 4618): Updating configuration, locales updated from [en_US] to [en]
+V/Configuration( 4618): Updating configuration, locales updated from [en] to [en_US]
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/WindowOnBackDispatcher( 4618): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@6f4b33d
+I/ImeTracker( 4618): com.kysolutions.statoo:54d072fd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HWUI    ( 4618): Using FreeType backend (prop=Auto)
+D/InsetsController( 4618): show(ime())
+D/InsetsController( 4618): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4618): com.kysolutions.statoo:8b244400: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4618): show(ime())
+I/ImeTracker( 4618): com.kysolutions.statoo:8b244400: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4618): com.kysolutions.statoo:fcda2049: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4618): show(ime())
+I/ImeTracker( 4618): com.kysolutions.statoo:fcda2049: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4618): The input method toggled cursor monitoring on
+W/olutions.statoo( 4618): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+I/olutions.statoo( 4618): NativeAlloc concurrent mark compact GC freed 2789KB AllocSpace bytes, 10(428KB) LOS objects, 49% free, 2525KB/5051KB, paused 299us,2.799ms total 241.500ms
+D/WindowOnBackDispatcher( 4618): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@3363d18
+D/VRI[MainActivity]( 4618): WindowInsets changed: ime:[0,0,0,833]
+W/InteractionJankMonitor( 4618): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.kysolutions.statoo
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/ImeTracker( 4618): com.kysolutions.statoo:54d072fd: onShown
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/ImeTracker( 4618): com.kysolutions.statoo:511c218f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4618): hide(ime())
+D/WindowOnBackDispatcher( 4618): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@392c97b
+D/InsetsController( 4618): Setting requestedVisibleTypes to 503 (was 511)
+D/CompatChangeReporter( 4618): Compat change id reported: 395521150; UID 10219; state: ENABLED
+D/VRI[MainActivity]( 4618): WindowInsets changed: ime:null
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/ImeTracker( 4618): system_server:238cb23c: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 4618): com.kysolutions.statoo:1ad22a9e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4618): show(ime())
+D/InsetsController( 4618): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4618): com.kysolutions.statoo:689eca5f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4618): show(ime())
+I/ImeTracker( 4618): com.kysolutions.statoo:689eca5f: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/VRI[MainActivity]( 4618): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/ImeTracker( 4618): com.kysolutions.statoo:1ad22a9e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 4618): com.kysolutions.statoo:1ad22a9e: onShown
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4618): The input method toggled cursor monitoring on
+I/Choreographer( 4618): Skipped 43 frames!  The application may be doing too much work on its main thread.
+I/ImeTracker( 4618): com.kysolutions.statoo:adcaa86c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4618): hide(ime())
+D/InsetsController( 4618): Setting requestedVisibleTypes to 503 (was 511)
+D/WindowOnBackDispatcher( 4618): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@3363d18
+I/ImeTracker( 4618): com.kysolutions.statoo:2e63343e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4618): show(ime())
+D/WindowOnBackDispatcher( 4618): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@3363d18
+D/InsetsController( 4618): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4618): com.kysolutions.statoo:adcaa86c: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4618): The input method toggled cursor monitoring on
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/ImeTracker( 4618): com.kysolutions.statoo:2e63343e: onShown
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+D/FlutterJNI( 4618): Sending viewport metrics to the engine.
+I/flutter ( 4618):
+I/flutter ( 4618): Warning: A call to tap() with finder "Found 1 widget with text "Ajouter ce joueur" (ignoring all but first): [
+I/flutter ( 4618):   Text("Ajouter ce joueur", dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery, _ScrollableScope]),
+I/flutter ( 4618): ]" derived an Offset (Offset(209.4, 195.8)) that would not hit test on the specified widget.
+I/flutter ( 4618): Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+I/flutter ( 4618): The finder corresponds to this RenderBox: RenderParagraph#49c85 relayoutBoundary=up33
+I/flutter ( 4618): The hit test result at that offset is: HitTestResult(RenderPointerListener#cbfa5@Offset(209.4, 90.4), RenderSemanticsGestureHandler#d563e@Offset(209.4, 90.4), RenderPointerListener#c4fb9@Offset(209.4, 90.4), _RenderScrollSemantics#4732a@Offset(209.4, 90.4), RenderCustomPaint#15428@Offset(209.4, 90.4), _ImageFilterRenderObject#d5b42@Offset(209.4, 90.4), RenderClipRect#de4d7@Offset(209.4, 90.4), RenderFlex#1b04a@Offset(209.4, 90.4), RenderPadding#f21fe@Offset(209.4, 90.4), RenderCustomMultiChildLayoutBox#517e8@Offset(209.4, 195.8), _RenderInkFeatures#f64ca@Offset(209.4, 195.8), RenderPhysicalModel#a0e56@Offset(209.4, 195.8), RenderSemanticsAnnotations#91e1b@Offset(209.4, 195.8), RenderRepaintBoundary#d31bc@Offset(209.4, 195.8), RenderIgnorePointer#fbb9b@Offset(209.4, 195.8), RenderRepaintBoundary#03b2b@Offset(209.4, 195.8), RenderSemanticsAnnotations#0dd1d@Offset(209.4, 195.8), RenderOffstage#5e498@Offset(209.4, 195.8), RenderSemanticsAnnotations#3d2ad@Offset(209.4, 195.8), _RenderTheater#bd311@Offset(209.4, 1
+I/flutter ( 4618): #0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+I/flutter ( 4618): #1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+I/flutter ( 4618): #2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+I/flutter ( 4618): #3      main.<anonymous closure>.tap (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:19:15)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #4      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:35:7)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #7      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): To silence this warning, pass "warnIfMissed: false" to "tap()".
+I/flutter ( 4618): To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+I/flutter ( 4618):
+I/flutter ( 4618): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter ( 4618): The following TestFailure was thrown running a test:
+I/flutter ( 4618): Expected: at least one matching candidate
+I/flutter ( 4618):   Actual: _WidgetPredicateWidgetFinder:<Found 0 widgets with widget matching predicate: []>
+I/flutter ( 4618):    Which: means none were found but some were expected
+I/flutter ( 4618):
+I/flutter ( 4618): When the exception was thrown, this was the stack:
+I/flutter ( 4618): #4      main.<anonymous closure>.wait (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:15:7)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #5      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:35:49)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618): #8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+I/flutter ( 4618): <asynchronous suspension>
+I/flutter ( 4618):
+I/flutter ( 4618): This was caught by the test expectation on the following line:
+I/flutter ( 4618):   file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart line 15
+I/flutter ( 4618): The test description was:
+I/flutter ( 4618):   RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4618): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 4618): 01:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance [E]
+I/flutter ( 4618):   Test failed. See exception logs above.
+I/flutter ( 4618):   The test description was: RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4618):
+I/flutter ( 4618): 01:00 +0 -1: (tearDownAll)
+I/flutter ( 4618): 01:00 +1 -1: Some tests failed.
+Failure Details:
+Failure in method: RF_NATIVE actual creation, composition, goal, closure and finance
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _WidgetPredicateWidgetFinder:<Found 0 widgets with
+widget matching predicate: []>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.wait (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:15:7)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:35:49)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+<asynchronous suspension>
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart line 15
+The test description was:
+  RF_NATIVE actual creation, composition, goal, closure and
+  finance
+═════════════════════════════════════════════════════════════════
+
+end of failure 1

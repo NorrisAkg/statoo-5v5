@@ -1,0 +1,10 @@
+- group: Application
+- heading "Statistiques du groupe" [level=2]
+- button "Actualiser les statistiques"
+- group: "Séances jouées 1 1 classées · 0 amicales Buts marqués 2 moy. 2,0 / séance Passes décisives 1 50,0 % des buts avec passe enregistrée Joueurs mobilisés 6 moy. 6,0 / séance 6 actifs · 6 inscrits Records du groupe Aucun record disponible pour le moment. Discipline et intégrité 0 cartons jaunes 0 cartons rouges Buts de tournoi déclarés : aucun score indépendant à comparer."
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

@@ -1,0 +1,12 @@
+- group: Application
+- text: Bienvenue sur Statoo ! Votre effectif est prêt.
+- button "Retour"
+- heading "Nouvelle séance" [level=2]
+- group:
+  - text: 1 Date & Options 2 Composition
+  - group "Quand joue-t-on ? Définissez la date, l'heure et les paramètres de la séance. Aujourd’hui et Demain conservent l’heure choisie. mar. 22 déc. 2026 · 22:15 Format & Options de la séance Format de jeu":
+    - button "Date 22/12/2026"
+    - button "Heure 22:15"
+    - button "Maintenant"
+    - button "Aujourd’hui"
+- text: Bienvenue sur Statoo ! Votre effectif est prêt.

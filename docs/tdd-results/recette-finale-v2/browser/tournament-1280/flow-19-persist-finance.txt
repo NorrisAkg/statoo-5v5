@@ -1,0 +1,24 @@
+- group: Application
+- button "Retour"
+- heading "Point financier" [level=2]
+- tablist:
+  - tab "Encaissements" [selected]
+  - tab "Dépenses"
+- tabpanel:
+  - group:
+    - 'group "mar. 22 déc. 2026 · 21h54 Cotisation : 100 F"':
+      - button "Modifier"
+      - switch "Séance annulée Cotisations dues, aucun mouvement de caisse"
+    - textbox "Rechercher un membre Nom ou surnom"
+    - button "Tout payé" [disabled]
+    - text: Saisissez les montants effectivement reçus. Participants
+    - switch "I IdrisQA Marquer IdrisQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "L LeoQA Marquer LeoQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "M MayaQA Marquer MayaQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "N NoraQA Marquer NoraQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+- text: Total encaissé Total dépensé 600 F 0 F
+- button "Valider le point"

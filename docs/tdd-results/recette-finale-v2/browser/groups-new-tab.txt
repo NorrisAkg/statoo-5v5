@@ -1,0 +1,18 @@
+- group: Application
+- heading "Effectif" [level=2]
+- button "Changer de groupe"
+- text: 1 actifs · Groupe QA A
+- group:
+  - button "Actifs (1)"
+  - button "Archivés (0)"
+  - textbox "Rechercher un joueur Nom ou surnom"
+  - group "Nora groupe A Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer Nora groupe A"
+- button "Ajouter un joueur"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

@@ -1,0 +1,426 @@
+Running Gradle task 'assembleDebug'...                             99.8s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...           3.2s
+D/FlutterRenderer( 4746): Width is zero. 0,0
+D/FlutterRenderer( 4746): Width is zero. 0,0
+D/FlutterRenderer( 4746): Width is zero. 0,0
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:39743/4DBjAOIwhik=/
+VMServiceFlutterDriver: Isolate found with number: 82248045492151
+VMServiceFlutterDriver: Isolate 82248045492151 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 4746): 00:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:be382d49: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+V/Configuration( 4746): Updating configuration, locales updated from [en_US] to [en]
+V/Configuration( 4746): Updating configuration, locales updated from [en] to [en_US]
+VMServiceFlutterDriver: Connected to Flutter application.
+I/ImeTracker( 4746): com.kysolutions.statoo:8df2e538: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:8df2e538: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/CompatChangeReporter( 4746): Compat change id reported: 395521150; UID 10221; state: ENABLED
+I/ImeTracker( 4746): com.kysolutions.statoo:741f7f49: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:741f7f49: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@b49b4e0
+I/ImeTracker( 4746): com.kysolutions.statoo:d87eb3ca: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HWUI    ( 4746): Using FreeType backend (prop=Auto)
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4746): com.kysolutions.statoo:8668c1f1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:8668c1f1: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4746): com.kysolutions.statoo:3e0b4f7a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:3e0b4f7a: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4746): com.kysolutions.statoo:984a2172: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@b49b4e0
+W/olutions.statoo( 4746): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+I/ImeTracker( 4746): com.kysolutions.statoo:f6fa4430: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:f6fa4430: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 4746): RF_PLAYER:NoraQA
+I/ImeTracker( 4746): com.kysolutions.statoo:2fa58868: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4746): com.kysolutions.statoo:4541b030: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:4541b030: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4746): com.kysolutions.statoo:6c0adbdd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+I/ImeTracker( 4746): com.kysolutions.statoo:cad5a4a8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:cad5a4a8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:9afdd518: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+W/InteractionJankMonitor( 4746): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.kysolutions.statoo
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:9afdd518: onShown
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/flutter ( 4746): RF_PLAYER:IdrisQA
+I/ImeTracker( 4746): com.kysolutions.statoo:331fca9a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+I/ImeTracker( 4746): system_server:fa43acab: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+I/ImeTracker( 4746): com.kysolutions.statoo:80584cd0: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:80584cd0: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:495d15eb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/flutter ( 4746): RF_PLAYER:SalimQA
+I/ImeTracker( 4746): com.kysolutions.statoo:495d15eb: onShown
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:107baed9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+I/ImeTracker( 4746): system_server:88ac066f: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+I/ImeTracker( 4746): com.kysolutions.statoo:ceb78de8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:ceb78de8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:8c66c3c4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+I/flutter ( 4746): RF_PLAYER:MayaQA
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:49daf6c1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+I/ImeTracker( 4746): com.kysolutions.statoo:8c66c3c4: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+I/ImeTracker( 4746): system_server:cf6205af: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+I/ImeTracker( 4746): com.kysolutions.statoo:11e008a4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:11e008a4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:d9aef897: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:d9aef897: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+I/ImeTracker( 4746): com.kysolutions.statoo:d9aef897: onShown
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+I/flutter ( 4746): RF_PLAYER:LeoQA
+I/ImeTracker( 4746): com.kysolutions.statoo:4b7e305d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 4746): requestCursorUpdates on inactive InputConnection
+I/ImeTracker( 4746): system_server:b182059e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 4746): com.kysolutions.statoo:d3f66bdd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:d3f66bdd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:4d0e3eb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+I/olutions.statoo( 4746): Background young concurrent mark compact GC freed 2157KB AllocSpace bytes, 6(312KB) LOS objects, 48% free, 2577KB/5035KB, paused 315us,3.066ms total 102.159ms
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/flutter ( 4746): RF_PLAYER:Samir du quartier particulier
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:4d0e3eb: onShown
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:bb1fa17b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+I/ImeTracker( 4746): system_server:f5d4c6c5: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+I/ImeTracker( 4746): com.kysolutions.statoo:fa5d760e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:fa5d760e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:4d6c297f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4746): show(ime())
+D/InsetsController( 4746): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f48237
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): com.kysolutions.statoo:4d6c297f: onShown
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/flutter ( 4746): RF_PHASE:native-01-roster
+I/ImeTracker( 4746): com.kysolutions.statoo:b4d3618c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 4746): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 4746): WindowInsets changed: ime:null
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+D/FlutterJNI( 4746): Sending viewport metrics to the engine.
+I/ImeTracker( 4746): system_server:d7b8bc5b: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring on
+D/InputConnectionAdaptor( 4746): The input method toggled cursor monitoring off
+I/olutions.statoo( 4746): NativeAlloc concurrent mark compact GC freed 1034KB AllocSpace bytes, 7(580KB) LOS objects, 49% free, 2670KB/5340KB, paused 406us,4.433ms total 137.654ms
+I/ImeTracker( 4746): com.kysolutions.statoo:756d83da: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:756d83da: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4746): com.kysolutions.statoo:2fceedd8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:2fceedd8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 4746): ══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+I/flutter ( 4746): The following assertion was thrown during layout:
+I/flutter ( 4746): A RenderFlex overflowed by 24 pixels on the right.
+I/flutter ( 4746):
+I/flutter ( 4746): The relevant error-causing widget was:
+I/flutter ( 4746):   Row
+I/flutter ( 4746):   Row:file:///tmp/statoo-recette-finale-v2/mobile/lib/features/team/presentation/add_team_players_screen.dart:111:24
+I/flutter ( 4746):
+I/flutter ( 4746): The overflowing RenderFlex has an orientation of Axis.horizontal.
+I/flutter ( 4746): The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+I/flutter ( 4746): black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+I/flutter ( 4746): Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+I/flutter ( 4746): RenderFlex to fit within the available space instead of being sized to their natural size.
+I/flutter ( 4746): This is considered an error condition because it indicates that there is content that cannot be
+I/flutter ( 4746): seen. If the content is legitimately bigger than the available space, consider clipping it with a
+I/flutter ( 4746): ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+I/flutter ( 4746): like a ListView.
+I/flutter ( 4746): The specific RenderFlex in question is: RenderFlex#9ee0c relayoutBoundary=up19 OVERFLOWING:
+I/flutter ( 4746):   creator: Row ← DefaultTextStyle ← Padding ← Expanded ← Row ← Wrap ← Padding ← DefaultSelectionStyle
+I/flutter ( 4746):     ← IconTheme ← IconTheme ← InheritedCupertinoTheme ← CupertinoTheme ← ⋯
+I/flutter ( 4746):   parentData: offset=Offset(0.0, 14.0) (can use size)
+I/flutter ( 4746):   constraints: BoxConstraints(w=330.7, 0.0<=h<=Infinity)
+I/flutter ( 4746):   size: Size(330.7, 24.0)
+I/flutter ( 4746):   direction: horizontal
+I/flutter ( 4746):   mainAxisAlignment: start
+I/flutter ( 4746):   mainAxisSize: max
+I/flutter ( 4746):   crossAxisAlignment: center
+I/flutter ( 4746):   textDirection: ltr
+I/flutter ( 4746):   verticalDirection: down
+I/flutter ( 4746):   spacing: 0.0
+I/flutter ( 4746): ◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+I/flutter ( 4746): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 4746): ══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+I/flutter ( 4746): The following assertion was thrown during layout:
+I/flutter ( 4746): A RenderFlex overflowed by 24 pixels on the right.
+I/flutter ( 4746):
+I/flutter ( 4746): The relevant error-causing widget was:
+I/flutter ( 4746):   Row
+I/flutter ( 4746):   Row:file:///tmp/statoo-recette-finale-v2/mobile/lib/features/team/presentation/add_team_players_screen.dart:111:24
+I/flutter ( 4746):
+I/flutter ( 4746): The overflowing RenderFlex has an orientation of Axis.horizontal.
+I/flutter ( 4746): The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+I/flutter ( 4746): black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+I/flutter ( 4746): Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+I/flutter ( 4746): RenderFlex to fit within the available space instead of being sized to their natural size.
+I/flutter ( 4746): This is considered an error condition because it indicates that there is content that cannot be
+I/flutter ( 4746): seen. If the content is legitimately bigger than the available space, consider clipping it with a
+I/flutter ( 4746): ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+I/flutter ( 4746): like a ListView.
+I/flutter ( 4746): The specific RenderFlex in question is: RenderFlex#f4bf3 relayoutBoundary=up19 OVERFLOWING:
+I/flutter ( 4746):   creator: Row ← DefaultTextStyle ← Padding ← Expanded ← Row ← Wrap ← Padding ← DefaultSelectionStyle
+I/flutter ( 4746):     ← IconTheme ← IconTheme ← InheritedCupertinoTheme ← CupertinoTheme ← ⋯
+I/flutter ( 4746):   parentData: offset=Offset(0.0, 14.0) (can use size)
+I/flutter ( 4746):   constraints: BoxConstraints(w=330.7, 0.0<=h<=Infinity)
+I/flutter ( 4746):   size: Size(330.7, 24.0)
+I/flutter ( 4746):   direction: horizontal
+I/flutter ( 4746):   mainAxisAlignment: start
+I/flutter ( 4746):   mainAxisSize: max
+I/flutter ( 4746):   crossAxisAlignment: center
+I/flutter ( 4746):   textDirection: ltr
+I/flutter ( 4746):   verticalDirection: down
+I/flutter ( 4746):   spacing: 0.0
+I/flutter ( 4746): ◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+I/flutter ( 4746): ════════════════════════════════════════════════════════════════════════════════════════════════════
+D/WindowOnBackDispatcher( 4746): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@b49b4e0
+I/flutter ( 4746): RF_PHASE:native-02-preparation
+I/ImeTracker( 4746): com.kysolutions.statoo:ab071732: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4746): hide(ime())
+I/ImeTracker( 4746): com.kysolutions.statoo:ab071732: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 4746):
+I/flutter ( 4746): Warning: A call to tap() with finder "Found 1 widget with text "Continuer" (ignoring all but first): [
+I/flutter ( 4746):   Text("Continuer", textAlign: center, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+I/flutter ( 4746): ]" derived an Offset (Offset(210.4, 805.2)) that would not hit test on the specified widget.
+I/flutter ( 4746): Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+I/flutter ( 4746): The finder corresponds to this RenderBox: RenderParagraph#ec86b relayoutBoundary=up23
+I/flutter ( 4746): The hit test result at that offset is: HitTestResult(HitTestEntry<HitTestTarget>#60633(TextSpan(debugLabel: ((englishLike bodyMedium 2021).merge(unknown)).copyWith, inherit: false, color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), family: Poppins_regular, familyFallback: [Poppins], size: 14.0, weight: 400, letterSpacing: 0.3, baseline: alphabetic, height: 1.4x, leadingDistribution: even, "Bienvenue sur Statoo ! Votre effectif est prêt.")), RenderParagraph#50205@Offset(145.4, 2.5), RenderFlex#f4bf3@Offset(179.4, 4.5), RenderPadding#ff967@Offset(179.4, 18.5), RenderFlex#db587@Offset(179.4, 18.5), RenderWrap#05d5b@Offset(179.4, 18.5), RenderPadding#5e94b@Offset(195.4, 18.5), _RenderInkFeatures#42174@Offset(195.4, 18.5), RenderCustomPaint#e8cf4@Offset(195.4, 18.5), RenderPhysicalShape#999c7@Offset(195.4, 18.5), RenderPadding#e656b@Offset(210.4, 23.5), RenderPadding#c1e38@Offset(210.4, 23.5), RenderPointerListener#b0cc9@Offset(210.4, 23.5), RenderSemanticsGesture
+I/flutter ( 4746): #0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+I/flutter ( 4746): #1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+I/flutter ( 4746): #2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+I/flutter ( 4746): #3      main.<anonymous closure>.tap (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:25:15)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #4      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:49:5)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #7      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): To silence this warning, pass "warnIfMissed: false" to "tap()".
+I/flutter ( 4746): To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+I/flutter ( 4746):
+I/flutter ( 4746): RF_MISSING:Found 0 widgets with text "Tout cocher": []
+I/flutter ( 4746): RF_TEXTS:[1, Date & Options, 2, Composition, Quand joue-t-on ?, Définissez la date, l'heure et les paramètres de la séance., Date, 22/12/2026, Heure, 20:59, Maintenant, Aujourd’hui, Demain, Aujourd’hui et Demain conservent l’heure choisie., mar. 22 déc. 2026 · 20:59, Format & Options de la séance, Format de jeu, Match (2 équipes), Tournoi (3 équipes), Match classé, Compte pour le classement général et les statistiques., Autoriser équipes inégales, Autorise un écart supérieur à 1 joueur entre A et B., Continuer, Nouvelle séance]
+I/flutter ( 4746): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter ( 4746): The following assertion was thrown running a test:
+I/flutter ( 4746): Surface already converted to an image
+I/flutter ( 4746): 'package:integration_test/src/_callback_io.dart':
+I/flutter ( 4746): Failed assertion: line 70 pos 12: '!_isSurfaceRendered'
+I/flutter ( 4746):
+I/flutter ( 4746): When the exception was thrown, this was the stack:
+I/flutter ( 4746): #2      _IOCallbackManager.convertFlutterSurfaceToImage (package:integration_test/src/_callback_io.dart:70:12)
+I/flutter ( 4746): #3      IntegrationTestWidgetsFlutterBinding.convertFlutterSurfaceToImage (package:integration_test/integration_test.dart:205:27)
+I/flutter ( 4746): #4      main.<anonymous closure>.wait (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:20:172)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #5      main.<anonymous closure>.tap (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:24:7)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #6      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:50:5)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): #9      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+I/flutter ( 4746): <asynchronous suspension>
+I/flutter ( 4746): (elided 2 frames from class _AssertionError)
+I/flutter ( 4746):
+I/flutter ( 4746): The test description was:
+I/flutter ( 4746):   RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4746): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 4746): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter ( 4746): The following message was thrown:
+I/flutter ( 4746): Multiple exceptions (3) were detected during the running of the current test, and at least one was
+I/flutter ( 4746): unexpected.
+I/flutter ( 4746): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 4746): 01:16 +0: RF_NATIVE actual creation, composition, goal, closure and finance [E]
+I/flutter ( 4746):   Test failed. See exception logs above.
+I/flutter ( 4746):   The test description was: RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4746):
+I/flutter ( 4746): 01:16 +0 -1: (tearDownAll)
+I/flutter ( 4746): 01:16 +1 -1: Some tests failed.
+Failure Details:
+Failure in method: RF_NATIVE actual creation, composition, goal, closure and finance
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the
+current test, and at least one was unexpected.
+═════════════════════════════════════════════════════════════════
+
+end of failure 1

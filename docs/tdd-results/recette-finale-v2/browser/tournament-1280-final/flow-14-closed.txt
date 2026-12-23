@@ -1,0 +1,25 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - 'group "Ajouter un but pour AC de la Medina Tableau de score mar. 22 déc. 2026 · 22h19 Tournoi · 3 équipes · Classé AC de la Medina 1 Victoires 2 buts AC de la Plaine 0 Victoires 0 buts Union du Port 0 Victoires 0 buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil I IdrisQA IdrisQA: 2 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges S SalimQA SalimQA: 0 buts, 1 passes, 0 cartons jaunes, 0 cartons rouges Dernières actions Historique de cet appareil Victoire ajoutée · AC de la Medina But · AC de la Medina · IdrisQA But · AC de la Medina · IdrisQA Passe de SalimQA"':
+    - button "+ But" [disabled]
+    - button "+ But" [disabled]
+    - button "+ But" [disabled]
+    - button "Victoire" [disabled]
+    - button "Victoire" [disabled]
+    - button "Victoire" [disabled]
+    - button "Retirer une victoire" [disabled]
+    - button "Retirer une victoire" [disabled]
+    - button "Retirer une victoire" [disabled]
+    - button "Journal de la séance"
+    - button "Annuler la dernière action" [disabled]
+    - button "Ajouter des joueurs (retardataires)" [disabled]
+    - button "AC de la Medina, 2 joueurs AC de la Medina 2"
+    - button "AC de la Plaine, 2 joueurs AC de la Plaine 2"
+    - button "Union du Port, 2 joueurs Union du Port 2"
+    - button "Ajouter un but pour IdrisQA" [disabled]
+    - button "Ajouter un but pour SalimQA" [disabled]
+    - button "Modifier ce but" [disabled]
+    - button "Modifier ce but" [disabled]

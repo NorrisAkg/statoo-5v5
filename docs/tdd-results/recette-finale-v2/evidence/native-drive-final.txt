@@ -1,0 +1,5 @@
+No supported devices found with name or id matching 'emulator-5580'.
+
+The following devices were found:
+Linux (desktop) • linux  • linux-x64      • Linux Mint 22.3 6.8.0-155-generic
+Chrome (web)    • chrome • web-javascript • Google Chrome 159.0.8154.112

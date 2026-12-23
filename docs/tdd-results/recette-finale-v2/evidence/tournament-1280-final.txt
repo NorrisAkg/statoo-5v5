@@ -1,0 +1,38 @@
+RF_PHASE flow-01-app
+RF_PHASE flow-02-create
+RF_PHASE flow-03-team
+RF_PHASE flow-04-player-0
+FAILED_PHASE flow-04-player-0
+- group: Application
+- heading "Étape 2 sur 2 · Effectif" [level=2]
+- button "Passer"
+- group:
+  - text: Statoo QA Web V2 Ajoutez vos joueurs Enregistrez les joueurs de votre groupe pour générer vos compositions d'équipes et enregistrer vos scores. Ajout rapide de joueur
+  - 'textbox "Nom ou prénom (obligatoire) ex : Lucas, Karim…"'
+  - 'textbox "Surnom (facultatif) ex : Lulu"'
+  - button "Ajouter ce joueur"
+  - button "Formulaire avec photo ou avatar"
+  - text: "EFFECTIF ACTUEL (1) Objectif : 10 joueurs"
+  - progressbar "10"
+  - group:
+    - group "O oraQA":
+      - button "Retirer oraQA du groupe"
+- button "Terminer et aller à l'Accueil"
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Retirer NoraQA du groupe', exact: true }) to be visible[22m
+
+    at /home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:13:274
+    at async step (/home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:7:70)
+    at async file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:13:3 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Retirer NoraQA du groupe', exact: true }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.17.1

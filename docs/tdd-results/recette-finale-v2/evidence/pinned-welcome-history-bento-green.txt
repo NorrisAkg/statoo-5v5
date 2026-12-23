@@ -1,0 +1,139 @@
+00:00 +0: loading /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart
+00:00 +0: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/false
+00:01 +1: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: provider filter all
+00:01 +2: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +3: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +4: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +5: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +6: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +7: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:01 +8: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 320.0/1.0/true
+00:02 +9: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:02 +10: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:02 +11: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:02 +12: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:03 +13: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:03 +14: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: compact pills reveal the next filter on mobile
+00:03 +15: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 393.0/1.0/true
+00:03 +16: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:03 +17: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:03 +18: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: real counters and live resume, no duplicate card
+00:03 +19: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 393.0/2.0/false
+00:03 +20: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: tap filter live and reset
+00:04 +21: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_FINISH welcome remains contained 393.0/2.0/true
+00:04 +22: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: tap filter ranked and reset
+00:04 +23: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL trims resets and focuses name after success
+00:04 +24: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: tap filter tournament and reset
+00:04 +25: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL locks input and single callback during delayed write
+00:05 +26: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: tap filter financial and reset
+00:05 +27: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL duplicate is explicit and does not create
+00:05 +28: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL duplicate is explicit and does not create
+00:05 +29: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: tap filter draft and reset
+00:05 +30: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL lookup error retains input hides technical details and retries
+00:05 +31: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: partial point says recorded, never paid; pending action
+00:05 +32: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL write error retains input hides technical details and retries
+00:05 +33: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL write error retains input hides technical details and retries
+00:06 +34: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: cancelled and future statuses
+00:06 +35: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed group during lookup does not write
+00:06 +36: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed group during lookup does not write
+00:06 +37: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: finance loading does not block sports or claim pending
+00:06 +38: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed permission during lookup does not write
+00:06 +39: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed permission during lookup does not write
+00:06 +40: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: finance upstream error retries the failed source
+00:06 +41: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed token during lookup does not write
+00:06 +42: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: sport error safe and actual retry
+00:07 +43: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed account during lookup does not write
+00:07 +44: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: filtered empty recovers to all
+00:07 +45: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed page during lookup does not write
+00:07 +46: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: no group performs no financial reads
+00:07 +47: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed dispose during lookup does not write
+00:07 +48: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: switch group clears filter and ignores late financial response
+00:07 +49: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL late write dispose=false has no form side effects
+00:07 +50: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: financial invalidation updates card and filter counter
+00:07 +51: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL late write dispose=true has no form side effects
+00:07 +52: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: before opening excluded from pending, saved point remains visible
+00:07 +53: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL read only blocks the inline addition
+00:07 +54: /tmp/statoo-final-pinned-build/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL read only blocks the inline addition
+00:07 +55: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: recorded future is recorded rather than upcoming
+00:08 +56: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: stale finance callback cannot open another group
+00:08 +57: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: financial filter failure retains filter controls for recovery
+00:08 +58: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: creation route and keyboard filter activation
+00:08 +59: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: keyboard reaches and activates live filter
+00:08 +60: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 true
+00:08 +61: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.0 false
+00:08 +62: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 true
+00:09 +63: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 1.3 false
+00:09 +64: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 true
+00:09 +65: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 320.0 2.0 false
+00:09 +66: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 true
+00:09 +67: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.0 false
+00:09 +68: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 true
+00:09 +69: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 1.3 false
+00:10 +70: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 true
+00:10 +71: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 393.0 2.0 false
+00:10 +72: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 true
+00:10 +73: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.0 false
+00:10 +74: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 true
+00:10 +75: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 1.3 false
+00:10 +76: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 true
+00:10 +77: /tmp/statoo-final-pinned-build/mobile/test/features/sessions/history_v2_test.dart: layout 1440.0 2.0 false
+00:11 +78: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: (setUpAll)
+00:11 +78: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B01/02 four scoped summaries and real balances
+00:12 +79: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B03 exact cash 0
+00:12 +80: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B03 exact cash -12345
+00:12 +81: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B03 exact cash 999999999999
+00:12 +82: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B04 missing points are provisional, never falsely up to date
+00:12 +83: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=false
+00:13 +84: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 players loading=true
+00:13 +85: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 sessions loading=false
+00:13 +86: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 sessions loading=true
+00:13 +87: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 finances loading=false
+00:13 +88: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 finances loading=true
+00:13 +89: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 retry reloads canonical finance points source
+00:14 +90: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 retry reloads canonical finance pending source
+00:14 +91: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B05 refresh never exposes cached cash while loading/error
+00:14 +92: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B06 group change ignores old response and role
+00:14 +93: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity local
+00:14 +94: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity protected
+00:14 +95: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity expired
+00:14 +96: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity foreign
+00:15 +97: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity readonly
+00:15 +98: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity multi
+00:15 +99: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 honest identity unknown
+00:15 +100: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B07 role expiration removes privilege label
+00:15 +101: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 navigate players without mutation
+00:15 +102: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 navigate sessions without mutation
+00:15 +103: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 navigate finances without mutation
+00:16 +104: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 navigate shared without mutation
+00:16 +105: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 copy only the active identifier
+00:16 +106: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier #13120987
+00:16 +107: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 exact canonical or historical identifier team_1600000000000
+00:16 +108: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 clipboard denial remains recoverable
+00:16 +109: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B09 saved finances refresh the visible hub
+00:16 +110: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B09 roster and session invalidations refresh real summaries
+00:16 +111: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 statistics shortcut remains available
+00:17 +112: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B10 no group never queries finance or claims zero
+00:17 +113: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B03 empty loaded group has real zero counts
+00:17 +114: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 keyboard activation opens finance consultation
+00:17 +115: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B08 long identifier copied whole without truncation
+00:17 +116: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/1.0/false
+00:17 +117: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/1.0/true
+00:17 +118: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/1.3/false
+00:17 +119: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/1.3/true
+00:18 +120: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/2.0/false
+00:18 +121: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 320.0/2.0/true
+00:18 +122: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.0/false
+00:18 +123: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.0/true
+00:18 +124: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.3/false
+00:18 +125: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/1.3/true
+00:18 +126: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/2.0/false
+00:18 +127: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 393.0/2.0/true
+00:18 +128: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/1.0/false
+00:19 +129: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/1.0/true
+00:19 +130: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/1.3/false
+00:19 +131: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/1.3/true
+00:19 +132: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/2.0/false
+00:19 +133: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: B11 hub 1440.0/2.0/true
+00:19 +134: /tmp/statoo-final-pinned-build/mobile/test/features/home/home_bento_data_test.dart: (tearDownAll)
+00:19 +134: All tests passed!

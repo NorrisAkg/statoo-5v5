@@ -1,0 +1,9 @@
+Analyzing add_team_players_screen.dart, final_v2_serial_entry_test.dart...
+
+   info - mobile/lib/features/team/presentation/add_team_players_screen.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - mobile/lib/features/team/presentation/add_team_players_screen.dart:17:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - mobile/lib/features/team/presentation/add_team_players_screen.dart:441:47 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - mobile/test/features/team/final_v2_serial_entry_test.dart:3:1 - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - mobile/test/features/team/final_v2_serial_entry_test.dart:16:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+
+5 issues found.

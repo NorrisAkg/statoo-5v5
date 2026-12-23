@@ -1,0 +1,13 @@
+- group: Application
+- heading "Statoo QA Web V2 Statoo QA Web V2 Local" [level=2]
+- button "Réglages"
+- group:
+  - button "mar. 22 déc. · 22h15 Clôturée 6 j. Sporting des Remparts 2 buts - 0 buts Union des Pins Sporting des Remparts IdrisQA, 2 buts, Sporting des Remparts IdrisQA"
+  - button "Lancer une nouvelle séance"
+  - button "MVP · Décembre 2026 14.00 pts I IdrisQA 1 2 0 0 0"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

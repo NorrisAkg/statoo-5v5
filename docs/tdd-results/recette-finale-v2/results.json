@@ -1,0 +1,140 @@
+{
+  "status": "PASS for recorded functional scenarios; platform limits retained",
+  "head": "b227be0b7579b04e5cbe65e70e906c0dfd6a00e7",
+  "flutter_sdk": "3.47.5",
+  "dart_sdk": "3.13.4",
+  "flutter_regression": {
+    "pass": true,
+    "passed": 2971,
+    "failed": 0,
+    "log": "evidence/pinned-final-regression.txt"
+  },
+  "startup_navigation": {
+    "pass": true,
+    "passed": 16,
+    "failed": 0,
+    "log": "evidence/pinned-startup-navigation-final.txt"
+  },
+  "web_unit": {
+    "pass": true,
+    "passed": 89,
+    "failed": 0,
+    "log": "evidence/web-unit-final.txt"
+  },
+  "browser_acceptance": {
+    "pass": true,
+    "passed": 4,
+    "failed": 0,
+    "log": "evidence/pinned-browser-final.txt"
+  },
+  "targeted_finance_serial": {
+    "pass": true,
+    "passed": 115,
+    "failed": 0,
+    "log": "evidence/pinned-final-focused-regression.txt"
+  },
+  "targeted_welcome_history_bento": {
+    "pass": true,
+    "passed": 134,
+    "failed": 0,
+    "log": "evidence/pinned-welcome-history-bento-green.txt"
+  },
+  "fixture_cleanup": {
+    "pass": true,
+    "passed": 132,
+    "failed": 0,
+    "log": "evidence/pinned-fixture-cleanup-green.txt"
+  },
+  "actual_scenarios": {
+    "classic_320_200_dark": {
+      "pass": true,
+      "result": "evidence/flow-result-classic-320-final.json"
+    },
+    "tournament_1280_dark": {
+      "pass": true,
+      "result": "evidence/flow-result-tournament-1280-final.json"
+    },
+    "shared_member": {
+      "pass": true,
+      "result": "evidence/shared-member-result.json"
+    },
+    "shared_admin_invitation": {
+      "pass": true,
+      "result": "evidence/shared-admin-result.json"
+    },
+    "import_export_photo": {
+      "pass": true,
+      "result": "evidence/files-result.json"
+    },
+    "group_isolation_reload_new_tab": {
+      "pass": true,
+      "result": "evidence/groups-result.json"
+    },
+    "pwa_install_launch_offline": {
+      "pass": true,
+      "result": "evidence/pwa-install-final.json"
+    },
+    "pwa_update_defer_activate_persist": {
+      "pass": true,
+      "result": "evidence/update-result.json"
+    }
+  },
+  "android_native": {
+    "pass": true,
+    "scenario_count": 1,
+    "real_emulator": true,
+    "sdk": "3.50.1 / Dart 3.14.0",
+    "debug_dependency_validation_skipped": true,
+    "persisted": {
+      "goals": 1,
+      "assists": 1,
+      "received_F": 600
+    },
+    "log": "evidence/native-drive-final-green.txt"
+  },
+  "web_build": {
+    "pass": true,
+    "sdk": "3.47.5",
+    "entrypoint": "lib/main_web.dart",
+    "resources": "local",
+    "log": "evidence/pinned-web-build-accepted.txt"
+  },
+  "analysis": {
+    "pass": true,
+    "log": "evidence/pinned-owned-analyze-final.txt"
+  },
+  "android_pinned_build": {
+    "status": "not certified; optional attempt cancelled during prolonged dependency network wait",
+    "log": "evidence/pinned-android-build.txt"
+  },
+  "reviews": {
+    "design": "PASS",
+    "code": "PASS",
+    "notes": "reviews.md"
+  },
+  "excluded_files_unchanged": {
+    "mobile/lib/core/data/app_database.dart": true,
+    "mobile/lib/features/settings/data/backup_service.dart": true,
+    "mobile/lib/features/settings/domain/backup_payload.dart": true,
+    "mobile/pubspec.lock": true,
+    "docs/web-audit-corrections-results/browser-results.json": true,
+    "mobile/lib/features/schedule/data/schedule_repository.dart": true,
+    "mobile/test/features/schedule/data/schedule_repository_and_migration_test.dart": true
+  },
+  "not_certified": [
+    "iOS / Safari / physical devices",
+    "Android system file share and restore dialogs",
+    "Tournament end to end on native Android",
+    "Android APK build under pinned SDK"
+  ],
+  "committed": false,
+  "pushed": false,
+  "gallery_captures": 89,
+  "cleanup": {
+    "qa_emulator_stopped": true,
+    "qa_api_stopped": true,
+    "qa_static_server_stopped": true,
+    "temporary_pwa_uninstalled": true,
+    "shared_gradle_daemon_preserved": true
+  }
+}

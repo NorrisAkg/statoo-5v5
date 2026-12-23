@@ -1,0 +1,371 @@
+00:00 +0: loading /tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: RF_SERIAL trims resets and focuses name after success
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:28:135)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL trims resets and focuses name after success
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: RF_SERIAL trims resets and focuses name after success [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL trims resets and focuses name after success
+
+00:01 +0 -1: RF_SERIAL locks input and single callback during delayed write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:29:191)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL locks input and single callback during delayed write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: RF_SERIAL locks input and single callback during delayed write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL locks input and single callback during delayed write
+
+00:01 +0 -2: RF_SERIAL duplicate is explicit and does not create
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:30:190)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL duplicate is explicit and does not create
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -3: RF_SERIAL duplicate is explicit and does not create [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL duplicate is explicit and does not create
+
+00:02 +0 -3: RF_SERIAL lookup error retains input hides technical details and retries
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:31:259)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL lookup error retains input hides technical details and retries
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -4: RF_SERIAL lookup error retains input hides technical details and retries [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL lookup error retains input hides technical details and retries
+
+00:02 +0 -4: RF_SERIAL write error retains input hides technical details and retries
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:31:259)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL write error retains input hides technical details and retries
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -5: RF_SERIAL write error retains input hides technical details and retries [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL write error retains input hides technical details and retries
+
+00:02 +0 -5: RF_SERIAL changed group during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed group during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -6: RF_SERIAL changed group during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed group during lookup does not write
+
+00:03 +0 -6: RF_SERIAL changed permission during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed permission during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -7: RF_SERIAL changed permission during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed permission during lookup does not write
+
+00:03 +0 -7: RF_SERIAL changed token during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed token during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -8: RF_SERIAL changed token during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed token during lookup does not write
+
+00:03 +0 -8: RF_SERIAL changed account during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed account during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -9: RF_SERIAL changed account during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed account during lookup does not write
+
+00:04 +0 -9: RF_SERIAL changed page during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed page during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -10: RF_SERIAL changed page during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed page during lookup does not write
+
+00:04 +0 -10: RF_SERIAL changed dispose during lookup does not write
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:32:250)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL changed dispose during lookup does not write
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -11: RF_SERIAL changed dispose during lookup does not write [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL changed dispose during lookup does not write
+
+00:04 +0 -11: RF_SERIAL late write dispose=false has no form side effects
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:33:215)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL late write dispose=false has no form side effects
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -12: RF_SERIAL late write dispose=false has no form side effects [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL late write dispose=false has no form side effects
+
+00:04 +0 -12: RF_SERIAL late write dispose=true has no form side effects
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:887:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2388:32)
+#3      submit (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:26:69)
+#4      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:33:215)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL late write dispose=true has no form side effects
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -13: RF_SERIAL late write dispose=true has no form side effects [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL late write dispose=true has no form side effects
+
+00:04 +0 -13: RF_SERIAL read only blocks the inline addition
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:827:30)
+#2      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart:34:177)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  RF_SERIAL read only blocks the inline addition
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -14: RF_SERIAL read only blocks the inline addition [E]
+  Test failed. See exception logs above.
+  The test description was: RF_SERIAL read only blocks the inline addition
+
+00:05 +0 -14: (tearDownAll)
+00:05 +0 -14: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed account during lookup does not write
+  /tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed dispose during lookup does not write
+  /tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed group during lookup does not write
+  /tmp/statoo-final-ui-red/mobile/test/features/team/final_v2_serial_entry_test.dart: RF_SERIAL changed page during lookup does not write
+  ... and 10 more

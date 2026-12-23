@@ -1,0 +1,74 @@
+00:00 +0: loading /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: RF_NAV clean nested=false returns to expected destination
+00:04 +1: RF_NAV clean nested=true returns to expected destination
+00:04 +2: RF_NAV cold dirty discard=false preserves confirmation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:127:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=false preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +2 -1: RF_NAV cold dirty discard=false preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=false preserves confirmation
+
+00:07 +2 -1: RF_NAV cold dirty discard=true preserves confirmation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:127:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=true preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +2 -2: RF_NAV cold dirty discard=true preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=true preserves confirmation
+
+00:08 +2 -2: RF_NAV cold search is not an unsaved financial mutation
+00:08 +3 -2: RF_NAV cold pending save cannot be left by the new back action
+00:09 +4 -2: RF_NAV cold loading has an exit without writes
+00:09 +5 -2: RF_NAV cold failed load has an exit without writes
+00:09 +6 -2: (tearDownAll)
+00:09 +6 -2: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=true preserves confirmation

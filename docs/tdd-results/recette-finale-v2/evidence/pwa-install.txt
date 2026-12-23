@@ -1,0 +1,11 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+cdpSession.send: Protocol error (PWA.getOsAppState): Unknown web-app manifest id http://127.0.0.1:34651/
+    at /home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/pwa-install-probe.mjs:4:439 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v22.17.1

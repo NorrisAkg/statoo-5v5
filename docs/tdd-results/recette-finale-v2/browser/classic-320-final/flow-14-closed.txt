@@ -1,0 +1,11 @@
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - 'group "Ajouter un but pour Sporting des Remparts Séance en cours mar. 22 déc. 2026 · 22h15 Match · 2 équipes · Classé Sporting des Remparts 2 Buts Union des Pins 0 Buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil I IdrisQA IdrisQA: 2 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges M MayaQA MayaQA: 0 buts, 1 passes, 0 cartons jaunes, 0 cartons rouges N NoraQA NoraQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges Dernières actions Historique de cet appareil But · Sporting des Remparts · IdrisQA But · Sporting des Remparts · IdrisQA Passe de MayaQA"':
+    - button "+ But" [disabled]
+    - button "+ But" [disabled]
+    - button "Journal de la séance"
+    - button "Annuler la dernière action" [disabled]
+    - button "Ajouter des joueurs (retardataires)" [disabled]

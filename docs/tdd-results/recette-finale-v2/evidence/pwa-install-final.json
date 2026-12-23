@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "before": {
+    "installed": false
+  },
+  "after": {
+    "badgeCount": 0,
+    "fileHandlers": []
+  },
+  "launchPath": "/app",
+  "offline": true,
+  "errors": []
+}

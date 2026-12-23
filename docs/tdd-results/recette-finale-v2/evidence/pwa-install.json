@@ -1,0 +1,10 @@
+{
+  "before": {
+    "installed": false
+  },
+  "after": {
+    "badgeCount": 0,
+    "fileHandlers": []
+  },
+  "manifestId": "http://127.0.0.1:39649/"
+}

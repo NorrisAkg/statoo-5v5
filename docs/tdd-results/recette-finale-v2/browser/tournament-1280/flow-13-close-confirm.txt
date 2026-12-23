@@ -1,0 +1,6 @@
+- group: Application
+- alertdialog:
+  - region "Alerte":
+    - group: "Clôturer la séance ? Vainqueur : Équipe A (1 victoires) — 3 pts Séance classée · Intégrée au classement général Une fois clôturée, la séance mettra à jour les classements."
+    - button "Annuler"
+    - button "Clôturer"

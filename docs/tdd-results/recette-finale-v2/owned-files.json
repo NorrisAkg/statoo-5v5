@@ -1,0 +1,16 @@
+[
+  "scripts/package-universal-web.mjs",
+  "web/landing.html",
+  "web/tests/final-entry-v2.test.mjs",
+  "web/tests/final-v2-helpers.mjs",
+  "web/tests/final-v2.e2e.mjs",
+  "web/tests/universal-precache.test.mjs",
+  "mobile/lib/features/team/presentation/add_team_players_screen.dart",
+  "mobile/test/features/team/final_v2_serial_entry_test.dart",
+  "mobile/lib/features/finance/presentation/financial_point_screen.dart",
+  "mobile/test/features/finance/final_v2_navigation_test.dart",
+  "mobile/test/features/finance/finance_group_v2_test.dart",
+  "mobile/test/features/shared/shared_group_v2_test.dart",
+  "mobile/test/features/sessions/history_v2_test.dart",
+  "mobile/test/features/home/home_bento_data_test.dart"
+]

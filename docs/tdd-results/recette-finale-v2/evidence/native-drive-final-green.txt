@@ -1,0 +1,336 @@
+Running Gradle task 'assembleDebug'...                             72.9s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...        2,359ms
+I/flutter ( 5298): The Dart VM service is listening on http://127.0.0.1:44489/CaJpfgP87OU=/
+D/FlutterRenderer( 5298): Width is zero. 0,0
+D/FlutterRenderer( 5298): Width is zero. 0,0
+D/FlutterRenderer( 5298): Width is zero. 0,0
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/ProfileInstaller( 5298): Installing profile for com.kysolutions.statoo
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:37137/7Jt5b6bdcw8=/
+VMServiceFlutterDriver: Isolate found with number: 8456112150276543
+VMServiceFlutterDriver: Isolate 8456112150276543 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 5298): 00:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:a326c930: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+V/Configuration( 5298): Updating configuration, locales updated from [en_US] to [en]
+V/Configuration( 5298): Updating configuration, locales updated from [en] to [en_US]
+VMServiceFlutterDriver: Connected to Flutter application.
+I/ImeTracker( 5298): com.kysolutions.statoo:caf05934: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:caf05934: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/CompatChangeReporter( 5298): Compat change id reported: 395521150; UID 10223; state: ENABLED
+I/ImeTracker( 5298): com.kysolutions.statoo:1ed78633: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:1ed78633: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8be7399
+I/ImeTracker( 5298): com.kysolutions.statoo:a4b066a5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HWUI    ( 5298): Using FreeType backend (prop=Auto)
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 5298): com.kysolutions.statoo:4bd5e6b5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:4bd5e6b5: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 5298): com.kysolutions.statoo:8745d08: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:8745d08: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 5298): com.kysolutions.statoo:1a6f767e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring off
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8be7399
+W/olutions.statoo( 5298): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+I/ImeTracker( 5298): system_server:ce22be3f: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+I/ImeTracker( 5298): com.kysolutions.statoo:71c55895: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:71c55895: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PLAYER:NoraQA
+I/ImeTracker( 5298): com.kysolutions.statoo:857b3d16: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 5298): com.kysolutions.statoo:f4fa355f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:f4fa355f: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 5298): com.kysolutions.statoo:bab4c4ea: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring off
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+I/ImeTracker( 5298): system_server:f558f764: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 5298): com.kysolutions.statoo:26d87b8b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:26d87b8b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:b5cb3dcc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+W/InteractionJankMonitor( 5298): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.kysolutions.statoo
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:b5cb3dcc: onShown
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PLAYER:IdrisQA
+I/ImeTracker( 5298): com.kysolutions.statoo:be3e9871: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+I/ImeTracker( 5298): system_server:dd9cd614: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring off
+I/ImeTracker( 5298): com.kysolutions.statoo:c2b5f7b6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:c2b5f7b6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:c5bf92da: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PLAYER:SalimQA
+I/ImeTracker( 5298): com.kysolutions.statoo:c5bf92da: onShown
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:d96d0ca: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 5298): requestCursorUpdates on inactive InputConnection
+I/ImeTracker( 5298): system_server:64977720: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 5298): com.kysolutions.statoo:8655c3b6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:8655c3b6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:9079ceb8: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PLAYER:MayaQA
+I/ImeTracker( 5298): com.kysolutions.statoo:9079ceb8: onShown
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:6e027145: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+I/ImeTracker( 5298): system_server:1b8fd4af: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring off
+I/ImeTracker( 5298): com.kysolutions.statoo:2d09489a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:2d09489a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:4525e4a4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PLAYER:LeoQA
+I/ImeTracker( 5298): com.kysolutions.statoo:4525e4a4: onShown
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:9db66bf0: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/olutions.statoo( 5298): Background young concurrent mark compact GC freed 2196KB AllocSpace bytes, 6(312KB) LOS objects, 48% free, 2573KB/5043KB, paused 243us,5.896ms total 164.786ms
+W/RemoteInputConnectionImpl( 5298): requestCursorUpdates on inactive InputConnection
+I/ImeTracker( 5298): system_server:93ea178e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 5298): com.kysolutions.statoo:17157e17: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:17157e17: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:b5a37c63: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PLAYER:Samir du quartier particulier
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:887ace23: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+I/ImeTracker( 5298): com.kysolutions.statoo:b5a37c63: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+I/ImeTracker( 5298): system_server:bef3719a: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring off
+I/ImeTracker( 5298): com.kysolutions.statoo:77af6c46: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:77af6c46: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:a9ad6c43: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 5298): show(ime())
+D/InsetsController( 5298): Setting requestedVisibleTypes to 511 (was 503)
+D/InputConnectionAdaptor( 5298): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d5263a4
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:[0,0,0,833]
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/ImeTracker( 5298): com.kysolutions.statoo:a9ad6c43: onShown
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+I/flutter ( 5298): RF_PHASE:native-01-roster
+I/ImeTracker( 5298): com.kysolutions.statoo:f0ee93: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@9d67151
+D/InsetsController( 5298): Setting requestedVisibleTypes to 503 (was 511)
+D/VRI[MainActivity]( 5298): WindowInsets changed: ime:null
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+D/FlutterJNI( 5298): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 5298): requestCursorUpdates on inactive InputConnection
+I/ImeTracker( 5298): system_server:1b01a337: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 5298): com.kysolutions.statoo:fbdbc41e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:fbdbc41e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:9be5e411: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:9be5e411: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/WindowOnBackDispatcher( 5298): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8be7399
+I/flutter ( 5298): RF_PHASE:native-02-preparation
+I/ImeTracker( 5298): com.kysolutions.statoo:fad292e5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:fad292e5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:25a4aab6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:25a4aab6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:8a87caff: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:8a87caff: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-03-composition
+I/ImeTracker( 5298): com.kysolutions.statoo:7baeb6db: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:7baeb6db: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-04-live
+I/ImeTracker( 5298): com.kysolutions.statoo:25633c0: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:25633c0: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:9d90f9e6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:9d90f9e6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-05-passer
+I/ImeTracker( 5298): com.kysolutions.statoo:c03566c4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:c03566c4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:5496647b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:5496647b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:cbb0d4d8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:cbb0d4d8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-06-closed
+I/ImeTracker( 5298): com.kysolutions.statoo:1e234399: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:1e234399: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:46da61f3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:46da61f3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-07-finance
+I/ImeTracker( 5298): com.kysolutions.statoo:1dbcff62: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:1dbcff62: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 5298): com.kysolutions.statoo:4adecc4c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5298): hide(ime())
+I/ImeTracker( 5298): com.kysolutions.statoo:4adecc4c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 5298): RF_PHASE:native-08-finance-validated
+I/flutter ( 5298): 00:51 +1: (tearDownAll)
+I/flutter ( 5298): 00:51 +2: All tests passed!
+All tests passed.

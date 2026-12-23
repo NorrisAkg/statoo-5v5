@@ -1,0 +1,2 @@
+QA only: avdmanager generated target=android-0 for system-images/android-36.1. Corrected the private AVD descriptor to target=android-36.1, matching installed source.properties. No project or personal AVD changed.
+Reference: https://github.com/actions/runner-images/issues/14484

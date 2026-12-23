@@ -792,6 +792,9 @@ void main() {
         await frames(tester);
         expect(find.text('Nouvelle échéance'), findsNothing);
       }
+      await tester.pumpWidget(const SizedBox.shrink());
+      f.scope.dispose();
+      await tester.pump();
     });
   }
   for (final changed in ['group', 'permission']) {
@@ -817,6 +820,9 @@ void main() {
       await frames(tester);
       expect(find.byType(DatePickerDialog), findsNothing);
       expect(f.ledger.writes, 0);
+      await tester.pumpWidget(const SizedBox.shrink());
+      f.scope.dispose();
+      await tester.pump();
     });
   }
   testWidgets('FG09 existing period opens common financial route', (
@@ -829,6 +835,9 @@ void main() {
     await tester.tap(find.textContaining('Encaissé'));
     await tester.pumpAndSettle();
     expect(find.text('Point period-g'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox.shrink());
+    f.scope.dispose();
+    await tester.pump();
   });
   testWidgets('FG03 empty group remains explicit', (tester) async {
     f.members['g'] = [];

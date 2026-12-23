@@ -184,6 +184,7 @@ class HubFixture {
   Completer<List<Player>>? playerPending;
   Completer<List<SessionSummaryItem>>? sessionPending;
   late ProviderContainer scope;
+  bool scopeCreated = false;
   late GoRouter router;
   void identity({
     String id = group,
@@ -253,6 +254,7 @@ class HubFixture {
           }),
       ],
     );
+    scopeCreated = true;
     addTearDown(scope.dispose);
     addTearDown(service.dispose);
     router = GoRouter(
@@ -358,7 +360,22 @@ void main() {
   setUpAll(initializeV2Fonts);
   late HubFixture f;
   setUp(() => f = HubFixture());
-  testWidgets('B01/02 four scoped summaries and real balances', (tester) async {
+  // Dispose timers before Flutter 3.47 verifies the fake-async invariants.
+  void testHubWidgets(String name, WidgetTesterCallback callback) {
+    testWidgets(name, (tester) async {
+      try {
+        await callback(tester);
+      } finally {
+        await tester.pumpWidget(const SizedBox.shrink());
+        if (f.scopeCreated) f.scope.dispose();
+        await tester.pump();
+      }
+    });
+  }
+
+  testHubWidgets('B01/02 four scoped summaries and real balances', (
+    tester,
+  ) async {
     f.identity();
     await f.mount(tester);
     await reveal(tester, tile('players'));
@@ -372,7 +389,7 @@ void main() {
     await captureSport(tester, 'bento-normal-393-100-clair');
   });
   for (final cash in [0, -12345, 999999999999]) {
-    testWidgets('B03 exact cash $cash', (tester) async {
+    testHubWidgets('B03 exact cash $cash', (tester) async {
       f.reports[group] = FinancialReport(
         asOf: day,
         cash: cash,
@@ -384,28 +401,37 @@ void main() {
       expect(inside('finances', find.text('0 à régulariser')), findsOneWidget);
     });
   }
-  testWidgets('B04 missing points are provisional, never falsely up to date', (
-    tester,
-  ) async {
-    f.reports[group] = FinancialReport(
-      asOf: day,
-      cash: 0,
-      members: const {},
-      pendingPeriods: [PendingFinancialPeriod(sessionId: 'missing', date: day)],
-    );
-    await f.mount(tester);
-    await reveal(tester, tile('finances'));
-    expect(
-      inside('finances', find.textContaining('Provisoire')),
-      findsOneWidget,
-    );
-    expect(inside('finances', find.textContaining('1 point')), findsOneWidget);
-    expect(inside('finances', find.text('0 à régulariser')), findsNothing);
-    expect(inside('finances', find.text('Soldes à compléter')), findsOneWidget);
-  });
+  testHubWidgets(
+    'B04 missing points are provisional, never falsely up to date',
+    (tester) async {
+      f.reports[group] = FinancialReport(
+        asOf: day,
+        cash: 0,
+        members: const {},
+        pendingPeriods: [
+          PendingFinancialPeriod(sessionId: 'missing', date: day),
+        ],
+      );
+      await f.mount(tester);
+      await reveal(tester, tile('finances'));
+      expect(
+        inside('finances', find.textContaining('Provisoire')),
+        findsOneWidget,
+      );
+      expect(
+        inside('finances', find.textContaining('1 point')),
+        findsOneWidget,
+      );
+      expect(inside('finances', find.text('0 à régulariser')), findsNothing);
+      expect(
+        inside('finances', find.text('Soldes à compléter')),
+        findsOneWidget,
+      );
+    },
+  );
   for (final source in ['players', 'sessions', 'finances']) {
     for (final loading in [false, true]) {
-      testWidgets('B05 $source loading=$loading', (tester) async {
+      testHubWidgets('B05 $source loading=$loading', (tester) async {
         if (source == 'players') {
           f.playerError = !loading;
           if (loading) f.playerPending = Completer<List<Player>>();
@@ -437,7 +463,7 @@ void main() {
     }
   }
   for (final source in ['points', 'pending']) {
-    testWidgets('B05 retry reloads canonical finance $source source', (
+    testHubWidgets('B05 retry reloads canonical finance $source source', (
       tester,
     ) async {
       f.ledger.pointsError = source == 'points';
@@ -451,7 +477,7 @@ void main() {
       expect(cashText(tester), '50F');
     });
   }
-  testWidgets('B05 refresh never exposes cached cash while loading/error', (
+  testHubWidgets('B05 refresh never exposes cached cash while loading/error', (
     tester,
   ) async {
     await f.mount(tester);
@@ -471,7 +497,9 @@ void main() {
       findsNothing,
     );
   });
-  testWidgets('B06 group change ignores old response and role', (tester) async {
+  testHubWidgets('B06 group change ignores old response and role', (
+    tester,
+  ) async {
     f.identity(roles: ['ADMIN']);
     f.pending[group] = Completer<FinancialReport>();
     await f.mount(tester);
@@ -497,7 +525,7 @@ void main() {
     'multi',
     'unknown',
   ]) {
-    testWidgets('B07 honest identity $kind', (tester) async {
+    testHubWidgets('B07 honest identity $kind', (tester) async {
       if (kind == 'protected') f.service.protectedGroups.add(group);
       if (kind == 'expired') f.identity(roles: ['ADMIN'], expired: true);
       if (kind == 'foreign') f.identity(id: other, roles: ['ADMIN']);
@@ -537,7 +565,7 @@ void main() {
       }
     });
   }
-  testWidgets('B07 role expiration removes privilege label', (tester) async {
+  testHubWidgets('B07 role expiration removes privilege label', (tester) async {
     f.identity(roles: ['ADMIN']);
     await f.mount(tester);
     await reveal(tester, tile('shared'));
@@ -554,14 +582,16 @@ void main() {
     'finances': '/finances',
     'shared': '/groupe-partage',
   }.entries) {
-    testWidgets('B08 navigate ${entry.key} without mutation', (tester) async {
+    testHubWidgets('B08 navigate ${entry.key} without mutation', (
+      tester,
+    ) async {
       f.identity(roles: ['MEMBER']);
       await f.mount(tester);
       await press(tester, tile(entry.key));
       expect(find.text('Destination ${entry.value}'), findsOneWidget);
     });
   }
-  testWidgets('B08 copy only the active identifier', (tester) async {
+  testHubWidgets('B08 copy only the active identifier', (tester) async {
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
@@ -584,7 +614,7 @@ void main() {
     expect(copied, group);
   });
   for (final id in ['#13120987', 'team_1600000000000']) {
-    testWidgets('B08 exact canonical or historical identifier $id', (
+    testHubWidgets('B08 exact canonical or historical identifier $id', (
       tester,
     ) async {
       String? copied;
@@ -612,7 +642,7 @@ void main() {
       expect(copied, id);
     });
   }
-  testWidgets('B08 clipboard denial remains recoverable', (tester) async {
+  testHubWidgets('B08 clipboard denial remains recoverable', (tester) async {
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
       (call) async {
@@ -635,7 +665,7 @@ void main() {
     expect(find.text('Copie impossible. Réessayez.'), findsOneWidget);
     expect(find.byType(HomeScreen), findsOneWidget);
   });
-  testWidgets('B09 saved finances refresh the visible hub', (tester) async {
+  testHubWidgets('B09 saved finances refresh the visible hub', (tester) async {
     await f.mount(tester, realLedger: true);
     await reveal(tester, tile('finances'));
     expect(cashText(tester), '50F');
@@ -654,25 +684,26 @@ void main() {
     expect(cashText(tester), '100F');
     expect(inside('finances', find.text('0 à régulariser')), findsOneWidget);
   });
-  testWidgets('B09 roster and session invalidations refresh real summaries', (
-    tester,
-  ) async {
-    await f.mount(tester);
-    await reveal(tester, tile('players'));
-    f.members[group]!.add(member('New'));
-    f.games[group]!.add(game('new-closed'));
-    f.scope.invalidate(playersListProvider);
-    f.scope.invalidate(allSessionsProvider);
-    await tester.pumpAndSettle();
-    expect(inside('players', find.text('4')), findsOneWidget);
-    expect(inside('sessions', find.text('3')), findsOneWidget);
-  });
-  testWidgets('B08 statistics shortcut remains available', (tester) async {
+  testHubWidgets(
+    'B09 roster and session invalidations refresh real summaries',
+    (tester) async {
+      await f.mount(tester);
+      await reveal(tester, tile('players'));
+      f.members[group]!.add(member('New'));
+      f.games[group]!.add(game('new-closed'));
+      f.scope.invalidate(playersListProvider);
+      f.scope.invalidate(allSessionsProvider);
+      await tester.pumpAndSettle();
+      expect(inside('players', find.text('4')), findsOneWidget);
+      expect(inside('sessions', find.text('3')), findsOneWidget);
+    },
+  );
+  testHubWidgets('B08 statistics shortcut remains available', (tester) async {
     await f.mount(tester);
     await press(tester, find.byKey(const Key('home_stats_link')));
     expect(find.text('Destination /stats'), findsOneWidget);
   });
-  testWidgets('B10 no group never queries finance or claims zero', (
+  testHubWidgets('B10 no group never queries finance or claims zero', (
     tester,
   ) async {
     await f.mount(tester, initial: null);
@@ -690,7 +721,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(HomeScreen), findsOneWidget);
   });
-  testWidgets('B03 empty loaded group has real zero counts', (tester) async {
+  testHubWidgets('B03 empty loaded group has real zero counts', (tester) async {
     f.members[group] = [];
     f.games[group] = [];
     f.reports[group] = FinancialReport(asOf: day, cash: 0, members: const {});
@@ -702,7 +733,7 @@ void main() {
     await reveal(tester, tile('finances'));
     expect(cashText(tester), '0F');
   });
-  testWidgets('B08 keyboard activation opens finance consultation', (
+  testHubWidgets('B08 keyboard activation opens finance consultation', (
     tester,
   ) async {
     f.identity(roles: ['MEMBER']);
@@ -723,7 +754,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Destination /finances'), findsOneWidget);
   });
-  testWidgets('B08 long identifier copied whole without truncation', (
+  testHubWidgets('B08 long identifier copied whole without truncation', (
     tester,
   ) async {
     const long = 'team_identifiant_du_groupe_12345678901234567890';
@@ -755,7 +786,7 @@ void main() {
   for (final width in [320.0, 393.0, 1440.0]) {
     for (final scale in [1.0, 1.3, 2.0]) {
       for (final dark in [false, true]) {
-        testWidgets('B11 hub $width/$scale/$dark', (tester) async {
+        testHubWidgets('B11 hub $width/$scale/$dark', (tester) async {
           f.identity(roles: ['TR', 'SGA']);
           f.reports[group] = report(cash: 999999999999, complete: false);
           await f.mount(tester, width: width, scale: scale, dark: dark);

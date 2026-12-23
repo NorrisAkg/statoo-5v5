@@ -1,0 +1,6 @@
+- group: Application
+- alertdialog:
+  - region "Alerte":
+    - group: Marquer les cotisations payées ? 1 membre affiché sera complété au tarif de 100 F. Les montants supérieurs et les pénalités restent inchangés. Validez ensuite le point pour enregistrer.
+    - button "Annuler"
+    - button "Appliquer"

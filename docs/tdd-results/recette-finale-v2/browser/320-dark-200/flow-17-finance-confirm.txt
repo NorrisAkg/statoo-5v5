@@ -1,0 +1,7 @@
+- group: Application
+- alertdialog:
+  - region "Alerte":
+    - text: Valider le point financier ?
+    - group: Cotisations reçues 600 F Pénalités reçues 0 F Autres recettes 0 F Total encaissé 600 F Dépenses 0 F Variation de caisse 600 F
+    - button "Revenir"
+    - button "Confirmer"

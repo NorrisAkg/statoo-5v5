@@ -1,0 +1,308 @@
+TAP version 13
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity ./
+ok 1 - RF_ENTRY packaged install starts Flutter and preserves identity ./
+  ---
+  duration_ms: 33.470187
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity stable-identity
+ok 2 - RF_ENTRY packaged install starts Flutter and preserves identity stable-identity
+  ---
+  duration_ms: 17.261132
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity undefined
+ok 3 - RF_ENTRY packaged install starts Flutter and preserves identity undefined
+  ---
+  duration_ms: 16.687449
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY standalone Flutter bundle keeps its start URL when landing is absent
+ok 4 - RF_ENTRY standalone Flutter bundle keeps its start URL when landing is absent
+  ---
+  duration_ms: 15.345287
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY incomplete test fixture without manifest remains packageable
+ok 5 - RF_ENTRY incomplete test fixture without manifest remains packageable
+  ---
+  duration_ms: 16.086916
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest not-json is rejected before creating output
+ok 6 - RF_ENTRY invalid manifest not-json is rejected before creating output
+  ---
+  duration_ms: 3.368923
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest null is rejected before creating output
+ok 7 - RF_ENTRY invalid manifest null is rejected before creating output
+  ---
+  duration_ms: 5.888134
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest [] is rejected before creating output
+ok 8 - RF_ENTRY invalid manifest [] is rejected before creating output
+  ---
+  duration_ms: 11.275668
+  type: 'test'
+  ...
+# Subtest: RF_COPY landing describes the implemented draw and live entry without a fictitious timer or player skill model
+ok 9 - RF_COPY landing describes the implemented draw and live entry without a fictitious timer or player skill model
+  ---
+  duration_ms: 1.122046
+  type: 'test'
+  ...
+# Subtest: LND-01 landing.html exists in web/
+ok 10 - LND-01 landing.html exists in web/
+  ---
+  duration_ms: 6.672901
+  type: 'test'
+  ...
+# Subtest: LND-02 landing.html includes brand identity, Poppins, colors, and responsive viewport
+ok 11 - LND-02 landing.html includes brand identity, Poppins, colors, and responsive viewport
+  ---
+  duration_ms: 3.070654
+  type: 'test'
+  ...
+# Subtest: LND-03 landing.html contains CTA 'Commencer' pointing to web onboarding /app
+ok 12 - LND-03 landing.html contains CTA 'Commencer' pointing to web onboarding /app
+  ---
+  duration_ms: 1.932937
+  type: 'test'
+  ...
+# Subtest: LND-04 landing.html contains Android APK download with GitHub Release link, QR code, and guide
+ok 13 - LND-04 landing.html contains Android APK download with GitHub Release link, QR code, and guide
+  ---
+  duration_ms: 3.498855
+  type: 'test'
+  ...
+# Subtest: LND-05 vercel.json routes /app and downloads cleanly
+ok 14 - LND-05 vercel.json routes /app and downloads cleanly
+  ---
+  duration_ms: 1.474893
+  type: 'test'
+  ...
+# Subtest: LND-06 package-universal packages landing.html into universal-dist index.html and app.html
+ok 15 - LND-06 package-universal packages landing.html into universal-dist index.html and app.html
+  ---
+  duration_ms: 79.589638
+  type: 'test'
+  ...
+# Subtest: LND-07 sw.js routes /app navigations to index.html and / to landing.html
+ok 16 - LND-07 sw.js routes /app navigations to index.html and / to landing.html
+  ---
+  duration_ms: 18.565363
+  type: 'test'
+  ...
+# Subtest: PAR17/20 universal package includes SQLite, offline shell and legacy portal without secrets
+ok 17 - PAR17/20 universal package includes SQLite, offline shell and legacy portal without secrets
+  ---
+  duration_ms: 87.476073
+  type: 'test'
+  ...
+# Subtest: PERF005-01 un build dart2js ne précache que les fichiers que l'app peut charger
+not ok 18 - PERF005-01 un build dart2js ne précache que les fichiers que l'app peut charger
+  ---
+  duration_ms: 64.626356
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:150:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:152:5
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:151:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: PERF005-02 symboles, NOTICES et moteurs inutiles restent publiés mais hors précache
+not ok 19 - PERF005-02 symboles, NOTICES et moteurs inutiles restent publiés mais hors précache
+  ---
+  duration_ms: 12.171099
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:157:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:159:5
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:158:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: PERF005-03 un build wasm garde skwasm et skwasm_heavy, sans wimp ni symboles
+not ok 20 - PERF005-03 un build wasm garde skwasm et skwasm_heavy, sans wimp ni symboles
+  ---
+  duration_ms: 13.914804
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:170:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:173:5
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:172:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PERF005-04 wimp est précaché seulement si enableWimp est activé sur un build wasm
+not ok 21 - PERF005-04 wimp est précaché seulement si enableWimp est activé sur un build wasm
+  ---
+  duration_ms: 11.602958
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:178:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:180:5
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:179:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PERF005-05 webparagraph est précaché seulement si preferWebParagraph est activé
+not ok 22 - PERF005-05 webparagraph est précaché seulement si preferWebParagraph est activé
+  ---
+  duration_ms: 13.547756
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:191:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:193:5
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:192:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PERF005-06 un buildConfig introuvable ou illisible arrête le packaging
+ok 23 - PERF005-06 un buildConfig introuvable ou illisible arrête le packaging
+  ---
+  duration_ms: 21.161279
+  type: 'test'
+  ...
+# Subtest: PERF005-07 la version du cache ignore les fichiers hors précache
+not ok 24 - PERF005-07 la version du cache ignore les fichiers hors précache
+  ---
+  duration_ms: 10.981644
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:210:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:212:19
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:211:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PERF005-08 un buildConfig vide ou non JSON arrête aussi le packaging
+ok 25 - PERF005-08 un buildConfig vide ou non JSON arrête aussi le packaging
+  ---
+  duration_ms: 29.761029
+  type: 'test'
+  ...
+# Subtest: PERF005-09 une option du loader écrite autrement que `true`/`false` arrête le packaging
+ok 26 - PERF005-09 une option du loader écrite autrement que `true`/`false` arrête le packaging
+  ---
+  duration_ms: 37.335596
+  type: 'test'
+  ...
+# Subtest: PERF005-10 `false` explicite garde l'option désactivée
+not ok 27 - PERF005-10 `false` explicite garde l'option désactivée
+  ---
+  duration_ms: 10.695219
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:252:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:256:7
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:253:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PERF005-11 une clé entre guillemets est reconnue
+not ok 28 - PERF005-11 une clé entre guillemets est reconnue
+  ---
+  duration_ms: 10.931125
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:263:1'
+  failureType: 'testCodeFailure'
+  error: `manifest.json invalide : Unexpected token 'c', "contenu ma"... is not valid JSON`
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    packageUniversal (file:///home/norris/my-projects/statoo-5v5/scripts/package-universal-web.mjs:83:13)
+    file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:267:7
+    withBuild (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:105:12)
+    TestContext.<anonymous> (file:///home/norris/my-projects/statoo-5v5/web/tests/universal-precache.test.mjs:264:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: PWAS-16 Flutter loads the bundled rendering engine on the same origin
+ok 29 - PWAS-16 Flutter loads the bundled rendering engine on the same origin
+  ---
+  duration_ms: 9.561036
+  type: 'test'
+  ...
+# Subtest: PWAS-01 Flutter web includes install metadata and real existing logo assets
+ok 30 - PWAS-01 Flutter web includes install metadata and real existing logo assets
+  ---
+  duration_ms: 18.070104
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 22
+# fail 8
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 634.571094

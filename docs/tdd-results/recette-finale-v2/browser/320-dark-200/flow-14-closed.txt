@@ -1,0 +1,12 @@
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - 'group "Ajouter un but pour FC de la Corniche Séance en cours mar. 22 déc. 2026 · 21h33 Match · 2 équipes · Classé FC de la Corniche 1 Buts Olympique du Parc 0 Buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil M MayaQA MayaQA: 1 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges N NoraQA NoraQA: 0 buts, 1 passes, 0 cartons jaunes, 0 cartons rouges S SalimQA SalimQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges Dernières actions Historique de cet appareil But · FC de la Corniche · MayaQA Passe de NoraQA"':
+    - button "+ But" [disabled]
+    - button "+ But" [disabled]
+    - button "Journal de la séance"
+    - button "Annuler la dernière action" [disabled]
+    - button "Ajouter des joueurs (retardataires)" [disabled]
+    - button "FC de la Corniche, 3 joueurs FC de la Corniche 3"

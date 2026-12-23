@@ -1,0 +1,8 @@
+- group: Application
+- group:
+  - text: "Étape 1 sur 2 : Buteur Victoires actuelles AC de la Medina 0 AC de la Plaine 0 Union du Port 0 Un but ne modifie pas les victoires. But pour AC de la Medina Choisissez le buteur, puis le passeur ou « But solo »."
+  - button "Choisir IdrisQA comme buteur"
+  - button "Choisir SalimQA comme buteur"
+  - button "But contre son camp (CSC · pas de passeur)"
+  - button "But non attribué"
+  - button "Annuler"

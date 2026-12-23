@@ -1,0 +1,21 @@
+- group: Application
+- heading "Statoo QA Web V2 Statoo QA Web V2 Local" [level=2]
+- button "Réglages"
+- group:
+  - button "mar. 22 déc. · 22h19 Clôturée 6 j. Tournoi · 3 équipes AC de la Medina 1 victoires IdrisQA, 2 buts, AC de la Medina IdrisQA AC de la Plaine 0 victoires Union du Port 0 victoires"
+  - button "Lancer une nouvelle séance"
+  - button "MVP · Décembre 2026 14.00 pts I IdrisQA 1 2 0 0 0"
+  - button "Classement Voir tout"
+  - button "1 I IdrisQA 1 MJ · 1V 0N 0D 3 pts 2 buts"
+  - button "2 S SalimQA 1 MJ · 1V 0N 0D 3 pts 0 buts"
+  - button "3 L LeoQA 1 MJ · 0V 0N 1D 0 pts 0 buts"
+  - button "Effectif 6 Joueurs actifs I L M"
+  - button "Séances 1 Séances clôturées"
+  - button "Caisse 600 F 0 à régulariser Au 22/12/2026 Gérer les finances"
+  - 'button "Partage Groupe local Synchronisation : Local"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

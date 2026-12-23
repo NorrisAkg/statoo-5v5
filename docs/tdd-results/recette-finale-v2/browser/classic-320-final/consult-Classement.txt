@@ -1,0 +1,21 @@
+- group: Application
+- heading "Classement" [level=2]
+- button "Championnat Championnat"
+- button "MVP du mois MVP du mois"
+- group:
+  - tablist:
+    - tab "Points" [selected]
+    - tab "Pts / Match"
+    - tab "Buteurs"
+    - tab "Passeurs"
+    - tab "Cartons"
+- tabpanel:
+  - group:
+    - 'group "Podium du championnat Départage : points, victoires, matchs joués, nom."':
+      - 'button "IdrisQA #1 Or 3 pts 1 matchs 1V · 0N · 0D 2 buts · 0 passes Forme récente : Victoire"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

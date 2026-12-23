@@ -1,0 +1,13 @@
+- group: Application
+- button "Retour"
+- heading "Point financier" [level=2]
+- group:
+  - tablist:
+    - tab "Encaissements" [selected]
+    - tab "Dépenses"
+- tabpanel:
+  - group:
+    - 'group "mar. 22 déc. 2026 · 21h33 Cotisation : 100 F Total encaissé 600 F Total dépensé 0 F"':
+      - button "Modifier"
+      - switch "Séance annulée Cotisations dues, aucun mouvement de caisse"
+- button "Valider le point"

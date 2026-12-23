@@ -22,16 +22,23 @@ export function precacheRules(bootstrap) {
     builds = JSON.parse(match?.[1] ?? "null")?.builds;
   } catch {}
   if (!Array.isArray(builds) || builds.length === 0)
-    throw Error("flutter_bootstrap.js: _flutter.buildConfig introuvable ou illisible");
+    throw Error(
+      "flutter_bootstrap.js: _flutter.buildConfig introuvable ou illisible",
+    );
   const renderers = new Set(builds.map((build) => build.renderer));
   // Toute affectation de l'option doit valoir `true` ou `false` littéral : une autre forme
   // (`!0`, variable…) sortirait des fichiers nécessaires du précache sans signal.
   const enabled = (option) => {
-    const pattern = new RegExp(`["']?\\b${option}\\b["']?\\s*:\\s*([^,}\\s]*)`, "g");
+    const pattern = new RegExp(
+      `["']?\\b${option}\\b["']?\\s*:\\s*([^,}\\s]*)`,
+      "g",
+    );
     const values = [...bootstrap.matchAll(pattern)].map((match) => match[1]);
     for (const value of values)
       if (value !== "true" && value !== "false")
-        throw Error(`flutter_bootstrap.js: ${option} vaut « ${value} », écrire true ou false`);
+        throw Error(
+          `flutter_bootstrap.js: ${option} vaut « ${value} », écrire true ou false`,
+        );
     return values.includes("true");
   };
   const skwasm = renderers.has("skwasm");
@@ -70,8 +77,35 @@ export function packageUniversal({
   const precached = precacheRules(
     readFileSync(join(build, "flutter_bootstrap.js"), "utf8"),
   );
+  // The universal root is the landing page; installed apps must open Flutter.
+  // Keep the existing identity when changing start_url to avoid duplicate installs.
+  const hasLanding = existsSync(landing);
+  let appManifest;
+  if (hasLanding && existsSync(join(build, "manifest.json"))) {
+    try {
+      appManifest = JSON.parse(
+        readFileSync(join(build, "manifest.json"), "utf8"),
+      );
+      if (
+        !appManifest ||
+        Array.isArray(appManifest) ||
+        typeof appManifest !== "object"
+      )
+        throw new Error("objet attendu");
+    } catch (error) {
+      throw new Error(`manifest.json invalide : ${error.message}`);
+    }
+    appManifest.id ??= appManifest.start_url ?? "./";
+    appManifest.start_url = "./app";
+  }
   mkdirSync(output, { recursive: true });
   cpSync(build, output, { recursive: true });
+
+  if (appManifest)
+    writeFileSync(
+      join(output, "manifest.json"),
+      JSON.stringify(appManifest, null, 2) + "\n",
+    );
 
   // Expose Flutter web app directly under app.html and app/index.html so Vercel cleanUrls can serve /app
   cpSync(join(build, "index.html"), join(output, "app.html"));
@@ -79,7 +113,7 @@ export function packageUniversal({
   cpSync(join(build, "index.html"), join(output, "app/index.html"));
 
   // Serve landing page directly at the root index.html and landing.html (200 OK, no redirect)
-  if (existsSync(landing)) {
+  if (hasLanding) {
     cpSync(landing, join(output, "landing.html"));
     cpSync(landing, join(output, "index.html"));
   }
@@ -110,7 +144,10 @@ export function packageUniversal({
     }
   }
   visit(build);
-  if (existsSync(join(output, "landing.html")) && !files.includes("landing.html")) {
+  if (
+    existsSync(join(output, "landing.html")) &&
+    !files.includes("landing.html")
+  ) {
     files.push("landing.html");
     hash.update(readFileSync(join(output, "landing.html")));
   }

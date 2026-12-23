@@ -1,0 +1,19 @@
+- group: Application
+- heading "Groupe mise à jour QA Groupe mise à jour QA Local" [level=2]
+- button "Réglages"
+- group:
+  - text: Aucune séance pour le moment Créez votre première séance pour commencer à suivre vos statistiques !
+  - button "Lancer une nouvelle séance"
+  - button "Joueur du mois En attente des séances · Aucun MVP désigné"
+  - button "Classement Voir tout"
+  - text: Le classement est vide Clôturez une séance classée pour l'alimenter.
+  - button "Effectif 0 Joueurs actifs"
+  - button "Séances 0 Séances clôturées"
+  - button "Caisse 0 F 0 à régulariser Au 22/12/2026 Gérer les finances"
+  - 'button "Partage Groupe local Synchronisation : Local"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

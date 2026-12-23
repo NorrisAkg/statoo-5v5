@@ -1,0 +1,19 @@
+- group: Application
+- heading "Effectif" [level=2]
+- button "Changer de groupe"
+- text: 6 actifs · Statoo QA Web V2
+- group:
+  - button "Actifs (6)"
+  - button "Archivés (0)"
+  - textbox "Rechercher un joueur Nom ou surnom"
+  - group "IdrisQA J 1 · 3 pts":
+    - button "Gérer IdrisQA"
+  - group "LeoQA J 1 · 0 pts":
+    - button "Gérer LeoQA"
+- button "Ajouter un joueur"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

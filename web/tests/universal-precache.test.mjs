@@ -101,6 +101,7 @@ function withBuild(options, run) {
       mkdirSync(dirname(join(build, file)), { recursive: true });
       writeFileSync(join(build, file), `contenu ${file}`);
     }
+    writeFileSync(join(build, "manifest.json"), JSON.stringify({id:"./",start_url:"./",scope:"./"}));
     writeFileSync(join(build, "flutter_bootstrap.js"), options.bootstrap ?? bootstrap(options));
     return run({ build, output, root });
   } finally {

@@ -1,0 +1,20 @@
+{
+  "active": {
+    "tag": "INPUT",
+    "label": "Nom ou prénom (obligatoire)\nex : Lucas, Karim…",
+    "id": "",
+    "value": ""
+  },
+  "inputs": [
+    {
+      "role": "text-field",
+      "label": "Nom ou prénom (obligatoire)\nex : Lucas, Karim…",
+      "value": ""
+    },
+    {
+      "role": "text-field",
+      "label": "Surnom (facultatif)\nex : Lulu",
+      "value": ""
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+- group: Application
+- heading "Recette partagée V2 Recette partagée V2 À jour" [level=2]
+- button "Réglages"
+- group:
+  - text: Aucune séance pour le moment Créez votre première séance pour commencer à suivre vos statistiques !
+  - button "Lancer une nouvelle séance"
+  - button "Joueur du mois En attente des séances · Aucun MVP désigné"
+  - button "Classement Voir tout"
+  - text: Le classement est vide Clôturez une séance classée pour l'alimenter.
+  - button "Effectif 4 Joueurs actifs I L M"
+  - button "Séances 0 Séances clôturées"
+  - button "Caisse 0 F 0 à régulariser Au 22/12/2026 Consulter les finances"
+  - 'button "Partage #92266777 Admin Membre Synchronisation : À jour"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

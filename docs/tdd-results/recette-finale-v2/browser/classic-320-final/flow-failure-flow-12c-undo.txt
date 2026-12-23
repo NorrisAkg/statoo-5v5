@@ -1,0 +1,14 @@
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - group "Ajouter un but pour FC du Sud Séance en cours mar. 22 déc. 2026 · 22h13 Match · 2 équipes · Classé FC du Sud 1 Buts Sporting des Rives 0 Buts Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil Dernières actions Historique de cet appareil But · FC du Sud · IdrisQA":
+    - button "Sporting des Rives, 3 joueurs Sporting des Rives 3"
+    - 'button "I IdrisQA IdrisQA: 1 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour IdrisQA"
+    - 'button "M MayaQA MayaQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour MayaQA"
+    - 'button "N NoraQA NoraQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"'
+    - button "Ajouter un but pour NoraQA"
+    - button "Modifier ce but"

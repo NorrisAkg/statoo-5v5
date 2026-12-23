@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity ./
+ok 1 - RF_ENTRY packaged install starts Flutter and preserves identity ./
+  ---
+  duration_ms: 45.360209
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity stable-identity
+ok 2 - RF_ENTRY packaged install starts Flutter and preserves identity stable-identity
+  ---
+  duration_ms: 16.405702
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY packaged install starts Flutter and preserves identity undefined
+ok 3 - RF_ENTRY packaged install starts Flutter and preserves identity undefined
+  ---
+  duration_ms: 15.941504
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY standalone Flutter bundle keeps its start URL when landing is absent
+ok 4 - RF_ENTRY standalone Flutter bundle keeps its start URL when landing is absent
+  ---
+  duration_ms: 13.669294
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY incomplete test fixture without manifest remains packageable
+ok 5 - RF_ENTRY incomplete test fixture without manifest remains packageable
+  ---
+  duration_ms: 16.312882
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest not-json is rejected before creating output
+ok 6 - RF_ENTRY invalid manifest not-json is rejected before creating output
+  ---
+  duration_ms: 3.580436
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest null is rejected before creating output
+ok 7 - RF_ENTRY invalid manifest null is rejected before creating output
+  ---
+  duration_ms: 2.751762
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY invalid manifest [] is rejected before creating output
+ok 8 - RF_ENTRY invalid manifest [] is rejected before creating output
+  ---
+  duration_ms: 5.522444
+  type: 'test'
+  ...
+# Subtest: RF_COPY landing describes the implemented draw and live entry without a fictitious timer or player skill model
+ok 9 - RF_COPY landing describes the implemented draw and live entry without a fictitious timer or player skill model
+  ---
+  duration_ms: 1.718298
+  type: 'test'
+  ...
+# Subtest: LND-01 landing.html exists in web/
+ok 10 - LND-01 landing.html exists in web/
+  ---
+  duration_ms: 28.637032
+  type: 'test'
+  ...
+# Subtest: LND-02 landing.html includes brand identity, Poppins, colors, and responsive viewport
+ok 11 - LND-02 landing.html includes brand identity, Poppins, colors, and responsive viewport
+  ---
+  duration_ms: 2.552127
+  type: 'test'
+  ...
+# Subtest: LND-03 landing.html contains CTA 'Commencer' pointing to web onboarding /app
+ok 12 - LND-03 landing.html contains CTA 'Commencer' pointing to web onboarding /app
+  ---
+  duration_ms: 1.290616
+  type: 'test'
+  ...
+# Subtest: LND-04 landing.html contains Android APK download with GitHub Release link, QR code, and guide
+ok 13 - LND-04 landing.html contains Android APK download with GitHub Release link, QR code, and guide
+  ---
+  duration_ms: 1.808027
+  type: 'test'
+  ...
+# Subtest: LND-05 vercel.json routes /app and downloads cleanly
+ok 14 - LND-05 vercel.json routes /app and downloads cleanly
+  ---
+  duration_ms: 0.853423
+  type: 'test'
+  ...
+# Subtest: LND-06 package-universal packages landing.html into universal-dist index.html and app.html
+ok 15 - LND-06 package-universal packages landing.html into universal-dist index.html and app.html
+  ---
+  duration_ms: 155.191078
+  type: 'test'
+  ...
+# Subtest: LND-07 sw.js routes /app navigations to index.html and / to landing.html
+ok 16 - LND-07 sw.js routes /app navigations to index.html and / to landing.html
+  ---
+  duration_ms: 42.205268
+  type: 'test'
+  ...
+# Subtest: PAR17/20 universal package includes SQLite, offline shell and legacy portal without secrets
+ok 17 - PAR17/20 universal package includes SQLite, offline shell and legacy portal without secrets
+  ---
+  duration_ms: 88.899295
+  type: 'test'
+  ...
+# Subtest: PERF005-01 un build dart2js ne précache que les fichiers que l'app peut charger
+ok 18 - PERF005-01 un build dart2js ne précache que les fichiers que l'app peut charger
+  ---
+  duration_ms: 90.499397
+  type: 'test'
+  ...
+# Subtest: PERF005-02 symboles, NOTICES et moteurs inutiles restent publiés mais hors précache
+ok 19 - PERF005-02 symboles, NOTICES et moteurs inutiles restent publiés mais hors précache
+  ---
+  duration_ms: 34.168342
+  type: 'test'
+  ...
+# Subtest: PERF005-03 un build wasm garde skwasm et skwasm_heavy, sans wimp ni symboles
+ok 20 - PERF005-03 un build wasm garde skwasm et skwasm_heavy, sans wimp ni symboles
+  ---
+  duration_ms: 31.286248
+  type: 'test'
+  ...
+# Subtest: PERF005-04 wimp est précaché seulement si enableWimp est activé sur un build wasm
+ok 21 - PERF005-04 wimp est précaché seulement si enableWimp est activé sur un build wasm
+  ---
+  duration_ms: 56.538912
+  type: 'test'
+  ...
+# Subtest: PERF005-05 webparagraph est précaché seulement si preferWebParagraph est activé
+ok 22 - PERF005-05 webparagraph est précaché seulement si preferWebParagraph est activé
+  ---
+  duration_ms: 36.240829
+  type: 'test'
+  ...
+# Subtest: PERF005-06 un buildConfig introuvable ou illisible arrête le packaging
+ok 23 - PERF005-06 un buildConfig introuvable ou illisible arrête le packaging
+  ---
+  duration_ms: 28.750245
+  type: 'test'
+  ...
+# Subtest: PERF005-07 la version du cache ignore les fichiers hors précache
+ok 24 - PERF005-07 la version du cache ignore les fichiers hors précache
+  ---
+  duration_ms: 70.496759
+  type: 'test'
+  ...
+# Subtest: PERF005-08 un buildConfig vide ou non JSON arrête aussi le packaging
+ok 25 - PERF005-08 un buildConfig vide ou non JSON arrête aussi le packaging
+  ---
+  duration_ms: 16.562602
+  type: 'test'
+  ...
+# Subtest: PERF005-09 une option du loader écrite autrement que `true`/`false` arrête le packaging
+ok 26 - PERF005-09 une option du loader écrite autrement que `true`/`false` arrête le packaging
+  ---
+  duration_ms: 27.175355
+  type: 'test'
+  ...
+# Subtest: PERF005-10 `false` explicite garde l'option désactivée
+ok 27 - PERF005-10 `false` explicite garde l'option désactivée
+  ---
+  duration_ms: 25.496162
+  type: 'test'
+  ...
+# Subtest: PERF005-11 une clé entre guillemets est reconnue
+ok 28 - PERF005-11 une clé entre guillemets est reconnue
+  ---
+  duration_ms: 26.079867
+  type: 'test'
+  ...
+# Subtest: PWAS-16 Flutter loads the bundled rendering engine on the same origin
+ok 29 - PWAS-16 Flutter loads the bundled rendering engine on the same origin
+  ---
+  duration_ms: 32.438734
+  type: 'test'
+  ...
+# Subtest: PWAS-01 Flutter web includes install metadata and real existing logo assets
+ok 30 - PWAS-01 Flutter web includes install metadata and real existing logo assets
+  ---
+  duration_ms: 6.280306
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1076.66516

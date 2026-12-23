@@ -1,0 +1,9 @@
+- group: Application
+- group:
+  - text: "Étape 1 sur 2 : Buteur Score actuel Sporting des Remparts 0 Union des Pins 0 But pour Sporting des Remparts Choisissez le buteur, puis le passeur ou « But solo »."
+  - button "Choisir IdrisQA comme buteur"
+  - button "Choisir MayaQA comme buteur"
+  - button "Choisir NoraQA comme buteur"
+  - button "But contre son camp (CSC · pas de passeur)"
+  - button "But non attribué"
+  - button "Annuler"

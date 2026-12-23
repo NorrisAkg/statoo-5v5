@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: RF_ENTRY real landing Commencer sur le Web opens Flutter
+ok 1 - RF_ENTRY real landing Commencer sur le Web opens Flutter
+  ---
+  duration_ms: 12746.860732
+  type: 'test'
+  ...
+# Subtest: RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+ok 2 - RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+  ---
+  duration_ms: 15567.98945
+  type: 'test'
+  ...
+# Subtest: RF_PWA actual packaged manifest starts the application online and offline
+ok 3 - RF_PWA actual packaged manifest starts the application online and offline
+  ---
+  duration_ms: 26785.656248
+  type: 'test'
+  ...
+# Subtest: RF_INPUT serial player entry returns keyboard focus to name
+ok 4 - RF_INPUT serial player entry returns keyboard focus to name
+  ---
+  duration_ms: 24887.447185
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81276.834678

@@ -1,0 +1,118 @@
+RF_PHASE flow-01-app
+RF_PHASE flow-02-create
+RF_PHASE flow-03-team
+RF_PHASE flow-04-player-0
+RF_PHASE flow-04-player-1
+RF_PHASE flow-04-player-2
+RF_PHASE flow-04-player-3
+RF_PHASE flow-04-player-4
+RF_PHASE flow-04-player-5
+RF_PHASE flow-05-home
+RF_PHASE flow-06-preparation
+RF_PHASE flow-07-composition
+RF_PHASE flow-08-draw
+RF_PHASE flow-09-live
+RF_PHASE flow-10-buteur
+RF_PHASE flow-11-passeur
+RF_PHASE flow-12-goal
+RF_PHASE flow-12b-correct
+RF_PHASE flow-12c-undo
+RF_PHASE flow-12d-restored-goal
+RF_PHASE flow-12d-win
+RF_PHASE flow-13-close-confirm
+RF_PHASE flow-14-closed
+RF_PHASE flow-15-finance
+RF_PHASE flow-16-paid
+RF_PHASE flow-17-finance-confirm
+RF_PHASE flow-18-finance-valid
+RF_PHASE flow-19-persist-finance
+RF_PHASE flow-20-history
+RF_PHASE consult-Séances
+RF_PHASE consult-Classement
+RF_PHASE consult-Stats
+RF_PHASE consult-Joueurs
+RF_PHASE consult-Accueil
+RF_PHASE flow-21-persist-home
+FAILED_PHASE flow-21-persist-home
+- group: Application
+- heading "Statoo QA Web V2 Statoo QA Web V2 Local" [level=2]
+- button "Réglages"
+- group:
+  - button "mar. 22 déc. · 21h54 Clôturée 6 j. Tournoi · 3 équipes Olympique Atlas 1 victoires LeoQA, 2 buts, Olympique Atlas LeoQA Racing du Parc 0 victoires Union de la Plaine 0 victoires"
+  - button "Lancer une nouvelle séance"
+  - button "MVP · Décembre 2026 14.00 pts L LeoQA 1 2 0 0 0"
+  - button "Classement Voir tout"
+  - button "1 L LeoQA 1 MJ · 1V 0N 0D 3 pts 2 buts"
+  - button "2 S SalimQA 1 MJ · 1V 0N 0D 3 pts 0 buts"
+  - button "3 I IdrisQA 1 MJ · 0V 0N 1D 0 pts 0 buts"
+  - button "Effectif 6 Joueurs actifs I L M"
+  - button "Séances 1 Séances clôturées"
+  - button "Caisse 600 F 0 à régulariser Au 22/12/2026 Gérer les finances"
+  - 'button "Partage Groupe local Synchronisation : Local"'
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Statoo QA Web V2/. Input:
+
+'- group: Application\n' +
+  '- heading "Mon groupe Mon groupe Local" [level=2]\n' +
+  '- button "Réglages"\n' +
+  '- group:\n' +
+  '  - text: Aucune séance pour le moment Créez votre première séance pour commencer à suivre vos statistiques !\n' +
+  '  - button "Lancer une nouvelle séance"\n' +
+  '  - button "Classement Voir tout"\n' +
+  '  - button "1 L LeoQA 1 MJ · 1V 0N 0D 3 pts 2 buts"\n' +
+  '  - button "2 S SalimQA 1 MJ · 1V 0N 0D 3 pts 0 buts"\n' +
+  '  - button "3 I IdrisQA 1 MJ · 0V 0N 1D 0 pts 0 buts"\n' +
+  '  - button "Effectif Chargement…"\n' +
+  '  - button "Séances Chargement…"\n' +
+  '  - button "Caisse Chargement…"\n' +
+  `  - 'button "Partage Groupe local Synchronisation : Local"'\n` +
+  '  - button "Stats 2 1"\n' +
+  '  - button "Aucune sauvegarde cloud Sauvegarder"\n' +
+  '- group:\n' +
+  '  - button "Accueil"\n' +
+  '  - button "Séances"\n' +
+  '  - button "Joueurs"\n' +
+  '  - button "Classement"\n' +
+  '  - button "Stats"'
+
+    at file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:47:152
+    at async step (file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:7:70)
+    at async file:///home/norris/my-projects/statoo-5v5/docs/tdd-results/recette-finale-v2/browser-flow-probe.mjs:47:2 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '- group: Application\n' +
+    '- heading "Mon groupe Mon groupe Local" [level=2]\n' +
+    '- button "Réglages"\n' +
+    '- group:\n' +
+    '  - text: Aucune séance pour le moment Créez votre première séance pour commencer à suivre vos statistiques !\n' +
+    '  - button "Lancer une nouvelle séance"\n' +
+    '  - button "Classement Voir tout"\n' +
+    '  - button "1 L LeoQA 1 MJ · 1V 0N 0D 3 pts 2 buts"\n' +
+    '  - button "2 S SalimQA 1 MJ · 1V 0N 0D 3 pts 0 buts"\n' +
+    '  - button "3 I IdrisQA 1 MJ · 0V 0N 1D 0 pts 0 buts"\n' +
+    '  - button "Effectif Chargement…"\n' +
+    '  - button "Séances Chargement…"\n' +
+    '  - button "Caisse Chargement…"\n' +
+    `  - 'button "Partage Groupe local Synchronisation : Local"'\n` +
+    '  - button "Stats 2 1"\n' +
+    '  - button "Aucune sauvegarde cloud Sauvegarder"\n' +
+    '- group:\n' +
+    '  - button "Accueil"\n' +
+    '  - button "Séances"\n' +
+    '  - button "Joueurs"\n' +
+    '  - button "Classement"\n' +
+    '  - button "Stats"',
+  expected: /Statoo QA Web V2/,
+  operator: 'match'
+}
+
+Node.js v22.17.1

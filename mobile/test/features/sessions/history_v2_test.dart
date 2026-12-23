@@ -147,6 +147,8 @@ Future<Harness> mount(
     retry: (_, _) => null,
     overrides: [
       activeTeamIdProvider.overrideWith(Group.new),
+      // Screen scenarios use a fixed QA date, independent of midnight timers.
+      historyDateProvider.overrideWithValue(DateTime(2026, 12, 22)),
       activeTeamProvider.overrideWith(Team.new),
       allSessionsProvider.overrideWith((ref) {
         final group = ref.watch(activeTeamIdProvider);

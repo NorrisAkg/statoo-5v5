@@ -1,0 +1,10 @@
+- group: Application
+- button "Retour"
+- heading "Composition" [level=2]
+- group:
+  - 'group "Composition des équipes Sélectionnez les joueurs présents (minimum 6) et assignez-les à l''équipe A ou B. Aucune séance clôturée à reprendre. 6/6 présents Équipes et effectifs Équipe A: 3 Sporting des Remparts Équipe B: 3 Union des Pins Tous les présents sont affectés Les présents et identités restent inchangés. IdrisQA LeoQA MayaQA NoraQA SalimQA Samir du quartier particulièrement célèbre"':
+    - textbox "Rechercher un joueur Nom ou surnom"
+    - button "Tout décocher"
+    - button "Relancer le tirage"
+    - button "Effacer les affectations"
+    - button "Couleurs des équipes"

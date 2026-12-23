@@ -1,0 +1,10 @@
+Analyzing add_team_players_screen.dart, financial_point_screen.dart, final_v2_serial_entry_test.dart, final_v2_navigation_test.dart, finance_group_v2_test.dart, shared_group_v2_test.dart...
+
+   info - lib/features/finance/presentation/financial_point_screen.dart:199:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/features/finance/presentation/financial_point_screen.dart:213:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/features/team/presentation/add_team_players_screen.dart:441:47 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/features/finance/final_v2_navigation_test.dart:5:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - test/features/finance/finance_group_v2_test.dart:432:12 - 'hasFlag' is deprecated and shouldn't be used. Use flagsCollection instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test/features/shared/shared_group_v2_test.dart:2:21 - The diagnostic 'deprecated_member_use' isn't produced in this file so it doesn't need to be ignored. Try removing the ignore comment. - unnecessary_ignore
+
+6 issues found.

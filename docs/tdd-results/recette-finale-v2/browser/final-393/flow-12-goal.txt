@@ -1,0 +1,16 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - button "+ But" [disabled]
+  - button "+ But" [disabled]
+  - button "Journal de la séance"
+  - button "Annuler la dernière action" [disabled]
+  - button "Clôturer la séance" [disabled]
+  - button "Ajouter des joueurs (retardataires)" [disabled]
+  - button "AC des Oliviers, 3 joueurs AC des Oliviers 3"
+  - button "Racing Valmont, 3 joueurs Racing Valmont 3"
+  - button "Ajouter un but pour IdrisQA" [disabled]
+  - button "Ajouter un but pour NoraQA" [disabled]
+  - button "Ajouter un but pour Samir du quartier particulièrement célèbre" [disabled]

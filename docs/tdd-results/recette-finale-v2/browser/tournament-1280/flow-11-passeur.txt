@@ -1,0 +1,8 @@
+- group: Application
+- region "Boîte de dialogue":
+  - group:
+    - text: "Étape 2 sur 2 : Passeur Victoires actuelles Olympique Atlas 0 Racing du Parc 0 Union de la Plaine 0 Un but ne modifie pas les victoires. But de LeoQA ! Qui fait la passe décisive ? (1 tap pour valider)"
+    - button "Choisir SalimQA comme passeur"
+    - button "But solo (sans passeur)"
+    - button "Changer de buteur"
+    - button "Annuler"

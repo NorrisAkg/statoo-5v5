@@ -1,0 +1,23 @@
+- group: Application
+- heading "Étape 2 sur 2 · Effectif" [level=2]
+- button "Passer"
+- group:
+  - text: Statoo QA Web V2 Ajoutez vos joueurs Enregistrez les joueurs de votre groupe pour générer vos compositions d'équipes et enregistrer vos scores. Ajout rapide de joueur
+  - 'textbox "Nom ou prénom (obligatoire) ex : Lucas, Karim…"': LeoQA
+  - 'textbox "Surnom (facultatif) ex : Lulu"'
+  - button "Ajouter ce joueur"
+  - button "Formulaire avec photo ou avatar"
+  - text: "EFFECTIF ACTUEL (5) Objectif : 10 joueurs"
+  - progressbar "50"
+  - group:
+    - group "I IdrisQA":
+      - button "Retirer IdrisQA du groupe"
+    - group "L LeoQA":
+      - button "Retirer LeoQA du groupe"
+    - group "M MayaQA":
+      - button "Retirer MayaQA du groupe"
+    - group "N NoraQA":
+      - button "Retirer NoraQA du groupe"
+    - group "S SalimQA":
+      - button "Retirer SalimQA du groupe"
+  - button "Terminer et aller à l'Accueil"

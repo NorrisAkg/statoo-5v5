@@ -1,0 +1,8 @@
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - group "Ajouter un but pour FC de la Corniche Séance en cours mar. 22 déc. 2026 · 21h33 Match · 2 équipes · Classé FC de la Corniche 1 Buts Olympique du Parc 0 Buts Chargement du journal… Effectif et discipline Touchez un joueur pour gérer ses cartons. Enregistré sur cet appareil":
+    - button "+ But"
+    - button "+ But"

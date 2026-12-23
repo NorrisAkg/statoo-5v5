@@ -1,0 +1,6 @@
+- group: Application
+- alertdialog:
+  - group:
+    - text: Code d'invitation lecture seule Désactivé Aucun code d'invitation actif. Activez-en un pour permettre aux membres de consulter le groupe en lecture seule.
+    - button "Activer et générer un code"
+  - button "Fermer"

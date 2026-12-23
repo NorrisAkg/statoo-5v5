@@ -1,0 +1,17 @@
+- group: Application
+- heading "Groupe partagé" [level=2]
+- group:
+  - group "Invitation rapide · Lecture seule Invitez les membres à consulter le groupe. Le code ne donne aucun droit de modification.":
+    - button "Gérer l’invitation"
+  - text: Synchronisation
+  - group "Vos données partagées Vos saisies hors ligne sont transmises à la reconnexion.":
+    - button "Synchroniser maintenant"
+  - text: Comptes et rôles Les simples membres utilisent l’accès collectif en lecture seule.
+  - button "admin Admin · Membre"
+  - button "Accès de admin"
+  - button "membres Membre Lecture seule"
+  - button "Accès collectif des membres"
+  - button "Code d'invitation lecture seule"
+  - button "Ajouter un gestionnaire Compte individuel et attribution des rôles"
+  - button "Mettre à jour les membres Partager votre effectif local"
+  - button "Se déconnecter"

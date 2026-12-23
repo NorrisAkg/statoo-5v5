@@ -1,0 +1,208 @@
+00:00 +0: loading /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart
+00:00 +0: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: (setUpAll)
+00:00 +0: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV clean nested=false returns to expected destination
+00:02 +1: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C01 compact, partial, received penalty and no implicit save
+00:02 +2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C01 compact, partial, received penalty and no implicit save
+00:03 +2: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'fp_details_a'>]: [
+  TextButton-[<'fp_details_a'>](style: ButtonStyle#21187(minimumSize: WidgetStatePropertyAll(Size(48.0, 48.0)), mouseCursor: WidgetStateMapper<MouseCursor?>({WidgetState.disabled: null, WidgetState.any: null})), dependencies: [IconTheme, InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#634dd], _ScrollableScope], state: _ButtonStyleState#73a0b),
+]" derived an Offset (Offset(143.9, 581.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderSemanticsAnnotations#f754b relayoutBoundary=up12
+The hit test result at that offset is: HitTestResult(RenderPointerListener#80440@Offset(127.9, 52.0), RenderSemanticsAnnotations#b411d@Offset(127.9, 52.0), RenderMouseRegion#71263@Offset(127.9, 52.0), RenderSemanticsAnnotations#ebb86@Offset(127.9, 52.0), _RenderInkFeatures#a4b66@Offset(127.9, 52.0), RenderCustomPaint#60d89@Offset(127.9, 52.0), RenderPhysicalShape#d5452@Offset(127.9, 52.0), RenderConstrainedBox#5aa98@Offset(127.9, 52.0), _RenderInputPadding#4e1a3@Offset(127.9, 52.0), RenderSemanticsAnnotations#3b514@Offset(127.9, 52.0), RenderConstrainedBox#e623d@Offset(127.9, 52.0), RenderFlex#78a55@Offset(127.9, 110.0), RenderPadding#cc2ab@Offset(143.9, 126.0), RenderPadding#73fbf@Offset(143.9, 126.0), RenderFlex#0e322@Offset(143.9, 477.0), RenderCustomMultiChildLayoutBox#68c08@Offset(143.9, 581.0), _RenderInkFeatures#39b69@Offset(143.9, 581.0), RenderPhysicalModel#9fa3c@Offset(143.9, 581.0), RenderSemanticsAnnotations#982e0@Offset(143.9, 581.0), RenderRepaintBoundary#e0565@Offset(143.9, 581.0), RenderIgnorePointer#df370@Offset(143.9, 581.0), RenderRepaintBoundary#966e3@Offset(143.9, 581.0), RenderSemanticsAnnotations#2893d@Offset(143.9, 581.0), RenderOffstage#718dd@Offset(143.9, 581.0), RenderSemanticsAnnotations#a3bc6@Offset(143.9, 581.0), _RenderTheater#c8351@Offset(143.9, 581.0), RenderAbsorbPointer#dc440@Offset(143.9, 581.0), RenderPointerListener#58656@Offset(143.9, 581.0), RenderSemanticsAnnotations#3bf51@Offset(143.9, 581.0), RenderCustomPaint#80292@Offset(143.9, 581.0), RenderSemanticsAnnotations#35ab2@Offset(143.9, 581.0), RenderSemanticsAnnotations#96887@Offset(143.9, 581.0), RenderSemanticsAnnotations#18c63@Offset(143.9, 581.0), RenderTapRegionSurface#6c86f@Offset(143.9, 581.0), RenderSemanticsAnnotations#318fd@Offset(143.9, 581.0), RenderSemanticsAnnotations#e1400@Offset(143.9, 581.0), HitTestEntry<HitTestTarget>#06441(_ReusableRenderView#0714d), HitTestEntry<HitTestTarget>#b8e14(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:118:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+00:03 +3: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:04 +3: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:124:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=false preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +3 -1: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-01 prefill the configured rate without persisting
+00:04 +3 -1: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=false preserves confirmation
+
+00:04 +4 -1: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:04 +4 -1: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=true preserves confirmation
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'fp_details_a'>]: [
+  TextButton-[<'fp_details_a'>](style: ButtonStyle#21187(minimumSize: WidgetStatePropertyAll(Size(48.0, 48.0)), mouseCursor: WidgetStateMapper<MouseCursor?>({WidgetState.disabled: null, WidgetState.any: null})), dependencies: [IconTheme, InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#d852e], _ScrollableScope], state: _ButtonStyleState#9507f),
+]" derived an Offset (Offset(143.9, 581.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderSemanticsAnnotations#78e87 relayoutBoundary=up12
+The hit test result at that offset is: HitTestResult(RenderPointerListener#45ff5@Offset(127.9, 52.0), RenderSemanticsAnnotations#1dcf6@Offset(127.9, 52.0), RenderMouseRegion#df358@Offset(127.9, 52.0), RenderSemanticsAnnotations#c0e62@Offset(127.9, 52.0), _RenderInkFeatures#1b430@Offset(127.9, 52.0), RenderCustomPaint#cf35e@Offset(127.9, 52.0), RenderPhysicalShape#08640@Offset(127.9, 52.0), RenderConstrainedBox#ebfa1@Offset(127.9, 52.0), _RenderInputPadding#1de99@Offset(127.9, 52.0), RenderSemanticsAnnotations#2d45c@Offset(127.9, 52.0), RenderConstrainedBox#514d4@Offset(127.9, 52.0), RenderFlex#ef9be@Offset(127.9, 110.0), RenderPadding#2649d@Offset(143.9, 126.0), RenderPadding#63f3d@Offset(143.9, 126.0), RenderFlex#0d544@Offset(143.9, 477.0), RenderCustomMultiChildLayoutBox#c6ea0@Offset(143.9, 581.0), _RenderInkFeatures#55724@Offset(143.9, 581.0), RenderPhysicalModel#0284b@Offset(143.9, 581.0), RenderSemanticsAnnotations#42cc3@Offset(143.9, 581.0), RenderRepaintBoundary#62c2c@Offset(143.9, 581.0), RenderIgnorePointer#2606a@Offset(143.9, 581.0), RenderRepaintBoundary#48d39@Offset(143.9, 581.0), RenderSemanticsAnnotations#2cf1f@Offset(143.9, 581.0), RenderOffstage#02e9c@Offset(143.9, 581.0), RenderSemanticsAnnotations#7a7b7@Offset(143.9, 581.0), _RenderTheater#d2bce@Offset(143.9, 581.0), RenderAbsorbPointer#d13a5@Offset(143.9, 581.0), RenderPointerListener#87c70@Offset(143.9, 581.0), RenderSemanticsAnnotations#88137@Offset(143.9, 581.0), RenderCustomPaint#5b600@Offset(143.9, 581.0), RenderSemanticsAnnotations#197eb@Offset(143.9, 581.0), RenderSemanticsAnnotations#8ea6c@Offset(143.9, 581.0), RenderSemanticsAnnotations#27aae@Offset(143.9, 581.0), RenderTapRegionSurface#2eca0@Offset(143.9, 581.0), RenderSemanticsAnnotations#51740@Offset(143.9, 581.0), RenderSemanticsAnnotations#f01e6@Offset(143.9, 581.0), HitTestEntry<HitTestTarget>#9fde6(_ReusableRenderView#0714d), HitTestEntry<HitTestTarget>#26004(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1079:7)
+#3      main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:118:15)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:931:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126:42)
+#4      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#5      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125:27)
+#6      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161:13)
+#8      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#9      WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160:27)
+#10     main.<anonymous closure> (file:///tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart:124:15)
+<asynchronous suspension>
+#11     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#12     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The test description was:
+  RF_NAV cold dirty discard=true preserves confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +4 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:05 +4 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=true preserves confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: RF_NAV cold dirty discard=true preserves confirmation
+
+00:05 +5 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:05 +6 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C02 collapse, search and tab preserve exact draft
+00:05 +7 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-03 readonly never invents payments
+00:05 +8 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold pending save cannot be left by the new back action
+00:06 +9 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:06 +10 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:06 +11 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:06 +12 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk all
+00:07 +13 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-04 initial prefill asks before discard
+00:07 +14 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+00:07 +15 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk filter
+00:08 +16 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF06 search empty state and amount retained
+00:08 +17 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+00:09 +18 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk cancel
+00:09 +19 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF09 read only keeps values without mutation actions
+00:09 +20 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk back
+00:10 +21 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF05 keyboard resizes form and tab preserves input
+00:10 +22 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk double
+00:11 +23 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF08 add and remove expense changes saved totals
+00:11 +24 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk group
+00:11 +25 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF10 cancelled point disables member money fields
+00:11 +26 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C04-06 bulk rights
+00:12 +27 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelled point never prefills
+00:12 +28 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C07-10 safe state readonly
+00:12 +29 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling clears untouched prefills and can validate
+00:12 +30 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling clears untouched prefills and can validate
+00:12 +31 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling clears untouched prefills and can validate
+00:13 +32 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C07-10 safe state empty
+00:13 +33 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling preserves manually edited contributions
+00:13 +34 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling preserves manually edited contributions
+00:13 +35 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: REF-11 cancelling preserves manually edited contributions
+00:14 +36 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C07-10 safe state none
+00:14 +37 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF13/14 cancel confirmation and failed save preserve input
+00:15 +38 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C09 failed save retains bulk draft and retries
+00:15 +39 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+00:16 +40 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+00:16 +41 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF11 changing rate keeps existing contribution
+00:16 +42 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C06 revoke rights during rate detail
+00:16 +43 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF17 large text tabs and compact fixed footer
+00:17 +44 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C06 revoke rights during sanction detail
+00:17 +45 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.0 dark=false
+00:18 +46 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C06 revoke rights during donation detail
+00:18 +47 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.0 dark=true
+00:18 +48 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C08 saved callback cannot mutate during validation
+00:19 +49 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.3 dark=false
+00:19 +50 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 1.3 dark=false
+00:20 +51 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=false
+00:20 +52 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=false
+00:21 +53 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=false
+00:21 +54 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 pending save outlives source form fail=true
+00:22 +55 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 320.0 2.0 dark=true
+00:22 +56 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during normal
+00:23 +57 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.0 dark=false
+00:23 +58 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during bulk
+00:24 +59 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during bulk
+00:24 +60 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 1.3 dark=false
+00:25 +61 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+00:25 +62 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during save
+00:25 +63 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 2.0 dark=false
+00:26 +64 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C10 session identity changes during load
+00:26 +65 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 2.0 dark=true
+00:27 +66 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: PF03/04 393.0 2.0 dark=true
+00:27 +67 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.0/false
+00:27 +68 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.0/false
+00:28 +69 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-02/04 dirty point stays with values on continue
+00:28 +70 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-02/04 dirty point stays with values on continue
+00:28 +71 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.0/true
+00:28 +72 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-03/05 system back asks before explicit discard
+00:29 +73 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.3/false
+00:29 +74 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-09 reverting values clears dirty state
+00:29 +75 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-09 reverting values clears dirty state
+00:29 +76 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/1.3/true
+00:30 +77 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_screen_test.dart: UX02-14 success establishes a new clean baseline
+00:30 +78 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/1.3/true
+00:30 +79 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/2.0/false
+00:31 +80 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/2.0/false
+00:31 +81 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 320.0/2.0/true
+00:32 +82 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 320.0/2.0/true
+00:32 +83 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.0/false
+00:33 +84 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.0/false
+00:33 +85 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.0/true
+00:34 +86 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.0/true
+00:35 +87 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.3/false
+00:35 +88 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.3/false
+00:35 +89 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/1.3/true
+00:36 +90 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/1.3/true
+00:36 +91 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/2.0/false
+00:37 +92 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/2.0/false
+00:38 +93 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 bulk dialog 393.0/2.0/true
+00:38 +94 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: C11 compact and detail 393.0/2.0/true
+00:39 +95 -2: /tmp/statoo-final-ui-red/mobile/test/features/finance/financial_point_compact_test.dart: (tearDownAll)
+00:39 +95 -2: Some tests failed.
+
+Failing tests:
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=false preserves confirmation
+  /tmp/statoo-final-ui-red/mobile/test/features/finance/final_v2_navigation_test.dart: RF_NAV cold dirty discard=true preserves confirmation

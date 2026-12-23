@@ -1,0 +1,3 @@
+Analyzing add_team_players_screen.dart, financial_point_screen.dart, final_v2_serial_entry_test.dart, final_v2_navigation_test.dart, finance_group_v2_test.dart, shared_group_v2_test.dart...
+Unhandled exception:
+Bad state: The analysis server crashed unexpectedly

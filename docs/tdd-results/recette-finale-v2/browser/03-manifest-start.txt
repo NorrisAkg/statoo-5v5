@@ -1,0 +1,75 @@
+- banner:
+  - navigation:
+    - link "Statoo, accueil":
+      - /url: ./
+      - img "Statoo"
+      - text: statoo.
+    - link "Commencer":
+      - /url: index.html
+- main:
+  - text: ⚽ Le football à 5 entre amis réinventé
+  - heading "Le foot entre amis, les comptes au clair." [level=1]
+  - paragraph: Gérez vos séances de five, composez des équipes équilibrées, suivez les scores et statistiques en temps réel, et pilotez votre trésorerie sans prise de tête.
+  - link "Commencer sur le Web":
+    - /url: index.html
+    - text: Commencer sur le Web
+    - img
+  - link "Télécharger l'APK Android":
+    - /url: "#telecharger"
+    - img
+    - text: Télécharger l'APK Android
+  - heading "Tout ce dont votre groupe a besoin" [level=2]
+  - paragraph: Conçu pour le terrain, pensé pour les capitaines, trésoriers et joueurs exigeants.
+  - text: ⏱️
+  - heading "Matchs & Tournois en direct" [level=3]
+  - paragraph: Saisie chronométrée des scores, buteurs, passeurs et cartons. Gestion fluide des tournois à 3 équipes.
+  - text: ⚖️
+  - heading "Tirage équilibré" [level=3]
+  - paragraph: Équilibrez les effectifs en 1 clic grâce à un algorithme qui respecte le niveau individuel de chacun.
+  - text: 📊
+  - heading "Stats & Classements" [level=3]
+  - paragraph: Barème officiel (3 pts victoire, 1 pt nul), tableau des meilleurs buteurs et historique de toutes vos séances.
+  - text: 💰
+  - heading "Comptes & Cotisations" [level=3]
+  - paragraph: "Reliquats, pénalités, règlements du terrain : suivez au centime qui a payé et qui doit de l'argent."
+  - text: 📱 Distribution Android directe • 100% Gratuit
+  - heading "Installez l'application Android" [level=2]
+  - paragraph: Téléchargez directement le fichier APK officiel de Statoo sans passer par le store, ou scannez le QR code depuis votre téléphone.
+  - link "Télécharger statoo.apk":
+    - /url: statoo.apk
+    - img
+    - text: Télécharger statoo.apk
+  - link "Ouvrir sur le Web":
+    - /url: index.html
+  - text: ✓ Version stable officielle • ✓ Compatible Android 8.0+ Comment installer l'APK sur Android ?
+  - list:
+    - listitem:
+      - text: "1"
+      - strong: "Télécharger l'APK :"
+      - text: Cliquez sur le bouton ci-dessus pour télécharger le fichier
+      - code: statoo.apk
+      - text: .
+    - listitem:
+      - text: "2"
+      - strong: "Autoriser les sources inconnues :"
+      - text: Si Android affiche un avertissement de sécurité (
+      - emphasis: « Fichier potentiellement dangereux »
+      - text: ), cliquez sur
+      - strong: Télécharger quand même
+      - text: .
+    - listitem:
+      - text: "3"
+      - strong: "Installer l'application :"
+      - text: Ouvrez le fichier téléchargé depuis vos notifications. Si demandé, autorisez l'installation depuis votre navigateur dans les paramètres, puis validez.
+  - img "QR Code de téléchargement de l'APK Statoo"
+  - text: Scannez depuis votre smartphone pour télécharger l'APK
+- contentinfo:
+  - link "Application Web":
+    - /url: index.html
+  - link "Télécharger l'APK":
+    - /url: "#telecharger"
+  - link "GitHub":
+    - /url: https://github.com/NorrisAkg/statoo-5v5
+  - link "Releases":
+    - /url: https://github.com/NorrisAkg/statoo-5v5/releases
+  - paragraph: Statoo · Le foot entre amis, les comptes au clair.

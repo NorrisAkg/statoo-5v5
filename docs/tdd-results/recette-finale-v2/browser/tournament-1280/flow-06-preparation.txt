@@ -1,0 +1,17 @@
+- group: Application
+- button "Retour"
+- heading "Nouvelle séance" [level=2]
+- text: 1 Date & Options 2 Composition
+- group:
+  - group "Quand joue-t-on ? Définissez la date, l'heure et les paramètres de la séance. Aujourd’hui et Demain conservent l’heure choisie. mar. 22 déc. 2026 · 21:54 Format & Options de la séance Format de jeu":
+    - button "Date 22/12/2026"
+    - button "Heure 21:54"
+    - button "Maintenant"
+    - button "Aujourd’hui"
+    - button "Demain"
+    - button "Match (2 équipes)"
+    - button "Tournoi (3 équipes)"
+    - switch "Match classé Compte pour le classement général et les statistiques." [checked]
+    - switch "Autoriser équipes inégales Autorise un écart supérieur à 1 joueur entre A et B."
+- button "Continuer"
+- text: Bienvenue sur Statoo ! Votre effectif est prêt.

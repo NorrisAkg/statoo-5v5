@@ -1,0 +1,22 @@
+- group: Application
+- heading "Statoo QA Web V2 Statoo QA Web V2 Local" [level=2]
+- button "Réglages"
+- group:
+  - text: Aucune séance pour le moment Créez votre première séance pour commencer à suivre vos statistiques !
+  - button "Lancer une nouvelle séance"
+  - button "Classement Voir tout"
+  - button "1 L LeoQA 1 MJ · 1V 0N 0D 3 pts 2 buts"
+  - button "2 S SalimQA 1 MJ · 1V 0N 0D 3 pts 0 buts"
+  - button "3 I IdrisQA 1 MJ · 0V 0N 1D 0 pts 0 buts"
+  - button "Effectif 6 Joueurs actifs I L M"
+  - button "Séances Chargement…"
+  - button "Caisse Chargement…"
+  - 'button "Partage Groupe local Synchronisation : Local"'
+  - button "Stats 2 1"
+  - button "Aucune sauvegarde cloud Sauvegarder"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

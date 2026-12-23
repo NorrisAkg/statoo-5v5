@@ -1,0 +1,78 @@
+TAP version 13
+# Subtest: RF_ENTRY real landing Commencer sur le Web opens Flutter
+not ok 1 - RF_ENTRY real landing Commencer sur le Web opens Flutter
+  ---
+  duration_ms: 26639.308993
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:7:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 25000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Passer', exact: true }) to be visible[22m
+
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    TestContext.<anonymous> (/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:7:261)
+  ...
+# Subtest: RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+not ok 2 - RF_ENTRY real landing Ouvrir sur le Web opens Flutter
+  ---
+  duration_ms: 27032.325773
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:7:2'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 25000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Passer', exact: true }) to be visible[22m
+
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    TestContext.<anonymous> (/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:7:261)
+  ...
+# Subtest: RF_PWA actual packaged manifest starts the application online and offline
+not ok 3 - RF_PWA actual packaged manifest starts the application online and offline
+  ---
+  duration_ms: 49720.985464
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:9:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 45000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Passer', exact: true }) to be visible[22m
+
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    TestContext.<anonymous> (/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:9:233)
+  ...
+# Subtest: RF_INPUT serial player entry returns keyboard focus to name
+not ok 4 - RF_INPUT serial player entry returns keyboard focus to name
+  ---
+  duration_ms: 20515.488439
+  type: 'test'
+  location: '/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:10:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.click: Timeout 15000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: 'Passer', exact: true })[22m
+
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    TestContext.<anonymous> (/home/norris/my-projects/statoo-5v5/web/tests/final-v2.e2e.mjs:10:224)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 124837.973766

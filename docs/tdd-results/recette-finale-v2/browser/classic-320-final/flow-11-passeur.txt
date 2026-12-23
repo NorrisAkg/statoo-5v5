@@ -1,0 +1,8 @@
+- group: Application
+- group:
+  - text: "Étape 2 sur 2 : Passeur Score actuel Sporting des Remparts 0 Union des Pins 0 But de IdrisQA ! Qui fait la passe décisive ? (1 tap pour valider)"
+  - button "Choisir MayaQA comme passeur"
+  - button "Choisir NoraQA comme passeur"
+  - button "But solo (sans passeur)"
+  - button "Changer de buteur"
+  - button "Annuler"

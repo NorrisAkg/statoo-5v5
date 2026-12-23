@@ -1,0 +1,8 @@
+- group: Application
+- text: "Étape 2 sur 2 : Passeur"
+- group:
+  - text: "Étape 2 sur 2 : Passeur Victoires actuelles AC de la Medina 0 AC de la Plaine 0 Union du Port 0 Un but ne modifie pas les victoires. But de IdrisQA ! Qui fait la passe décisive ? (1 tap pour valider)"
+  - button "Choisir SalimQA comme passeur"
+  - button "But solo (sans passeur)"
+  - button "Changer de buteur"
+  - button "Annuler"

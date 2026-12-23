@@ -1,0 +1,10 @@
+- group: Application
+- region "Boîte de dialogue":
+  - group:
+    - text: "Étape 1 sur 2 : Buteur Score actuel Union des Dunes 0 Racing Bellevue 0 But pour Union des Dunes Choisissez le buteur, puis le passeur ou « But solo »."
+    - button "Choisir IdrisQA comme buteur"
+    - button "Choisir NoraQA comme buteur"
+    - button "Choisir Samir du quartier particulièrement célèbre comme buteur"
+    - button "But contre son camp (CSC · pas de passeur)"
+    - button "But non attribué"
+    - button "Annuler"

@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "transport": "Real local in-memory API; production hostname redirected before network",
+  "role": "ADMIN, invitation created and revoked",
+  "errors": []
+}

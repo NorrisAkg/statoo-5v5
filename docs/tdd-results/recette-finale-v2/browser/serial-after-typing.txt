@@ -1,0 +1,15 @@
+- group: Application
+- heading "Étape 2 sur 2 · Effectif" [level=2]
+- button "Passer"
+- group:
+  - text: QA clavier Ajoutez vos joueurs Enregistrez les joueurs de votre groupe pour générer vos compositions d'équipes et enregistrer vos scores. Ajout rapide de joueur
+  - textbox "Nom ou prénom (obligatoire)": NextQA
+  - 'textbox "Surnom (facultatif) ex : Lulu"'
+  - button "Ajouter ce joueur"
+  - button "Formulaire avec photo ou avatar"
+  - text: "EFFECTIF ACTUEL (1) Objectif : 10 joueurs"
+  - progressbar "10"
+  - group:
+    - group "N NoraQA":
+      - button "Retirer NoraQA du groupe"
+- button "Terminer et aller à l'Accueil"

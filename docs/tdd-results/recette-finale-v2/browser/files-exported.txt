@@ -1,0 +1,21 @@
+- group: Application
+- button "Retour"
+- heading "Réglages" [level=2]
+- group:
+  - 'group "Règles de ce groupe sur cet appareil Joueurs minimum requis Format estimé : 3v3 6 Nul en tournoi (3 équipes) Barème local de ce groupe : points attribués aux deux équipes en tête à égalité."':
+    - checkbox "1 pt" [checked]
+    - checkbox "2 pts"
+  - button "Pondération MVP personnalisée Calcul local du groupe · Victoire 10 · But 2 · Passe 1"
+  - text: Caisse & Cotisations
+  - group "Montants du groupe · Modification selon vos droits":
+    - button "Cotisation par séance Due par chaque membre 100 F"
+    - button "Pénalité de retard Montant en cas de retard 0 F"
+  - text: Sauvegarde locale & Portabilité
+  - 'group "Dernière sauvegarde : non vérifiée Tous les groupes locaux de cet appareil, leurs joueurs, séances et finances. Les photos portables disponibles sont incluses. Le partage ou le téléchargement est confié au système. Vérifiez que le fichier est bien conservé hors de cet appareil."':
+    - button "Exporter la sauvegarde"
+    - button "Restaurer un fichier"
+  - text: Groupe & Équipes
+  - group "R Recette fichiers V2 Actif 5v5 1 joueurs · 0 séances enregistrées":
+    - button "Changer"
+    - button "Nouveau"
+- text: Fichier de sauvegarde préparé (1 joueurs, 0 séances). Vérifiez son enregistrement.

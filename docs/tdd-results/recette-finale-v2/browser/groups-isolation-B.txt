@@ -1,0 +1,19 @@
+- group: Application
+- heading "Effectif" [level=2]
+- button "Changer de groupe"
+- text: 1 actifs · Groupe QA B
+- group:
+  - button "Actifs (1)"
+  - button "Archivés (0)"
+  - textbox "Rechercher un joueur Nom ou surnom"
+  - group "Idris groupe B Aucune séance classée":
+    - button "Supprimer ce joueur"
+    - button "Gérer Idris groupe B"
+- button "Ajouter un joueur"
+- text: "Restauration réussie : 2 joueurs et 0 séances restaurés."
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

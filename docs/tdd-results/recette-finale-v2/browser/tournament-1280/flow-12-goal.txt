@@ -1,0 +1,24 @@
+- group: Application
+- button "Retour"
+- heading "Séance en cours" [level=2]
+- button "Options de la séance"
+- group:
+  - button "+ But" [disabled]
+  - button "+ But" [disabled]
+  - button "+ But" [disabled]
+  - button "Victoire" [disabled]
+  - button "Victoire" [disabled]
+  - button "Victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Retirer une victoire" [disabled]
+  - button "Journal de la séance"
+  - button "Annuler la dernière action" [disabled]
+  - button "Clôturer la séance" [disabled]
+  - button "Ajouter des joueurs (retardataires)" [disabled]
+  - button "Olympique Atlas, 2 joueurs Olympique Atlas 2"
+  - button "Racing du Parc, 2 joueurs Racing du Parc 2"
+  - button "Union de la Plaine, 2 joueurs Union de la Plaine 2"
+  - button "Ajouter un but pour LeoQA" [disabled]
+  - button "Ajouter un but pour SalimQA" [disabled]
+- text: "Enregistrement en cours… Tableau de score mar. 22 déc. 2026 · 21h54 Tournoi · 3 équipes · Classé Olympique Atlas 0 Victoires 0 buts Racing du Parc 0 Victoires 0 buts Union de la Plaine 0 Victoires 0 buts Aucune action enregistrée sur cet appareil Effectif et discipline Touchez un joueur pour gérer ses cartons. L LeoQA LeoQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges S SalimQA SalimQA: 0 buts, 0 passes, 0 cartons jaunes, 0 cartons rouges"

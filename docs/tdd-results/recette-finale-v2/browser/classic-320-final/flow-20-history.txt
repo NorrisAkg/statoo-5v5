@@ -1,0 +1,23 @@
+- group: Application
+- heading "Séances" [level=2]
+- button "Changer de groupe"
+- text: 1 séances · Statoo QA Web V2
+- group:
+  - button "Toutes (1)"
+  - button "En direct (0)"
+  - button "Classées (1)"
+  - button "Tournois (0)"
+  - button "Point financier à faire (0)"
+  - button "Amicales (0)"
+  - button "Brouillons (0)"
+- group:
+  - text: DÉCEMBRE 2026
+  - group "mar. 22 déc. · 22h15 Clôturée A 2 – 0 B 3v3 6 joueurs Point financier renseigné":
+    - button "Ouvrir le point financier"
+- button "Nouvelle séance"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

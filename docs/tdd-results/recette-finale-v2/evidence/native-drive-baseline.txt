@@ -1,0 +1,99 @@
+Installing build/app/outputs/flutter-apk/app-debug.apk...          734ms
+I/flutter ( 4259): The Dart VM service is listening on http://127.0.0.1:41643/TeKzl2rXABs=/
+D/FlutterRenderer( 4259): Width is zero. 0,0
+D/FlutterRenderer( 4259): Width is zero. 0,0
+D/FlutterRenderer( 4259): Width is zero. 0,0
+D/FlutterJNI( 4259): Sending viewport metrics to the engine.
+D/FlutterJNI( 4259): Sending viewport metrics to the engine.
+D/ProfileInstaller( 4259): Installing profile for com.kysolutions.statoo
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:45059/wg353ymu5dU=/
+VMServiceFlutterDriver: Isolate found with number: 2814010801773703
+VMServiceFlutterDriver: Isolate 2814010801773703 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 4259): 00:00 +0: RF_NATIVE actual creation, composition, goal, closure and finance
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController( 4259): hide(ime())
+I/ImeTracker( 4259): com.kysolutions.statoo:3cc29630: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+V/Configuration( 4259): Updating configuration, locales updated from [en_US] to [en]
+V/Configuration( 4259): Updating configuration, locales updated from [en] to [en_US]
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/WindowOnBackDispatcher( 4259): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@6f4b33d
+I/ImeTracker( 4259): com.kysolutions.statoo:620ee0f0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HWUI    ( 4259): Using FreeType backend (prop=Auto)
+D/InsetsController( 4259): show(ime())
+D/InsetsController( 4259): Setting requestedVisibleTypes to 511 (was 503)
+I/ImeTracker( 4259): com.kysolutions.statoo:bff5df6e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4259): show(ime())
+I/ImeTracker( 4259): com.kysolutions.statoo:bff5df6e: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4259): com.kysolutions.statoo:7e680620: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4259): show(ime())
+I/ImeTracker( 4259): com.kysolutions.statoo:7e680620: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4259): The input method toggled cursor monitoring on
+D/WindowOnBackDispatcher( 4259): setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@3363d18
+W/olutions.statoo( 4259): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+I/olutions.statoo( 4259): NativeAlloc concurrent mark compact GC freed 2918KB AllocSpace bytes, 16(740KB) LOS objects, 49% free, 2525KB/5051KB, paused 357us,2.045ms total 119.487ms
+I/ImeTracker( 4259): com.kysolutions.statoo:89e0e19: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4259): hide(ime())
+D/WindowOnBackDispatcher( 4259): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@392c97b
+D/InsetsController( 4259): Setting requestedVisibleTypes to 503 (was 511)
+D/CompatChangeReporter( 4259): Compat change id reported: 395521150; UID 10218; state: ENABLED
+I/ImeTracker( 4259): com.kysolutions.statoo:620ee0f0: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/flutter ( 4259): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter ( 4259): The following TestFailure was thrown running a test:
+I/flutter ( 4259): Expected: at least one matching candidate
+I/flutter ( 4259):   Actual: _TextWidgetFinder:<Found 0 widgets with text "NoraQA": []>
+I/flutter ( 4259):    Which: means none were found but some were expected
+I/flutter ( 4259):
+I/flutter ( 4259): When the exception was thrown, this was the stack:
+I/flutter ( 4259): #4      main.<anonymous closure>.wait (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:15:7)
+I/flutter ( 4259): <asynchronous suspension>
+I/flutter ( 4259): #5      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:33:49)
+I/flutter ( 4259): <asynchronous suspension>
+I/flutter ( 4259): #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 4259): <asynchronous suspension>
+I/flutter ( 4259): #7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+I/flutter ( 4259): <asynchronous suspension>
+I/flutter ( 4259): #8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+I/flutter ( 4259): <asynchronous suspension>
+I/flutter ( 4259):
+I/flutter ( 4259): This was caught by the test expectation on the following line:
+I/flutter ( 4259):   file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart line 15
+I/flutter ( 4259): The test description was:
+I/flutter ( 4259):   RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4259): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 4259): 00:54 +0: RF_NATIVE actual creation, composition, goal, closure and finance [E]
+I/flutter ( 4259):   Test failed. See exception logs above.
+I/flutter ( 4259):   The test description was: RF_NATIVE actual creation, composition, goal, closure and finance
+I/flutter ( 4259):
+I/flutter ( 4259): 00:54 +0 -1: (tearDownAll)
+I/flutter ( 4259): 00:54 +1 -1: Some tests failed.
+Failure Details:
+Failure in method: RF_NATIVE actual creation, composition, goal, closure and finance
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following TestFailure was thrown running a test:
+Expected: at least one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "NoraQA":
+[]>
+   Which: means none were found but some were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.wait (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:15:7)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart:33:49)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723:12)
+<asynchronous suspension>
+
+This was caught by the test expectation on the following line:
+  file:///tmp/statoo-recette-finale-v2/mobile/integration_test/final_v2_test.dart line 15
+The test description was:
+  RF_NATIVE actual creation, composition, goal, closure and
+  finance
+═════════════════════════════════════════════════════════════════
+
+end of failure 1

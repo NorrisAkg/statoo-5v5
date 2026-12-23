@@ -1,0 +1,9 @@
+- group: Application
+- button "Retour"
+- heading "En cours" [level=2]
+- button "Options de la séance"
+- group:
+  - group "Ajouter un but pour Sporting des Remparts Séance en cours mar. 22 déc. 2026 · 22h15 Match · 2 équipes · Classé Sporting des Remparts 0 Buts Union des Pins 0 Buts Aucune action enregistrée sur cet appareil Effectif et discipline Touchez un joueur pour gérer ses cartons.":
+    - button "+ But"
+    - button "+ But"
+    - text: Ajouter un but pour Sporting des Remparts

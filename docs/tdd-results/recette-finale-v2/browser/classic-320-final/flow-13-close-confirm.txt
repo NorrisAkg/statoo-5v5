@@ -1,0 +1,5 @@
+- group: Application
+- alertdialog:
+  - group: Clôturer la séance ? Victoire Équipe A (2 – 0) Séance classée · Intégrée au classement général Une fois clôturée, la séance mettra à jour les classements.
+  - button "Annuler"
+  - button "Clôturer"

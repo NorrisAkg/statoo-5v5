@@ -1,0 +1,18 @@
+- group: Application
+- heading "Point financier" [level=2]
+- tablist:
+  - tab "Encaissements" [selected]
+  - tab "Dépenses"
+- tabpanel:
+  - group:
+    - switch "M MayaQA Marquer MayaQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "N NoraQA Marquer NoraQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "S SalimQA Marquer SalimQA impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - switch "S Samir du quartier particulièrement célèbre Marquer Samir du quartier particulièrement célèbre impayé Payé · 100 F" [checked]:
+      - button "Montant libre / Retard"
+    - button "Autre encaissement / don"
+- text: Total encaissé Total dépensé 600 F 0 F
+- button "Valider le point"

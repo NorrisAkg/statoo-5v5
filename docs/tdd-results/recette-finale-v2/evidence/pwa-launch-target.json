@@ -1,0 +1,19 @@
+{
+  "launched": {
+    "targetId": "1A364C4668879464200865D5F419B382"
+  },
+  "app": {
+    "targetId": "1A364C4668879464200865D5F419B382",
+    "type": "tab",
+    "title": "Statoo",
+    "url": "http://127.0.0.1:45395/app#/splash",
+    "attached": false,
+    "canAccessOpener": false,
+    "browserContextId": "BEB97D676A89C76CFD913EAD14463231",
+    "embedderData": {
+      "tabActive": true,
+      "tabPinned": false,
+      "tabStripIndex": 2
+    }
+  }
+}

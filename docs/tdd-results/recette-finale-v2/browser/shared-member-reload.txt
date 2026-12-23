@@ -1,0 +1,18 @@
+- group: Application
+- heading "Effectif" [level=2]
+- button "Changer de groupe"
+- text: 4 actifs
+- group:
+  - button "Actifs (4)"
+  - button "Archivés (0)"
+  - textbox "Rechercher un joueur Nom ou surnom"
+  - button "IdrisQA Statistiques indisponibles"
+  - button "LeoQA Statistiques indisponibles"
+  - button "MayaQA Statistiques indisponibles"
+  - button "NoraQA Statistiques indisponibles"
+- group:
+  - button "Accueil"
+  - button "Séances"
+  - button "Joueurs"
+  - button "Classement"
+  - button "Stats"

@@ -1,0 +1,19 @@
+- group: Application
+- button "Retour"
+- heading "Point financier" [level=2]
+- tablist:
+  - tab "Encaissements" [selected]
+  - tab "Dépenses"
+- tabpanel:
+  - group:
+    - text: "mar. 22 déc. 2026 · 21h12 Cotisation : 100 F"
+    - textbox "Rechercher un membre Nom ou surnom"
+    - text: Saisissez les montants effectivement reçus. Cotisations préremplies au tarif. Effacez les montants des impayés avant de valider. Participants
+    - group "I IdrisQA Payé · 100 F":
+      - button "Détail des montants" [disabled]
+    - group "L LeoQA Payé · 100 F":
+      - button "Détail des montants" [disabled]
+    - group "M MayaQA Payé · 100 F":
+      - button "Détail des montants" [disabled]
+- text: Total encaissé Total dépensé 600 F 0 F
+- button "Enregistrement…" [disabled]

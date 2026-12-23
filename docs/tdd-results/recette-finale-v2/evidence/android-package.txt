@@ -1,0 +1,151 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        b5f1d6b com.kysolutions.statoo/.MainActivity filter e3850c8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        1d02547 com.kysolutions.statoo/androidx.profileinstaller.ProfileInstallReceiver filter e39a712
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      EXTRA_CHOSEN_COMPONENT:
+        9478561 com.kysolutions.statoo/dev.fluttercommunity.plus.share.SharePlusPendingIntent filter 81d8886
+          Action: "EXTRA_CHOSEN_COMPONENT"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        1d02547 com.kysolutions.statoo/androidx.profileinstaller.ProfileInstallReceiver filter ce5b174
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        1d02547 com.kysolutions.statoo/androidx.profileinstaller.ProfileInstallReceiver filter d96169d
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        1d02547 com.kysolutions.statoo/androidx.profileinstaller.ProfileInstallReceiver filter 95fcee3
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.google.android.gms.metadata.MODULE_DEPENDENCIES:
+        56670e0 com.kysolutions.statoo/com.google.android.gms.metadata.ModuleDependencies filter 427f99
+          Action: "com.google.android.gms.metadata.MODULE_DEPENDENCIES"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.kysolutions.statoo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (7c95c):
+    sourcePackage=com.kysolutions.statoo
+    uid=10218 gids=[] type=0 prot=signature
+    perm=PermissionInfo{bd2f465 com.kysolutions.statoo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.kysolutions.statoo/androidx.startup.InitializationProvider:
+    Provider{a67053a com.kysolutions.statoo/androidx.startup.InitializationProvider}
+  com.kysolutions.statoo/dev.fluttercommunity.plus.share.ShareFileProvider:
+    Provider{65115eb com.kysolutions.statoo/dev.fluttercommunity.plus.share.ShareFileProvider}
+  com.kysolutions.statoo/io.flutter.plugins.imagepicker.ImagePickerFileProvider:
+    Provider{3f61f48 com.kysolutions.statoo/io.flutter.plugins.imagepicker.ImagePickerFileProvider}
+
+ContentProvider Authorities:
+  [com.kysolutions.statoo.flutter.share_provider]:
+    Provider{65115eb com.kysolutions.statoo/dev.fluttercommunity.plus.share.ShareFileProvider}
+      applicationInfo=ApplicationInfo{70371e1 com.kysolutions.statoo}
+  [com.kysolutions.statoo.androidx-startup]:
+    Provider{a67053a com.kysolutions.statoo/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{e303b06 com.kysolutions.statoo}
+  [com.kysolutions.statoo.flutter.image_provider]:
+    Provider{3f61f48 com.kysolutions.statoo/io.flutter.plugins.imagepicker.ImagePickerFileProvider}
+      applicationInfo=ApplicationInfo{92925c7 com.kysolutions.statoo}
+
+Key Set Manager:
+  [com.kysolutions.statoo]
+      Signing KeySets: 64
+
+Packages:
+  Package [com.kysolutions.statoo] (7959f23):
+    appId=10218
+    pkg=Package{9439c20 com.kysolutions.statoo}
+    codePath=/data/app/~~p2jb-AV1xioRnn2TmxmLGg==/com.kysolutions.statoo-XsUKHCY1UnLsbzSR7pAZtg==
+    resourcePath=/data/app/~~p2jb-AV1xioRnn2TmxmLGg==/com.kysolutions.statoo-XsUKHCY1UnLsbzSR7pAZtg==
+    legacyNativeLibraryDir=/data/app/~~p2jb-AV1xioRnn2TmxmLGg==/com.kysolutions.statoo-XsUKHCY1UnLsbzSR7pAZtg==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=24 targetSdk=36
+    minExtensionVersions=[]
+    versionName=1.0.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesIntents=[Intent { act=android.intent.action.PROCESS_TEXT dat=content://*/... typ=text/plain }, Intent { act=android.intent.action.GET_CONTENT dat=content://*/... typ=*/* }]
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-12-22 20:08:00
+    lastUpdateTime=2026-12-22 20:08:00
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{c1b69d9 version:2, signatures:[7948e549], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.kysolutions.statoo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.INTERNET
+      com.kysolutions.statoo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      android.permission.INTERNET: granted=true
+      com.kysolutions.statoo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=352727 deDataInode=74207 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.kysolutions.statoo
+      firstInstallTime=2026-12-22 20:08:00
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      gids=[3003]
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.settings.intelligence:
+      com.kysolutions.statoo
+    com.kysolutions.statoo:
+      com.google.android.documentsui
+      com.google.android.googlequicksearchbox
+      com.google.android.apps.docs
+      com.google.android.contacts
+      com.google.android.apps.photos
+      com.google.android.photopicker
+  queryable via interaction:
+    User 0:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.kysolutions.statoo]
+    path: /data/app/~~p2jb-AV1xioRnn2TmxmLGg==/com.kysolutions.statoo-XsUKHCY1UnLsbzSR7pAZtg==/base.apk
+      x86_64: [status=run-from-apk] [reason=unknown] [primary-abi]
+        [location is error]

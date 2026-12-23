@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "switches": [
+    "B",
+    "A"
+  ],
+  "persisted": true,
+  "noForeignPlayers": true,
+  "newTab": true,
+  "errors": []
+}
